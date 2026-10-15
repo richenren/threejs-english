@@ -14,3 +14,9 @@ target/
 /backend/config/*secret*.properties
 # Keep the sanitized, committed template
 !/backend/config/application-local.example.yml
+
+# Vocabulary auto-generation runtime (scripts/vocab_auto_generate.py)
+/scripts/vocab_auto.env
+/scripts/.vocab_auto_state.json
+/scripts/.vocab_auto.log
+/scripts/.vocab_scene_cache/

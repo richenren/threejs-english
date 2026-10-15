@@ -117,6 +117,19 @@
 
 manifest 建议字段：`"assetKind": "object|scene|glyph|grammar"`。  
 自核心词之后的批次起，生成前必须先判定 assetKind，再选对应模板。
+
+### 3.9 批量自动生成（脚本）
+
+仓库提供 `scripts/vocab_auto_generate.py`，按课程顺序轮询缺失词并入库，直到 manifest 与 `frontend/public/vocabulary-assets/` 齐全：
+
+```powershell
+# 配置 scripts/vocab_auto.env（见 vocab_auto.env.example）后：
+.\scripts\run_vocab_auto.ps1
+```
+
+- **scene**：调用 OpenAI 兼容 `images/generations`（需 `OPENAI_API_KEY`）
+- **glyph / grammar**：本地 Pillow 字卡，无需远程 API
+- 进度与日志：`scripts/.vocab_auto_state.json`、`scripts/.vocab_auto.log`
 ---
 
 ## 4. 图片来源策略
@@ -444,5 +457,5 @@ feat(vocabulary): add core word images 21-30
 - 早期批次多为黏土 / 软陶风，可保留；
 - **从核心词 elephant 起及之后的新图，统一写实风格**；
 - 核心 200 词（`apple` → `leaf`）图片已全部入库（含写实收尾批次 `eat` → `leaf`）；
-- `201–380` 已按 `assetKind` 分流入库：`scene` 手势/方位场景 + `glyph`/`grammar` 程序化字卡；
+- `201–500` 已按 `assetKind` 分流入库：`scene` 手势/方位场景 + `glyph`/`grammar` 程序化字卡；
 - 具体文件仍必须以 GitHub 分支、manifest 和 `frontend/public/vocabulary-assets/` 实际文件为准。
