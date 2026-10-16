@@ -70,3 +70,16 @@ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+## Phonetic sources (vocabulary enrichment)
+
+US/UK IPA lookup tables used to build `data/vocabulary-enrichment.json`:
+
+- open-dict-data/ipa-dict — https://github.com/open-dict-data/ipa-dict
+  - en_US: MIT (via cmudict-ipa / related tooling)
+  - en_UK: GPL-3.0 derived data (ipacards)
+- skywind3000/ECDICT — https://github.com/skywind3000/ECDICT (MIT)
+  - Used only as phonetic fallback when open-dict UK/US entries are missing
+
+Raw IPA dumps may live under `data/ipa-dict/` for local regeneration; they are
+build inputs, not runtime app assets.
+

@@ -8,6 +8,7 @@ import {latestPackage} from '../api';
 import {nextHint,type HintLevel} from '../game/rules';
 import VocabularyImage from '../components/VocabularyImage.vue';
 import {KITCHEN_WORLD_ID,kitchenStages,loadKitchenProgress,saveKitchenProgress,type KitchenProgress} from '../game/kitchenWorld';
+import {loadSpeechAccent,speakEnglish,warmSpeechVoices} from '../assets/speechAccent';
 
 type Phase='loading'|'intro'|'playing'|'celebrating'|'complete';
 const router=useRouter();
@@ -24,7 +25,7 @@ const totalRounds=computed(()=>stage.value.kind==='EXPLORE_3D'?items.value.lengt
 const stageProgress=computed(()=>stage.value.kind==='EXPLORE_3D'?(discoveredKeys.value.length/Math.max(items.value.length,1))*100:(phase.value==='complete'?100:(round.value/Math.max(totalRounds.value,1))*100));
 const worldStars=computed(()=>Object.values(progressState.value.bestStars).reduce((a,b)=>a+b,0));
 const maxWorldStars=computed(()=>(kitchenStages.length-1)*items.value.length*3);
-function speak(text=current.value?.text??''){if(!soundEnabled.value||!text||!('speechSynthesis'in window))return;window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=.82;u.pitch=1.06;window.speechSynthesis.speak(u)}
+function speak(text=current.value?.text??''){speakEnglish(text,loadSpeechAccent(),soundEnabled.value)}
 function instruction(){const item=current.value;if(!item)return'';return round.value%2===0?'Find the '+item.text+'.':'Touch the '+item.text+'.'}
 function speakTask(){speak(isSceneRound.value?instruction():current.value?.text)}
 function toggleSound(){soundEnabled.value=!soundEnabled.value;if(!soundEnabled.value)window.speechSynthesis?.cancel()}
@@ -79,7 +80,7 @@ async function init(){
  const keys=new Set(starterItems.map(x=>x.assetKey));const used=new Set<string>();items.value=candidates.filter(x=>{if(!keys.has(x.assetKey)||used.has(x.assetKey))return false;used.add(x.assetKey);return true}).slice(0,5);if(items.value.length<3)items.value=starterItems;
  await nextTick();if(!sceneHost.value)return;try{scene=new KitchenScene(sceneHost.value,items.value);scene.onSelect=onScenePick;phase.value='intro';message.value=stage.value.intro}catch(e){console.error(e);message.value='3D 场景加载失败，请检查浏览器 WebGL 支持'}
 }
-onMounted(()=>{void init();window.addEventListener('online',syncNow);document.addEventListener('visibilitychange',visible)});
+onMounted(()=>{warmSpeechVoices();void init();window.addEventListener('online',syncNow);document.addEventListener('visibilitychange',visible)});
 onBeforeUnmount(()=>{clearTimers();scene?.dispose();window.speechSynthesis?.cancel();window.removeEventListener('online',syncNow);document.removeEventListener('visibilitychange',visible)});
 </script>
 

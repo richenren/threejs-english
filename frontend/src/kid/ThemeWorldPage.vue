@@ -5,6 +5,7 @@ import {latestPackage} from '../api';import {db,queueAttempt,syncAttempts} from 
 import type {AttemptEvent,ContentItem} from '../domain';
 import {emojiFor,isThemeWorldUnlocked,loadThemeProgress,saveThemeProgress,themeSeedItems,themeWorlds,type ThemeProgress} from '../game/worldCatalog';
 import VocabularyImage from '../components/VocabularyImage.vue';
+import {loadSpeechAccent,speakEnglish,warmSpeechVoices} from '../assets/speechAccent';
 const route=useRoute(),router=useRouter();const world=computed(()=>themeWorlds.find(x=>x.id===route.params.worldId));
 const items=ref<ContentItem[]>([]),stageIndex=ref(0),round=ref(0),phase=ref<'loading'|'intro'|'playing'|'celebrating'|'complete'>('loading');
 const progressState=ref<ThemeProgress>({unlockedStage:0,bestStars:{},completed:false});const discovered=ref<string[]>([]),options=ref<ContentItem[]>([]),selectedAudio=ref('');
@@ -12,7 +13,7 @@ const mistakes=ref(0),stars=ref(0),earned=ref(0),message=ref(''),soundEnabled=re
 const stage=computed(()=>world.value?.stages[stageIndex.value]);const current=computed(()=>items.value[round.value%Math.max(items.value.length,1)]);
 const total=computed(()=>items.value.length);const progress=computed(()=>stage.value?.kind==='DISCOVER_CARDS'?discovered.value.length/Math.max(total.value,1)*100:(phase.value==='complete'?100:round.value/Math.max(total.value,1)*100));
 const isChoose=computed(()=>stage.value?.kind==='LISTEN_IMAGE'||stage.value?.kind==='COMMAND_IMAGE'||(stage.value?.kind==='MIXED_CHALLENGE'&&round.value%2===0));const isAudio=computed(()=>stage.value?.kind==='AUDIO_MATCH'||(stage.value?.kind==='MIXED_CHALLENGE'&&round.value%2===1));
-function speak(text:string){if(!soundEnabled.value||!text||!('speechSynthesis'in window))return;window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=.82;u.pitch=1.06;window.speechSynthesis.speak(u)}
+function speak(text:string){speakEnglish(text,loadSpeechAccent(),soundEnabled.value)}
 function taskText(){return stage.value?.kind==='COMMAND_IMAGE'||(stage.value?.kind==='MIXED_CHALLENGE'&&round.value%3===0)?'Find the '+current.value.text+'.':current.value.text}
 function speakTask(){speak(taskText())}
 function shuffle<T>(a:T[]){return [...a].sort((x,y)=>((String((x as any).id).charCodeAt(0)+round.value*7)%11)-((String((y as any).id).charCodeAt(0)+round.value*7)%11))}
@@ -32,7 +33,7 @@ function finish(){phase.value='complete';const key=stage.value!.id;if(stage.valu
 function next(){if(stageIndex.value<4)openStage(stageIndex.value+1);else{const i=themeWorlds.findIndex(x=>x.id===world.value?.id);const n=themeWorlds[i+1];router.push(n?'/kid/world/'+n.id:'/kid')}}
 function syncNow(){syncAttempts(localStorage.getItem('kidToken')??'').catch(()=>{})}
 async function load(){const w=world.value;if(!w){router.replace('/kid');return}if(!isThemeWorldUnlocked(w.id)){router.replace('/kid');return}progressState.value=loadThemeProgress(w.id);let published:ContentItem[]=[];try{const pkg=await latestPackage();packageVersion=pkg.packageVersion;published=pkg.items;await db.packages.put(pkg)}catch{try{const pkg=await db.packages.orderBy('publishedAt').last();if(pkg){packageVersion=pkg.packageVersion;published=pkg.items}}catch{}}items.value=themeSeedItems(w,published);phase.value='intro';message.value=w.stages[0].goal}
-watch(()=>route.params.worldId,()=>void load());onMounted(()=>void load());onBeforeUnmount(()=>{if(timer)clearTimeout(timer);window.speechSynthesis?.cancel()});
+watch(()=>route.params.worldId,()=>void load());onMounted(()=>{warmSpeechVoices();void load()});onBeforeUnmount(()=>{if(timer)clearTimeout(timer);window.speechSynthesis?.cancel()});
 </script>
 <template><main v-if="world&&stage" class="theme" :class="'world-'+world.order"><div class="page">
 <header><button class="back" @click="router.push('/kid')">← 世界地图</button><div><small>{{world.code}} · {{world.englishTitle}}</small><h1>{{world.icon}} {{world.title}}</h1></div><button class="sound" @click="soundEnabled=!soundEnabled">{{soundEnabled?'🔊':'🔇'}}</button></header>

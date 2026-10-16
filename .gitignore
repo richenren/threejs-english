@@ -20,3 +20,8 @@ target/
 /scripts/.vocab_auto_state.json
 /scripts/.vocab_auto.log
 /scripts/.vocab_scene_cache/
+/scripts/.vocab_enrichment_state.json
+
+# Large phonetic source dumps (regenerate via scripts/generate_vocab_enrichment.py)
+/data/ipa-dict/en_US.txt
+/data/ipa-dict/en_UK.txt
