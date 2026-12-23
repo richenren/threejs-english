@@ -1,10 +1,14 @@
 server:
-  port: 8080
+  port: ${PORT:18182}
 spring:
   config:
     # Loaded from backend/config/application-local.yml when working directory is backend.
+    # Desktop (packaged exe) users can override AI key / parent key in
+    # ~/kids-english/application-local.yml next to the chosen data folder.
     # Override with SPRING_CONFIG_IMPORT for other deployment layouts.
-    import: "optional:file:./config/application-local.yml"
+    import:
+      - "optional:file:./config/application-local.yml"
+      - "optional:file:${user.home}/kids-english/application-local.yml"
   servlet:
     multipart:
       max-file-size: 10MB
@@ -24,3 +28,13 @@ ai:
   timeout-seconds: 25
 parent:
   access-key: ${PARENT_ACCESS_KEY:123456}
+kids:
+  desktop:
+    # Desktop (packaged exe) mode is enabled via -Dkids.desktop.enabled=true,
+    # which is baked into the exe launcher by scripts/build-desktop.ps1.
+    enabled: ${KIDS_DESKTOP_ENABLED:false}
+    auto-open-browser: ${AUTO_OPEN_BROWSER:false}
+# Keep a log file next to the data dir so packaged-exe users can report issues.
+logging:
+  file:
+    name: ${user.home}/kids-english/kids-english.log

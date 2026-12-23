@@ -1,6 +1,7 @@
 node_modules/
 dist/
 target/
+/build/
 .env
 .idea/
 .DS_Store
@@ -25,3 +26,8 @@ target/
 # Large phonetic source dumps (regenerate via scripts/generate_vocab_enrichment.py)
 /data/ipa-dict/en_US.txt
 /data/ipa-dict/en_UK.txt
+
+# Local runtime data and caches
+/backend/data/
+**/__pycache__/
+/data/tatoeba/
