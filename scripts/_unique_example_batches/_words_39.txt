@@ -1,0 +1,40 @@
+exchange|调换，|noun
+convince|说服|verb
+beast|野兽|noun
+drag|拖累|noun
+cab|驾驶室|noun
+ordinary|普通的|adj
+successful|成功的|adj
+japan|日本|noun
+creature|生物， 动物， 人|noun
+fourth|第四|func
+separate|使分离|noun
+exact|准确的，精密的|adj
+goal|射门|noun
+expert|熟练的|noun
+direct|直接的|adj
+score|分数|noun
+row|行，排|noun
+twenty|二十|func
+receive|收到|verb
+section|截面|noun
+pilot|飞行员|noun
+darkness|黑暗|noun
+sale|特价销售|noun
+cure|治疗|noun
+spoken|口头的， 口语的|adj
+rare|稀有的|adj
+grade|年级|noun
+wide|广泛的|adj
+tower|塔|noun
+solution|解决， 解答， 解决办法|noun
+schedule|工作计划|noun
+wheel|车轮|noun
+fruit|水果|noun
+sacrifice|牺牲|noun
+range|范围|noun
+button|按钮|noun
+pie|馅饼|noun
+effort|努力|noun
+youth|青年|noun
+garage|车库|noun

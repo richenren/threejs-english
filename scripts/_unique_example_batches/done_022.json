@@ -1,0 +1,762 @@
+{
+  "realize": {
+    "examples": [
+      {
+        "en": "I realize I forgot my hat.",
+        "cn": "我意识到我忘了帽子。",
+        "sense": "认识到"
+      },
+      {
+        "en": "She realized how tall she grew.",
+        "cn": "她认识到自己长高了。",
+        "sense": "认识到"
+      },
+      {
+        "en": "We realize sharing feels good.",
+        "cn": "我们认识到分享感觉很好。",
+        "sense": "认识到"
+      }
+    ]
+  },
+  "especially": {
+    "examples": [
+      {
+        "en": "I love berries, especially strawberries.",
+        "cn": "我爱浆果，特别是草莓。",
+        "sense": "特别"
+      },
+      {
+        "en": "Be quiet, especially during tests.",
+        "cn": "要安静，考试时尤其如此。",
+        "sense": "特别"
+      },
+      {
+        "en": "Grandma hugs especially tight today.",
+        "cn": "奶奶今天抱得特别紧。",
+        "sense": "特别"
+      }
+    ]
+  },
+  "machine": {
+    "examples": [
+      {
+        "en": "The washing machine hums softly.",
+        "cn": "洗衣机轻轻嗡嗡响。",
+        "sense": "机械，机器"
+      },
+      {
+        "en": "This machine prints our tickets.",
+        "cn": "这台机器打印我们的票。",
+        "sense": "机械，机器"
+      },
+      {
+        "en": "Do not touch the hot machine.",
+        "cn": "别碰发热的机器。",
+        "sense": "机械，机器"
+      }
+    ]
+  },
+  "art": {
+    "examples": [
+      {
+        "en": "We made art with colored paper.",
+        "cn": "我们用彩纸做艺术。",
+        "sense": "艺术"
+      },
+      {
+        "en": "The museum hall shows modern art.",
+        "cn": "博物馆展厅展示现代艺术。",
+        "sense": "艺术"
+      },
+      {
+        "en": "Art class starts after recess.",
+        "cn": "课间休息后开始美术课。",
+        "sense": "艺术"
+      }
+    ]
+  },
+  "pleasure": {
+    "examples": [
+      {
+        "en": "It is a pleasure to help you.",
+        "cn": "帮助你是一种快乐。",
+        "sense": "快乐"
+      },
+      {
+        "en": "Reading gives me quiet pleasure.",
+        "cn": "阅读给我安静的快乐。",
+        "sense": "快乐"
+      },
+      {
+        "en": "We take pleasure in small walks.",
+        "cn": "我们从小散步中获得快乐。",
+        "sense": "快乐"
+      }
+    ]
+  },
+  "college": {
+    "examples": [
+      {
+        "en": "My sister will start college soon.",
+        "cn": "我姐姐很快要上大学。",
+        "sense": "大学"
+      },
+      {
+        "en": "The college campus has big trees.",
+        "cn": "大学校园里有大树。",
+        "sense": "大学"
+      },
+      {
+        "en": "We visited a college science lab.",
+        "cn": "我们参观了大学科学实验室。",
+        "sense": "大学"
+      }
+    ]
+  },
+  "french": {
+    "examples": [
+      {
+        "en": "We met a friendly French family.",
+        "cn": "我们遇到友好的法国家庭。",
+        "sense": "法国人"
+      },
+      {
+        "en": "A French baker sold warm bread.",
+        "cn": "一位法国面包师卖热面包。",
+        "sense": "法国人"
+      },
+      {
+        "en": "French songs played at the fair.",
+        "cn": "集市上播放法国歌曲。",
+        "sense": "法国人"
+      }
+    ]
+  },
+  "cry": {
+    "examples": [
+      {
+        "en": "Do not cry over spilled milk.",
+        "cn": "别为洒了的牛奶哭喊。",
+        "sense": "叫喊"
+      },
+      {
+        "en": "Baby birds cry for their mum.",
+        "cn": "雏鸟叫喊找妈妈。",
+        "sense": "叫喊"
+      },
+      {
+        "en": "A loud cry came from upstairs.",
+        "cn": "楼上传来一声叫喊。",
+        "sense": "叫喊"
+      }
+    ]
+  },
+  "impossible": {
+    "examples": [
+      {
+        "en": "Climbing that wall is impossible alone.",
+        "cn": "独自爬那墙是不可能的。",
+        "sense": "不可能的， 办不到的"
+      },
+      {
+        "en": "Nothing is impossible with teamwork.",
+        "cn": "有团队合作没什么不可能。",
+        "sense": "不可能的， 办不到的"
+      },
+      {
+        "en": "It seems impossible until you try.",
+        "cn": "试过前似乎办不到。",
+        "sense": "不可能的， 办不到的"
+      }
+    ]
+  },
+  "neither": {
+    "examples": [
+      {
+        "en": "Neither cat wants a bath today.",
+        "cn": "两只猫今天都不想洗澡。",
+        "sense": "也不"
+      },
+      {
+        "en": "I like neither olives nor pickles.",
+        "cn": "我既不喜欢橄榄也不喜欢腌菜。",
+        "sense": "也不"
+      },
+      {
+        "en": "Neither answer looks correct to me.",
+        "cn": "两个答案对我来说都不对。",
+        "sense": "也不"
+      }
+    ]
+  },
+  "accept": {
+    "examples": [
+      {
+        "en": "Please accept this thank-you card.",
+        "cn": "请接受这张感谢卡。",
+        "sense": "接受"
+      },
+      {
+        "en": "I accept your kind apology.",
+        "cn": "我接受你真诚的道歉。",
+        "sense": "接受"
+      },
+      {
+        "en": "Will you accept help with bags?",
+        "cn": "你愿意接受帮忙拿包吗？",
+        "sense": "接受"
+      }
+    ]
+  },
+  "besides": {
+    "examples": [
+      {
+        "en": "Besides apples, we packed pears.",
+        "cn": "除了苹果，我们还带了梨。",
+        "sense": "此外"
+      },
+      {
+        "en": "Besides homework, I read comics.",
+        "cn": "此外我还看了漫画。",
+        "sense": "此外"
+      },
+      {
+        "en": "Besides rain, wind blew hard too.",
+        "cn": "此外风也吹得很猛。",
+        "sense": "此外"
+      }
+    ]
+  },
+  "queen": {
+    "examples": [
+      {
+        "en": "The queen waved from the carriage.",
+        "cn": "女王从马车里挥手。",
+        "sense": "女王，王后"
+      },
+      {
+        "en": "A story queen wore a gold crown.",
+        "cn": "故事里的王后戴金冠。",
+        "sense": "女王，王后"
+      },
+      {
+        "en": "Bees have one queen in hive.",
+        "cn": "蜂巢里有一只蜂后。",
+        "sense": "女王，王后"
+      }
+    ]
+  },
+  "carry": {
+    "examples": [
+      {
+        "en": "Can you carry the light bag?",
+        "cn": "你能拿这个轻包吗？",
+        "sense": "拿，扛"
+      },
+      {
+        "en": "Ants carry crumbs to their nest.",
+        "cn": "蚂蚁把碎屑扛回巢。",
+        "sense": "拿，扛"
+      },
+      {
+        "en": "Dad will carry the picnic basket.",
+        "cn": "爸爸会扛野餐篮。",
+        "sense": "拿，扛"
+      }
+    ]
+  },
+  "teach": {
+    "examples": [
+      {
+        "en": "Teachers teach us to read.",
+        "cn": "老师教我们阅读。",
+        "sense": "教"
+      },
+      {
+        "en": "Grandpa will teach me chess.",
+        "cn": "爷爷会教我下棋。",
+        "sense": "教"
+      },
+      {
+        "en": "Big kids teach games at recess.",
+        "cn": "大孩子在课间教游戏。",
+        "sense": "教"
+      }
+    ]
+  },
+  "apartment": {
+    "examples": [
+      {
+        "en": "We live in a small apartment.",
+        "cn": "我们住在一间小公寓。",
+        "sense": "公寓"
+      },
+      {
+        "en": "Their apartment has a sunny balcony.",
+        "cn": "他们的公寓有阳光阳台。",
+        "sense": "公寓"
+      },
+      {
+        "en": "Elevators help in tall apartments.",
+        "cn": "高层公寓里有电梯帮忙。",
+        "sense": "公寓"
+      }
+    ]
+  },
+  "upset": {
+    "examples": [
+      {
+        "en": "She felt upset when plans changed.",
+        "cn": "计划变了她心烦。",
+        "sense": "心烦的， 苦恼的"
+      },
+      {
+        "en": "Talk if you feel upset, okay?",
+        "cn": "心烦了要说出来，好吗？",
+        "sense": "心烦的， 苦恼的"
+      },
+      {
+        "en": "A hug calmed the upset puppy.",
+        "cn": "拥抱安抚了苦恼的小狗。",
+        "sense": "心烦的， 苦恼的"
+      }
+    ]
+  },
+  "cute": {
+    "examples": [
+      {
+        "en": "The kitten is so cute!",
+        "cn": "这只小猫好可爱！",
+        "sense": "可爱的"
+      },
+      {
+        "en": "What a cute drawing of ducks!",
+        "cn": "多么可爱的鸭子画！",
+        "sense": "可爱的"
+      },
+      {
+        "en": "Baby smiles look extra cute.",
+        "cn": "婴儿的笑容特别可爱。",
+        "sense": "可爱的"
+      }
+    ]
+  },
+  "professor": {
+    "examples": [
+      {
+        "en": "The professor showed us star maps.",
+        "cn": "教授给我们看星图。",
+        "sense": "教授"
+      },
+      {
+        "en": "A kind professor answered our questions.",
+        "cn": "一位和善的教授回答了问题。",
+        "sense": "教授"
+      },
+      {
+        "en": "We met a professor at the museum.",
+        "cn": "我们在博物馆遇见一位教授。",
+        "sense": "教授"
+      }
+    ]
+  },
+  "joke": {
+    "examples": [
+      {
+        "en": "Tom told a silly joke.",
+        "cn": "汤姆讲了个傻笑话。",
+        "sense": "玩笑，笑话"
+      },
+      {
+        "en": "Do not joke about safety rules.",
+        "cn": "别拿安全规则开玩笑。",
+        "sense": "玩笑，笑话"
+      },
+      {
+        "en": "Her joke made the bus giggles.",
+        "cn": "她的笑话让公车上咯咯笑。",
+        "sense": "玩笑，笑话"
+      }
+    ]
+  },
+  "huge": {
+    "examples": [
+      {
+        "en": "The elephant is huge.",
+        "cn": "大象非常大。",
+        "sense": "巨大的"
+      },
+      {
+        "en": "We read about a huge whale.",
+        "cn": "我们读到了一头巨大的鲸鱼。",
+        "sense": "巨大的"
+      },
+      {
+        "en": "A huge rainbow crossed the sky.",
+        "cn": "一道巨大的彩虹跨过天空。",
+        "sense": "巨大的"
+      }
+    ]
+  },
+  "holy": {
+    "examples": [
+      {
+        "en": "The quiet church is a holy place.",
+        "cn": "安静的教堂是圣洁的地方。",
+        "sense": "圣洁的"
+      },
+      {
+        "en": "Please walk softly in this holy room.",
+        "cn": "请在这神圣的房间轻轻走路。",
+        "sense": "神圣的"
+      },
+      {
+        "en": "Monks keep the books holy and clean.",
+        "cn": "僧侣们让书籍保持圣洁干净。",
+        "sense": "圣洁的"
+      }
+    ]
+  },
+  "store": {
+    "examples": [
+      {
+        "en": "Dad works at a store.",
+        "cn": "爸爸在一家商店工作。",
+        "sense": "商店"
+      },
+      {
+        "en": "We store toys in bins.",
+        "cn": "我们把玩具收进箱里。",
+        "sense": "商店"
+      },
+      {
+        "en": "The store opens at ten.",
+        "cn": "商店十点开门。",
+        "sense": "商店"
+      }
+    ]
+  },
+  "lawyer": {
+    "examples": [
+      {
+        "en": "My uncle is a lawyer.",
+        "cn": "我叔叔是一名律师。",
+        "sense": "律师"
+      },
+      {
+        "en": "A lawyer helps people understand laws.",
+        "cn": "律师帮助人们理解法律。",
+        "sense": "律师"
+      },
+      {
+        "en": "The lawyer read the papers carefully.",
+        "cn": "律师仔细读了文件。",
+        "sense": "律师"
+      }
+    ]
+  },
+  "doubt": {
+    "examples": [
+      {
+        "en": "I have no doubt you can do it.",
+        "cn": "我毫不怀疑你能做到。",
+        "sense": "怀疑"
+      },
+      {
+        "en": "He answered without any doubt.",
+        "cn": "他毫无怀疑地回答。",
+        "sense": "怀疑"
+      },
+      {
+        "en": "A little doubt made her think again.",
+        "cn": "一点怀疑让她又想了想。",
+        "sense": "怀疑"
+      }
+    ]
+  },
+  "continue": {
+    "examples": [
+      {
+        "en": "Please continue reading the story.",
+        "cn": "请继续读故事。",
+        "sense": "继续"
+      },
+      {
+        "en": "We will continue the game after lunch.",
+        "cn": "午饭后我们会继续游戏。",
+        "sense": "继续"
+      },
+      {
+        "en": "The path continues through the forest.",
+        "cn": "小路延续穿过森林。",
+        "sense": "延续"
+      }
+    ]
+  },
+  "appreciate": {
+    "examples": [
+      {
+        "en": "I appreciate your kind help.",
+        "cn": "我很感谢你的帮助。",
+        "sense": "欣赏"
+      },
+      {
+        "en": "We appreciate the beautiful music.",
+        "cn": "我们欣赏美妙的音乐。",
+        "sense": "欣赏"
+      },
+      {
+        "en": "Teachers appreciate neat homework.",
+        "cn": "老师欣赏整洁的作业。",
+        "sense": "欣赏"
+      }
+    ]
+  },
+  "shop": {
+    "examples": [
+      {
+        "en": "Mum will shop for fruit today.",
+        "cn": "妈妈今天要去买水果。",
+        "sense": "购物"
+      },
+      {
+        "en": "We shop together on Saturday.",
+        "cn": "我们周六一起购物。",
+        "sense": "购物"
+      },
+      {
+        "en": "Let's shop for a birthday gift.",
+        "cn": "我们去买生日礼物吧。",
+        "sense": "购物"
+      }
+    ]
+  },
+  "village": {
+    "examples": [
+      {
+        "en": "My grandparents live in a small village.",
+        "cn": "祖父母住在一个小村庄。",
+        "sense": "村庄"
+      },
+      {
+        "en": "The village has a pretty pond.",
+        "cn": "村里有一个漂亮的池塘。",
+        "sense": "村庄"
+      },
+      {
+        "en": "Kids play safely in the village square.",
+        "cn": "孩子们在村广场上安全地玩。",
+        "sense": "村庄"
+      }
+    ]
+  },
+  "quit": {
+    "examples": [
+      {
+        "en": "Please do not quit when it gets hard.",
+        "cn": "难的时候请不要放弃离开。",
+        "sense": "离开"
+      },
+      {
+        "en": "He quit the noisy game and rested.",
+        "cn": "他离开了吵闹的游戏去休息。",
+        "sense": "离开"
+      },
+      {
+        "en": "We quit the path and went home.",
+        "cn": "我们离开小路回了家。",
+        "sense": "离开"
+      }
+    ]
+  },
+  "field": {
+    "examples": [
+      {
+        "en": "Farmers grow wheat in the field.",
+        "cn": "农民在田里种小麦。",
+        "sense": "领域"
+      },
+      {
+        "en": "Soccer players run across the green field.",
+        "cn": "球员在绿茵场上奔跑。",
+        "sense": "领域"
+      },
+      {
+        "en": "She works in the field of science.",
+        "cn": "她在科学领域工作。",
+        "sense": "领域"
+      }
+    ]
+  },
+  "decision": {
+    "examples": [
+      {
+        "en": "It was a hard decision for me.",
+        "cn": "这对我来说是个艰难的决定。",
+        "sense": "决定"
+      },
+      {
+        "en": "We made a decision to share toys.",
+        "cn": "我们决定分享玩具。",
+        "sense": "决定"
+      },
+      {
+        "en": "With a brave decision, she tried again.",
+        "cn": "凭着决心，她又试了一次。",
+        "sense": "决心"
+      }
+    ]
+  },
+  "south": {
+    "examples": [
+      {
+        "en": "Birds fly south in autumn.",
+        "cn": "秋天鸟儿飞向南方。",
+        "sense": "南方"
+      },
+      {
+        "en": "Our town is in the south of the country.",
+        "cn": "我们的城镇在这个国家的南部。",
+        "sense": "南边"
+      },
+      {
+        "en": "The map shows south at the bottom.",
+        "cn": "地图下方标着南方。",
+        "sense": "南方"
+      }
+    ]
+  },
+  "slow": {
+    "examples": [
+      {
+        "en": "The turtle is slow but steady.",
+        "cn": "乌龟慢但稳。",
+        "sense": "慢的"
+      },
+      {
+        "en": "Please speak slow and clear.",
+        "cn": "请慢慢清楚地说。",
+        "sense": "慢的"
+      },
+      {
+        "en": "Traffic was slow on the rainy road.",
+        "cn": "雨天王路很慢。",
+        "sense": "慢的"
+      }
+    ]
+  },
+  "laughter": {
+    "examples": [
+      {
+        "en": "Laughter filled the classroom.",
+        "cn": "笑声充满了教室。",
+        "sense": "笑"
+      },
+      {
+        "en": "We heard laughter from the playground.",
+        "cn": "我们听到操场上的笑声。",
+        "sense": "笑"
+      },
+      {
+        "en": "Her joke brought happy laughter.",
+        "cn": "她的笑话带来了开心的笑。",
+        "sense": "笑"
+      }
+    ]
+  },
+  "island": {
+    "examples": [
+      {
+        "en": "We took a boat to the island.",
+        "cn": "我们乘船去了那座岛。",
+        "sense": "岛"
+      },
+      {
+        "en": "Palm trees grow on the island.",
+        "cn": "岛上有棕榈树。",
+        "sense": "岛"
+      },
+      {
+        "en": "The island looks tiny on the map.",
+        "cn": "岛在地图上看起来很小。",
+        "sense": "岛"
+      }
+    ]
+  },
+  "beginning": {
+    "examples": [
+      {
+        "en": "This is the beginning of our trip.",
+        "cn": "这是我们旅行的开始。",
+        "sense": "开始"
+      },
+      {
+        "en": "At the beginning, read the title.",
+        "cn": "一开始，先读标题。",
+        "sense": "开始"
+      },
+      {
+        "en": "A rainbow marked the beginning of spring.",
+        "cn": "彩虹标志着春天的开始。",
+        "sense": "开始"
+      }
+    ]
+  },
+  "cash": {
+    "examples": [
+      {
+        "en": "Dad paid with cash at the market.",
+        "cn": "爸爸在市场用现金付款。",
+        "sense": "现款，现金"
+      },
+      {
+        "en": "Keep your cash in a safe wallet.",
+        "cn": "把现金放在安全的钱包里。",
+        "sense": "现款，现金"
+      },
+      {
+        "en": "The shop gives change for cash.",
+        "cn": "商店会给现金找零。",
+        "sense": "现款，现金"
+      }
+    ]
+  },
+  "hundred": {
+    "examples": [
+      {
+        "en": "There are a hundred stars in the chart.",
+        "cn": "图上有百颗星星。",
+        "sense": "一百"
+      },
+      {
+        "en": "A hundred ducks crossed the pond.",
+        "cn": "一百只鸭子穿过池塘。",
+        "sense": "一百"
+      },
+      {
+        "en": "We counted to a hundred together.",
+        "cn": "我们一起数到了一百。",
+        "sense": "一百"
+      }
+    ]
+  },
+  "whose": {
+    "examples": [
+      {
+        "en": "Whose backpack is on the chair?",
+        "cn": "椅子上的书包是谁的？",
+        "sense": "谁的"
+      },
+      {
+        "en": "Whose turn is it to read?",
+        "cn": "轮到谁读了？",
+        "sense": "谁的"
+      },
+      {
+        "en": "Whose pencil did you borrow?",
+        "cn": "你借的是谁的铅笔？",
+        "sense": "谁的"
+      }
+    ]
+  }
+}

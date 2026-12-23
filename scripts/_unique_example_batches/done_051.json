@@ -1,0 +1,629 @@
+{
+  "increase": {
+    "examples": [
+      {
+        "en": "Warm days increase our time outdoors.",
+        "cn": "暖和的日子增加我们户外时间。",
+        "sense": "增加，增长"
+      },
+      {
+        "en": "Saving coins will increase your pocket money.",
+        "cn": "攒硬币会增加你的零花钱。",
+        "sense": "增加，增长"
+      },
+      {
+        "en": "Warm rain can increase river depth fast.",
+        "cn": "暖雨会让河水很快变深。",
+        "sense": "增加，增长"
+      }
+    ]
+  },
+  "meanwhile": {
+    "examples": [
+      {
+        "en": "Dad grilled corn; meanwhile, we set plates.",
+        "cn": "爸爸烤玉米，同时我们摆盘子。",
+        "sense": "同时，其间"
+      },
+      {
+        "en": "Meanwhile, the kitten chased a feather.",
+        "cn": "其间，小猫追一根羽毛。",
+        "sense": "同时，其间"
+      },
+      {
+        "en": "Pack your bag; meanwhile, I fill bottles.",
+        "cn": "你收拾包，同时我装水瓶。",
+        "sense": "同时，其间"
+      }
+    ]
+  },
+  "chop": {
+    "examples": [
+      {
+        "en": "Chop celery sticks for the soup pot.",
+        "cn": "把芹菜杆切好放进汤锅。",
+        "sense": "切，劈，砍"
+      },
+      {
+        "en": "Use a safe grip when you chop carrots.",
+        "cn": "切胡萝卜时握稳刀具。",
+        "sense": "切，劈，砍"
+      },
+      {
+        "en": "Woodsmen chop logs before winter snow.",
+        "cn": "伐木工在冬雪前劈木柴。",
+        "sense": "切，劈，砍"
+      }
+    ]
+  },
+  "commercial": {
+    "examples": [
+      {
+        "en": "That commercial made us laugh loudly.",
+        "cn": "那个广告让我们大声笑。",
+        "sense": "商业的"
+      },
+      {
+        "en": "Commercial planes flew above the clouds.",
+        "cn": "民航机飞越云层。",
+        "sense": "商业的"
+      },
+      {
+        "en": "A commercial street sells books and toys.",
+        "cn": "商业街卖书和玩具。",
+        "sense": "商业的"
+      }
+    ]
+  },
+  "worthy": {
+    "examples": [
+      {
+        "en": "Your effort is worthy of a big cheer.",
+        "cn": "你的努力值得热烈欢呼。",
+        "sense": "值得的"
+      },
+      {
+        "en": "A worthy goal takes small daily steps.",
+        "cn": "值得的目标靠每天小步实现。",
+        "sense": "值得的"
+      },
+      {
+        "en": "Kind deeds are always worthy of thanks.",
+        "cn": "善行总值得感谢。",
+        "sense": "值得的"
+      }
+    ]
+  },
+  "academy": {
+    "examples": [
+      {
+        "en": "The music academy hosts a kid concert.",
+        "cn": "音乐学院举办儿童音乐会。",
+        "sense": "学院"
+      },
+      {
+        "en": "He trains at a swim academy twice weekly.",
+        "cn": "他每周两次在游泳学院训练。",
+        "sense": "学院"
+      },
+      {
+        "en": "Academy halls echo with piano practice.",
+        "cn": "学院大厅回响着钢琴练习声。",
+        "sense": "学院"
+      }
+    ]
+  },
+  "furniture": {
+    "examples": [
+      {
+        "en": "We rearranged furniture for the party.",
+        "cn": "为派对我们重新摆了家具。",
+        "sense": "家具"
+      },
+      {
+        "en": "Soft furniture makes the reading nook cozy.",
+        "cn": "软家具让阅读角很舒适。",
+        "sense": "家具"
+      },
+      {
+        "en": "Polish wooden furniture with a dry cloth.",
+        "cn": "用干布擦木质家具。",
+        "sense": "家具"
+      }
+    ]
+  },
+  "engineer": {
+    "examples": [
+      {
+        "en": "An engineer designed our playground bridge.",
+        "cn": "工程师设计了我们的游乐场桥。",
+        "sense": "工程师"
+      },
+      {
+        "en": "She wants to become a space engineer.",
+        "cn": "她想成为航天工程师。",
+        "sense": "工程师"
+      },
+      {
+        "en": "The engineer tested the bridge with weights.",
+        "cn": "工程师用重物测试桥梁。",
+        "sense": "工程师"
+      }
+    ]
+  },
+  "shark": {
+    "examples": [
+      {
+        "en": "Documentaries show sharks far from shore.",
+        "cn": "纪录片里的鲨鱼离岸很远。",
+        "sense": "鲨鱼"
+      },
+      {
+        "en": "Never tease a shark at the aquarium.",
+        "cn": "在水族馆别戏弄鲨鱼。",
+        "sense": "鲨鱼"
+      },
+      {
+        "en": "Shark fins cut smoothly through blue water.",
+        "cn": "鲨鳍划破蓝色的水。",
+        "sense": "鲨鱼"
+      }
+    ]
+  },
+  "transport": {
+    "examples": [
+      {
+        "en": "Ferries transport cars across the river.",
+        "cn": "渡轮把汽车运过河。",
+        "sense": "运输"
+      },
+      {
+        "en": "Trains transport grain to city bakeries.",
+        "cn": "火车把谷物运到城市面包店。",
+        "sense": "运输"
+      },
+      {
+        "en": "Bikes transport you without loud engines.",
+        "cn": "自行车送你而不吵引擎。",
+        "sense": "运输"
+      }
+    ]
+  },
+  "population": {
+    "examples": [
+      {
+        "en": "Ant population grew under the warm log.",
+        "cn": "暖木下的蚂蚁数量增加了。",
+        "sense": "人口"
+      },
+      {
+        "en": "Charts compare town population each year.",
+        "cn": "图表比较镇上每年人口。",
+        "sense": "人口"
+      },
+      {
+        "en": "Whale population needs clean ocean water.",
+        "cn": "鲸的数量需要洁净海水。",
+        "sense": "人口"
+      }
+    ]
+  },
+  "succeed": {
+    "examples": [
+      {
+        "en": "Keep trying and you will succeed soon.",
+        "cn": "继续试，你很快就会成功。",
+        "sense": "成功"
+      },
+      {
+        "en": "Teams succeed when everyone shares tasks.",
+        "cn": "大家分担任务队伍就会成功。",
+        "sense": "成功"
+      },
+      {
+        "en": "She worked hard to succeed at violin.",
+        "cn": "她努力让小提琴演奏成功。",
+        "sense": "成功"
+      }
+    ]
+  },
+  "lightning": {
+    "examples": [
+      {
+        "en": "Lightning lit the sky for one bright second.",
+        "cn": "闪电照亮天空一瞬。",
+        "sense": "闪电的"
+      },
+      {
+        "en": "Count slowly after lightning, then thunder.",
+        "cn": "闪电后慢慢数，然后听雷。",
+        "sense": "闪电的"
+      },
+      {
+        "en": "Stay indoors when lightning storms arrive.",
+        "cn": "雷暴闪电时要待在室内。",
+        "sense": "闪电的"
+      }
+    ]
+  },
+  "shell": {
+    "examples": [
+      {
+        "en": "We glued a shell onto the craft box.",
+        "cn": "我们把贝壳粘在手工盒上。",
+        "sense": "剥…的壳"
+      },
+      {
+        "en": "Hermit crabs swap shells as they grow.",
+        "cn": "寄居蟹长大时会换壳。",
+        "sense": "剥…的壳"
+      },
+      {
+        "en": "The shell cracked when it hit the rock.",
+        "cn": "贝壳砸到石头裂了。",
+        "sense": "剥…的壳"
+      }
+    ]
+  },
+  "instance": {
+    "examples": [
+      {
+        "en": "For instance, owls hunt at night.",
+        "cn": "例如，猫头鹰夜间捕猎。",
+        "sense": "例子， 实例， 事例"
+      },
+      {
+        "en": "Name one instance when you felt brave.",
+        "cn": "说一个你觉得勇敢的例子。",
+        "sense": "例子， 实例， 事例"
+      },
+      {
+        "en": "This instance shows honest teamwork.",
+        "cn": "这个例子展示了诚实合作。",
+        "sense": "例子， 实例， 事例"
+      }
+    ]
+  },
+  "pin": {
+    "examples": [
+      {
+        "en": "A pin held the badge on his shirt.",
+        "cn": "别针把他的徽章别在衬衫上。",
+        "sense": "大头针，别针，针"
+      },
+      {
+        "en": "Map pins marked lakes and camp sites.",
+        "cn": "地图针标出湖泊和营地。",
+        "sense": "大头针，别针，针"
+      },
+      {
+        "en": "Watch your fingers near a sharp pin.",
+        "cn": "靠近尖别针时注意手指。",
+        "sense": "大头针，别针，针"
+      }
+    ]
+  },
+  "drill": {
+    "examples": [
+      {
+        "en": "Fire drill practice sent us outside calmly.",
+        "cn": "消防演习让我们 calm 到室外。",
+        "sense": "训练"
+      },
+      {
+        "en": "Soccer drill improved our quick passes.",
+        "cn": "足球训练提高了快传。",
+        "sense": "训练"
+      },
+      {
+        "en": "Math drill sheets timed our addition.",
+        "cn": "数学速算纸计时加法。",
+        "sense": "训练"
+      }
+    ]
+  },
+  "necklace": {
+    "examples": [
+      {
+        "en": "She strung beads into a bright necklace.",
+        "cn": "她把珠子串成亮项链。",
+        "sense": "项链"
+      },
+      {
+        "en": "The necklace clasp clicked shut safely.",
+        "cn": "项链扣咔哒一声扣好。",
+        "sense": "项链"
+      },
+      {
+        "en": "A shell necklace swayed in the breeze.",
+        "cn": "贝壳项链在微风里轻晃。",
+        "sense": "项链"
+      }
+    ]
+  },
+  "junk": {
+    "examples": [
+      {
+        "en": "Clear junk from the trail after picnics.",
+        "cn": "野餐后清理小路上的垃圾。",
+        "sense": "丢弃， 废弃"
+      },
+      {
+        "en": "Old junk became robots in art class.",
+        "cn": "旧废品在美术课变成机器人。",
+        "sense": "丢弃， 废弃"
+      },
+      {
+        "en": "Too much junk makes rooms feel small.",
+        "cn": "垃圾太多让房间显得小。",
+        "sense": "丢弃， 废弃"
+      }
+    ]
+  },
+  "southern": {
+    "examples": [
+      {
+        "en": "Southern geese flew north in spring.",
+        "cn": "南方的雁春天向北飞。",
+        "sense": "南的"
+      },
+      {
+        "en": "Southern beaches have warm gentle waves.",
+        "cn": "南方海滩有温暖轻柔的浪。",
+        "sense": "南的"
+      },
+      {
+        "en": "Southern wind brought rain to our town.",
+        "cn": "南风给我们镇带来了雨。",
+        "sense": "南的"
+      }
+    ]
+  },
+  "surgeon": {
+    "examples": [
+      {
+        "en": "The surgeon smiled before the small operation.",
+        "cn": "小手术前外科医生微笑着。",
+        "sense": "外科医生"
+      },
+      {
+        "en": "A surgeon wears gloves and a mask.",
+        "cn": "外科医生戴手套和口罩。",
+        "sense": "外科医生"
+      },
+      {
+        "en": "The surgeon drew a tiny star on the cast.",
+        "cn": "外科医生在石膏上画小星星。",
+        "sense": "外科医生"
+      }
+    ]
+  },
+  "jazz": {
+    "examples": [
+      {
+        "en": "Jazz drums made our feet tap along.",
+        "cn": "爵士鼓让我们的脚打拍子。",
+        "sense": "爵士乐的"
+      },
+      {
+        "en": "We heard jazz at the school concert.",
+        "cn": "学校音乐会上我们听了爵士乐。",
+        "sense": "爵士乐的"
+      },
+      {
+        "en": "Jazz notes bounced like happy frogs.",
+        "cn": "爵士音符像快乐青蛙在跳。",
+        "sense": "爵士乐的"
+      }
+    ]
+  },
+  "july": {
+    "examples": [
+      {
+        "en": "July brings fireworks and watermelon slices.",
+        "cn": "七月有烟花和西瓜片。",
+        "sense": "七月"
+      },
+      {
+        "en": "Camp starts every July at the lake.",
+        "cn": "每年七月我们在湖边露营。",
+        "sense": "七月"
+      },
+      {
+        "en": "Hot July afternoons invite ice pops.",
+        "cn": "炎热的七月午后适合吃冰棒。",
+        "sense": "七月"
+      }
+    ]
+  },
+  "typical": {
+    "examples": [
+      {
+        "en": "A typical school day starts with bells.",
+        "cn": " typical 上学日都以铃声开始。",
+        "sense": "典型的"
+      },
+      {
+        "en": "Typical rainy mornings mean indoor games.",
+        "cn": " typical 雨晨常意味着室内游戏。",
+        "sense": "典型的"
+      },
+      {
+        "en": "That joke is typical of our class clown.",
+        "cn": "那笑话像我们班小丑的典型风格。",
+        "sense": "典型的"
+      }
+    ]
+  },
+  "obey": {
+    "examples": [
+      {
+        "en": "Obey the lifeguard at the swimming pool.",
+        "cn": "在泳池要听从救生员。",
+        "sense": "服从， 听从"
+      },
+      {
+        "en": "Traffic lights tell drivers when to obey.",
+        "cn": "红绿灯告诉司机何时遵守。",
+        "sense": "服从， 听从"
+      },
+      {
+        "en": "Puppies obey better with short clear commands.",
+        "cn": "小狗对短而清楚的指令更听从。",
+        "sense": "服从， 听从"
+      }
+    ]
+  },
+  "remote": {
+    "examples": [
+      {
+        "en": "They live in a remote mountain village.",
+        "cn": "他们住在偏远山村。",
+        "sense": "遥远的"
+      },
+      {
+        "en": "Remote deserts have few roads.",
+        "cn": "偏远沙漠里路很少。",
+        "sense": "遥远的"
+      },
+      {
+        "en": "Stars shine bright over remote campsites.",
+        "cn": "偏远营地上空星星很亮。",
+        "sense": "遥远的"
+      }
+    ]
+  },
+  "strategy": {
+    "examples": [
+      {
+        "en": "Our chess strategy used a quick knight.",
+        "cn": "我们的国际象棋策略动用了快马。",
+        "sense": "谋略， 战略， 策略"
+      },
+      {
+        "en": "Try a new strategy in capture the flag.",
+        "cn": "夺旗游戏试试新策略。",
+        "sense": "谋略， 战略， 策略"
+      },
+      {
+        "en": "Good strategy saves steps on long hikes.",
+        "cn": "好策略在长途徒步中省步。",
+        "sense": "谋略， 战略， 策略"
+      }
+    ]
+  },
+  "parent": {
+    "examples": [
+      {
+        "en": "Each parent signed the permission slip.",
+        "cn": "每位家长签了许可条。",
+        "sense": "父亲"
+      },
+      {
+        "en": "A parent volunteer read us a myth.",
+        "cn": "一位家长志愿者给我们读神话。",
+        "sense": "父亲"
+      },
+      {
+        "en": "Ask a parent before crossing busy streets.",
+        "cn": "过繁忙马路前先问家长。",
+        "sense": "父亲"
+      }
+    ]
+  },
+  "album": {
+    "examples": [
+      {
+        "en": "We pasted tickets in our travel album.",
+        "cn": "我们把票贴进旅行相册。",
+        "sense": "粘贴簿"
+      },
+      {
+        "en": "Grandpa's stamp album has tiny flags.",
+        "cn": "爷爷的集邮册里有小国旗。",
+        "sense": "粘贴簿"
+      },
+      {
+        "en": "The photo album smelled like old paper.",
+        "cn": "相册有旧纸的气味。",
+        "sense": "粘贴簿"
+      }
+    ]
+  },
+  "rubbish": {
+    "examples": [
+      {
+        "en": "Sort rubbish into bins at school.",
+        "cn": "在学校把垃圾分类进桶。",
+        "sense": "垃圾，废物"
+      },
+      {
+        "en": "Rubbish trucks rumble down our street.",
+        "cn": "垃圾车在我们街上轰隆经过。",
+        "sense": "垃圾，废物"
+      },
+      {
+        "en": "Less rubbish helps keep rivers clean.",
+        "cn": "少扔垃圾有助于保持河流清洁。",
+        "sense": "垃圾，废物"
+      }
+    ]
+  },
+  "helpful": {
+    "examples": [
+      {
+        "en": "Your helpful hint fixed my puzzle.",
+        "cn": "你有用的提示帮我完成拼图。",
+        "sense": "有用的"
+      },
+      {
+        "en": "Helpful neighbors shoveled snow together.",
+        "cn": "热心的邻居一起铲雪。",
+        "sense": "有用的"
+      },
+      {
+        "en": "A helpful chart shows bus stop times.",
+        "cn": "有用的图表显示公交时刻。",
+        "sense": "有用的"
+      }
+    ]
+  },
+  "powder": {
+    "examples": [
+      {
+        "en": "Snow powder swirled around our boots.",
+        "cn": "雪粉在我们靴边打旋。",
+        "sense": "粉"
+      },
+      {
+        "en": "Add baking powder to the fluffy pancakes.",
+        "cn": "松饼里加发酵粉。",
+        "sense": "粉"
+      },
+      {
+        "en": "Chalk powder dusted the classroom floor.",
+        "cn": "粉笔灰洒在教室地上。",
+        "sense": "粉"
+      }
+    ]
+  },
+  "alley": {
+    "examples": [
+      {
+        "en": "Cats nap in the sunny back alley.",
+        "cn": "猫在阳光后巷打盹。",
+        "sense": "小巷"
+      },
+      {
+        "en": "We raced scooters down the quiet alley.",
+        "cn": "我们骑滑板车穿过安静小巷。",
+        "sense": "小巷"
+      },
+      {
+        "en": "Lights flicker in the narrow alley.",
+        "cn": "狭窄小巷里灯光闪烁。",
+        "sense": "小巷"
+      }
+    ]
+  }
+}

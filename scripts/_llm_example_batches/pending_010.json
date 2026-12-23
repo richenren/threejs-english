@@ -1,0 +1,302 @@
+[
+  {
+    "word": "plan",
+    "meaningCn": "计划",
+    "kind": "noun"
+  },
+  {
+    "word": "dinner",
+    "meaningCn": "正餐",
+    "kind": "noun"
+  },
+  {
+    "word": "sort",
+    "meaningCn": "种类",
+    "kind": "noun"
+  },
+  {
+    "word": "running",
+    "meaningCn": "运转",
+    "kind": "noun"
+  },
+  {
+    "word": "boss",
+    "meaningCn": "老板",
+    "kind": "noun"
+  },
+  {
+    "word": "alright",
+    "meaningCn": "好， 好吧",
+    "kind": "adj"
+  },
+  {
+    "word": "promise",
+    "meaningCn": "许诺，允诺",
+    "kind": "noun"
+  },
+  {
+    "word": "safe",
+    "meaningCn": "安全的",
+    "kind": "noun"
+  },
+  {
+    "word": "hour",
+    "meaningCn": "小时",
+    "kind": "noun"
+  },
+  {
+    "word": "anybody",
+    "meaningCn": "任何人",
+    "kind": "func"
+  },
+  {
+    "word": "small",
+    "meaningCn": "小的",
+    "kind": "adj"
+  },
+  {
+    "word": "perfect",
+    "meaningCn": "完美的",
+    "kind": "noun"
+  },
+  {
+    "word": "special",
+    "meaningCn": "特殊的",
+    "kind": "noun"
+  },
+  {
+    "word": "himself",
+    "meaningCn": "他自己",
+    "kind": "func"
+  },
+  {
+    "word": "perhaps",
+    "meaningCn": "或许",
+    "kind": "adv"
+  },
+  {
+    "word": "serious",
+    "meaningCn": "严肃的，严重的",
+    "kind": "adj"
+  },
+  {
+    "word": "sick",
+    "meaningCn": "厌恶的",
+    "kind": "noun"
+  },
+  {
+    "word": "company",
+    "meaningCn": "公司",
+    "kind": "noun"
+  },
+  {
+    "word": "scared",
+    "meaningCn": "惊恐的， 恐惧的",
+    "kind": "adj"
+  },
+  {
+    "word": "uncle",
+    "meaningCn": "叔叔",
+    "kind": "noun"
+  },
+  {
+    "word": "poor",
+    "meaningCn": "贫穷的",
+    "kind": "adj"
+  },
+  {
+    "word": "past",
+    "meaningCn": "过去",
+    "kind": "noun"
+  },
+  {
+    "word": "earth",
+    "meaningCn": "地球",
+    "kind": "noun"
+  },
+  {
+    "word": "possible",
+    "meaningCn": "可能的",
+    "kind": "adj"
+  },
+  {
+    "word": "shoot",
+    "meaningCn": "发射， 射击",
+    "kind": "noun"
+  },
+  {
+    "word": "touch",
+    "meaningCn": "接触",
+    "kind": "noun"
+  },
+  {
+    "word": "sound",
+    "meaningCn": "听起来好像",
+    "kind": "noun"
+  },
+  {
+    "word": "top",
+    "meaningCn": "顶部，顶端",
+    "kind": "noun"
+  },
+  {
+    "word": "win",
+    "meaningCn": "获胜",
+    "kind": "verb"
+  },
+  {
+    "word": "glad",
+    "meaningCn": "高兴的",
+    "kind": "adj"
+  },
+  {
+    "word": "control",
+    "meaningCn": "控制",
+    "kind": "noun"
+  },
+  {
+    "word": "human",
+    "meaningCn": "人的",
+    "kind": "noun"
+  },
+  {
+    "word": "drive",
+    "meaningCn": "驱赶，驱使，迫使…去〔某处〕",
+    "kind": "noun"
+  },
+  {
+    "word": "luck",
+    "meaningCn": "运气",
+    "kind": "noun"
+  },
+  {
+    "word": "air",
+    "meaningCn": "空气，大气",
+    "kind": "noun"
+  },
+  {
+    "word": "ten",
+    "meaningCn": "十",
+    "kind": "func"
+  },
+  {
+    "word": "fast",
+    "meaningCn": "快的",
+    "kind": "adj"
+  },
+  {
+    "word": "cold",
+    "meaningCn": "冷的",
+    "kind": "noun"
+  },
+  {
+    "word": "seem",
+    "meaningCn": "似乎",
+    "kind": "verb"
+  },
+  {
+    "word": "hospital",
+    "meaningCn": "医院",
+    "kind": "noun"
+  },
+  {
+    "word": "street",
+    "meaningCn": "大街",
+    "kind": "noun"
+  },
+  {
+    "word": "hang",
+    "meaningCn": "悬挂， 吊",
+    "kind": "noun"
+  },
+  {
+    "word": "meeting",
+    "meaningCn": "会议",
+    "kind": "noun"
+  },
+  {
+    "word": "till",
+    "meaningCn": "直到",
+    "kind": "func"
+  },
+  {
+    "word": "catch",
+    "meaningCn": "抓住， 接住",
+    "kind": "noun"
+  },
+  {
+    "word": "follow",
+    "meaningCn": "跟随",
+    "kind": "verb"
+  },
+  {
+    "word": "sense",
+    "meaningCn": "感觉，功能",
+    "kind": "noun"
+  },
+  {
+    "word": "lie",
+    "meaningCn": "躺",
+    "kind": "noun"
+  },
+  {
+    "word": "evening",
+    "meaningCn": "晚上",
+    "kind": "noun"
+  },
+  {
+    "word": "master",
+    "meaningCn": "控制",
+    "kind": "noun"
+  },
+  {
+    "word": "dream",
+    "meaningCn": "梦",
+    "kind": "noun"
+  },
+  {
+    "word": "million",
+    "meaningCn": "num. 百万",
+    "kind": "noun"
+  },
+  {
+    "word": "voice",
+    "meaningCn": "声音",
+    "kind": "noun"
+  },
+  {
+    "word": "sweet",
+    "meaningCn": "甜的",
+    "kind": "noun"
+  },
+  {
+    "word": "rather",
+    "meaningCn": "宁可，宁愿",
+    "kind": "adv"
+  },
+  {
+    "word": "sign",
+    "meaningCn": "签",
+    "kind": "noun"
+  },
+  {
+    "word": "lucky",
+    "meaningCn": "幸运的",
+    "kind": "adj"
+  },
+  {
+    "word": "somewhere",
+    "meaningCn": "在某处",
+    "kind": "adv"
+  },
+  {
+    "word": "quiet",
+    "meaningCn": "安静的",
+    "kind": "noun"
+  },
+  {
+    "word": "less",
+    "meaningCn": "更少地， 更小地",
+    "kind": "noun"
+  }
+]

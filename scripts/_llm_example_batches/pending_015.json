@@ -1,0 +1,302 @@
+[
+  {
+    "word": "huge",
+    "meaningCn": "巨大的",
+    "kind": "adj"
+  },
+  {
+    "word": "holy",
+    "meaningCn": "圣洁的，神圣的",
+    "kind": "adj"
+  },
+  {
+    "word": "store",
+    "meaningCn": "商店",
+    "kind": "noun"
+  },
+  {
+    "word": "lawyer",
+    "meaningCn": "律师",
+    "kind": "noun"
+  },
+  {
+    "word": "doubt",
+    "meaningCn": "怀疑",
+    "kind": "noun"
+  },
+  {
+    "word": "continue",
+    "meaningCn": "继续，延续",
+    "kind": "verb"
+  },
+  {
+    "word": "appreciate",
+    "meaningCn": "欣赏",
+    "kind": "verb"
+  },
+  {
+    "word": "shop",
+    "meaningCn": "购物",
+    "kind": "noun"
+  },
+  {
+    "word": "village",
+    "meaningCn": "村庄",
+    "kind": "noun"
+  },
+  {
+    "word": "quit",
+    "meaningCn": "离开",
+    "kind": "verb"
+  },
+  {
+    "word": "field",
+    "meaningCn": "领域",
+    "kind": "noun"
+  },
+  {
+    "word": "decision",
+    "meaningCn": "决定，决心",
+    "kind": "noun"
+  },
+  {
+    "word": "south",
+    "meaningCn": "南方，南边",
+    "kind": "noun"
+  },
+  {
+    "word": "slow",
+    "meaningCn": "慢的",
+    "kind": "adj"
+  },
+  {
+    "word": "laughter",
+    "meaningCn": "笑",
+    "kind": "noun"
+  },
+  {
+    "word": "island",
+    "meaningCn": "岛",
+    "kind": "noun"
+  },
+  {
+    "word": "beginning",
+    "meaningCn": "开始",
+    "kind": "noun"
+  },
+  {
+    "word": "cash",
+    "meaningCn": "现款，现金",
+    "kind": "noun"
+  },
+  {
+    "word": "hundred",
+    "meaningCn": "一百",
+    "kind": "noun"
+  },
+  {
+    "word": "whose",
+    "meaningCn": "谁的",
+    "kind": "func"
+  },
+  {
+    "word": "difference",
+    "meaningCn": "差异",
+    "kind": "noun"
+  },
+  {
+    "word": "plane",
+    "meaningCn": "飞机",
+    "kind": "noun"
+  },
+  {
+    "word": "push",
+    "meaningCn": "推动，增加",
+    "kind": "noun"
+  },
+  {
+    "word": "north",
+    "meaningCn": "北，北方",
+    "kind": "noun"
+  },
+  {
+    "word": "madam",
+    "meaningCn": "夫人",
+    "kind": "noun"
+  },
+  {
+    "word": "gift",
+    "meaningCn": "礼物",
+    "kind": "noun"
+  },
+  {
+    "word": "truck",
+    "meaningCn": "卡车",
+    "kind": "noun"
+  },
+  {
+    "word": "board",
+    "meaningCn": "董事会",
+    "kind": "noun"
+  },
+  {
+    "word": "magic",
+    "meaningCn": "巫术",
+    "kind": "noun"
+  },
+  {
+    "word": "support",
+    "meaningCn": "支撑， 扶持， 拥护",
+    "kind": "noun"
+  },
+  {
+    "word": "partner",
+    "meaningCn": "做…的搭档",
+    "kind": "noun"
+  },
+  {
+    "word": "reach",
+    "meaningCn": "达到",
+    "kind": "noun"
+  },
+  {
+    "word": "immediately",
+    "meaningCn": "立即，立刻",
+    "kind": "adv"
+  },
+  {
+    "word": "thousand",
+    "meaningCn": "一千",
+    "kind": "func"
+  },
+  {
+    "word": "experience",
+    "meaningCn": "经验",
+    "kind": "noun"
+  },
+  {
+    "word": "cheers",
+    "meaningCn": "感谢",
+    "kind": "noun"
+  },
+  {
+    "word": "victim",
+    "meaningCn": "受害人",
+    "kind": "noun"
+  },
+  {
+    "word": "upon",
+    "meaningCn": "在…之上",
+    "kind": "func"
+  },
+  {
+    "word": "computer",
+    "meaningCn": "计算机",
+    "kind": "noun"
+  },
+  {
+    "word": "planet",
+    "meaningCn": "行星",
+    "kind": "noun"
+  },
+  {
+    "word": "bus",
+    "meaningCn": "公共汽车",
+    "kind": "noun"
+  },
+  {
+    "word": "dirty",
+    "meaningCn": "肮脏的",
+    "kind": "adj"
+  },
+  {
+    "word": "search",
+    "meaningCn": "搜寻",
+    "kind": "noun"
+  },
+  {
+    "word": "arrest",
+    "meaningCn": "逮捕",
+    "kind": "noun"
+  },
+  {
+    "word": "usually",
+    "meaningCn": "通常地",
+    "kind": "adv"
+  },
+  {
+    "word": "rid",
+    "meaningCn": "使摆脱",
+    "kind": "verb"
+  },
+  {
+    "word": "knock",
+    "meaningCn": "敲",
+    "kind": "noun"
+  },
+  {
+    "word": "owe",
+    "meaningCn": "欠",
+    "kind": "verb"
+  },
+  {
+    "word": "grow",
+    "meaningCn": "发展",
+    "kind": "verb"
+  },
+  {
+    "word": "worst",
+    "meaningCn": "adv&",
+    "kind": "noun"
+  },
+  {
+    "word": "aunt",
+    "meaningCn": "阿姨",
+    "kind": "noun"
+  },
+  {
+    "word": "patient",
+    "meaningCn": "有耐心的，能容忍的",
+    "kind": "noun"
+  },
+  {
+    "word": "fat",
+    "meaningCn": "胖的",
+    "kind": "noun"
+  },
+  {
+    "word": "final",
+    "meaningCn": "最终的",
+    "kind": "noun"
+  },
+  {
+    "word": "summer",
+    "meaningCn": "夏天",
+    "kind": "noun"
+  },
+  {
+    "word": "escape",
+    "meaningCn": "逃脱，逃走",
+    "kind": "noun"
+  },
+  {
+    "word": "everywhere",
+    "meaningCn": "处处",
+    "kind": "adv"
+  },
+  {
+    "word": "address",
+    "meaningCn": "演说",
+    "kind": "noun"
+  },
+  {
+    "word": "match",
+    "meaningCn": "使比赛",
+    "kind": "noun"
+  },
+  {
+    "word": "grand",
+    "meaningCn": "宏伟的",
+    "kind": "adj"
+  }
+]

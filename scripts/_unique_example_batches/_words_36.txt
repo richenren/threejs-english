@@ -1,0 +1,40 @@
+wound|创伤，伤口|noun
+traffic|交通|noun
+courage|勇气|noun
+hunt|打猎|noun
+indian|印度的|noun
+rat|鼠|noun
+italian|意大利的|noun
+disease|病， 疾病|noun
+winner|胜利者|noun
+appointment|约会|noun
+monday|星期一|noun
+physical|物理的|adj
+nation|国家|noun
+healthy|健康的|adj
+victory|胜利|noun
+disgusting|令人厌恶的|adj
+palace|宫殿|noun
+below|在下面，在较低处|func
+shopping|购物，买东西|noun
+march|三月|noun
+midnight|午夜，半夜12点钟|noun
+advantage|优点， 好处， 优势|noun
+pure|纯的|adj
+india|印度|noun
+aside|离开，撇开|noun
+mail|邮件|noun
+dawn|黎明|noun
+effect|影响|noun
+spell|咒语， 符咒|noun
+wood|木材|noun
+awake|醒着的|adj
+vacation|假期|noun
+modern|现代的，近代的|noun
+firm|坚实的， 结实的|noun
+talent|天资， 才能|noun
+piano|钢琴|noun
+license|执照，许可证|noun
+honour|荣誉|noun
+concern|涉及，关系到|noun
+available|可获得的|adj

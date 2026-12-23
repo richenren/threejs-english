@@ -1,0 +1,762 @@
+{
+  "nervous": {
+    "examples": [
+      {
+        "en": "Your brain is part of the nervous system.",
+        "cn": "大脑是神经系统的一部分。",
+        "sense": "神经的"
+      },
+      {
+        "en": "Signals travel through nervous paths quickly.",
+        "cn": "信号沿神经通路快速传递。",
+        "sense": "神经的"
+      },
+      {
+        "en": "The nurse drew a simple nervous chart.",
+        "cn": "护士画了一张简单的神经图。",
+        "sense": "神经的"
+      }
+    ]
+  },
+  "choose": {
+    "examples": [
+      {
+        "en": "You may choose any crayon you like.",
+        "cn": "你可以选喜欢的蜡笔。",
+        "sense": "选择， 挑选"
+      },
+      {
+        "en": "We choose games after homework time.",
+        "cn": "做完作业后我们选游戏。",
+        "sense": "选择， 挑选"
+      },
+      {
+        "en": "It is hard to choose one topping.",
+        "cn": "很难只选一种配料。",
+        "sense": "选择， 挑选"
+      }
+    ]
+  },
+  "themselves": {
+    "examples": [
+      {
+        "en": "They dressed themselves before school today.",
+        "cn": "他们今天上学前自己穿好衣服。",
+        "sense": "他们自己"
+      },
+      {
+        "en": "The twins helped themselves to fruit.",
+        "cn": "双胞胎自己拿了水果。",
+        "sense": "他们自己"
+      },
+      {
+        "en": "Kids built the tower themselves.",
+        "cn": "孩子们自己搭了塔。",
+        "sense": "他们自己"
+      }
+    ]
+  },
+  "decide": {
+    "examples": [
+      {
+        "en": "Let us decide which film to watch.",
+        "cn": "我们来决定看哪部电影。",
+        "sense": "决定"
+      },
+      {
+        "en": "She could not decide between two books.",
+        "cn": "她两本书里难做决定。",
+        "sense": "决定"
+      },
+      {
+        "en": "We decide by raising our hands.",
+        "cn": "我们举手来做决定。",
+        "sense": "决定"
+      }
+    ]
+  },
+  "press": {
+    "examples": [
+      {
+        "en": "Press the red button to start.",
+        "cn": "按红色按钮开始。",
+        "sense": "压， 按， 挤"
+      },
+      {
+        "en": "Press gently on the soap pump.",
+        "cn": "轻按皂液泵。",
+        "sense": "压， 按， 挤"
+      },
+      {
+        "en": "Do not press too hard on clay.",
+        "cn": "别在粘土上按太用力。",
+        "sense": "压， 按， 挤"
+      }
+    ]
+  },
+  "bother": {
+    "examples": [
+      {
+        "en": "Loud taps bother people who read.",
+        "cn": "大声敲桌会打扰看书的人。",
+        "sense": "打扰，麻烦"
+      },
+      {
+        "en": "Does the fly bother you at lunch?",
+        "cn": "苍蝇会不会打扰你吃午饭？",
+        "sense": "打扰，麻烦"
+      },
+      {
+        "en": "I did not mean to bother you.",
+        "cn": "我不是故意打扰你。",
+        "sense": "打扰，麻烦"
+      }
+    ]
+  },
+  "blame": {
+    "examples": [
+      {
+        "en": "Do not blame your friend for accidents.",
+        "cn": "别把意外怪朋友。",
+        "sense": "责备"
+      },
+      {
+        "en": "She took the blame and said sorry.",
+        "cn": "她承担责任并道歉。",
+        "sense": "责备"
+      },
+      {
+        "en": "Blame the wind, not the cat.",
+        "cn": "怪风吧，别怪猫。",
+        "sense": "责备"
+      }
+    ]
+  },
+  "type": {
+    "examples": [
+      {
+        "en": "Dad can type emails very fast.",
+        "cn": "爸爸打字发邮件很快。",
+        "sense": "打字"
+      },
+      {
+        "en": "I learn to type my own name.",
+        "cn": "我学打自己的名字。",
+        "sense": "打字"
+      },
+      {
+        "en": "Each finger helps you type letters.",
+        "cn": "每根手指帮你打字。",
+        "sense": "打字"
+      }
+    ]
+  },
+  "heaven": {
+    "examples": [
+      {
+        "en": "Stars shine bright like heaven above.",
+        "cn": "星星像天上一样亮。",
+        "sense": "天堂"
+      },
+      {
+        "en": "The tale spoke of heaven and peace.",
+        "cn": "故事讲到天堂与和平。",
+        "sense": "天堂"
+      },
+      {
+        "en": "Clouds looked like gates to heaven.",
+        "cn": "云像通往天堂的门。",
+        "sense": "天堂"
+      }
+    ]
+  },
+  "paris": {
+    "examples": [
+      {
+        "en": "Paris has a tall iron tower.",
+        "cn": "巴黎有座很高的铁塔。",
+        "sense": "巴黎"
+      },
+      {
+        "en": "We saw Paris on the travel map.",
+        "cn": "我们在旅行地图上找到巴黎。",
+        "sense": "巴黎"
+      },
+      {
+        "en": "Art museums fill the city of Paris.",
+        "cn": "巴黎城里有很多美术馆。",
+        "sense": "巴黎"
+      }
+    ]
+  },
+  "race": {
+    "examples": [
+      {
+        "en": "The class held a short foot race.",
+        "cn": "班里举行了短跑比赛。",
+        "sense": "赛跑"
+      },
+      {
+        "en": "Who will win the sack race today?",
+        "cn": "今天谁会赢布袋赛跑？",
+        "sense": "赛跑"
+      },
+      {
+        "en": "Dad and I race to the gate.",
+        "cn": "爸爸和我跑到大门。",
+        "sense": "赛跑"
+      }
+    ]
+  },
+  "risk": {
+    "examples": [
+      {
+        "en": "Ice makes steps a big risk.",
+        "cn": "结冰的台阶很危险。",
+        "sense": "风险"
+      },
+      {
+        "en": "Wear a helmet to cut the risk.",
+        "cn": "戴头盔能降低风险。",
+        "sense": "风险"
+      },
+      {
+        "en": "Skipping rope alone adds some risk.",
+        "cn": "独自跳绳有些风险。",
+        "sense": "风险"
+      }
+    ]
+  },
+  "action": {
+    "examples": [
+      {
+        "en": "Quick action stopped the small leak.",
+        "cn": "迅速行动止住了小漏。",
+        "sense": "行动"
+      },
+      {
+        "en": "The hero took action at once.",
+        "cn": "英雄立刻采取了行动。",
+        "sense": "行动"
+      },
+      {
+        "en": "Every action has a result.",
+        "cn": "每个行动都有结果。",
+        "sense": "行动"
+      }
+    ]
+  },
+  "learned": {
+    "examples": [
+      {
+        "en": "The learned guide knew many facts.",
+        "cn": "博学的向导知道很多事实。",
+        "sense": "博学的"
+      },
+      {
+        "en": "A learned owl read facts aloud.",
+        "cn": "博学的猫头鹰朗读事实。",
+        "sense": "博学的"
+      },
+      {
+        "en": "She is learned about ocean life.",
+        "cn": "她对海洋生物很博学。",
+        "sense": "博学的"
+      }
+    ]
+  },
+  "price": {
+    "examples": [
+      {
+        "en": "The price tag shows five dollars.",
+        "cn": "价签上写着五美元。",
+        "sense": "价格"
+      },
+      {
+        "en": "Check the price before you pay.",
+        "cn": "付款前先看清价格。",
+        "sense": "价格"
+      },
+      {
+        "en": "The sale cut the price in half.",
+        "cn": "促销把价格减半。",
+        "sense": "价格"
+      }
+    ]
+  },
+  "otherwise": {
+    "examples": [
+      {
+        "en": "Hurry, otherwise we miss the bus.",
+        "cn": "快点，否则赶不上公交。",
+        "sense": "否则"
+      },
+      {
+        "en": "Wear a coat; otherwise you shiver.",
+        "cn": "穿外套，否则会发抖。",
+        "sense": "否则"
+      },
+      {
+        "en": "Practice daily; otherwise skills fade.",
+        "cn": "每天练，否则技能退步。",
+        "sense": "否则"
+      }
+    ]
+  },
+  "fit": {
+    "examples": [
+      {
+        "en": "Does this lid fit the jar?",
+        "cn": "这盖子能盖紧罐子吗？",
+        "sense": "安装"
+      },
+      {
+        "en": "These shoes still fit my feet.",
+        "cn": "这双鞋还合脚。",
+        "sense": "安装"
+      },
+      {
+        "en": "Workers fit new lights in hall.",
+        "cn": "工人给大厅装新灯。",
+        "sense": "安装"
+      }
+    ]
+  },
+  "notice": {
+    "examples": [
+      {
+        "en": "A notice hung on the school door.",
+        "cn": "校门口贴着一张通知。",
+        "sense": "通知，布告"
+      },
+      {
+        "en": "Read the notice about the trip.",
+        "cn": "读一读出游通知。",
+        "sense": "通知，布告"
+      },
+      {
+        "en": "The bright notice says stay quiet.",
+        "cn": "亮通知上写着保持安静。",
+        "sense": "通知，布告"
+      }
+    ]
+  },
+  "awesome": {
+    "examples": [
+      {
+        "en": "Your drawing looks truly awesome today!",
+        "cn": "你今天的画真棒！",
+        "sense": "令人敬畏的"
+      },
+      {
+        "en": "The fireworks show was awesome tonight.",
+        "cn": "今晚烟花表演太震撼了。",
+        "sense": "令人敬畏的"
+      },
+      {
+        "en": "What an awesome trick on skates!",
+        "cn": "轮滑上这招太厉害了！",
+        "sense": "令人敬畏的"
+      }
+    ]
+  },
+  "director": {
+    "examples": [
+      {
+        "en": "The director planned each scene carefully.",
+        "cn": "导演仔细规划每个场景。",
+        "sense": "主任，主管"
+      },
+      {
+        "en": "Our play director counts the beats.",
+        "cn": "我们的剧导演数拍子。",
+        "sense": "主任，主管"
+      },
+      {
+        "en": "The camp director rang the bell.",
+        "cn": "营地主管敲了铃。",
+        "sense": "主任，主管"
+      }
+    ]
+  },
+  "guard": {
+    "examples": [
+      {
+        "en": "A guard watches the museum door.",
+        "cn": "警卫看着博物馆门。",
+        "sense": "守卫"
+      },
+      {
+        "en": "The guard dog stays by the gate.",
+        "cn": "看门狗守在门口。",
+        "sense": "守卫"
+      },
+      {
+        "en": "Night guard keeps the shop safe.",
+        "cn": "夜班守卫保店安全。",
+        "sense": "守卫"
+      }
+    ]
+  },
+  "begin": {
+    "examples": [
+      {
+        "en": "Class will begin at eight sharp.",
+        "cn": "八点整开始上课。",
+        "sense": "开始"
+      },
+      {
+        "en": "Let us begin with a song.",
+        "cn": "我们先从一首歌开始。",
+        "sense": "开始"
+      },
+      {
+        "en": "Rain may begin after lunch today.",
+        "cn": "今天午饭后可能下雨。",
+        "sense": "开始"
+      }
+    ]
+  },
+  "spot": {
+    "examples": [
+      {
+        "en": "We picked a shady spot for lunch.",
+        "cn": "我们选了阴凉处吃午饭。",
+        "sense": "地点， 处所"
+      },
+      {
+        "en": "A red spot marked the trail turn.",
+        "cn": "红点标出小路转弯处。",
+        "sense": "地点， 处所"
+      },
+      {
+        "en": "Find a dry spot on the grass.",
+        "cn": "在草地上找块干地方。",
+        "sense": "地点， 处所"
+      }
+    ]
+  },
+  "innocent": {
+    "examples": [
+      {
+        "en": "The puppy gave an innocent little whine.",
+        "cn": "小狗无辜地轻轻哼。",
+        "sense": "无辜的"
+      },
+      {
+        "en": "She wore an innocent smile after mud.",
+        "cn": "玩泥后她笑得天真。",
+        "sense": "无辜的"
+      },
+      {
+        "en": "Tell the innocent truth about break.",
+        "cn": "把休息时的实情说实话。",
+        "sense": "无辜的"
+      }
+    ]
+  },
+  "herself": {
+    "examples": [
+      {
+        "en": "Emma tied her shoes herself.",
+        "cn": "埃玛自己系鞋带。",
+        "sense": "她自己"
+      },
+      {
+        "en": "She made the card herself.",
+        "cn": "贺卡是她自己做的。",
+        "sense": "她自己"
+      },
+      {
+        "en": "Grandma poured tea herself today.",
+        "cn": "奶奶今天自己倒茶。",
+        "sense": "她自己"
+      }
+    ]
+  },
+  "london": {
+    "examples": [
+      {
+        "en": "London sits beside the River Thames.",
+        "cn": "伦敦在泰晤士河旁。",
+        "sense": "伦敦"
+      },
+      {
+        "en": "Buses are red all over London.",
+        "cn": "伦敦到处都有红色公交。",
+        "sense": "伦敦"
+      },
+      {
+        "en": "We mailed postcards from London.",
+        "cn": "我们从伦敦寄了明信片。",
+        "sense": "伦敦"
+      }
+    ]
+  },
+  "enemy": {
+    "examples": [
+      {
+        "en": "In the story, the knight faced an enemy.",
+        "cn": "故事里骑士遇到了敌人。",
+        "sense": "敌人，仇敌"
+      },
+      {
+        "en": "Do not treat a classmate like an enemy.",
+        "cn": "别把同学当仇敌。",
+        "sense": "敌人，仇敌"
+      },
+      {
+        "en": "Peace beat the old tale enemy.",
+        "cn": "和平战胜了故事里的敌人。",
+        "sense": "敌人，仇敌"
+      }
+    ]
+  },
+  "battle": {
+    "examples": [
+      {
+        "en": "The history book showed a big battle.",
+        "cn": "历史书讲了一场大战役。",
+        "sense": "战役"
+      },
+      {
+        "en": "Chess can feel like a quiet battle.",
+        "cn": "下棋像一场安静的较量。",
+        "sense": "战役"
+      },
+      {
+        "en": "They won the water balloon battle.",
+        "cn": "他们赢了水气球大战。",
+        "sense": "战役"
+      }
+    ]
+  },
+  "ourselves": {
+    "examples": [
+      {
+        "en": "We built the fort ourselves.",
+        "cn": "堡垒是我们自己搭的。",
+        "sense": "我们自己"
+      },
+      {
+        "en": "We kept ourselves dry under umbrellas.",
+        "cn": "我们在伞下保持干爽。",
+        "sense": "我们自己"
+      },
+      {
+        "en": "Let us serve ourselves some salad.",
+        "cn": "我们自己盛点沙拉吧。",
+        "sense": "我们自己"
+      }
+    ]
+  },
+  "allow": {
+    "examples": [
+      {
+        "en": "Rules allow bikes on this path.",
+        "cn": "规定允许这条小路骑车。",
+        "sense": "允许"
+      },
+      {
+        "en": "Does your school allow hat day?",
+        "cn": "你们学校允许帽子日吗？",
+        "sense": "允许"
+      },
+      {
+        "en": "Parents allow extra play after chores.",
+        "cn": "做完家务父母允许多玩会儿。",
+        "sense": "允许"
+      }
+    ]
+  },
+  "nine": {
+    "examples": [
+      {
+        "en": "Nine ducks swam across the pond.",
+        "cn": "九只鸭子游过池塘。",
+        "sense": "九"
+      },
+      {
+        "en": "She turns nine at her party.",
+        "cn": "派对上她满九岁。",
+        "sense": "九"
+      },
+      {
+        "en": "Nine stars sit on the homework chart.",
+        "cn": "作业表上有九颗星。",
+        "sense": "九"
+      }
+    ]
+  },
+  "gay": {
+    "examples": [
+      {
+        "en": "They wore gay ribbons for the fair.",
+        "cn": "他们为集市系了鲜艳丝带。",
+        "sense": "快乐的"
+      },
+      {
+        "en": "A gay tune made us clap.",
+        "cn": "欢快的曲子让我们拍手。",
+        "sense": "快乐的"
+      },
+      {
+        "en": "Spring brings gay colors to hills.",
+        "cn": "春天给山丘添亮色。",
+        "sense": "快乐的"
+      }
+    ]
+  },
+  "department": {
+    "examples": [
+      {
+        "en": "Shoes are sold in that department.",
+        "cn": "那个部门卖鞋。",
+        "sense": "部， 局， 处， 科"
+      },
+      {
+        "en": "Which department handles lost items here?",
+        "cn": "这里哪个部门管失物？",
+        "sense": "部， 局， 处， 科"
+      },
+      {
+        "en": "The toy department opens at ten.",
+        "cn": "玩具部十点开门。",
+        "sense": "部， 局， 处， 科"
+      }
+    ]
+  },
+  "guilty": {
+    "examples": [
+      {
+        "en": "The guilty pup hid behind couch.",
+        "cn": "做错的小狗躲沙发后。",
+        "sense": "有罪的"
+      },
+      {
+        "en": "He felt guilty after breaking vase.",
+        "cn": "打碎花瓶后他很内疚。",
+        "sense": "有罪的"
+      },
+      {
+        "en": "The jury said not guilty.",
+        "cn": "陪审团裁定无罪。",
+        "sense": "有罪的"
+      }
+    ]
+  },
+  "apart": {
+    "examples": [
+      {
+        "en": "Keep fragile toys apart in boxes.",
+        "cn": "易碎玩具分盒放。",
+        "sense": "相距"
+      },
+      {
+        "en": "The twins sit apart during tests.",
+        "cn": "考试时双胞胎分开坐。",
+        "sense": "相距"
+      },
+      {
+        "en": "Pull the pages gently apart.",
+        "cn": "轻轻把书页分开。",
+        "sense": "相距"
+      }
+    ]
+  },
+  "duty": {
+    "examples": [
+      {
+        "en": "It is your duty to lock up.",
+        "cn": "锁门是你的责任。",
+        "sense": "责任"
+      },
+      {
+        "en": "Guard duty starts at six tonight.",
+        "cn": "今晚六点开始值班。",
+        "sense": "责任"
+      },
+      {
+        "en": "Recycling is our class duty.",
+        "cn": "回收是我们班的职责。",
+        "sense": "责任"
+      }
+    ]
+  },
+  "suit": {
+    "examples": [
+      {
+        "en": "Dad wore a blue suit today.",
+        "cn": "爸爸今天穿蓝色西装。",
+        "sense": "一套衣服"
+      },
+      {
+        "en": "The space suit keeps air inside.",
+        "cn": "宇航服把空气留在里面。",
+        "sense": "一套衣服"
+      },
+      {
+        "en": "Which suit fits best for prom?",
+        "cn": "哪套礼服最适合舞会？",
+        "sense": "一套衣服"
+      }
+    ]
+  },
+  "bell": {
+    "examples": [
+      {
+        "en": "The school bell rings at three.",
+        "cn": "校铃三点响。",
+        "sense": "铃，钟"
+      },
+      {
+        "en": "A small bell tinkled on door.",
+        "cn": "门上小铃叮当作响。",
+        "sense": "铃，钟"
+      },
+      {
+        "en": "Ring the bell if you need help.",
+        "cn": "需要帮助就按铃。",
+        "sense": "铃，钟"
+      }
+    ]
+  },
+  "west": {
+    "examples": [
+      {
+        "en": "The sun sets in the west.",
+        "cn": "太阳在西边落下。",
+        "sense": "西"
+      },
+      {
+        "en": "West wind blew leaves down street.",
+        "cn": "西风把叶子吹满街。",
+        "sense": "西"
+      },
+      {
+        "en": "Our trip heads west toward coast.",
+        "cn": "我们的旅行向西去海岸。",
+        "sense": "西"
+      }
+    ]
+  },
+  "hero": {
+    "examples": [
+      {
+        "en": "The firefighter became a local hero.",
+        "cn": "消防员成了当地英雄。",
+        "sense": "英雄， 勇士"
+      },
+      {
+        "en": "Every story needs a brave hero.",
+        "cn": "每个故事都需要勇士。",
+        "sense": "英雄， 勇士"
+      },
+      {
+        "en": "She played the hero in drama.",
+        "cn": "她在戏剧里演英雄。",
+        "sense": "英雄， 勇士"
+      }
+    ]
+  }
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "word": "little",
+    "meaningCn": "小的",
+    "kind": "noun"
+  },
+  {
+    "word": "please",
+    "meaningCn": "请",
+    "kind": "adv"
+  },
+  {
+    "word": "love",
+    "meaningCn": "爱；喜欢",
+    "kind": "noun"
+  },
+  {
+    "word": "should",
+    "meaningCn": "应该",
+    "kind": "func"
+  },
+  {
+    "word": "mean",
+    "meaningCn": "意思是",
+    "kind": "adj"
+  },
+  {
+    "word": "sorry",
+    "meaningCn": "对不起",
+    "kind": "adj"
+  },
+  {
+    "word": "give",
+    "meaningCn": "给",
+    "kind": "noun"
+  },
+  {
+    "word": "off",
+    "meaningCn": "关掉；离开",
+    "kind": "adj"
+  },
+  {
+    "word": "am",
+    "meaningCn": "是（我）",
+    "kind": "noun"
+  },
+  {
+    "word": "thank",
+    "meaningCn": "感谢",
+    "kind": "noun"
+  },
+  {
+    "word": "any",
+    "meaningCn": "任何；一些",
+    "kind": "adj"
+  },
+  {
+    "word": "two",
+    "meaningCn": "二",
+    "kind": "func"
+  },
+  {
+    "word": "even",
+    "meaningCn": "甚至",
+    "kind": "adj"
+  },
+  {
+    "word": "much",
+    "meaningCn": "很多；非常",
+    "kind": "noun"
+  },
+  {
+    "word": "sure",
+    "meaningCn": "当然；确定",
+    "kind": "adj"
+  },
+  {
+    "word": "thing",
+    "meaningCn": "东西；事情",
+    "kind": "noun"
+  },
+  {
+    "word": "these",
+    "meaningCn": "这些",
+    "kind": "func"
+  },
+  {
+    "word": "help",
+    "meaningCn": "帮助",
+    "kind": "noun"
+  },
+  {
+    "word": "first",
+    "meaningCn": "第一",
+    "kind": "adv"
+  },
+  {
+    "word": "into",
+    "meaningCn": "进入",
+    "kind": "func"
+  },
+  {
+    "word": "anything",
+    "meaningCn": "任何事物",
+    "kind": "func"
+  },
+  {
+    "word": "still",
+    "meaningCn": "仍然",
+    "kind": "noun"
+  },
+  {
+    "word": "find",
+    "meaningCn": "找到",
+    "kind": "verb"
+  },
+  {
+    "word": "life",
+    "meaningCn": "生命；生活",
+    "kind": "noun"
+  },
+  {
+    "word": "nothing",
+    "meaningCn": "没有什么",
+    "kind": "noun"
+  },
+  {
+    "word": "sir",
+    "meaningCn": "先生",
+    "kind": "noun"
+  },
+  {
+    "word": "day",
+    "meaningCn": "白天；一天",
+    "kind": "noun"
+  },
+  {
+    "word": "work",
+    "meaningCn": "工作",
+    "kind": "noun"
+  },
+  {
+    "word": "their",
+    "meaningCn": "他们的",
+    "kind": "func"
+  },
+  {
+    "word": "again",
+    "meaningCn": "再一次",
+    "kind": "adv"
+  },
+  {
+    "word": "maybe",
+    "meaningCn": "也许",
+    "kind": "adv"
+  },
+  {
+    "word": "must",
+    "meaningCn": "必须",
+    "kind": "noun"
+  },
+  {
+    "word": "before",
+    "meaningCn": "在……之前",
+    "kind": "func"
+  },
+  {
+    "word": "other",
+    "meaningCn": "其他",
+    "kind": "adj"
+  },
+  {
+    "word": "wait",
+    "meaningCn": "等待",
+    "kind": "noun"
+  },
+  {
+    "word": "stop",
+    "meaningCn": "停止",
+    "kind": "noun"
+  },
+  {
+    "word": "call",
+    "meaningCn": "打电话；叫",
+    "kind": "noun"
+  },
+  {
+    "word": "after",
+    "meaningCn": "在……之后",
+    "kind": "func"
+  },
+  {
+    "word": "talk",
+    "meaningCn": "说话",
+    "kind": "noun"
+  },
+  {
+    "word": "away",
+    "meaningCn": "离开",
+    "kind": "adv"
+  },
+  {
+    "word": "than",
+    "meaningCn": "比",
+    "kind": "func"
+  },
+  {
+    "word": "thought",
+    "meaningCn": "想；想法",
+    "kind": "noun"
+  },
+  {
+    "word": "night",
+    "meaningCn": "夜晚",
+    "kind": "noun"
+  },
+  {
+    "word": "put",
+    "meaningCn": "放",
+    "kind": "verb"
+  },
+  {
+    "word": "great",
+    "meaningCn": "很棒",
+    "kind": "adj"
+  },
+  {
+    "word": "those",
+    "meaningCn": "那些",
+    "kind": "func"
+  },
+  {
+    "word": "last",
+    "meaningCn": "上一个；最后",
+    "kind": "adj"
+  },
+  {
+    "word": "better",
+    "meaningCn": "更好的",
+    "kind": "adj"
+  },
+  {
+    "word": "everything",
+    "meaningCn": "每件事物",
+    "kind": "func"
+  },
+  {
+    "word": "new",
+    "meaningCn": "新的",
+    "kind": "adj"
+  },
+  {
+    "word": "always",
+    "meaningCn": "总是",
+    "kind": "adv"
+  },
+  {
+    "word": "keep",
+    "meaningCn": "保持；保存",
+    "kind": "noun"
+  },
+  {
+    "word": "long",
+    "meaningCn": "长的",
+    "kind": "adj"
+  },
+  {
+    "word": "leave",
+    "meaningCn": "离开",
+    "kind": "noun"
+  },
+  {
+    "word": "money",
+    "meaningCn": "钱",
+    "kind": "noun"
+  },
+  {
+    "word": "around",
+    "meaningCn": "周围",
+    "kind": "func"
+  },
+  {
+    "word": "name",
+    "meaningCn": "名字",
+    "kind": "noun"
+  },
+  {
+    "word": "place",
+    "meaningCn": "地方",
+    "kind": "noun"
+  },
+  {
+    "word": "ever",
+    "meaningCn": "曾经；永远",
+    "kind": "adv"
+  },
+  {
+    "word": "feel",
+    "meaningCn": "感觉",
+    "kind": "verb"
+  }
+]

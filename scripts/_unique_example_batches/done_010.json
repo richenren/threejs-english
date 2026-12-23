@@ -1,0 +1,762 @@
+{
+  "son": {
+    "examples": [
+      {
+        "en": "Their son learns piano after school.",
+        "cn": "他们的儿子放学后学钢琴。",
+        "sense": "儿子"
+      },
+      {
+        "en": "The son helped carry grocery bags.",
+        "cn": "儿子帮忙提食品袋。",
+        "sense": "儿子"
+      },
+      {
+        "en": "Our son draws maps of parks.",
+        "cn": "我们的儿子画公园地图。",
+        "sense": "儿子"
+      }
+    ]
+  },
+  "try": {
+    "examples": [
+      {
+        "en": "Try to tie your shoes alone.",
+        "cn": "试着自己系鞋带。",
+        "sense": "尝试"
+      },
+      {
+        "en": "I will try a new sport.",
+        "cn": "我要尝试一项新运动。",
+        "sense": "尝试"
+      },
+      {
+        "en": "Let us try again after lunch.",
+        "cn": "午饭后我们再试。",
+        "sense": "尝试"
+      }
+    ]
+  },
+  "woman": {
+    "examples": [
+      {
+        "en": "A woman sold us fresh bread.",
+        "cn": "一位女士卖给我们新鲜面包。",
+        "sense": "女人"
+      },
+      {
+        "en": "The woman reads stories to toddlers.",
+        "cn": "那位女士给幼儿读故事。",
+        "sense": "女人"
+      },
+      {
+        "en": "That woman runs the small library.",
+        "cn": "那位女士管理小图书馆。",
+        "sense": "女人"
+      }
+    ]
+  },
+  "hi": {
+    "examples": [
+      {
+        "en": "Hi, is this seat free?",
+        "cn": "嗨，这个座位空吗？",
+        "sense": "嗨"
+      },
+      {
+        "en": "He said hi with a big wave.",
+        "cn": "他大幅挥手说嗨。",
+        "sense": "嗨"
+      },
+      {
+        "en": "We shouted hi to the hikers.",
+        "cn": "我们向徒步者喊你好。",
+        "sense": "你好"
+      }
+    ]
+  },
+  "many": {
+    "examples": [
+      {
+        "en": "Many birds rested on the wire.",
+        "cn": "许多鸟停在电线上。",
+        "sense": "许多"
+      },
+      {
+        "en": "How many stars can you count?",
+        "cn": "你能数多少颗星？",
+        "sense": "许多"
+      },
+      {
+        "en": "Many hands make light work.",
+        "cn": "人多好办事。",
+        "sense": "许多"
+      }
+    ]
+  },
+  "mind": {
+    "examples": [
+      {
+        "en": "Do you mind if I sit here?",
+        "cn": "你介意我坐这儿吗？",
+        "sense": "介意"
+      },
+      {
+        "en": "Keep an open mind in class.",
+        "cn": "上课保持开放头脑。",
+        "sense": "头脑"
+      },
+      {
+        "en": "My mind feels tired after tests.",
+        "cn": "考试后我觉得脑子累。",
+        "sense": "头脑"
+      }
+    ]
+  },
+  "best": {
+    "examples": [
+      {
+        "en": "She is my best friend ever.",
+        "cn": "她是我最好的朋友。",
+        "sense": "最好的"
+      },
+      {
+        "en": "Try your best on the quiz.",
+        "cn": "测验尽你最大努力。",
+        "sense": "最好的"
+      },
+      {
+        "en": "This is the best view here.",
+        "cn": "这是这里最好的风景。",
+        "sense": "最好的"
+      }
+    ]
+  },
+  "mom": {
+    "examples": [
+      {
+        "en": "Mom packs fruit in my lunch.",
+        "cn": "妈妈在我午餐里装水果。",
+        "sense": "妈妈"
+      },
+      {
+        "en": "My mom teaches me to cook.",
+        "cn": "妈妈教我做饭。",
+        "sense": "妈妈"
+      },
+      {
+        "en": "Mom reads aloud before bedtime.",
+        "cn": "妈妈睡前朗读。",
+        "sense": "妈妈"
+      }
+    ]
+  },
+  "morning": {
+    "examples": [
+      {
+        "en": "Morning light fills the kitchen.",
+        "cn": "晨光洒满厨房。",
+        "sense": "早晨"
+      },
+      {
+        "en": "We jog every cool morning.",
+        "cn": "每个凉爽早晨我们慢跑。",
+        "sense": "早晨"
+      },
+      {
+        "en": "What a busy morning at school!",
+        "cn": "学校早晨真忙！",
+        "sense": "早晨"
+      }
+    ]
+  },
+  "boy": {
+    "examples": [
+      {
+        "en": "The boy built a tall sand tower.",
+        "cn": "男孩堆了高沙塔。",
+        "sense": "男孩"
+      },
+      {
+        "en": "A boy shared his umbrella today.",
+        "cn": "一个男孩今天分享了伞。",
+        "sense": "男孩"
+      },
+      {
+        "en": "That boy collects shiny pebbles.",
+        "cn": "那个男孩收集亮石子。",
+        "sense": "男孩"
+      }
+    ]
+  },
+  "together": {
+    "examples": [
+      {
+        "en": "We sang together on the stage.",
+        "cn": "我们在舞台上一起唱。",
+        "sense": "一起"
+      },
+      {
+        "en": "Mix the colors together slowly.",
+        "cn": "慢慢把颜色混在一起。",
+        "sense": "一起"
+      },
+      {
+        "en": "Family ate dinner together tonight.",
+        "cn": "今晚全家一起吃饭。",
+        "sense": "一起"
+      }
+    ]
+  },
+  "yourself": {
+    "examples": [
+      {
+        "en": "Believe in yourself during races.",
+        "cn": "比赛时要相信自己。",
+        "sense": "你自己"
+      },
+      {
+        "en": "Help yourself to some crackers.",
+        "cn": "请自己拿些饼干。",
+        "sense": "你自己"
+      },
+      {
+        "en": "Did you hurt yourself on the slide?",
+        "cn": "你在滑梯上伤到自己了吗？",
+        "sense": "你自己"
+      }
+    ]
+  },
+  "job": {
+    "examples": [
+      {
+        "en": "Her job is to guide tours.",
+        "cn": "她的工作是当导游。",
+        "sense": "工作"
+      },
+      {
+        "en": "Good job cleaning the art room!",
+        "cn": "美术室打扫得好！",
+        "sense": "工作"
+      },
+      {
+        "en": "Dad got a new job downtown.",
+        "cn": "爸爸在市中心有了新工作。",
+        "sense": "工作"
+      }
+    ]
+  },
+  "family": {
+    "examples": [
+      {
+        "en": "Our family hikes every spring.",
+        "cn": "我们家每年春天去徒步。",
+        "sense": "家庭"
+      },
+      {
+        "en": "Family game night is on Fridays.",
+        "cn": "家庭游戏之夜在周五。",
+        "sense": "家庭"
+      },
+      {
+        "en": "The whole family cheered at goals.",
+        "cn": "全家进球时都在欢呼。",
+        "sense": "家庭"
+      }
+    ]
+  },
+  "real": {
+    "examples": [
+      {
+        "en": "Is that a real owl outside?",
+        "cn": "外面那是真猫头鹰吗？",
+        "sense": "真正的"
+      },
+      {
+        "en": "We saw real snow for once.",
+        "cn": "我们难得见到真雪。",
+        "sense": "真正的"
+      },
+      {
+        "en": "Her smile felt warm and real.",
+        "cn": "她的笑容温暖又真诚。",
+        "sense": "真正的"
+      }
+    ]
+  },
+  "without": {
+    "examples": [
+      {
+        "en": "I cannot sleep without my book.",
+        "cn": "没有书我睡不着。",
+        "sense": "没有"
+      },
+      {
+        "en": "Run without shoes on hot sand.",
+        "cn": "别在热沙上光脚跑。",
+        "sense": "不带"
+      },
+      {
+        "en": "Tea tastes bitter without honey.",
+        "cn": "茶不加蜜很苦。",
+        "sense": "没有"
+      }
+    ]
+  },
+  "room": {
+    "examples": [
+      {
+        "en": "My room has a blue lamp.",
+        "cn": "我房间有盏蓝灯。",
+        "sense": "房间"
+      },
+      {
+        "en": "Make room for the wheelchair.",
+        "cn": "给轮椅腾出空间。",
+        "sense": "房间"
+      },
+      {
+        "en": "There is room for one more.",
+        "cn": "还能再坐一个人。",
+        "sense": "房间"
+      }
+    ]
+  },
+  "already": {
+    "examples": [
+      {
+        "en": "I already finished my spelling list.",
+        "cn": "我已经完成拼写单了。",
+        "sense": "已经"
+      },
+      {
+        "en": "The bus already left the stop.",
+        "cn": "公交车已经离开车站了。",
+        "sense": "已经"
+      },
+      {
+        "en": "Are you already awake this early?",
+        "cn": "你这么早就醒了吗？",
+        "sense": "已经"
+      }
+    ]
+  },
+  "move": {
+    "examples": [
+      {
+        "en": "Please move your chair forward.",
+        "cn": "请把椅子往前挪。",
+        "sense": "移动"
+      },
+      {
+        "en": "Clouds move fast before storms.",
+        "cn": "暴风雨前云移动很快。",
+        "sense": "移动"
+      },
+      {
+        "en": "We move to a new town soon.",
+        "cn": "我们很快搬到新城镇。",
+        "sense": "移动"
+      }
+    ]
+  },
+  "most": {
+    "examples": [
+      {
+        "en": "Most kids like the science lab.",
+        "cn": "大多数孩子喜欢科学实验室。",
+        "sense": "大多数"
+      },
+      {
+        "en": "Who ate the most berries?",
+        "cn": "谁吃的浆果最多？",
+        "sense": "大多数"
+      },
+      {
+        "en": "Most days we walk to school.",
+        "cn": "大多数时候我们走路上学。",
+        "sense": "大多数"
+      }
+    ]
+  },
+  "live": {
+    "examples": [
+      {
+        "en": "We live near the river bank.",
+        "cn": "我们住在河岸附近。",
+        "sense": "居住"
+      },
+      {
+        "en": "Fish live deep in cold lakes.",
+        "cn": "鱼生活在冷湖深处。",
+        "sense": "居住"
+      },
+      {
+        "en": "They live a busy city life.",
+        "cn": "他们过着忙碌的城市生活。",
+        "sense": "生活"
+      }
+    ]
+  },
+  "miss": {
+    "examples": [
+      {
+        "en": "I miss Grandma when she travels.",
+        "cn": "奶奶旅行时我想念她。",
+        "sense": "想念"
+      },
+      {
+        "en": "Do not miss the last train.",
+        "cn": "别错过末班车。",
+        "sense": "错过"
+      },
+      {
+        "en": "We miss one puzzle piece still.",
+        "cn": "我们还缺一块拼图。",
+        "sense": "错过"
+      }
+    ]
+  },
+  "both": {
+    "examples": [
+      {
+        "en": "Both twins wear green scarves.",
+        "cn": "双胞胎都戴绿围巾。",
+        "sense": "两者都"
+      },
+      {
+        "en": "I like both flavors of ice cream.",
+        "cn": "两种冰淇淋口味我都喜欢。",
+        "sense": "两者都"
+      },
+      {
+        "en": "Both teams shook hands politely.",
+        "cn": "两队礼貌地握手。",
+        "sense": "两者都"
+      }
+    ]
+  },
+  "once": {
+    "examples": [
+      {
+        "en": "Once I saw a shooting star.",
+        "cn": "我曾经见过流星。",
+        "sense": "曾经"
+      },
+      {
+        "en": "Read the note at least once.",
+        "cn": "至少读一遍便条。",
+        "sense": "一次"
+      },
+      {
+        "en": "We met once at the fair.",
+        "cn": "我们在集市见过一次。",
+        "sense": "一次"
+      }
+    ]
+  },
+  "ready": {
+    "examples": [
+      {
+        "en": "Are you ready for the hike?",
+        "cn": "你准备好徒步了吗？",
+        "sense": "准备好"
+      },
+      {
+        "en": "Lunch is ready on the table.",
+        "cn": "午饭在桌上准备好了。",
+        "sense": "准备好"
+      },
+      {
+        "en": "Get ready before the bell rings.",
+        "cn": "铃响前准备好。",
+        "sense": "准备好"
+      }
+    ]
+  },
+  "used": {
+    "examples": [
+      {
+        "en": "I used to fear loud thunder.",
+        "cn": "我过去怕大声打雷。",
+        "sense": "习惯"
+      },
+      {
+        "en": "This coat is gently used.",
+        "cn": "这件外套是二手的。",
+        "sense": "用过的"
+      },
+      {
+        "en": "We used maps before phones existed.",
+        "cn": "有手机前我们用地图。",
+        "sense": "用过的"
+      }
+    ]
+  },
+  "idea": {
+    "examples": [
+      {
+        "en": "That is a clever recycling idea.",
+        "cn": "这是个巧妙的回收主意。",
+        "sense": "主意"
+      },
+      {
+        "en": "Share your idea with the group.",
+        "cn": "把你的主意告诉小组。",
+        "sense": "主意"
+      },
+      {
+        "en": "Great idea to bring extra water.",
+        "cn": "带额外水是个好主意。",
+        "sense": "主意"
+      }
+    ]
+  },
+  "hold": {
+    "examples": [
+      {
+        "en": "Hold the ladder while I climb.",
+        "cn": "我爬时扶住梯子。",
+        "sense": "握住"
+      },
+      {
+        "en": "Hold my hand near the street.",
+        "cn": "在马路边牵我的手。",
+        "sense": "握住"
+      },
+      {
+        "en": "Can you hold this tray steady?",
+        "cn": "你能端稳这个托盘吗？",
+        "sense": "握住"
+      }
+    ]
+  },
+  "happy": {
+    "examples": [
+      {
+        "en": "Happy kids ran through sprinklers.",
+        "cn": "开心的孩子穿过喷淋器跑。",
+        "sense": "高兴的"
+      },
+      {
+        "en": "I am happy you came early.",
+        "cn": "你早来我很开心。",
+        "sense": "高兴的"
+      },
+      {
+        "en": "A happy tune played on radio.",
+        "cn": "收音机放着欢快的曲子。",
+        "sense": "高兴的"
+      }
+    ]
+  },
+  "such": {
+    "examples": [
+      {
+        "en": "It was such a long queue.",
+        "cn": "队伍排得真长。",
+        "sense": "这样的"
+      },
+      {
+        "en": "I have never seen such colors.",
+        "cn": "我从没见过这样的颜色。",
+        "sense": "这样的"
+      },
+      {
+        "en": "Such noise came from the gym.",
+        "cn": "体育馆传来这样的喧闹。",
+        "sense": "这样的"
+      }
+    ]
+  },
+  "also": {
+    "examples": [
+      {
+        "en": "I also like drawing comics.",
+        "cn": "我也喜欢画漫画。",
+        "sense": "也"
+      },
+      {
+        "en": "She also plays the cello.",
+        "cn": "她也拉大提琴。",
+        "sense": "也"
+      },
+      {
+        "en": "We also need two more chairs.",
+        "cn": "我们还需要两把椅子。",
+        "sense": "也"
+      }
+    ]
+  },
+  "pretty": {
+    "examples": [
+      {
+        "en": "The garden looks pretty in May.",
+        "cn": "五月花园很漂亮。",
+        "sense": "漂亮的"
+      },
+      {
+        "en": "That pretty bowl holds oranges.",
+        "cn": "那个漂亮的碗装橙子。",
+        "sense": "漂亮的"
+      },
+      {
+        "en": "Pretty lights hung over the street.",
+        "cn": "街上挂着漂亮的灯。",
+        "sense": "漂亮的"
+      }
+    ]
+  },
+  "bit": {
+    "examples": [
+      {
+        "en": "Wait a bit before you dive.",
+        "cn": "跳水前等一会儿。",
+        "sense": "一点"
+      },
+      {
+        "en": "I am a bit tired tonight.",
+        "cn": "今晚我有点累。",
+        "sense": "一点"
+      },
+      {
+        "en": "Add a bit of salt, please.",
+        "cn": "请加一点点盐。",
+        "sense": "一点"
+      }
+    ]
+  },
+  "yet": {
+    "examples": [
+      {
+        "en": "Are you done yet with homework?",
+        "cn": "作业做完了吗？",
+        "sense": "还"
+      },
+      {
+        "en": "Not yet, I need five minutes.",
+        "cn": "还没，我还要五分钟。",
+        "sense": "尚未"
+      },
+      {
+        "en": "The best part is yet to come.",
+        "cn": "精彩部分还没来。",
+        "sense": "尚未"
+      }
+    ]
+  },
+  "whole": {
+    "examples": [
+      {
+        "en": "We ate the whole melon together.",
+        "cn": "我们一起吃完了整个瓜。",
+        "sense": "整个"
+      },
+      {
+        "en": "The whole class clapped loudly.",
+        "cn": "全班大声鼓掌。",
+        "sense": "整个"
+      },
+      {
+        "en": "Pack the whole kit in back.",
+        "cn": "把整个工具包装后面。",
+        "sense": "整个"
+      }
+    ]
+  },
+  "start": {
+    "examples": [
+      {
+        "en": "Start the timer when I nod.",
+        "cn": "我点头就开始计时。",
+        "sense": "开始"
+      },
+      {
+        "en": "School will start after holidays.",
+        "cn": "假期后开学。",
+        "sense": "开始"
+      },
+      {
+        "en": "Let us start with warm ups.",
+        "cn": "我们先热身吧。",
+        "sense": "开始"
+      }
+    ]
+  },
+  "use": {
+    "examples": [
+      {
+        "en": "Use a ruler to draw lines.",
+        "cn": "用尺子画线。",
+        "sense": "使用"
+      },
+      {
+        "en": "May I use your glue stick?",
+        "cn": "我能用你的胶棒吗？",
+        "sense": "使用"
+      },
+      {
+        "en": "We use bins for recycling paper.",
+        "cn": "我们用箱子回收纸。",
+        "sense": "使用"
+      }
+    ]
+  },
+  "while": {
+    "examples": [
+      {
+        "en": "Read while you wait for bus.",
+        "cn": "等公交时看书。",
+        "sense": "当……时"
+      },
+      {
+        "en": "Nap for a short while, okay?",
+        "cn": "小睡一会儿，好吗？",
+        "sense": "一会儿"
+      },
+      {
+        "en": "While it rains, we play indoors.",
+        "cn": "下雨时我们在室内玩。",
+        "sense": "当……时"
+      }
+    ]
+  },
+  "since": {
+    "examples": [
+      {
+        "en": "Since Monday, I practice drums.",
+        "cn": "从周一开始我练鼓。",
+        "sense": "自从"
+      },
+      {
+        "en": "Since you asked, here is help.",
+        "cn": "既然你问了，我来帮忙。",
+        "sense": "因为"
+      },
+      {
+        "en": "It has been quiet since noon.",
+        "cn": "中午以来一直很安静。",
+        "sense": "自从"
+      }
+    ]
+  },
+  "wife": {
+    "examples": [
+      {
+        "en": "His wife grows herbs on balcony.",
+        "cn": "他的妻子在阳台种香草。",
+        "sense": "妻子"
+      },
+      {
+        "en": "The wife planned a surprise party.",
+        "cn": "妻子策划了惊喜派对。",
+        "sense": "妻子"
+      },
+      {
+        "en": "My uncle and his wife visited.",
+        "cn": "叔叔和婶婶来拜访了。",
+        "sense": "妻子"
+      }
+    ]
+  }
+}

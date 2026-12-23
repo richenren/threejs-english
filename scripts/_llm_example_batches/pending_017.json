@@ -1,0 +1,302 @@
+[
+  {
+    "word": "mention",
+    "meaningCn": "提到，谈到",
+    "kind": "noun"
+  },
+  {
+    "word": "build",
+    "meaningCn": "建筑，建造，盖",
+    "kind": "verb"
+  },
+  {
+    "word": "throat",
+    "meaningCn": "咽喉， 嗓子",
+    "kind": "noun"
+  },
+  {
+    "word": "hole",
+    "meaningCn": "洞， 孔眼",
+    "kind": "noun"
+  },
+  {
+    "word": "track",
+    "meaningCn": "轨道",
+    "kind": "noun"
+  },
+  {
+    "word": "lock",
+    "meaningCn": "锁，锁上",
+    "kind": "noun"
+  },
+  {
+    "word": "above",
+    "meaningCn": "在⋯⋯上面",
+    "kind": "func"
+  },
+  {
+    "word": "breakfast",
+    "meaningCn": "早餐",
+    "kind": "noun"
+  },
+  {
+    "word": "engine",
+    "meaningCn": "引擎，发动机",
+    "kind": "noun"
+  },
+  {
+    "word": "complete",
+    "meaningCn": "完整的",
+    "kind": "adj"
+  },
+  {
+    "word": "video",
+    "meaningCn": "视频",
+    "kind": "noun"
+  },
+  {
+    "word": "however",
+    "meaningCn": "无论如何",
+    "kind": "adv"
+  },
+  {
+    "word": "pressure",
+    "meaningCn": "对…施加压力",
+    "kind": "noun"
+  },
+  {
+    "word": "fresh",
+    "meaningCn": "新鲜的",
+    "kind": "adj"
+  },
+  {
+    "word": "study",
+    "meaningCn": "书房",
+    "kind": "noun"
+  },
+  {
+    "word": "burn",
+    "meaningCn": "燃烧， 点燃",
+    "kind": "verb"
+  },
+  {
+    "word": "reading",
+    "meaningCn": "阅读，朗读",
+    "kind": "noun"
+  },
+  {
+    "word": "crowd",
+    "meaningCn": "聚集， 群集",
+    "kind": "noun"
+  },
+  {
+    "word": "treat",
+    "meaningCn": "对待，处理",
+    "kind": "noun"
+  },
+  {
+    "word": "roll",
+    "meaningCn": "滚动",
+    "kind": "noun"
+  },
+  {
+    "word": "double",
+    "meaningCn": "两倍",
+    "kind": "noun"
+  },
+  {
+    "word": "spirit",
+    "meaningCn": "精神",
+    "kind": "noun"
+  },
+  {
+    "word": "danger",
+    "meaningCn": "危险",
+    "kind": "noun"
+  },
+  {
+    "word": "cost",
+    "meaningCn": "费用",
+    "kind": "noun"
+  },
+  {
+    "word": "empty",
+    "meaningCn": "空的",
+    "kind": "adj"
+  },
+  {
+    "word": "level",
+    "meaningCn": "水平",
+    "kind": "noun"
+  },
+  {
+    "word": "memory",
+    "meaningCn": "记忆，记忆力",
+    "kind": "noun"
+  },
+  {
+    "word": "itself",
+    "meaningCn": "它自己",
+    "kind": "func"
+  },
+  {
+    "word": "interest",
+    "meaningCn": "兴趣，爱好",
+    "kind": "noun"
+  },
+  {
+    "word": "following",
+    "meaningCn": "下面的",
+    "kind": "noun"
+  },
+  {
+    "word": "ray",
+    "meaningCn": "光辉， 光线",
+    "kind": "noun"
+  },
+  {
+    "word": "band",
+    "meaningCn": "乐队",
+    "kind": "noun"
+  },
+  {
+    "word": "flight",
+    "meaningCn": "航班， 班机",
+    "kind": "noun"
+  },
+  {
+    "word": "nature",
+    "meaningCn": "自然界",
+    "kind": "noun"
+  },
+  {
+    "word": "raise",
+    "meaningCn": "提高",
+    "kind": "noun"
+  },
+  {
+    "word": "pop",
+    "meaningCn": "突然地从〔某物〕中出来，蹦出，离开，脱落",
+    "kind": "noun"
+  },
+  {
+    "word": "neck",
+    "meaningCn": "脖子",
+    "kind": "noun"
+  },
+  {
+    "word": "suspect",
+    "meaningCn": "嫌疑犯",
+    "kind": "noun"
+  },
+  {
+    "word": "warm",
+    "meaningCn": "温暖的",
+    "kind": "adj"
+  },
+  {
+    "word": "extra",
+    "meaningCn": "特别地",
+    "kind": "noun"
+  },
+  {
+    "word": "heavy",
+    "meaningCn": "沉重的",
+    "kind": "adj"
+  },
+  {
+    "word": "mommy",
+    "meaningCn": "妈咪",
+    "kind": "noun"
+  },
+  {
+    "word": "wild",
+    "meaningCn": "野生的， 未驯化的",
+    "kind": "noun"
+  },
+  {
+    "word": "ridiculous",
+    "meaningCn": "可笑的",
+    "kind": "adj"
+  },
+  {
+    "word": "simply",
+    "meaningCn": "简单地",
+    "kind": "adv"
+  },
+  {
+    "word": "animal",
+    "meaningCn": "动物",
+    "kind": "noun"
+  },
+  {
+    "word": "shooting",
+    "meaningCn": "射击",
+    "kind": "noun"
+  },
+  {
+    "word": "camp",
+    "meaningCn": "野营",
+    "kind": "noun"
+  },
+  {
+    "word": "medical",
+    "meaningCn": "医学的",
+    "kind": "noun"
+  },
+  {
+    "word": "shame",
+    "meaningCn": "羞耻，羞愧",
+    "kind": "noun"
+  },
+  {
+    "word": "whom",
+    "meaningCn": "谁",
+    "kind": "func"
+  },
+  {
+    "word": "famous",
+    "meaningCn": "著名的",
+    "kind": "adj"
+  },
+  {
+    "word": "asleep",
+    "meaningCn": "睡着的",
+    "kind": "adj"
+  },
+  {
+    "word": "beauty",
+    "meaningCn": "美， 美丽",
+    "kind": "noun"
+  },
+  {
+    "word": "driver",
+    "meaningCn": "司机",
+    "kind": "noun"
+  },
+  {
+    "word": "awful",
+    "meaningCn": "极坏的",
+    "kind": "adj"
+  },
+  {
+    "word": "large",
+    "meaningCn": "大的",
+    "kind": "adj"
+  },
+  {
+    "word": "local",
+    "meaningCn": "地方性的，本地的",
+    "kind": "adj"
+  },
+  {
+    "word": "deserve",
+    "meaningCn": "应受，应得",
+    "kind": "verb"
+  },
+  {
+    "word": "stone",
+    "meaningCn": "石头",
+    "kind": "noun"
+  }
+]

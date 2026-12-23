@@ -1,0 +1,282 @@
+{
+  "soup": {
+    "examples": [
+      {"en": "Steam rises from hot chicken soup.", "cn": "热鸡汤上冒着蒸汽。", "sense": "汤"},
+      {"en": "Grandma stirs soup with a ladle.", "cn": "奶奶用汤勺搅汤。", "sense": "汤"},
+      {"en": "Spoon soup slowly; it is hot.", "cn": "慢慢舀汤，很烫。", "sense": "汤"}
+    ]
+  },
+  "fish": {
+    "examples": [
+      {"en": "Gold fish swim in our bowl.", "cn": "金鱼在我们的鱼缸里游。", "sense": "鱼"},
+      {"en": "Grilled fish smells good at dinner.", "cn": "晚餐时烤鱼闻起来很香。", "sense": "鱼"},
+      {"en": "A fish jumped out of water.", "cn": "一条鱼跳出了水面。", "sense": "鱼"}
+    ]
+  },
+  "chicken": {
+    "examples": [
+      {"en": "Roast chicken crackles in the oven.", "cn": "烤鸡在烤箱里滋滋响。", "sense": "鸡肉"},
+      {"en": "Chicken soup warms my cold hands.", "cn": "鸡汤温暖我冰冷的手。", "sense": "鸡肉"},
+      {"en": "Leftover chicken fills my lunch wrap.", "cn": "剩鸡肉装进我的午餐卷。", "sense": "鸡肉"}
+    ]
+  },
+  "meat": {
+    "examples": [
+      {"en": "Sizzling meat smells from the grill.", "cn": "烤肉在烤架上滋滋作响。", "sense": "肉，肉类"},
+      {"en": "Cut meat into small safe bites.", "cn": "把肉切成小块方便吃。", "sense": "肉，肉类"},
+      {"en": "Marinate meat before cooking tonight.", "cn": "今晚做饭前先腌肉。", "sense": "肉，肉类"}
+    ]
+  },
+  "yogurt": {
+    "examples": [
+      {"en": "Berry yogurt swirls look like art.", "cn": "莓果酸奶的纹路像画一样。", "sense": "酸奶"},
+      {"en": "Freeze yogurt into popsicle treats.", "cn": "把酸奶冻成冰棒。", "sense": "酸奶"},
+      {"en": "Plain yogurt tops my fruit cup.", "cn": "原味酸奶浇在我的水果杯上。", "sense": "酸奶"}
+    ]
+  },
+  "sandwich": {
+    "examples": [
+      {"en": "My sandwich squished in my bag.", "cn": "我的三明治在包里被压扁了。", "sense": "三明治"},
+      {"en": "Layer ham inside the sandwich.", "cn": "在三明治里夹上火腿。", "sense": "三明治"},
+      {"en": "Cut sandwich into triangle halves.", "cn": "把三明治切成三角。", "sense": "三明治"}
+    ]
+  },
+  "pizza": {
+    "examples": [
+      {"en": "Cheese bubbles on hot pizza.", "cn": "热披萨上的奶酪冒泡。", "sense": "比萨饼"},
+      {"en": "We ordered pizza for movie night.", "cn": "电影之夜我们点了披萨。", "sense": "比萨饼"},
+      {"en": "Pizza slice drips with tomato sauce.", "cn": "披萨片滴着番茄酱。", "sense": "比萨饼"}
+    ]
+  },
+  "hamburger": {
+    "examples": [
+      {"en": "Juice drips from my hamburger bun.", "cn": "汁从我汉堡的面包里滴下来。", "sense": "汉堡包"},
+      {"en": "Pickles hide inside the hamburger.", "cn": "腌黄瓜藏在汉堡里。", "sense": "汉堡包"},
+      {"en": "Grill marks show on the hamburger.", "cn": "汉堡上有烤架的印子。", "sense": "汉堡包"}
+    ]
+  },
+  "ice cream": {
+    "examples": [
+      {"en": "Ice cream melts fast in sun.", "cn": "冰淇淋在阳光下化得很快。", "sense": "冰淇淋"},
+      {"en": "Two scoops of ice cream, please.", "cn": "请来两球冰淇淋。", "sense": "冰淇淋"},
+      {"en": "Brain freeze from cold ice cream!", "cn": "冰淇淋太冰脑壳一紧！", "sense": "冰淇淋"}
+    ]
+  },
+  "butter": {
+    "examples": [
+      {"en": "Butter melts on hot toast.", "cn": "黄油在热吐司上融化。", "sense": "涂黄油于"},
+      {"en": "Spread butter thin on my bread.", "cn": "在我的面包上薄薄涂黄油。", "sense": "涂黄油于"},
+      {"en": "Salted butter tastes rich and creamy.", "cn": "咸黄油又香又滑。", "sense": "涂黄油于"}
+    ]
+  },
+  "cup": {
+    "examples": [
+      {"en": "My cup tipped and tea spilled.", "cn": "我的杯子倒了茶洒了。", "sense": "杯子"},
+      {"en": "Stack cups carefully in the cupboard.", "cn": "把杯子小心叠进橱柜。", "sense": "杯子"},
+      {"en": "A tiny cup holds my sauce.", "cn": "小杯子装我的蘸酱。", "sense": "杯子"}
+    ]
+  },
+  "plate": {
+    "examples": [
+      {"en": "Rinse plate after every meal.", "cn": "每顿饭后把盘子冲一冲。", "sense": "盘子"},
+      {"en": "Colorful plate makes lunch fun.", "cn": "彩色盘子让午餐更有趣。", "sense": "盘子"},
+      {"en": "Plate clattered when it hit floor.", "cn": "盘子掉地上哐当响。", "sense": "盘子"}
+    ]
+  },
+  "bowl": {
+    "examples": [
+      {"en": "Cereal fills my morning bowl.", "cn": "麦片装满我早上的碗。", "sense": "碗"},
+      {"en": "Drop berries into the yogurt bowl.", "cn": "把莓果丢进酸奶碗。", "sense": "碗"},
+      {"en": "Ceramic bowl feels heavy and cool.", "cn": "陶瓷碗又沉又凉。", "sense": "碗"}
+    ]
+  },
+  "spoon": {
+    "examples": [
+      {"en": "Stir soup gently with a spoon.", "cn": "用勺轻轻搅汤。", "sense": "匙"},
+      {"en": "Baby holds a plastic spoon.", "cn": "宝宝拿着塑料勺。", "sense": "匙"},
+      {"en": "Metal spoon clinks against the bowl.", "cn": "金属勺碰碗叮当响。", "sense": "匙"}
+    ]
+  },
+  "fork": {
+    "examples": [
+      {"en": "Fork tines poke my soft potato.", "cn": "叉齿戳进软软的土豆。", "sense": "叉子"},
+      {"en": "Use fork for salad leaves.", "cn": "用叉子叉沙拉叶。", "sense": "叉子"},
+      {"en": "Fork and knife rest on napkin.", "cn": "刀叉放在餐巾上。", "sense": "叉子"}
+    ]
+  },
+  "knife": {
+    "examples": [
+      {"en": "Sharp knife stays away from kids.", "cn": "锋利的刀要远离孩子。", "sense": "刀"},
+      {"en": "Dad uses knife to slice bread.", "cn": "爸爸用刀切面包。", "sense": "刀"},
+      {"en": "Butter knife spreads jam safely.", "cn": "黄油刀安全地抹果酱。", "sense": "刀"}
+    ]
+  },
+  "chopsticks": {
+    "examples": [
+      {"en": "Chopsticks click when I practice.", "cn": "我练筷子时它们咔哒响。", "sense": "筷子"},
+      {"en": "Twist chopsticks to pick up rice.", "cn": "转动筷子夹米饭。", "sense": "筷子"},
+      {"en": "Wooden chopsticks feel light and smooth.", "cn": "木筷子又轻又滑。", "sense": "筷子"}
+    ]
+  },
+  "pan": {
+    "examples": [
+      {"en": "Eggs sizzle in the frying pan.", "cn": "鸡蛋在平底锅里滋滋响。", "sense": "平锅"},
+      {"en": "Hot pan handle; do not touch.", "cn": "锅柄很烫别碰。", "sense": "平锅"},
+      {"en": "Grease the pan before pancakes.", "cn": "煎饼前给锅刷油。", "sense": "平锅"}
+    ]
+  },
+  "pot": {
+    "examples": [
+      {"en": "Bubbles rise in the soup pot.", "cn": "汤锅里的泡泡往上冒。", "sense": "壶"},
+      {"en": "Heavy pot simmers on low heat.", "cn": "重锅小火慢炖。", "sense": "壶"},
+      {"en": "Lid rattles on the boiling pot.", "cn": "沸腾的锅上盖子格格响。", "sense": "壶"}
+    ]
+  },
+  "kettle": {
+    "examples": [
+      {"en": "Kettle whistles when water boils.", "cn": "水烧开时水壶呜呜叫。", "sense": "茶壶"},
+      {"en": "Pour kettle water into my mug.", "cn": "把壶里的水倒进我的杯子。", "sense": "茶壶"},
+      {"en": "Electric kettle heats up fast.", "cn": "电水壶热得很快。", "sense": "茶壶"}
+    ]
+  },
+  "bottle": {
+    "examples": [
+      {"en": "Water bottle rolled under the bench.", "cn": "水瓶滚到长椅下面了。", "sense": "瓶子"},
+      {"en": "Twist bottle cap off slowly.", "cn": "慢慢拧开瓶盖。", "sense": "瓶子"},
+      {"en": "Empty bottle holds classroom paint.", "cn": "空瓶子装课堂颜料。", "sense": "瓶子"}
+    ]
+  },
+  "fridge": {
+    "examples": [
+      {"en": "Fridge hums quietly at midnight.", "cn": "半夜冰箱轻轻嗡嗡响。", "sense": "冰箱"},
+      {"en": "Magnet pictures cover our fridge door.", "cn": "冰箱门上贴满磁贴画。", "sense": "冰箱"},
+      {"en": "Chill juice stays cold in fridge.", "cn": "果汁在冰箱里保持冰凉。", "sense": "冰箱"}
+    ]
+  },
+  "stove": {
+    "examples": [
+      {"en": "Blue flames dance on the stove.", "cn": "蓝色火苗在炉子上跳动。", "sense": "火炉"},
+      {"en": "Never climb on the hot stove.", "cn": "别爬上热炉子。", "sense": "火炉"},
+      {"en": "Stove knobs click when turned.", "cn": "拧炉钮时会咔哒响。", "sense": "火炉"}
+    ]
+  },
+  "sink": {
+    "examples": [
+      {"en": "Soapy bubbles fill the kitchen sink.", "cn": "厨房水槽里满是肥皂泡。", "sense": "下沉，沉没"},
+      {"en": "Rinse cups in the deep sink.", "cn": "在深水槽里冲杯子。", "sense": "下沉，沉没"},
+      {"en": "Water drains gurgling down the sink.", "cn": "水咕噜咕噜流进水槽。", "sense": "下沉，沉没"}
+    ]
+  },
+  "table": {
+    "examples": [
+      {"en": "Homework spreads across the dining table.", "cn": "作业摊在餐桌上。", "sense": "桌子"},
+      {"en": "Wobble table leg needs a book.", "cn": "晃的桌腿需要垫本书。", "sense": "桌子"},
+      {"en": "Set table before guests arrive.", "cn": "客人来前摆好桌子。", "sense": "桌子"}
+    ]
+  },
+  "chair": {
+    "examples": [
+      {"en": "Chair squeaks when I lean back.", "cn": "我往后靠时椅子吱呀响。", "sense": "椅子"},
+      {"en": "Pull chair in so nobody trips.", "cn": "把椅子推进去别绊人。", "sense": "椅子"},
+      {"en": "Painted chair brightens our kitchen.", "cn": "漆过的椅子让厨房更亮。", "sense": "椅子"}
+    ]
+  },
+  "napkin": {
+    "examples": [
+      {"en": "Fold napkin into a little pocket.", "cn": "把餐巾折成小口袋。", "sense": "餐巾"},
+      {"en": "Dab napkin on messy chin.", "cn": "用餐巾按按脏下巴。", "sense": "餐巾"},
+      {"en": "Paper napkin soaks up spilled milk.", "cn": "纸巾吸掉了洒出的牛奶。", "sense": "餐巾"}
+    ]
+  },
+  "apron": {
+    "examples": [
+      {"en": "Flour dusts my cooking apron.", "cn": "面粉沾满我的做饭围裙。", "sense": "围裙"},
+      {"en": "Tie apron strings behind your back.", "cn": "把围裙带系在背后。", "sense": "围裙"},
+      {"en": "Striped apron keeps clothes clean.", "cn": "条纹围裙让衣服保持干净。", "sense": "围裙"}
+    ]
+  },
+  "tray": {
+    "examples": [
+      {"en": "Carry cookies on a wooden tray.", "cn": "用木托盘端饼干。", "sense": "托盘"},
+      {"en": "Tray slid across the breakfast bar.", "cn": "托盘滑过早餐吧台。", "sense": "托盘"},
+      {"en": "Paint tray holds rainbow colors.", "cn": "调色盘托着彩虹颜料。", "sense": "托盘"}
+    ]
+  },
+  "glass": {
+    "examples": [
+      {"en": "Milk fills my tall glass.", "cn": "牛奶装满我的高玻璃杯。", "sense": "玻璃"},
+      {"en": "Glass fogs when juice is cold.", "cn": "果汁冰时玻璃杯会起雾。", "sense": "玻璃"},
+      {"en": "Clink glass gently for a toast.", "cn": "轻轻碰杯庆祝一下。", "sense": "玻璃"}
+    ]
+  },
+  "home": {
+    "examples": [
+      {"en": "Lights glow when I arrive home.", "cn": "我到家时灯亮着。", "sense": "家，住宅"},
+      {"en": "Home smells like soup and bread.", "cn": "家闻起来像汤和面包。", "sense": "家，住宅"},
+      {"en": "Rain taps windows at home tonight.", "cn": "今晚在家雨点敲窗户。", "sense": "家，住宅"}
+    ]
+  },
+  "house": {
+    "examples": [
+      {"en": "Red roof tops our little house.", "cn": "我们的小房子有红屋顶。", "sense": "房子"},
+      {"en": "House number glows beside the door.", "cn": "门旁的门牌号亮着。", "sense": "房子"},
+      {"en": "Snow blankets the house roof.", "cn": "雪盖住了房顶。", "sense": "房子"}
+    ]
+  },
+  "kitchen": {
+    "examples": [
+      {"en": "Kitchen clock ticks during breakfast.", "cn": "早餐时厨房时钟滴答响。", "sense": "厨房"},
+      {"en": "Spices line the kitchen shelf.", "cn": "香料排满厨房架子。", "sense": "厨房"},
+      {"en": "Everyone gathers in the bright kitchen.", "cn": "大家聚在明亮的厨房里。", "sense": "厨房"}
+    ]
+  },
+  "bedroom": {
+    "examples": [
+      {"en": "Stars glow on my bedroom ceiling.", "cn": "我卧室天花板上星星会发光。", "sense": "卧室"},
+      {"en": "Bedroom door creaks at bedtime.", "cn": "睡觉时卧室门吱呀响。", "sense": "卧室"},
+      {"en": "Tidy bedroom before school starts.", "cn": "上学前把卧室收拾整齐。", "sense": "卧室"}
+    ]
+  },
+  "bathroom": {
+    "examples": [
+      {"en": "Steam fogs the bathroom mirror.", "cn": "蒸汽糊住了浴室镜子。", "sense": "浴室"},
+      {"en": "Rubber duck floats in bathroom tub.", "cn": "橡皮鸭漂在浴室浴缸里。", "sense": "浴室"},
+      {"en": "Toothbrushes stand in bathroom cup.", "cn": "牙刷立在浴室杯里。", "sense": "浴室"}
+    ]
+  },
+  "living room": {
+    "examples": [
+      {"en": "Living room lamp glows soft yellow.", "cn": "客厅灯发出柔和的黄光。", "sense": "客厅"},
+      {"en": "We build blocks in living room.", "cn": "我们在客厅搭积木。", "sense": "客厅"},
+      {"en": "Living room rug feels fuzzy barefoot.", "cn": "光脚踩客厅地毯毛茸茸的。", "sense": "客厅"}
+    ]
+  },
+  "door": {
+    "examples": [
+      {"en": "Doorbell rings; who is at door?", "cn": "门铃响了，谁在门口？", "sense": "门"},
+      {"en": "Wind slams door with a bang.", "cn": "风砰地一声把门关上。", "sense": "门"},
+      {"en": "Paint handprints on the playroom door.", "cn": "在游戏室门上印手印。", "sense": "门"}
+    ]
+  },
+  "window": {
+    "examples": [
+      {"en": "Rain streaks down the window glass.", "cn": "雨水在窗玻璃上划道子。", "sense": "窗户"},
+      {"en": "Open window lets breezy air in.", "cn": "开窗让风吹进来。", "sense": "窗户"},
+      {"en": "Bird tapped on my bedroom window.", "cn": "鸟啄了我的卧室窗户。", "sense": "窗户"}
+    ]
+  },
+  "bed": {
+    "examples": [
+      {"en": "Jump on bed only on weekends.", "cn": "只在周末可以在床上跳。", "sense": "床"},
+      {"en": "Storybook waits on my bed.", "cn": "故事书在床上等着我。", "sense": "床"},
+      {"en": "Creaky bed groans when I roll.", "cn": "我翻身时床吱嘎响。", "sense": "床"}
+    ]
+  },
+  "pillow": {
+    "examples": [
+      {"en": "Fluffy pillow sinks under my head.", "cn": "软枕头在头下陷下去。", "sense": "枕头"},
+      {"en": "Pillow fight feathers fly everywhere!", "cn": "枕头大战羽毛满天飞！", "sense": "枕头"},
+      {"en": "Cool pillow side feels best.", "cn": "枕头凉的那面最舒服。", "sense": "枕头"}
+    ]
+  }
+}

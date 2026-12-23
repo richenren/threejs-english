@@ -1,0 +1,202 @@
+[
+  {
+    "word": "really",
+    "meaningCn": "真的",
+    "kind": "adv"
+  },
+  {
+    "word": "man",
+    "meaningCn": "男人",
+    "kind": "noun"
+  },
+  {
+    "word": "some",
+    "meaningCn": "一些",
+    "kind": "func"
+  },
+  {
+    "word": "say",
+    "meaningCn": "说",
+    "kind": "verb"
+  },
+  {
+    "word": "hey",
+    "meaningCn": "嘿",
+    "kind": "noun"
+  },
+  {
+    "word": "could",
+    "meaningCn": "能；可以",
+    "kind": "func"
+  },
+  {
+    "word": "by",
+    "meaningCn": "在旁边",
+    "kind": "func"
+  },
+  {
+    "word": "need",
+    "meaningCn": "需要",
+    "kind": "noun"
+  },
+  {
+    "word": "something",
+    "meaningCn": "某物；某事",
+    "kind": "func"
+  },
+  {
+    "word": "too",
+    "meaningCn": "太；也",
+    "kind": "adv"
+  },
+  {
+    "word": "more",
+    "meaningCn": "更多",
+    "kind": "noun"
+  },
+  {
+    "word": "way",
+    "meaningCn": "路；方向",
+    "kind": "noun"
+  },
+  {
+    "word": "down",
+    "meaningCn": "向下",
+    "kind": "adj"
+  },
+  {
+    "word": "make",
+    "meaningCn": "制作",
+    "kind": "verb"
+  },
+  {
+    "word": "very",
+    "meaningCn": "非常",
+    "kind": "adj"
+  },
+  {
+    "word": "never",
+    "meaningCn": "从不",
+    "kind": "adv"
+  },
+  {
+    "word": "only",
+    "meaningCn": "只；仅仅",
+    "kind": "adj"
+  },
+  {
+    "word": "people",
+    "meaningCn": "人们",
+    "kind": "noun"
+  },
+  {
+    "word": "over",
+    "meaningCn": "在……上方",
+    "kind": "adv"
+  },
+  {
+    "word": "because",
+    "meaningCn": "因为",
+    "kind": "func"
+  },
+  {
+    "word": "little",
+    "meaningCn": "小的",
+    "kind": "noun"
+  },
+  {
+    "word": "please",
+    "meaningCn": "请",
+    "kind": "adv"
+  },
+  {
+    "word": "love",
+    "meaningCn": "爱；喜欢",
+    "kind": "noun"
+  },
+  {
+    "word": "should",
+    "meaningCn": "应该",
+    "kind": "func"
+  },
+  {
+    "word": "mean",
+    "meaningCn": "意思是",
+    "kind": "adj"
+  },
+  {
+    "word": "sorry",
+    "meaningCn": "对不起",
+    "kind": "adj"
+  },
+  {
+    "word": "give",
+    "meaningCn": "给",
+    "kind": "noun"
+  },
+  {
+    "word": "off",
+    "meaningCn": "关掉；离开",
+    "kind": "adj"
+  },
+  {
+    "word": "am",
+    "meaningCn": "是（我）",
+    "kind": "noun"
+  },
+  {
+    "word": "thank",
+    "meaningCn": "感谢",
+    "kind": "noun"
+  },
+  {
+    "word": "any",
+    "meaningCn": "任何；一些",
+    "kind": "adj"
+  },
+  {
+    "word": "two",
+    "meaningCn": "二",
+    "kind": "func"
+  },
+  {
+    "word": "even",
+    "meaningCn": "甚至",
+    "kind": "adj"
+  },
+  {
+    "word": "much",
+    "meaningCn": "很多；非常",
+    "kind": "noun"
+  },
+  {
+    "word": "sure",
+    "meaningCn": "当然；确定",
+    "kind": "adj"
+  },
+  {
+    "word": "thing",
+    "meaningCn": "东西；事情",
+    "kind": "noun"
+  },
+  {
+    "word": "these",
+    "meaningCn": "这些",
+    "kind": "func"
+  },
+  {
+    "word": "help",
+    "meaningCn": "帮助",
+    "kind": "noun"
+  },
+  {
+    "word": "first",
+    "meaningCn": "第一",
+    "kind": "adv"
+  },
+  {
+    "word": "into",
+    "meaningCn": "进入",
+    "kind": "func"
+  }
+]

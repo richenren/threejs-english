@@ -1,0 +1,202 @@
+[
+  {
+    "word": "destroy",
+    "meaningCn": "破坏， 毁灭",
+    "kind": "verb"
+  },
+  {
+    "word": "stage",
+    "meaningCn": "舞台， 后台",
+    "kind": "noun"
+  },
+  {
+    "word": "bunch",
+    "meaningCn": "群",
+    "kind": "noun"
+  },
+  {
+    "word": "low",
+    "meaningCn": "低的，浅的",
+    "kind": "noun"
+  },
+  {
+    "word": "admit",
+    "meaningCn": "承认",
+    "kind": "verb"
+  },
+  {
+    "word": "witness",
+    "meaningCn": "证人",
+    "kind": "noun"
+  },
+  {
+    "word": "upstairs",
+    "meaningCn": "在楼上，向楼上",
+    "kind": "adj"
+  },
+  {
+    "word": "kick",
+    "meaningCn": "踢",
+    "kind": "noun"
+  },
+  {
+    "word": "twice",
+    "meaningCn": "两次",
+    "kind": "adv"
+  },
+  {
+    "word": "cross",
+    "meaningCn": "交叉，十字",
+    "kind": "noun"
+  },
+  {
+    "word": "indeed",
+    "meaningCn": "的确",
+    "kind": "adv"
+  },
+  {
+    "word": "gas",
+    "meaningCn": "气体",
+    "kind": "noun"
+  },
+  {
+    "word": "energy",
+    "meaningCn": "能量",
+    "kind": "noun"
+  },
+  {
+    "word": "pregnant",
+    "meaningCn": "怀孕的",
+    "kind": "adj"
+  },
+  {
+    "word": "waste",
+    "meaningCn": "浪费",
+    "kind": "noun"
+  },
+  {
+    "word": "favorite",
+    "meaningCn": "特别喜爱的",
+    "kind": "noun"
+  },
+  {
+    "word": "taste",
+    "meaningCn": "味道",
+    "kind": "noun"
+  },
+  {
+    "word": "writing",
+    "meaningCn": "书写",
+    "kind": "noun"
+  },
+  {
+    "word": "form",
+    "meaningCn": "形式，形状",
+    "kind": "noun"
+  },
+  {
+    "word": "silly",
+    "meaningCn": "愚蠢的",
+    "kind": "adj"
+  },
+  {
+    "word": "mention",
+    "meaningCn": "提到，谈到",
+    "kind": "noun"
+  },
+  {
+    "word": "build",
+    "meaningCn": "建筑，建造，盖",
+    "kind": "verb"
+  },
+  {
+    "word": "throat",
+    "meaningCn": "咽喉， 嗓子",
+    "kind": "noun"
+  },
+  {
+    "word": "hole",
+    "meaningCn": "洞， 孔眼",
+    "kind": "noun"
+  },
+  {
+    "word": "track",
+    "meaningCn": "轨道",
+    "kind": "noun"
+  },
+  {
+    "word": "lock",
+    "meaningCn": "锁，锁上",
+    "kind": "noun"
+  },
+  {
+    "word": "above",
+    "meaningCn": "在⋯⋯上面",
+    "kind": "func"
+  },
+  {
+    "word": "breakfast",
+    "meaningCn": "早餐",
+    "kind": "noun"
+  },
+  {
+    "word": "engine",
+    "meaningCn": "引擎，发动机",
+    "kind": "noun"
+  },
+  {
+    "word": "complete",
+    "meaningCn": "完整的",
+    "kind": "adj"
+  },
+  {
+    "word": "video",
+    "meaningCn": "视频",
+    "kind": "noun"
+  },
+  {
+    "word": "however",
+    "meaningCn": "无论如何",
+    "kind": "adv"
+  },
+  {
+    "word": "pressure",
+    "meaningCn": "对…施加压力",
+    "kind": "noun"
+  },
+  {
+    "word": "fresh",
+    "meaningCn": "新鲜的",
+    "kind": "adj"
+  },
+  {
+    "word": "study",
+    "meaningCn": "书房",
+    "kind": "noun"
+  },
+  {
+    "word": "burn",
+    "meaningCn": "燃烧， 点燃",
+    "kind": "verb"
+  },
+  {
+    "word": "reading",
+    "meaningCn": "阅读，朗读",
+    "kind": "noun"
+  },
+  {
+    "word": "crowd",
+    "meaningCn": "聚集， 群集",
+    "kind": "noun"
+  },
+  {
+    "word": "treat",
+    "meaningCn": "对待，处理",
+    "kind": "noun"
+  },
+  {
+    "word": "roll",
+    "meaningCn": "滚动",
+    "kind": "noun"
+  }
+]

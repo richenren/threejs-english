@@ -1,0 +1,302 @@
+[
+  {
+    "word": "snake",
+    "meaningCn": "蛇",
+    "kind": "noun"
+  },
+  {
+    "word": "mexico",
+    "meaningCn": "墨西哥",
+    "kind": "noun"
+  },
+  {
+    "word": "actor",
+    "meaningCn": "男演员",
+    "kind": "noun"
+  },
+  {
+    "word": "newspaper",
+    "meaningCn": "报纸",
+    "kind": "noun"
+  },
+  {
+    "word": "sentence",
+    "meaningCn": "句子，命题",
+    "kind": "noun"
+  },
+  {
+    "word": "leading",
+    "meaningCn": "领导的",
+    "kind": "noun"
+  },
+  {
+    "word": "friendly",
+    "meaningCn": "友好的",
+    "kind": "adj"
+  },
+  {
+    "word": "anger",
+    "meaningCn": "怒，愤怒",
+    "kind": "noun"
+  },
+  {
+    "word": "spy",
+    "meaningCn": "侦察",
+    "kind": "noun"
+  },
+  {
+    "word": "sharp",
+    "meaningCn": "急剧的",
+    "kind": "noun"
+  },
+  {
+    "word": "shadow",
+    "meaningCn": "影子",
+    "kind": "noun"
+  },
+  {
+    "word": "elevator",
+    "meaningCn": "电梯",
+    "kind": "noun"
+  },
+  {
+    "word": "kingdom",
+    "meaningCn": "王国",
+    "kind": "noun"
+  },
+  {
+    "word": "wave",
+    "meaningCn": "挥手示意",
+    "kind": "noun"
+  },
+  {
+    "word": "attitude",
+    "meaningCn": "态度",
+    "kind": "noun"
+  },
+  {
+    "word": "negative",
+    "meaningCn": "否定的",
+    "kind": "noun"
+  },
+  {
+    "word": "screen",
+    "meaningCn": "屏，幕",
+    "kind": "noun"
+  },
+  {
+    "word": "bored",
+    "meaningCn": "无聊的， 无趣的",
+    "kind": "adj"
+  },
+  {
+    "word": "similar",
+    "meaningCn": "相似的",
+    "kind": "adj"
+  },
+  {
+    "word": "understanding",
+    "meaningCn": "谅解，理解",
+    "kind": "noun"
+  },
+  {
+    "word": "chain",
+    "meaningCn": "链",
+    "kind": "noun"
+  },
+  {
+    "word": "collect",
+    "meaningCn": "收集",
+    "kind": "verb"
+  },
+  {
+    "word": "writer",
+    "meaningCn": "作者， 作家",
+    "kind": "noun"
+  },
+  {
+    "word": "empire",
+    "meaningCn": "帝国",
+    "kind": "noun"
+  },
+  {
+    "word": "international",
+    "meaningCn": "国际组织",
+    "kind": "adj"
+  },
+  {
+    "word": "hire",
+    "meaningCn": "雇用，租用",
+    "kind": "noun"
+  },
+  {
+    "word": "hug",
+    "meaningCn": "拥抱",
+    "kind": "noun"
+  },
+  {
+    "word": "design",
+    "meaningCn": "设计",
+    "kind": "noun"
+  },
+  {
+    "word": "movement",
+    "meaningCn": "运动",
+    "kind": "noun"
+  },
+  {
+    "word": "thunder",
+    "meaningCn": "雷",
+    "kind": "noun"
+  },
+  {
+    "word": "object",
+    "meaningCn": "目标",
+    "kind": "noun"
+  },
+  {
+    "word": "politics",
+    "meaningCn": "政治，政治学",
+    "kind": "noun"
+  },
+  {
+    "word": "climb",
+    "meaningCn": "爬",
+    "kind": "verb"
+  },
+  {
+    "word": "conference",
+    "meaningCn": "会议",
+    "kind": "noun"
+  },
+  {
+    "word": "provide",
+    "meaningCn": "提供",
+    "kind": "verb"
+  },
+  {
+    "word": "seek",
+    "meaningCn": "寻找， 追求",
+    "kind": "verb"
+  },
+  {
+    "word": "earn",
+    "meaningCn": "赚，赚得",
+    "kind": "verb"
+  },
+  {
+    "word": "trash",
+    "meaningCn": "垃圾， 废物",
+    "kind": "noun"
+  },
+  {
+    "word": "valley",
+    "meaningCn": "山谷",
+    "kind": "noun"
+  },
+  {
+    "word": "fashion",
+    "meaningCn": "流行款式， 时兴式样",
+    "kind": "noun"
+  },
+  {
+    "word": "prize",
+    "meaningCn": "奖品",
+    "kind": "noun"
+  },
+  {
+    "word": "debt",
+    "meaningCn": "债务",
+    "kind": "noun"
+  },
+  {
+    "word": "wire",
+    "meaningCn": "电线",
+    "kind": "noun"
+  },
+  {
+    "word": "approach",
+    "meaningCn": "方法",
+    "kind": "noun"
+  },
+  {
+    "word": "percent",
+    "meaningCn": "百分比，百分率",
+    "kind": "noun"
+  },
+  {
+    "word": "tail",
+    "meaningCn": "尾巴",
+    "kind": "noun"
+  },
+  {
+    "word": "education",
+    "meaningCn": "教育",
+    "kind": "noun"
+  },
+  {
+    "word": "library",
+    "meaningCn": "图书馆",
+    "kind": "noun"
+  },
+  {
+    "word": "tank",
+    "meaningCn": "坦克",
+    "kind": "noun"
+  },
+  {
+    "word": "authority",
+    "meaningCn": "权力，管辖权",
+    "kind": "noun"
+  },
+  {
+    "word": "failure",
+    "meaningCn": "失败",
+    "kind": "noun"
+  },
+  {
+    "word": "glory",
+    "meaningCn": "光荣，荣誉",
+    "kind": "noun"
+  },
+  {
+    "word": "agency",
+    "meaningCn": "代理，中介",
+    "kind": "noun"
+  },
+  {
+    "word": "border",
+    "meaningCn": "给…加上边， 围",
+    "kind": "noun"
+  },
+  {
+    "word": "rope",
+    "meaningCn": "绳，绳索",
+    "kind": "noun"
+  },
+  {
+    "word": "reputation",
+    "meaningCn": "名声，名誉",
+    "kind": "noun"
+  },
+  {
+    "word": "yard",
+    "meaningCn": "院子",
+    "kind": "noun"
+  },
+  {
+    "word": "lack",
+    "meaningCn": "缺乏",
+    "kind": "noun"
+  },
+  {
+    "word": "actual",
+    "meaningCn": "真实的，实际的",
+    "kind": "adj"
+  },
+  {
+    "word": "mental",
+    "meaningCn": "精神的",
+    "kind": "adj"
+  }
+]

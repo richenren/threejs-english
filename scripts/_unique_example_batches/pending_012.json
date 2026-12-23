@@ -1,0 +1,202 @@
+[
+  {
+    "word": "person",
+    "meaningCn": "人",
+    "kind": "noun"
+  },
+  {
+    "word": "part",
+    "meaningCn": "部分",
+    "kind": "noun"
+  },
+  {
+    "word": "late",
+    "meaningCn": "晚的",
+    "kind": "adj"
+  },
+  {
+    "word": "exactly",
+    "meaningCn": "正好；确切地",
+    "kind": "adv"
+  },
+  {
+    "word": "under",
+    "meaningCn": "在……下面",
+    "kind": "func"
+  },
+  {
+    "word": "minute",
+    "meaningCn": "分钟",
+    "kind": "noun"
+  },
+  {
+    "word": "pay",
+    "meaningCn": "付钱",
+    "kind": "noun"
+  },
+  {
+    "word": "crazy",
+    "meaningCn": "疯狂的",
+    "kind": "adj"
+  },
+  {
+    "word": "forget",
+    "meaningCn": "忘记",
+    "kind": "verb"
+  },
+  {
+    "word": "everybody",
+    "meaningCn": "每个人",
+    "kind": "func"
+  },
+  {
+    "word": "kid",
+    "meaningCn": "小孩",
+    "kind": "noun"
+  },
+  {
+    "word": "change",
+    "meaningCn": "改变",
+    "kind": "noun"
+  },
+  {
+    "word": "happen",
+    "meaningCn": "发生",
+    "kind": "verb"
+  },
+  {
+    "word": "five",
+    "meaningCn": "五",
+    "kind": "func"
+  },
+  {
+    "word": "far",
+    "meaningCn": "远的",
+    "kind": "adj"
+  },
+  {
+    "word": "its",
+    "meaningCn": "它的",
+    "kind": "func"
+  },
+  {
+    "word": "whatever",
+    "meaningCn": "无论什么",
+    "kind": "func"
+  },
+  {
+    "word": "shut",
+    "meaningCn": "关闭",
+    "kind": "noun"
+  },
+  {
+    "word": "hit",
+    "meaningCn": "打；击中",
+    "kind": "noun"
+  },
+  {
+    "word": "easy",
+    "meaningCn": "容易的",
+    "kind": "adj"
+  },
+  {
+    "word": "check",
+    "meaningCn": "检查，核对",
+    "kind": "noun"
+  },
+  {
+    "word": "deal",
+    "meaningCn": "处理",
+    "kind": "noun"
+  },
+  {
+    "word": "different",
+    "meaningCn": "不同的",
+    "kind": "adj"
+  },
+  {
+    "word": "means",
+    "meaningCn": "手段",
+    "kind": "noun"
+  },
+  {
+    "word": "point",
+    "meaningCn": "要点",
+    "kind": "noun"
+  },
+  {
+    "word": "inside",
+    "meaningCn": "里面",
+    "kind": "noun"
+  },
+  {
+    "word": "somebody",
+    "meaningCn": "大人物",
+    "kind": "noun"
+  },
+  {
+    "word": "mine",
+    "meaningCn": "我的",
+    "kind": "noun"
+  },
+  {
+    "word": "body",
+    "meaningCn": "身体",
+    "kind": "noun"
+  },
+  {
+    "word": "afraid",
+    "meaningCn": "害怕",
+    "kind": "adj"
+  },
+  {
+    "word": "chance",
+    "meaningCn": "机会，际遇",
+    "kind": "noun"
+  },
+  {
+    "word": "dear",
+    "meaningCn": "亲爱的",
+    "kind": "noun"
+  },
+  {
+    "word": "quite",
+    "meaningCn": "很",
+    "kind": "adv"
+  },
+  {
+    "word": "four",
+    "meaningCn": "四",
+    "kind": "func"
+  },
+  {
+    "word": "anyway",
+    "meaningCn": "无论如何，不管怎样",
+    "kind": "adv"
+  },
+  {
+    "word": "party",
+    "meaningCn": "聚会",
+    "kind": "noun"
+  },
+  {
+    "word": "fun",
+    "meaningCn": "乐趣",
+    "kind": "noun"
+  },
+  {
+    "word": "against",
+    "meaningCn": "反对",
+    "kind": "func"
+  },
+  {
+    "word": "word",
+    "meaningCn": "单词",
+    "kind": "noun"
+  },
+  {
+    "word": "important",
+    "meaningCn": "重要的，重大的",
+    "kind": "adj"
+  }
+]

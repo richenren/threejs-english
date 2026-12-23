@@ -1,0 +1,302 @@
+[
+  {
+    "word": "fortune",
+    "meaningCn": "财富",
+    "kind": "noun"
+  },
+  {
+    "word": "avoid",
+    "meaningCn": "避免",
+    "kind": "verb"
+  },
+  {
+    "word": "familiar",
+    "meaningCn": "熟悉的",
+    "kind": "adj"
+  },
+  {
+    "word": "telephone",
+    "meaningCn": "电话",
+    "kind": "noun"
+  },
+  {
+    "word": "airport",
+    "meaningCn": "机场",
+    "kind": "noun"
+  },
+  {
+    "word": "insurance",
+    "meaningCn": "保险",
+    "kind": "noun"
+  },
+  {
+    "word": "scare",
+    "meaningCn": "惊吓",
+    "kind": "noun"
+  },
+  {
+    "word": "pleased",
+    "meaningCn": "高兴的",
+    "kind": "adj"
+  },
+  {
+    "word": "period",
+    "meaningCn": "周期，期间",
+    "kind": "noun"
+  },
+  {
+    "word": "political",
+    "meaningCn": "政治的",
+    "kind": "adj"
+  },
+  {
+    "word": "player",
+    "meaningCn": "选手， 队员",
+    "kind": "noun"
+  },
+  {
+    "word": "repeat",
+    "meaningCn": "重复",
+    "kind": "noun"
+  },
+  {
+    "word": "statement",
+    "meaningCn": "陈述， 声明",
+    "kind": "noun"
+  },
+  {
+    "word": "suck",
+    "meaningCn": "吸吮",
+    "kind": "verb"
+  },
+  {
+    "word": "china",
+    "meaningCn": "中国",
+    "kind": "noun"
+  },
+  {
+    "word": "delicious",
+    "meaningCn": "美味的",
+    "kind": "adj"
+  },
+  {
+    "word": "particular",
+    "meaningCn": "特定的， 某一的",
+    "kind": "noun"
+  },
+  {
+    "word": "proper",
+    "meaningCn": "适当的",
+    "kind": "adj"
+  },
+  {
+    "word": "bath",
+    "meaningCn": "沐浴",
+    "kind": "noun"
+  },
+  {
+    "word": "knowledge",
+    "meaningCn": "知识，学问",
+    "kind": "noun"
+  },
+  {
+    "word": "celebrate",
+    "meaningCn": "庆祝",
+    "kind": "verb"
+  },
+  {
+    "word": "map",
+    "meaningCn": "地图",
+    "kind": "noun"
+  },
+  {
+    "word": "eventually",
+    "meaningCn": "最后，终于",
+    "kind": "adv"
+  },
+  {
+    "word": "pity",
+    "meaningCn": "怜悯，同情",
+    "kind": "noun"
+  },
+  {
+    "word": "ashamed",
+    "meaningCn": "惭愧的，感到难为情的",
+    "kind": "adj"
+  },
+  {
+    "word": "assume",
+    "meaningCn": "假定",
+    "kind": "verb"
+  },
+  {
+    "word": "rise",
+    "meaningCn": "升起， 上升",
+    "kind": "noun"
+  },
+  {
+    "word": "request",
+    "meaningCn": "请求",
+    "kind": "noun"
+  },
+  {
+    "word": "data",
+    "meaningCn": "数据",
+    "kind": "noun"
+  },
+  {
+    "word": "per",
+    "meaningCn": "每",
+    "kind": "func"
+  },
+  {
+    "word": "positive",
+    "meaningCn": "积极的， 正面的",
+    "kind": "adj"
+  },
+  {
+    "word": "direction",
+    "meaningCn": "方向",
+    "kind": "noun"
+  },
+  {
+    "word": "useless",
+    "meaningCn": "无用的",
+    "kind": "adj"
+  },
+  {
+    "word": "meal",
+    "meaningCn": "一餐，一顿饭",
+    "kind": "noun"
+  },
+  {
+    "word": "deliver",
+    "meaningCn": "交付",
+    "kind": "verb"
+  },
+  {
+    "word": "temple",
+    "meaningCn": "庙宇",
+    "kind": "noun"
+  },
+  {
+    "word": "scary",
+    "meaningCn": "恐怖的， 吓人的",
+    "kind": "adj"
+  },
+  {
+    "word": "regular",
+    "meaningCn": "规则的",
+    "kind": "adj"
+  },
+  {
+    "word": "official",
+    "meaningCn": "官方的， 政府的",
+    "kind": "noun"
+  },
+  {
+    "word": "jacket",
+    "meaningCn": "夹克衫",
+    "kind": "noun"
+  },
+  {
+    "word": "switch",
+    "meaningCn": "转换",
+    "kind": "noun"
+  },
+  {
+    "word": "chase",
+    "meaningCn": "追赶",
+    "kind": "noun"
+  },
+  {
+    "word": "role",
+    "meaningCn": "角色",
+    "kind": "noun"
+  },
+  {
+    "word": "badly",
+    "meaningCn": "非常，很",
+    "kind": "adv"
+  },
+  {
+    "word": "tall",
+    "meaningCn": "高的",
+    "kind": "adj"
+  },
+  {
+    "word": "affair",
+    "meaningCn": "事情",
+    "kind": "noun"
+  },
+  {
+    "word": "television",
+    "meaningCn": "电视，电视机",
+    "kind": "noun"
+  },
+  {
+    "word": "shock",
+    "meaningCn": "震动， 冲击",
+    "kind": "noun"
+  },
+  {
+    "word": "golden",
+    "meaningCn": "金色的，黄金般的",
+    "kind": "adj"
+  },
+  {
+    "word": "suffer",
+    "meaningCn": "遭受",
+    "kind": "verb"
+  },
+  {
+    "word": "wherever",
+    "meaningCn": "无论什么地方",
+    "kind": "adv"
+  },
+  {
+    "word": "appear",
+    "meaningCn": "出现",
+    "kind": "verb"
+  },
+  {
+    "word": "chocolate",
+    "meaningCn": "巧克力",
+    "kind": "noun"
+  },
+  {
+    "word": "clever",
+    "meaningCn": "聪明的",
+    "kind": "adj"
+  },
+  {
+    "word": "mercy",
+    "meaningCn": "仁慈，宽容",
+    "kind": "noun"
+  },
+  {
+    "word": "trap",
+    "meaningCn": "诱捕",
+    "kind": "noun"
+  },
+  {
+    "word": "bang",
+    "meaningCn": "刘海",
+    "kind": "noun"
+  },
+  {
+    "word": "poison",
+    "meaningCn": "污染",
+    "kind": "noun"
+  },
+  {
+    "word": "yourselves",
+    "meaningCn": "你们自己",
+    "kind": "func"
+  },
+  {
+    "word": "mystery",
+    "meaningCn": "秘密， 神秘的事物",
+    "kind": "noun"
+  }
+]

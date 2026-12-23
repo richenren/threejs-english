@@ -1,0 +1,282 @@
+{
+  "really": {
+    "examples": [
+      {"en": "That magic trick really fooled us!", "cn": "那个魔术真把我们骗了！", "sense": "真的"},
+      {"en": "I am really proud of you.", "cn": "我真的为你骄傲。", "sense": "真的"},
+      {"en": "Is it really going to snow?", "cn": "真的会下雪吗？", "sense": "真的"}
+    ]
+  },
+  "man": {
+    "examples": [
+      {"en": "A kind man held the door.", "cn": "一位好心的男士扶住了门。", "sense": "男人"},
+      {"en": "Park ranger man showed animal tracks.", "cn": "公园管理员给我们看动物足迹。", "sense": "男人"},
+      {"en": "Old man fed pigeons in square.", "cn": "老人在广场喂鸽子。", "sense": "男人"}
+    ]
+  },
+  "some": {
+    "examples": [
+      {"en": "Some clouds look like cotton candy.", "cn": "有些云像棉花糖。", "sense": "一些"},
+      {"en": "Save some stickers for tomorrow.", "cn": "留些贴纸给明天。", "sense": "一些"},
+      {"en": "Some days feel longer than others.", "cn": "有些天感觉特别长。", "sense": "一些"}
+    ]
+  },
+  "say": {
+    "examples": [
+      {"en": "Say thank you to the driver.", "cn": "向司机说谢谢。", "sense": "说"},
+      {"en": "What did the parrot say?", "cn": "鹦鹉说了什么？", "sense": "说"},
+      {"en": "Folk tales say dragons guard treasure.", "cn": "民间故事说龙守宝藏。", "sense": "说"}
+    ]
+  },
+  "hey": {
+    "examples": [
+      {"en": "Hey, your shoe is untied!", "cn": "嘿，你鞋带松了！", "sense": "嘿"},
+      {"en": "Hey, watch for the low branch!", "cn": "嘿，小心低树枝！", "sense": "嘿"},
+      {"en": "Hey, join our hopscotch game!", "cn": "嘿，来玩跳房子！", "sense": "嘿"}
+    ]
+  },
+  "could": {
+    "examples": [
+      {"en": "Could you pass the salt, please?", "cn": "请把盐递过来好吗？", "sense": "能；可以"},
+      {"en": "I could hear frogs after rain.", "cn": "雨后我能听见青蛙叫。", "sense": "能；可以"},
+      {"en": "We could build a cardboard robot.", "cn": "我们可以用纸板做机器人。", "sense": "能；可以"}
+    ]
+  },
+  "by": {
+    "examples": [
+      {"en": "Sit by the window, please.", "cn": "请坐在窗边。", "sense": "在旁边"},
+      {"en": "Walk by the lake at dusk.", "cn": "黄昏时沿湖走。", "sense": "在旁边"},
+      {"en": "Finish homework by seven o'clock.", "cn": "七点前完成作业。", "sense": "在旁边"}
+    ]
+  },
+  "need": {
+    "examples": [
+      {"en": "Plants need water and gentle sun.", "cn": "植物需要水和柔和的阳光。", "sense": "需要"},
+      {"en": "I need a bandage for this scrape.", "cn": "这擦伤我需要创可贴。", "sense": "需要"},
+      {"en": "We need quiet for the quiz.", "cn": "测验我们需要安静。", "sense": "需要"}
+    ]
+  },
+  "something": {
+    "examples": [
+      {"en": "Something rustled in the bushes.", "cn": "灌木里有什么沙沙响。", "sense": "某物；某事"},
+      {"en": "I heard something fall upstairs.", "cn": "我听见楼上有东西掉了。", "sense": "某物；某事"},
+      {"en": "Something sweet smells from kitchen.", "cn": "厨房飘来甜香。", "sense": "某物；某事"}
+    ]
+  },
+  "too": {
+    "examples": [
+      {"en": "This backpack is too heavy today.", "cn": "今天这书包太重了。", "sense": "太"},
+      {"en": "I want ice cream too, please.", "cn": "我也想要冰淇淋。", "sense": "也"},
+      {"en": "You ran too fast and slipped.", "cn": "你跑太快滑了一下。", "sense": "太"}
+    ]
+  },
+  "more": {
+    "examples": [
+      {"en": "One more story before sleep, please.", "cn": "睡前请再讲一个故事。", "sense": "更多"},
+      {"en": "Add more blue to the sky.", "cn": "给天空再加点蓝色。", "sense": "更多"},
+      {"en": "More students joined the choir.", "cn": "更多学生加入了合唱团。", "sense": "更多"}
+    ]
+  },
+  "way": {
+    "examples": [
+      {"en": "Which way leads to the pond?", "cn": "哪条路通到池塘？", "sense": "路；方向"},
+      {"en": "Long way home felt tiring today.", "cn": "今天回家的路好长好累。", "sense": "路；方向"},
+      {"en": "Make way for the parade float.", "cn": "给游行花车让路。", "sense": "路；方向"}
+    ]
+  },
+  "down": {
+    "examples": [
+      {"en": "Kite drifted down from the sky.", "cn": "风筝从天空飘下来。", "sense": "向下"},
+      {"en": "Sit down; circle time starts.", "cn": "坐下，围圈时间开始了。", "sense": "向下"},
+      {"en": "Rain ran down the window glass.", "cn": "雨水沿窗玻璃流下。", "sense": "向下"}
+    ]
+  },
+  "make": {
+    "examples": [
+      {"en": "Make a card for Teacher Day.", "cn": "做一张教师节卡片。", "sense": "制作"},
+      {"en": "Bees make honey from flower nectar.", "cn": "蜜蜂用花蜜酿蜜。", "sense": "制作"},
+      {"en": "Thunder makes my dog hide.", "cn": "打雷让我的狗躲起来。", "sense": "制作"}
+    ]
+  },
+  "very": {
+    "examples": [
+      {"en": "The puppy is very playful today.", "cn": "小狗今天特别爱玩。", "sense": "非常"},
+      {"en": "Thank you very much for helping.", "cn": "非常感谢你的帮助。", "sense": "非常"},
+      {"en": "That hill felt very steep.", "cn": "那座山丘感觉特别陡。", "sense": "非常"}
+    ]
+  },
+  "never": {
+    "examples": [
+      {"en": "Never run with scissors, ever.", "cn": "永远别拿着剪刀跑。", "sense": "从不"},
+      {"en": "I never saw snow until last year.", "cn": "直到去年我才见过雪。", "sense": "从不"},
+      {"en": "Never forget to say please.", "cn": "别忘了说请。", "sense": "从不"}
+    ]
+  },
+  "only": {
+    "examples": [
+      {"en": "Only three cookies left in jar.", "cn": "罐里只剩三块饼干。", "sense": "只；仅仅"},
+      {"en": "You only need one more star.", "cn": "你只需要再一颗星。", "sense": "只；仅仅"},
+      {"en": "Only whisper in the reading tent.", "cn": "阅读帐篷里只能低语。", "sense": "只；仅仅"}
+    ]
+  },
+  "people": {
+    "examples": [
+      {"en": "Many people waved at the parade.", "cn": "很多人在游行中挥手。", "sense": "人们"},
+      {"en": "Kind people helped us find seats.", "cn": "好心人们帮我们找座位。", "sense": "人们"},
+      {"en": "People cheered when fireworks lit sky.", "cn": "烟花点亮天空时人们欢呼。", "sense": "人们"}
+    ]
+  },
+  "over": {
+    "examples": [
+      {"en": "Plane flew low over our school.", "cn": "飞机低低飞过我们学校。", "sense": "在……上方"},
+      {"en": "Jump over the rope carefully.", "cn": "小心跳过绳子。", "sense": "在……上方"},
+      {"en": "Game over; tally the points now.", "cn": "游戏结束，现在统计分数。", "sense": "在……上方"}
+    ]
+  },
+  "because": {
+    "examples": [
+      {"en": "We stayed inside because it hailed.", "cn": "我们待在室内因为下冰雹了。", "sense": "因为"},
+      {"en": "I smiled because you tried hard.", "cn": "你努力了我所以笑了。", "sense": "因为"},
+      {"en": "Leaves fall because autumn winds blow.", "cn": "叶子落下因为秋风吹。", "sense": "因为"}
+    ]
+  },
+  "little": {
+    "examples": [
+      {"en": "A little ladybug landed on leaf.", "cn": "小瓢虫落在叶子上。", "sense": "小的"},
+      {"en": "Just a little rain fell today.", "cn": "今天只下了一点雨。", "sense": "小的"},
+      {"en": "Little steps echo in empty hall.", "cn": "小脚步在空走廊回响。", "sense": "小的"}
+    ]
+  },
+  "please": {
+    "examples": [
+      {"en": "Please lower your voice in hall.", "cn": "请在走廊降低音量。", "sense": "请"},
+      {"en": "May I please borrow your eraser?", "cn": "请问我能借你的橡皮吗？", "sense": "请"},
+      {"en": "Please knock before entering the room.", "cn": "进房间前请先敲门。", "sense": "请"}
+    ]
+  },
+  "love": {
+    "examples": [
+      {"en": "I love stargazing on clear nights.", "cn": "我爱在晴朗夜晚看星星。", "sense": "爱"},
+      {"en": "Grandparents love hearing about school.", "cn": "祖父母爱听学校的事。", "sense": "爱"},
+      {"en": "I would love to try pottery.", "cn": "我很想试试陶艺。", "sense": "喜欢"}
+    ]
+  },
+  "should": {
+    "examples": [
+      {"en": "You should wear helmet on scooter.", "cn": "骑滑板车应该戴头盔。", "sense": "应该"},
+      {"en": "We should recycle paper after art.", "cn": "美术课后我们应该回收纸。", "sense": "应该"},
+      {"en": "Should we start the timer now?", "cn": "我们现在该启动计时器吗？", "sense": "应该"}
+    ]
+  },
+  "mean": {
+    "examples": [
+      {"en": "What does this sign mean?", "cn": "这个标志是什么意思？", "sense": "意思是"},
+      {"en": "Green lights mean go walking.", "cn": "绿灯表示可以走。", "sense": "意思是"},
+      {"en": "Frown might mean you feel upset.", "cn": "皱眉可能表示你不开心。", "sense": "意思是"}
+    ]
+  },
+  "sorry": {
+    "examples": [
+      {"en": "Sorry I bumped your elbow.", "cn": "对不起我碰到你胳膊了。", "sense": "对不起"},
+      {"en": "Say sorry when you hurt feelings.", "cn": "伤到别人感情要说对不起。", "sense": "对不起"},
+      {"en": "Sorry, I forgot the permission slip.", "cn": "对不起，我忘了许可条。", "sense": "对不起"}
+    ]
+  },
+  "give": {
+    "examples": [
+      {"en": "Give the baby a gentle pat.", "cn": "轻轻拍一拍宝宝。", "sense": "给"},
+      {"en": "Trees give shade on hot days.", "cn": "热天树木提供阴凉。", "sense": "给"},
+      {"en": "Give me a hint for the puzzle.", "cn": "给我一点拼图提示。", "sense": "给"}
+    ]
+  },
+  "off": {
+    "examples": [
+      {"en": "Switch off the lamp, please.", "cn": "请把灯关掉。", "sense": "关掉"},
+      {"en": "My boot came off in mud.", "cn": "我的靴子陷进泥里脱掉了。", "sense": "离开"},
+      {"en": "Day off means no school tomorrow.", "cn": "放假意味着明天不上学。", "sense": "离开"}
+    ]
+  },
+  "am": {
+    "examples": [
+      {"en": "I am first in line today.", "cn": "今天我是第一个排队的。", "sense": "是（我）"},
+      {"en": "I am taller than last year.", "cn": "我比去年更高了。", "sense": "是（我）"},
+      {"en": "I am ready for the spelling test.", "cn": "我准备好拼写测验了。", "sense": "是（我）"}
+    ]
+  },
+  "thank": {
+    "examples": [
+      {"en": "Thank the crossing guard every morning.", "cn": "每天早上谢谢护学岗。", "sense": "感谢"},
+      {"en": "I thank you for the ride.", "cn": "谢谢你载我一程。", "sense": "感谢"},
+      {"en": "Letters thank nurses in our town.", "cn": "信件感谢我们镇的护士。", "sense": "感谢"}
+    ]
+  },
+  "any": {
+    "examples": [
+      {"en": "Any student may join chess club.", "cn": "任何学生都可加入象棋社。", "sense": "任何"},
+      {"en": "Do you have any spare crayons?", "cn": "你有多余的蜡笔吗？", "sense": "一些"},
+      {"en": "Any noise woke the sleeping cat.", "cn": "一点声响就吵醒了睡猫。", "sense": "任何"}
+    ]
+  },
+  "two": {
+    "examples": [
+      {"en": "Two ducks paddled across the pond.", "cn": "两只鸭子划过池塘。", "sense": "二"},
+      {"en": "Hold up two fingers for peace.", "cn": "比两根手指表示和平。", "sense": "二"},
+      {"en": "We need two more chairs here.", "cn": "这里还需要两把椅子。", "sense": "二"}
+    ]
+  },
+  "even": {
+    "examples": [
+      {"en": "Even the dog wore a bow.", "cn": "连狗都戴了蝴蝶结。", "sense": "甚至"},
+      {"en": "Try to keep even breathing pace.", "cn": "尽量保持均匀的呼吸节奏。", "sense": "甚至"},
+      {"en": "Even numbers end in zero, two.", "cn": "偶数结尾是零或二。", "sense": "甚至"}
+    ]
+  },
+  "much": {
+    "examples": [
+      {"en": "Thank you very much for waiting.", "cn": "非常感谢你等待。", "sense": "非常"},
+      {"en": "How much paint do we need?", "cn": "我们需要多少颜料？", "sense": "很多"},
+      {"en": "Too much sugar makes me jittery.", "cn": "糖太多让我坐不住。", "sense": "很多"}
+    ]
+  },
+  "sure": {
+    "examples": [
+      {"en": "Sure, I can help you carry.", "cn": "当然，我可以帮你搬。", "sense": "当然"},
+      {"en": "Are you sure the door locked?", "cn": "你确定门锁了吗？", "sense": "确定"},
+      {"en": "Make sure shoes are tied tight.", "cn": "确保鞋带系紧。", "sense": "确定"}
+    ]
+  },
+  "thing": {
+    "examples": [
+      {"en": "Strangest thing happened at recess.", "cn": "课间发生了最怪的事。", "sense": "东西；事情"},
+      {"en": "Pack each thing in your backpack.", "cn": "把每件东西装进书包。", "sense": "东西"},
+      {"en": "One thing at a time, please.", "cn": "请一次做一件事。", "sense": "事情"}
+    ]
+  },
+  "these": {
+    "examples": [
+      {"en": "These seeds sprouted over the weekend.", "cn": "这些种子周末发芽了。", "sense": "这些"},
+      {"en": "These markers smell like fruit.", "cn": "这些马克笔有水果味。", "sense": "这些"},
+      {"en": "Count these coins into stacks.", "cn": "把这些硬币数成堆。", "sense": "这些"}
+    ]
+  },
+  "help": {
+    "examples": [
+      {"en": "Help me carry the heavy box.", "cn": "帮我搬这个重箱子。", "sense": "帮助"},
+      {"en": "Firefighters help when alarms ring.", "cn": "警报响时消防员来帮忙。", "sense": "帮助"},
+      {"en": "Kind words help sad friends smile.", "cn": "温暖的话帮难过朋友笑。", "sense": "帮助"}
+    ]
+  },
+  "first": {
+    "examples": [
+      {"en": "First place ribbon shone bright gold.", "cn": "第一名绶带闪着金光。", "sense": "第一"},
+      {"en": "First, wash hands; then eat.", "cn": "先洗手，再吃饭。", "sense": "第一"},
+      {"en": "Snow first fell in late November.", "cn": "初雪在十一月下旬落下。", "sense": "第一"}
+    ]
+  },
+  "into": {
+    "examples": [
+      {"en": "Caterpillar turned into a butterfly.", "cn": "毛毛虫变成了蝴蝶。", "sense": "进入"},
+      {"en": "Walk into the gym quietly, please.", "cn": "请安静地走进体育馆。", "sense": "进入"},
+      {"en": "Pour water into the plant pot.", "cn": "把水倒进花盆里。", "sense": "进入"}
+    ]
+  }
+}

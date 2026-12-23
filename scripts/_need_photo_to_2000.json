@@ -1,0 +1,9710 @@
+[
+  {
+    "index": 1,
+    "word": "apple",
+    "kind": "scene",
+    "cn": "苹果"
+  },
+  {
+    "index": 2,
+    "word": "banana",
+    "kind": "scene",
+    "cn": "banana"
+  },
+  {
+    "index": 3,
+    "word": "orange",
+    "kind": "scene",
+    "cn": "橙色"
+  },
+  {
+    "index": 4,
+    "word": "pear",
+    "kind": "scene",
+    "cn": "pear"
+  },
+  {
+    "index": 5,
+    "word": "peach",
+    "kind": "scene",
+    "cn": "peach"
+  },
+  {
+    "index": 6,
+    "word": "grape",
+    "kind": "scene",
+    "cn": "grape"
+  },
+  {
+    "index": 7,
+    "word": "strawberry",
+    "kind": "scene",
+    "cn": "strawberry"
+  },
+  {
+    "index": 8,
+    "word": "watermelon",
+    "kind": "scene",
+    "cn": "watermelon"
+  },
+  {
+    "index": 9,
+    "word": "lemon",
+    "kind": "scene",
+    "cn": "lemon"
+  },
+  {
+    "index": 10,
+    "word": "mango",
+    "kind": "scene",
+    "cn": "mango"
+  },
+  {
+    "index": 11,
+    "word": "pineapple",
+    "kind": "scene",
+    "cn": "pineapple"
+  },
+  {
+    "index": 12,
+    "word": "cherry",
+    "kind": "scene",
+    "cn": "cherry"
+  },
+  {
+    "index": 13,
+    "word": "blueberry",
+    "kind": "scene",
+    "cn": "blueberry"
+  },
+  {
+    "index": 14,
+    "word": "kiwi",
+    "kind": "scene",
+    "cn": "kiwi"
+  },
+  {
+    "index": 15,
+    "word": "coconut",
+    "kind": "scene",
+    "cn": "coconut"
+  },
+  {
+    "index": 16,
+    "word": "carrot",
+    "kind": "scene",
+    "cn": "carrot"
+  },
+  {
+    "index": 17,
+    "word": "potato",
+    "kind": "scene",
+    "cn": "potato"
+  },
+  {
+    "index": 18,
+    "word": "tomato",
+    "kind": "scene",
+    "cn": "tomato"
+  },
+  {
+    "index": 19,
+    "word": "onion",
+    "kind": "scene",
+    "cn": "onion"
+  },
+  {
+    "index": 20,
+    "word": "corn",
+    "kind": "scene",
+    "cn": "corn"
+  },
+  {
+    "index": 21,
+    "word": "cucumber",
+    "kind": "scene",
+    "cn": "cucumber"
+  },
+  {
+    "index": 22,
+    "word": "pumpkin",
+    "kind": "scene",
+    "cn": "pumpkin"
+  },
+  {
+    "index": 23,
+    "word": "cabbage",
+    "kind": "scene",
+    "cn": "cabbage"
+  },
+  {
+    "index": 24,
+    "word": "broccoli",
+    "kind": "scene",
+    "cn": "broccoli"
+  },
+  {
+    "index": 25,
+    "word": "pea",
+    "kind": "scene",
+    "cn": "pea"
+  },
+  {
+    "index": 26,
+    "word": "pepper",
+    "kind": "scene",
+    "cn": "pepper"
+  },
+  {
+    "index": 27,
+    "word": "mushroom",
+    "kind": "scene",
+    "cn": "mushroom"
+  },
+  {
+    "index": 28,
+    "word": "lettuce",
+    "kind": "scene",
+    "cn": "lettuce"
+  },
+  {
+    "index": 29,
+    "word": "garlic",
+    "kind": "scene",
+    "cn": "garlic"
+  },
+  {
+    "index": 30,
+    "word": "spinach",
+    "kind": "scene",
+    "cn": "spinach"
+  },
+  {
+    "index": 31,
+    "word": "bread",
+    "kind": "scene",
+    "cn": "面包"
+  },
+  {
+    "index": 32,
+    "word": "rice",
+    "kind": "scene",
+    "cn": "米饭"
+  },
+  {
+    "index": 33,
+    "word": "noodle",
+    "kind": "scene",
+    "cn": "noodle"
+  },
+  {
+    "index": 34,
+    "word": "egg",
+    "kind": "scene",
+    "cn": "蛋"
+  },
+  {
+    "index": 35,
+    "word": "milk",
+    "kind": "scene",
+    "cn": "牛奶"
+  },
+  {
+    "index": 36,
+    "word": "water",
+    "kind": "scene",
+    "cn": "水"
+  },
+  {
+    "index": 37,
+    "word": "juice",
+    "kind": "scene",
+    "cn": "果汁"
+  },
+  {
+    "index": 38,
+    "word": "cheese",
+    "kind": "scene",
+    "cn": "奶酪"
+  },
+  {
+    "index": 39,
+    "word": "cake",
+    "kind": "scene",
+    "cn": "蛋糕"
+  },
+  {
+    "index": 40,
+    "word": "cookie",
+    "kind": "scene",
+    "cn": "cookie"
+  },
+  {
+    "index": 41,
+    "word": "soup",
+    "kind": "scene",
+    "cn": "汤"
+  },
+  {
+    "index": 42,
+    "word": "fish",
+    "kind": "scene",
+    "cn": "鱼"
+  },
+  {
+    "index": 43,
+    "word": "chicken",
+    "kind": "scene",
+    "cn": "鸡肉"
+  },
+  {
+    "index": 44,
+    "word": "meat",
+    "kind": "scene",
+    "cn": "肉，肉类"
+  },
+  {
+    "index": 45,
+    "word": "yogurt",
+    "kind": "scene",
+    "cn": "yogurt"
+  },
+  {
+    "index": 46,
+    "word": "sandwich",
+    "kind": "scene",
+    "cn": "三明治"
+  },
+  {
+    "index": 47,
+    "word": "pizza",
+    "kind": "scene",
+    "cn": "pizza"
+  },
+  {
+    "index": 48,
+    "word": "hamburger",
+    "kind": "scene",
+    "cn": "hamburger"
+  },
+  {
+    "index": 49,
+    "word": "ice cream",
+    "kind": "scene",
+    "cn": "ice cream"
+  },
+  {
+    "index": 50,
+    "word": "butter",
+    "kind": "scene",
+    "cn": "涂黄油于"
+  },
+  {
+    "index": 51,
+    "word": "cup",
+    "kind": "scene",
+    "cn": "杯子"
+  },
+  {
+    "index": 52,
+    "word": "plate",
+    "kind": "scene",
+    "cn": "盘子"
+  },
+  {
+    "index": 53,
+    "word": "bowl",
+    "kind": "scene",
+    "cn": "碗"
+  },
+  {
+    "index": 54,
+    "word": "spoon",
+    "kind": "scene",
+    "cn": "spoon"
+  },
+  {
+    "index": 55,
+    "word": "fork",
+    "kind": "scene",
+    "cn": "fork"
+  },
+  {
+    "index": 56,
+    "word": "knife",
+    "kind": "scene",
+    "cn": "刀"
+  },
+  {
+    "index": 57,
+    "word": "chopsticks",
+    "kind": "scene",
+    "cn": "chopsticks"
+  },
+  {
+    "index": 58,
+    "word": "pan",
+    "kind": "scene",
+    "cn": "pan"
+  },
+  {
+    "index": 59,
+    "word": "pot",
+    "kind": "scene",
+    "cn": "壶"
+  },
+  {
+    "index": 60,
+    "word": "kettle",
+    "kind": "scene",
+    "cn": "kettle"
+  },
+  {
+    "index": 61,
+    "word": "bottle",
+    "kind": "scene",
+    "cn": "瓶子"
+  },
+  {
+    "index": 62,
+    "word": "fridge",
+    "kind": "scene",
+    "cn": "fridge"
+  },
+  {
+    "index": 63,
+    "word": "stove",
+    "kind": "scene",
+    "cn": "stove"
+  },
+  {
+    "index": 64,
+    "word": "sink",
+    "kind": "scene",
+    "cn": "下沉，沉没"
+  },
+  {
+    "index": 65,
+    "word": "table",
+    "kind": "scene",
+    "cn": "桌子"
+  },
+  {
+    "index": 66,
+    "word": "chair",
+    "kind": "scene",
+    "cn": "椅子"
+  },
+  {
+    "index": 67,
+    "word": "napkin",
+    "kind": "scene",
+    "cn": "napkin"
+  },
+  {
+    "index": 68,
+    "word": "apron",
+    "kind": "scene",
+    "cn": "apron"
+  },
+  {
+    "index": 69,
+    "word": "tray",
+    "kind": "scene",
+    "cn": "tray"
+  },
+  {
+    "index": 70,
+    "word": "glass",
+    "kind": "scene",
+    "cn": "玻璃"
+  },
+  {
+    "index": 71,
+    "word": "home",
+    "kind": "scene",
+    "cn": "家，住宅"
+  },
+  {
+    "index": 72,
+    "word": "house",
+    "kind": "scene",
+    "cn": "房子"
+  },
+  {
+    "index": 73,
+    "word": "kitchen",
+    "kind": "scene",
+    "cn": "厨房"
+  },
+  {
+    "index": 74,
+    "word": "bedroom",
+    "kind": "scene",
+    "cn": "卧室"
+  },
+  {
+    "index": 75,
+    "word": "bathroom",
+    "kind": "scene",
+    "cn": "浴室"
+  },
+  {
+    "index": 76,
+    "word": "living room",
+    "kind": "scene",
+    "cn": "living room"
+  },
+  {
+    "index": 77,
+    "word": "door",
+    "kind": "scene",
+    "cn": "门"
+  },
+  {
+    "index": 78,
+    "word": "window",
+    "kind": "scene",
+    "cn": "窗户"
+  },
+  {
+    "index": 79,
+    "word": "bed",
+    "kind": "scene",
+    "cn": "床"
+  },
+  {
+    "index": 80,
+    "word": "pillow",
+    "kind": "scene",
+    "cn": "pillow"
+  },
+  {
+    "index": 81,
+    "word": "blanket",
+    "kind": "scene",
+    "cn": "blanket"
+  },
+  {
+    "index": 82,
+    "word": "sofa",
+    "kind": "scene",
+    "cn": "sofa"
+  },
+  {
+    "index": 83,
+    "word": "lamp",
+    "kind": "scene",
+    "cn": "lamp"
+  },
+  {
+    "index": 84,
+    "word": "clock",
+    "kind": "scene",
+    "cn": "时钟"
+  },
+  {
+    "index": 85,
+    "word": "mirror",
+    "kind": "scene",
+    "cn": "镜子"
+  },
+  {
+    "index": 86,
+    "word": "desk",
+    "kind": "scene",
+    "cn": "书桌"
+  },
+  {
+    "index": 87,
+    "word": "shelf",
+    "kind": "scene",
+    "cn": "shelf"
+  },
+  {
+    "index": 88,
+    "word": "carpet",
+    "kind": "scene",
+    "cn": "carpet"
+  },
+  {
+    "index": 89,
+    "word": "towel",
+    "kind": "scene",
+    "cn": "towel"
+  },
+  {
+    "index": 90,
+    "word": "soap",
+    "kind": "scene",
+    "cn": "soap"
+  },
+  {
+    "index": 91,
+    "word": "mother",
+    "kind": "scene",
+    "cn": "母亲"
+  },
+  {
+    "index": 92,
+    "word": "father",
+    "kind": "scene",
+    "cn": "父亲"
+  },
+  {
+    "index": 93,
+    "word": "sister",
+    "kind": "scene",
+    "cn": "姐"
+  },
+  {
+    "index": 94,
+    "word": "brother",
+    "kind": "scene",
+    "cn": "兄"
+  },
+  {
+    "index": 95,
+    "word": "grandma",
+    "kind": "scene",
+    "cn": "祖母"
+  },
+  {
+    "index": 96,
+    "word": "grandpa",
+    "kind": "scene",
+    "cn": "祖父"
+  },
+  {
+    "index": 97,
+    "word": "baby",
+    "kind": "scene",
+    "cn": "婴儿，婴孩"
+  },
+  {
+    "index": 98,
+    "word": "friend",
+    "kind": "scene",
+    "cn": "朋友，友人"
+  },
+  {
+    "index": 99,
+    "word": "teacher",
+    "kind": "scene",
+    "cn": "\"教师"
+  },
+  {
+    "index": 100,
+    "word": "child",
+    "kind": "scene",
+    "cn": "儿童"
+  },
+  {
+    "index": 101,
+    "word": "cat",
+    "kind": "scene",
+    "cn": "猫"
+  },
+  {
+    "index": 102,
+    "word": "dog",
+    "kind": "scene",
+    "cn": "狗"
+  },
+  {
+    "index": 103,
+    "word": "bird",
+    "kind": "scene",
+    "cn": "鸟"
+  },
+  {
+    "index": 104,
+    "word": "duck",
+    "kind": "scene",
+    "cn": "鸭子"
+  },
+  {
+    "index": 105,
+    "word": "rabbit",
+    "kind": "scene",
+    "cn": "兔"
+  },
+  {
+    "index": 106,
+    "word": "cow",
+    "kind": "scene",
+    "cn": "牛"
+  },
+  {
+    "index": 107,
+    "word": "pig",
+    "kind": "scene",
+    "cn": "猪"
+  },
+  {
+    "index": 108,
+    "word": "sheep",
+    "kind": "scene",
+    "cn": "绵羊"
+  },
+  {
+    "index": 109,
+    "word": "horse",
+    "kind": "scene",
+    "cn": "马"
+  },
+  {
+    "index": 110,
+    "word": "goat",
+    "kind": "scene",
+    "cn": "goat"
+  },
+  {
+    "index": 203,
+    "word": "the",
+    "kind": "grammar",
+    "cn": "这"
+  },
+  {
+    "index": 205,
+    "word": "a",
+    "kind": "grammar",
+    "cn": "一个"
+  },
+  {
+    "index": 209,
+    "word": "of",
+    "kind": "grammar",
+    "cn": "……的"
+  },
+  {
+    "index": 210,
+    "word": "is",
+    "kind": "grammar",
+    "cn": "是"
+  },
+  {
+    "index": 224,
+    "word": "not",
+    "kind": "scene",
+    "cn": "不"
+  },
+  {
+    "index": 225,
+    "word": "be",
+    "kind": "grammar",
+    "cn": "是"
+  },
+  {
+    "index": 226,
+    "word": "are",
+    "kind": "grammar",
+    "cn": "是"
+  },
+  {
+    "index": 227,
+    "word": "know",
+    "kind": "scene",
+    "cn": "知道"
+  },
+  {
+    "index": 228,
+    "word": "can",
+    "kind": "grammar",
+    "cn": "能"
+  },
+  {
+    "index": 230,
+    "word": "but",
+    "kind": "glyph",
+    "cn": "但是"
+  },
+  {
+    "index": 232,
+    "word": "so",
+    "kind": "glyph",
+    "cn": "所以；这么"
+  },
+  {
+    "index": 233,
+    "word": "just",
+    "kind": "glyph",
+    "cn": "刚刚；只是"
+  },
+  {
+    "index": 237,
+    "word": "like",
+    "kind": "glyph",
+    "cn": "喜欢"
+  },
+  {
+    "index": 241,
+    "word": "if",
+    "kind": "grammar",
+    "cn": "如果"
+  },
+  {
+    "index": 244,
+    "word": "about",
+    "kind": "glyph",
+    "cn": "关于；大约"
+  },
+  {
+    "index": 252,
+    "word": "well",
+    "kind": "glyph",
+    "cn": "嗯；好吧"
+  },
+  {
+    "index": 256,
+    "word": "will",
+    "kind": "grammar",
+    "cn": "将；会"
+  },
+  {
+    "index": 257,
+    "word": "want",
+    "kind": "glyph",
+    "cn": "想要"
+  },
+  {
+    "index": 258,
+    "word": "think",
+    "kind": "glyph",
+    "cn": "想；认为"
+  },
+  {
+    "index": 259,
+    "word": "as",
+    "kind": "grammar",
+    "cn": "像；作为"
+  },
+  {
+    "index": 270,
+    "word": "an",
+    "kind": "grammar",
+    "cn": "一个（元音前）"
+  },
+  {
+    "index": 273,
+    "word": "would",
+    "kind": "grammar",
+    "cn": "会；愿意"
+  },
+  {
+    "index": 278,
+    "word": "or",
+    "kind": "grammar",
+    "cn": "或者"
+  },
+  {
+    "index": 281,
+    "word": "really",
+    "kind": "glyph",
+    "cn": "真的"
+  },
+  {
+    "index": 283,
+    "word": "some",
+    "kind": "glyph",
+    "cn": "一些"
+  },
+  {
+    "index": 286,
+    "word": "could",
+    "kind": "grammar",
+    "cn": "能；可以"
+  },
+  {
+    "index": 288,
+    "word": "need",
+    "kind": "glyph",
+    "cn": "需要"
+  },
+  {
+    "index": 289,
+    "word": "something",
+    "kind": "glyph",
+    "cn": "某物；某事"
+  },
+  {
+    "index": 290,
+    "word": "too",
+    "kind": "glyph",
+    "cn": "太；也"
+  },
+  {
+    "index": 295,
+    "word": "very",
+    "kind": "glyph",
+    "cn": "非常"
+  },
+  {
+    "index": 296,
+    "word": "never",
+    "kind": "glyph",
+    "cn": "从不"
+  },
+  {
+    "index": 297,
+    "word": "only",
+    "kind": "glyph",
+    "cn": "只；仅仅"
+  },
+  {
+    "index": 300,
+    "word": "because",
+    "kind": "grammar",
+    "cn": "因为"
+  },
+  {
+    "index": 304,
+    "word": "should",
+    "kind": "grammar",
+    "cn": "应该"
+  },
+  {
+    "index": 305,
+    "word": "mean",
+    "kind": "glyph",
+    "cn": "意思是"
+  },
+  {
+    "index": 309,
+    "word": "am",
+    "kind": "grammar",
+    "cn": "是（我）"
+  },
+  {
+    "index": 311,
+    "word": "any",
+    "kind": "glyph",
+    "cn": "任何；一些"
+  },
+  {
+    "index": 313,
+    "word": "even",
+    "kind": "glyph",
+    "cn": "甚至"
+  },
+  {
+    "index": 314,
+    "word": "much",
+    "kind": "glyph",
+    "cn": "很多；非常"
+  },
+  {
+    "index": 321,
+    "word": "anything",
+    "kind": "glyph",
+    "cn": "任何事物"
+  },
+  {
+    "index": 322,
+    "word": "still",
+    "kind": "glyph",
+    "cn": "仍然"
+  },
+  {
+    "index": 325,
+    "word": "nothing",
+    "kind": "glyph",
+    "cn": "没有什么"
+  },
+  {
+    "index": 331,
+    "word": "maybe",
+    "kind": "glyph",
+    "cn": "也许"
+  },
+  {
+    "index": 332,
+    "word": "must",
+    "kind": "grammar",
+    "cn": "必须"
+  },
+  {
+    "index": 341,
+    "word": "than",
+    "kind": "grammar",
+    "cn": "比"
+  },
+  {
+    "index": 342,
+    "word": "thought",
+    "kind": "glyph",
+    "cn": "想；想法"
+  },
+  {
+    "index": 349,
+    "word": "everything",
+    "kind": "glyph",
+    "cn": "每件事物"
+  },
+  {
+    "index": 351,
+    "word": "always",
+    "kind": "glyph",
+    "cn": "总是"
+  },
+  {
+    "index": 359,
+    "word": "ever",
+    "kind": "glyph",
+    "cn": "曾经；永远"
+  },
+  {
+    "index": 360,
+    "word": "feel",
+    "kind": "glyph",
+    "cn": "感觉"
+  },
+  {
+    "index": 367,
+    "word": "believe",
+    "kind": "glyph",
+    "cn": "相信"
+  },
+  {
+    "index": 369,
+    "word": "someone",
+    "kind": "glyph",
+    "cn": "某人"
+  },
+  {
+    "index": 372,
+    "word": "every",
+    "kind": "glyph",
+    "cn": "每一个"
+  },
+  {
+    "index": 375,
+    "word": "being",
+    "kind": "grammar",
+    "cn": "存在；正在"
+  },
+  {
+    "index": 376,
+    "word": "course",
+    "kind": "glyph",
+    "cn": "当然；课程"
+  },
+  {
+    "index": 380,
+    "word": "enough",
+    "kind": "glyph",
+    "cn": "足够"
+  },
+  {
+    "index": 381,
+    "word": "may",
+    "kind": "grammar",
+    "cn": "可以；可能"
+  },
+  {
+    "index": 385,
+    "word": "might",
+    "kind": "grammar",
+    "cn": "可能"
+  },
+  {
+    "index": 389,
+    "word": "understand",
+    "kind": "glyph",
+    "cn": "理解"
+  },
+  {
+    "index": 391,
+    "word": "remember",
+    "kind": "glyph",
+    "cn": "记得"
+  },
+  {
+    "index": 393,
+    "word": "own",
+    "kind": "glyph",
+    "cn": "自己的"
+  },
+  {
+    "index": 396,
+    "word": "else",
+    "kind": "glyph",
+    "cn": "另外"
+  },
+  {
+    "index": 399,
+    "word": "care",
+    "kind": "glyph",
+    "cn": "关心；照料"
+  },
+  {
+    "index": 406,
+    "word": "mind",
+    "kind": "glyph",
+    "cn": "介意；头脑"
+  },
+  {
+    "index": 415,
+    "word": "real",
+    "kind": "glyph",
+    "cn": "真正的"
+  },
+  {
+    "index": 418,
+    "word": "already",
+    "kind": "glyph",
+    "cn": "已经"
+  },
+  {
+    "index": 420,
+    "word": "most",
+    "kind": "glyph",
+    "cn": "大多数"
+  },
+  {
+    "index": 424,
+    "word": "once",
+    "kind": "glyph",
+    "cn": "一次；曾经"
+  },
+  {
+    "index": 426,
+    "word": "used",
+    "kind": "glyph",
+    "cn": "习惯；用过的"
+  },
+  {
+    "index": 427,
+    "word": "idea",
+    "kind": "glyph",
+    "cn": "主意"
+  },
+  {
+    "index": 430,
+    "word": "such",
+    "kind": "glyph",
+    "cn": "这样的"
+  },
+  {
+    "index": 431,
+    "word": "also",
+    "kind": "glyph",
+    "cn": "也"
+  },
+  {
+    "index": 433,
+    "word": "bit",
+    "kind": "glyph",
+    "cn": "一点"
+  },
+  {
+    "index": 434,
+    "word": "yet",
+    "kind": "glyph",
+    "cn": "还；尚未"
+  },
+  {
+    "index": 438,
+    "word": "while",
+    "kind": "grammar",
+    "cn": "当……时；一会儿"
+  },
+  {
+    "index": 439,
+    "word": "since",
+    "kind": "grammar",
+    "cn": "自从；因为"
+  },
+  {
+    "index": 443,
+    "word": "matter",
+    "kind": "glyph",
+    "cn": "事情；要紧"
+  },
+  {
+    "index": 453,
+    "word": "saying",
+    "kind": "glyph",
+    "cn": "说；谚语"
+  },
+  {
+    "index": 455,
+    "word": "problem",
+    "kind": "glyph",
+    "cn": "问题"
+  },
+  {
+    "index": 457,
+    "word": "ago",
+    "kind": "glyph",
+    "cn": "以前"
+  },
+  {
+    "index": 458,
+    "word": "anyone",
+    "kind": "glyph",
+    "cn": "任何人"
+  },
+  {
+    "index": 459,
+    "word": "hope",
+    "kind": "glyph",
+    "cn": "希望"
+  },
+  {
+    "index": 460,
+    "word": "until",
+    "kind": "grammar",
+    "cn": "直到"
+  },
+  {
+    "index": 466,
+    "word": "case",
+    "kind": "glyph",
+    "cn": "情况；箱子"
+  },
+  {
+    "index": 467,
+    "word": "true",
+    "kind": "glyph",
+    "cn": "真的"
+  },
+  {
+    "index": 468,
+    "word": "soon",
+    "kind": "glyph",
+    "cn": "很快"
+  },
+  {
+    "index": 470,
+    "word": "worry",
+    "kind": "glyph",
+    "cn": "担心"
+  },
+  {
+    "index": 471,
+    "word": "later",
+    "kind": "glyph",
+    "cn": "稍后；后来"
+  },
+  {
+    "index": 475,
+    "word": "probably",
+    "kind": "glyph",
+    "cn": "大概"
+  },
+  {
+    "index": 484,
+    "word": "exactly",
+    "kind": "glyph",
+    "cn": "正好；确切地"
+  },
+  {
+    "index": 488,
+    "word": "crazy",
+    "kind": "glyph",
+    "cn": "疯狂的"
+  },
+  {
+    "index": 489,
+    "word": "forget",
+    "kind": "glyph",
+    "cn": "忘记"
+  },
+  {
+    "index": 493,
+    "word": "happen",
+    "kind": "glyph",
+    "cn": "发生"
+  },
+  {
+    "index": 496,
+    "word": "its",
+    "kind": "grammar",
+    "cn": "它的"
+  },
+  {
+    "index": 497,
+    "word": "whatever",
+    "kind": "glyph",
+    "cn": "无论什么"
+  },
+  {
+    "index": 503,
+    "word": "different",
+    "kind": "glyph",
+    "cn": "不同的"
+  },
+  {
+    "index": 513,
+    "word": "quite",
+    "kind": "glyph",
+    "cn": "很"
+  },
+  {
+    "index": 515,
+    "word": "anyway",
+    "kind": "glyph",
+    "cn": "无论如何，不管怎样"
+  },
+  {
+    "index": 520,
+    "word": "important",
+    "kind": "glyph",
+    "cn": "重要的，重大的"
+  },
+  {
+    "index": 522,
+    "word": "shall",
+    "kind": "grammar",
+    "cn": "将"
+  },
+  {
+    "index": 528,
+    "word": "wish",
+    "kind": "glyph",
+    "cn": "希望"
+  },
+  {
+    "index": 538,
+    "word": "though",
+    "kind": "glyph",
+    "cn": "可是，虽然"
+  },
+  {
+    "index": 546,
+    "word": "anymore",
+    "kind": "glyph",
+    "cn": "再， 更， 还"
+  },
+  {
+    "index": 555,
+    "word": "question",
+    "kind": "glyph",
+    "cn": "问题，疑问"
+  },
+  {
+    "index": 595,
+    "word": "feeling",
+    "kind": "glyph",
+    "cn": "感觉，触觉"
+  },
+  {
+    "index": 597,
+    "word": "cause",
+    "kind": "glyph",
+    "cn": "原因"
+  },
+  {
+    "index": 599,
+    "word": "lose",
+    "kind": "scene",
+    "cn": "失去， 损失"
+  },
+  {
+    "index": 600,
+    "word": "king",
+    "kind": "scene",
+    "cn": "国王"
+  },
+  {
+    "index": 601,
+    "word": "plan",
+    "kind": "scene",
+    "cn": "计划"
+  },
+  {
+    "index": 602,
+    "word": "dinner",
+    "kind": "scene",
+    "cn": "正餐"
+  },
+  {
+    "index": 603,
+    "word": "sort",
+    "kind": "scene",
+    "cn": "种类"
+  },
+  {
+    "index": 604,
+    "word": "running",
+    "kind": "scene",
+    "cn": "运转"
+  },
+  {
+    "index": 605,
+    "word": "boss",
+    "kind": "scene",
+    "cn": "老板"
+  },
+  {
+    "index": 606,
+    "word": "alright",
+    "kind": "scene",
+    "cn": "好， 好吧"
+  },
+  {
+    "index": 607,
+    "word": "promise",
+    "kind": "scene",
+    "cn": "许诺，允诺"
+  },
+  {
+    "index": 608,
+    "word": "safe",
+    "kind": "scene",
+    "cn": "安全的"
+  },
+  {
+    "index": 609,
+    "word": "hour",
+    "kind": "scene",
+    "cn": "小时"
+  },
+  {
+    "index": 610,
+    "word": "anybody",
+    "kind": "glyph",
+    "cn": "任何人"
+  },
+  {
+    "index": 611,
+    "word": "small",
+    "kind": "scene",
+    "cn": "小的"
+  },
+  {
+    "index": 612,
+    "word": "perfect",
+    "kind": "scene",
+    "cn": "完美的"
+  },
+  {
+    "index": 613,
+    "word": "special",
+    "kind": "scene",
+    "cn": "特殊的"
+  },
+  {
+    "index": 614,
+    "word": "himself",
+    "kind": "scene",
+    "cn": "他自己"
+  },
+  {
+    "index": 615,
+    "word": "perhaps",
+    "kind": "scene",
+    "cn": "或许"
+  },
+  {
+    "index": 616,
+    "word": "serious",
+    "kind": "scene",
+    "cn": "严肃的，严重的"
+  },
+  {
+    "index": 617,
+    "word": "sick",
+    "kind": "scene",
+    "cn": "厌恶的"
+  },
+  {
+    "index": 618,
+    "word": "company",
+    "kind": "scene",
+    "cn": "公司"
+  },
+  {
+    "index": 619,
+    "word": "scared",
+    "kind": "scene",
+    "cn": "惊恐的， 恐惧的"
+  },
+  {
+    "index": 620,
+    "word": "uncle",
+    "kind": "scene",
+    "cn": "叔叔"
+  },
+  {
+    "index": 621,
+    "word": "poor",
+    "kind": "scene",
+    "cn": "贫穷的"
+  },
+  {
+    "index": 622,
+    "word": "past",
+    "kind": "scene",
+    "cn": "过去"
+  },
+  {
+    "index": 623,
+    "word": "earth",
+    "kind": "scene",
+    "cn": "地球"
+  },
+  {
+    "index": 624,
+    "word": "possible",
+    "kind": "glyph",
+    "cn": "可能的"
+  },
+  {
+    "index": 625,
+    "word": "shoot",
+    "kind": "scene",
+    "cn": "发射， 射击"
+  },
+  {
+    "index": 626,
+    "word": "touch",
+    "kind": "scene",
+    "cn": "接触"
+  },
+  {
+    "index": 627,
+    "word": "sound",
+    "kind": "scene",
+    "cn": "听起来好像"
+  },
+  {
+    "index": 628,
+    "word": "top",
+    "kind": "scene",
+    "cn": "顶部，顶端"
+  },
+  {
+    "index": 629,
+    "word": "win",
+    "kind": "scene",
+    "cn": "获胜"
+  },
+  {
+    "index": 630,
+    "word": "glad",
+    "kind": "scene",
+    "cn": "高兴的"
+  },
+  {
+    "index": 631,
+    "word": "control",
+    "kind": "scene",
+    "cn": "控制"
+  },
+  {
+    "index": 632,
+    "word": "human",
+    "kind": "scene",
+    "cn": "人的"
+  },
+  {
+    "index": 633,
+    "word": "drive",
+    "kind": "glyph",
+    "cn": "驱赶，驱使，迫使…去〔某处〕"
+  },
+  {
+    "index": 634,
+    "word": "luck",
+    "kind": "scene",
+    "cn": "运气"
+  },
+  {
+    "index": 635,
+    "word": "air",
+    "kind": "scene",
+    "cn": "空气，大气"
+  },
+  {
+    "index": 636,
+    "word": "ten",
+    "kind": "scene",
+    "cn": "十"
+  },
+  {
+    "index": 637,
+    "word": "fast",
+    "kind": "scene",
+    "cn": "快的"
+  },
+  {
+    "index": 638,
+    "word": "cold",
+    "kind": "scene",
+    "cn": "冷的"
+  },
+  {
+    "index": 639,
+    "word": "seem",
+    "kind": "scene",
+    "cn": "似乎"
+  },
+  {
+    "index": 640,
+    "word": "hospital",
+    "kind": "scene",
+    "cn": "医院"
+  },
+  {
+    "index": 641,
+    "word": "street",
+    "kind": "scene",
+    "cn": "大街"
+  },
+  {
+    "index": 642,
+    "word": "hang",
+    "kind": "scene",
+    "cn": "悬挂， 吊"
+  },
+  {
+    "index": 643,
+    "word": "meeting",
+    "kind": "scene",
+    "cn": "会议"
+  },
+  {
+    "index": 644,
+    "word": "till",
+    "kind": "scene",
+    "cn": "直到"
+  },
+  {
+    "index": 645,
+    "word": "catch",
+    "kind": "scene",
+    "cn": "抓住， 接住"
+  },
+  {
+    "index": 646,
+    "word": "follow",
+    "kind": "scene",
+    "cn": "跟随"
+  },
+  {
+    "index": 647,
+    "word": "sense",
+    "kind": "glyph",
+    "cn": "感觉，功能"
+  },
+  {
+    "index": 648,
+    "word": "lie",
+    "kind": "scene",
+    "cn": "躺"
+  },
+  {
+    "index": 649,
+    "word": "evening",
+    "kind": "scene",
+    "cn": "晚上"
+  },
+  {
+    "index": 650,
+    "word": "master",
+    "kind": "scene",
+    "cn": "控制"
+  },
+  {
+    "index": 651,
+    "word": "dream",
+    "kind": "scene",
+    "cn": "梦"
+  },
+  {
+    "index": 652,
+    "word": "million",
+    "kind": "scene",
+    "cn": "num. 百万"
+  },
+  {
+    "index": 653,
+    "word": "voice",
+    "kind": "scene",
+    "cn": "声音"
+  },
+  {
+    "index": 654,
+    "word": "sweet",
+    "kind": "scene",
+    "cn": "甜的"
+  },
+  {
+    "index": 655,
+    "word": "rather",
+    "kind": "scene",
+    "cn": "宁可，宁愿"
+  },
+  {
+    "index": 656,
+    "word": "sign",
+    "kind": "scene",
+    "cn": "签"
+  },
+  {
+    "index": 657,
+    "word": "lucky",
+    "kind": "scene",
+    "cn": "幸运的"
+  },
+  {
+    "index": 658,
+    "word": "somewhere",
+    "kind": "glyph",
+    "cn": "在某处"
+  },
+  {
+    "index": 659,
+    "word": "quiet",
+    "kind": "scene",
+    "cn": "安静的"
+  },
+  {
+    "index": 660,
+    "word": "less",
+    "kind": "glyph",
+    "cn": "更少地， 更小地"
+  },
+  {
+    "index": 661,
+    "word": "pull",
+    "kind": "scene",
+    "cn": "拉"
+  },
+  {
+    "index": 662,
+    "word": "beat",
+    "kind": "scene",
+    "cn": "打， 击， 敲"
+  },
+  {
+    "index": 663,
+    "word": "careful",
+    "kind": "scene",
+    "cn": "仔细的，小心的"
+  },
+  {
+    "index": 664,
+    "word": "coffee",
+    "kind": "scene",
+    "cn": "咖啡"
+  },
+  {
+    "index": 665,
+    "word": "return",
+    "kind": "scene",
+    "cn": "返回"
+  },
+  {
+    "index": 666,
+    "word": "secret",
+    "kind": "scene",
+    "cn": "秘密"
+  },
+  {
+    "index": 667,
+    "word": "date",
+    "kind": "scene",
+    "cn": "日期"
+  },
+  {
+    "index": 668,
+    "word": "fall",
+    "kind": "scene",
+    "cn": "落下"
+  },
+  {
+    "index": 669,
+    "word": "fault",
+    "kind": "scene",
+    "cn": "故障"
+  },
+  {
+    "index": 670,
+    "word": "straight",
+    "kind": "scene",
+    "cn": "笔直的"
+  },
+  {
+    "index": 671,
+    "word": "song",
+    "kind": "scene",
+    "cn": "歌曲"
+  },
+  {
+    "index": 672,
+    "word": "future",
+    "kind": "scene",
+    "cn": "未来"
+  },
+  {
+    "index": 673,
+    "word": "road",
+    "kind": "scene",
+    "cn": "公路，马路"
+  },
+  {
+    "index": 674,
+    "word": "calm",
+    "kind": "scene",
+    "cn": "镇静的，镇定的"
+  },
+  {
+    "index": 675,
+    "word": "wonderful",
+    "kind": "scene",
+    "cn": "极好的"
+  },
+  {
+    "index": 676,
+    "word": "mad",
+    "kind": "scene",
+    "cn": "疯狂的"
+  },
+  {
+    "index": 677,
+    "word": "drop",
+    "kind": "scene",
+    "cn": "滴"
+  },
+  {
+    "index": 678,
+    "word": "learn",
+    "kind": "scene",
+    "cn": "学习"
+  },
+  {
+    "index": 679,
+    "word": "step",
+    "kind": "scene",
+    "cn": "步，脚步"
+  },
+  {
+    "index": 680,
+    "word": "early",
+    "kind": "scene",
+    "cn": "早到的"
+  },
+  {
+    "index": 681,
+    "word": "explain",
+    "kind": "scene",
+    "cn": "说明"
+  },
+  {
+    "index": 682,
+    "word": "clean",
+    "kind": "scene",
+    "cn": "打扫"
+  },
+  {
+    "index": 683,
+    "word": "piece",
+    "kind": "scene",
+    "cn": "块"
+  },
+  {
+    "index": 684,
+    "word": "yesterday",
+    "kind": "scene",
+    "cn": "昨天"
+  },
+  {
+    "index": 685,
+    "word": "throw",
+    "kind": "scene",
+    "cn": "投， 扔， 抛"
+  },
+  {
+    "index": 686,
+    "word": "picture",
+    "kind": "scene",
+    "cn": "图画"
+  },
+  {
+    "index": 687,
+    "word": "land",
+    "kind": "scene",
+    "cn": "国土"
+  },
+  {
+    "index": 688,
+    "word": "wonder",
+    "kind": "scene",
+    "cn": "惊奇"
+  },
+  {
+    "index": 689,
+    "word": "worth",
+    "kind": "scene",
+    "cn": "值…的"
+  },
+  {
+    "index": 690,
+    "word": "president",
+    "kind": "scene",
+    "cn": "总统"
+  },
+  {
+    "index": 691,
+    "word": "quick",
+    "kind": "scene",
+    "cn": "核心"
+  },
+  {
+    "index": 692,
+    "word": "figure",
+    "kind": "scene",
+    "cn": "数字"
+  },
+  {
+    "index": 693,
+    "word": "state",
+    "kind": "scene",
+    "cn": "国家"
+  },
+  {
+    "index": 694,
+    "word": "strong",
+    "kind": "scene",
+    "cn": "强壮的"
+  },
+  {
+    "index": 695,
+    "word": "none",
+    "kind": "scene",
+    "cn": "没有人"
+  },
+  {
+    "index": 696,
+    "word": "amazing",
+    "kind": "scene",
+    "cn": "令人惊奇的"
+  },
+  {
+    "index": 697,
+    "word": "works",
+    "kind": "scene",
+    "cn": "作品"
+  },
+  {
+    "index": 698,
+    "word": "act",
+    "kind": "scene",
+    "cn": "扮演"
+  },
+  {
+    "index": 699,
+    "word": "law",
+    "kind": "scene",
+    "cn": "法律"
+  },
+  {
+    "index": 700,
+    "word": "worried",
+    "kind": "scene",
+    "cn": "担心的"
+  },
+  {
+    "index": 701,
+    "word": "report",
+    "kind": "scene",
+    "cn": "报告"
+  },
+  {
+    "index": 702,
+    "word": "choice",
+    "kind": "scene",
+    "cn": "选择"
+  },
+  {
+    "index": 703,
+    "word": "chief",
+    "kind": "scene",
+    "cn": "首领"
+  },
+  {
+    "index": 704,
+    "word": "wedding",
+    "kind": "scene",
+    "cn": "婚礼，婚宴"
+  },
+  {
+    "index": 705,
+    "word": "strange",
+    "kind": "scene",
+    "cn": "奇怪的"
+  },
+  {
+    "index": 706,
+    "word": "general",
+    "kind": "scene",
+    "cn": "一般的，普通的"
+  },
+  {
+    "index": 707,
+    "word": "pain",
+    "kind": "scene",
+    "cn": "使痛苦"
+  },
+  {
+    "index": 708,
+    "word": "pass",
+    "kind": "scene",
+    "cn": "给"
+  },
+  {
+    "index": 709,
+    "word": "tired",
+    "kind": "scene",
+    "cn": "疲倦的"
+  },
+  {
+    "index": 710,
+    "word": "class",
+    "kind": "scene",
+    "cn": "班级"
+  },
+  {
+    "index": 711,
+    "word": "officer",
+    "kind": "scene",
+    "cn": "军官，警官"
+  },
+  {
+    "index": 712,
+    "word": "worse",
+    "kind": "glyph",
+    "cn": "更坏的"
+  },
+  {
+    "index": 713,
+    "word": "busy",
+    "kind": "scene",
+    "cn": "忙的"
+  },
+  {
+    "index": 714,
+    "word": "mistake",
+    "kind": "scene",
+    "cn": "〔行为、看法、言辞等上的〕错误"
+  },
+  {
+    "index": 715,
+    "word": "kiss",
+    "kind": "scene",
+    "cn": "吻"
+  },
+  {
+    "index": 716,
+    "word": "court",
+    "kind": "scene",
+    "cn": "献殷勤"
+  },
+  {
+    "index": 717,
+    "word": "building",
+    "kind": "scene",
+    "cn": "建筑"
+  },
+  {
+    "index": 718,
+    "word": "finish",
+    "kind": "scene",
+    "cn": "完成"
+  },
+  {
+    "index": 719,
+    "word": "during",
+    "kind": "scene",
+    "cn": "在……期间"
+  },
+  {
+    "index": 720,
+    "word": "age",
+    "kind": "scene",
+    "cn": "年龄"
+  },
+  {
+    "index": 721,
+    "word": "ship",
+    "kind": "scene",
+    "cn": "船"
+  },
+  {
+    "index": 722,
+    "word": "marry",
+    "kind": "scene",
+    "cn": "嫁"
+  },
+  {
+    "index": 723,
+    "word": "sell",
+    "kind": "scene",
+    "cn": "卖， 出售"
+  },
+  {
+    "index": 724,
+    "word": "dark",
+    "kind": "scene",
+    "cn": "黑暗的，深色的"
+  },
+  {
+    "index": 725,
+    "word": "system",
+    "kind": "scene",
+    "cn": "制度，体制"
+  },
+  {
+    "index": 726,
+    "word": "suppose",
+    "kind": "scene",
+    "cn": "假设"
+  },
+  {
+    "index": 727,
+    "word": "evidence",
+    "kind": "scene",
+    "cn": "证据，证明"
+  },
+  {
+    "index": 728,
+    "word": "movie",
+    "kind": "scene",
+    "cn": "电影"
+  },
+  {
+    "index": 729,
+    "word": "ride",
+    "kind": "scene",
+    "cn": "骑"
+  },
+  {
+    "index": 730,
+    "word": "totally",
+    "kind": "scene",
+    "cn": "完全地"
+  },
+  {
+    "index": 731,
+    "word": "birthday",
+    "kind": "scene",
+    "cn": "生日，诞辰"
+  },
+  {
+    "index": 732,
+    "word": "tv",
+    "kind": "glyph",
+    "cn": "电视"
+  },
+  {
+    "index": 733,
+    "word": "forgive",
+    "kind": "scene",
+    "cn": "原谅"
+  },
+  {
+    "index": 734,
+    "word": "born",
+    "kind": "scene",
+    "cn": "出世"
+  },
+  {
+    "index": 735,
+    "word": "imagine",
+    "kind": "scene",
+    "cn": "想像"
+  },
+  {
+    "index": 736,
+    "word": "information",
+    "kind": "scene",
+    "cn": "信息，资料"
+  },
+  {
+    "index": 737,
+    "word": "instead",
+    "kind": "scene",
+    "cn": "代替"
+  },
+  {
+    "index": 738,
+    "word": "security",
+    "kind": "scene",
+    "cn": "安全"
+  },
+  {
+    "index": 739,
+    "word": "certainly",
+    "kind": "scene",
+    "cn": "当然"
+  },
+  {
+    "index": 740,
+    "word": "film",
+    "kind": "scene",
+    "cn": "电影"
+  },
+  {
+    "index": 741,
+    "word": "month",
+    "kind": "scene",
+    "cn": "月，一个月的时间"
+  },
+  {
+    "index": 742,
+    "word": "unless",
+    "kind": "glyph",
+    "cn": "除非，如果不"
+  },
+  {
+    "index": 743,
+    "word": "train",
+    "kind": "scene",
+    "cn": "火车"
+  },
+  {
+    "index": 744,
+    "word": "seven",
+    "kind": "scene",
+    "cn": "七"
+  },
+  {
+    "index": 745,
+    "word": "wear",
+    "kind": "scene",
+    "cn": "戴"
+  },
+  {
+    "index": 746,
+    "word": "clothes",
+    "kind": "scene",
+    "cn": "服装"
+  },
+  {
+    "index": 747,
+    "word": "hotel",
+    "kind": "scene",
+    "cn": "旅馆"
+  },
+  {
+    "index": 748,
+    "word": "christmas",
+    "kind": "scene",
+    "cn": "圣诞节"
+  },
+  {
+    "index": 749,
+    "word": "round",
+    "kind": "scene",
+    "cn": "圆"
+  },
+  {
+    "index": 750,
+    "word": "expect",
+    "kind": "scene",
+    "cn": "期望"
+  },
+  {
+    "index": 751,
+    "word": "terrible",
+    "kind": "scene",
+    "cn": "可怕的"
+  },
+  {
+    "index": 752,
+    "word": "bag",
+    "kind": "scene",
+    "cn": "包"
+  },
+  {
+    "index": 753,
+    "word": "history",
+    "kind": "scene",
+    "cn": "历史，历史学"
+  },
+  {
+    "index": 754,
+    "word": "near",
+    "kind": "scene",
+    "cn": "距离近"
+  },
+  {
+    "index": 755,
+    "word": "station",
+    "kind": "scene",
+    "cn": "车站"
+  },
+  {
+    "index": 756,
+    "word": "forever",
+    "kind": "scene",
+    "cn": "永远"
+  },
+  {
+    "index": 757,
+    "word": "except",
+    "kind": "scene",
+    "cn": "不计"
+  },
+  {
+    "index": 758,
+    "word": "message",
+    "kind": "scene",
+    "cn": "消息"
+  },
+  {
+    "index": 759,
+    "word": "entire",
+    "kind": "scene",
+    "cn": "全部的，整个的"
+  },
+  {
+    "index": 760,
+    "word": "across",
+    "kind": "scene",
+    "cn": "穿过"
+  },
+  {
+    "index": 761,
+    "word": "rock",
+    "kind": "scene",
+    "cn": "岩石"
+  },
+  {
+    "index": 762,
+    "word": "lovely",
+    "kind": "scene",
+    "cn": "可爱的"
+  },
+  {
+    "index": 763,
+    "word": "handle",
+    "kind": "scene",
+    "cn": "把手"
+  },
+  {
+    "index": 764,
+    "word": "middle",
+    "kind": "scene",
+    "cn": "中间的，中部的"
+  },
+  {
+    "index": 765,
+    "word": "protect",
+    "kind": "scene",
+    "cn": "保护，防卫"
+  },
+  {
+    "index": 766,
+    "word": "floor",
+    "kind": "scene",
+    "cn": "地板"
+  },
+  {
+    "index": 767,
+    "word": "swear",
+    "kind": "scene",
+    "cn": "发誓"
+  },
+  {
+    "index": 768,
+    "word": "spend",
+    "kind": "scene",
+    "cn": "花费， 用"
+  },
+  {
+    "index": 769,
+    "word": "situation",
+    "kind": "scene",
+    "cn": "情况"
+  },
+  {
+    "index": 770,
+    "word": "ring",
+    "kind": "scene",
+    "cn": "戒指"
+  },
+  {
+    "index": 771,
+    "word": "anywhere",
+    "kind": "glyph",
+    "cn": "在任何地方"
+  },
+  {
+    "index": 772,
+    "word": "dangerous",
+    "kind": "scene",
+    "cn": "危险的"
+  },
+  {
+    "index": 773,
+    "word": "bill",
+    "kind": "scene",
+    "cn": "法案"
+  },
+  {
+    "index": 774,
+    "word": "lead",
+    "kind": "scene",
+    "cn": "领导"
+  },
+  {
+    "index": 775,
+    "word": "fair",
+    "kind": "scene",
+    "cn": "公平的"
+  },
+  {
+    "index": 776,
+    "word": "letter",
+    "kind": "scene",
+    "cn": "信"
+  },
+  {
+    "index": 777,
+    "word": "fool",
+    "kind": "scene",
+    "cn": "蠢人"
+  },
+  {
+    "index": 778,
+    "word": "attention",
+    "kind": "scene",
+    "cn": "注意"
+  },
+  {
+    "index": 779,
+    "word": "club",
+    "kind": "scene",
+    "cn": "俱乐部"
+  },
+  {
+    "index": 780,
+    "word": "simple",
+    "kind": "scene",
+    "cn": "简单的"
+  },
+  {
+    "index": 781,
+    "word": "interesting",
+    "kind": "scene",
+    "cn": "有趣的"
+  },
+  {
+    "index": 782,
+    "word": "space",
+    "kind": "glyph",
+    "cn": "太空"
+  },
+  {
+    "index": 783,
+    "word": "test",
+    "kind": "scene",
+    "cn": "试验"
+  },
+  {
+    "index": 784,
+    "word": "box",
+    "kind": "scene",
+    "cn": "盒"
+  },
+  {
+    "index": 785,
+    "word": "group",
+    "kind": "scene",
+    "cn": "组"
+  },
+  {
+    "index": 786,
+    "word": "single",
+    "kind": "scene",
+    "cn": "单一的"
+  },
+  {
+    "index": 787,
+    "word": "marriage",
+    "kind": "scene",
+    "cn": "结婚"
+  },
+  {
+    "index": 788,
+    "word": "join",
+    "kind": "scene",
+    "cn": "加入"
+  },
+  {
+    "index": 789,
+    "word": "fear",
+    "kind": "scene",
+    "cn": "害怕"
+  },
+  {
+    "index": 790,
+    "word": "peace",
+    "kind": "scene",
+    "cn": "和平"
+  },
+  {
+    "index": 791,
+    "word": "force",
+    "kind": "scene",
+    "cn": "力量"
+  },
+  {
+    "index": 792,
+    "word": "short",
+    "kind": "scene",
+    "cn": "矮的"
+  },
+  {
+    "index": 793,
+    "word": "normal",
+    "kind": "scene",
+    "cn": "正常的"
+  },
+  {
+    "index": 794,
+    "word": "present",
+    "kind": "scene",
+    "cn": "提出"
+  },
+  {
+    "index": 795,
+    "word": "enjoy",
+    "kind": "scene",
+    "cn": "享受⋯⋯的乐趣"
+  },
+  {
+    "index": 796,
+    "word": "ground",
+    "kind": "scene",
+    "cn": "地面"
+  },
+  {
+    "index": 797,
+    "word": "american",
+    "kind": "scene",
+    "cn": "美国的"
+  },
+  {
+    "index": 798,
+    "word": "count",
+    "kind": "scene",
+    "cn": "数数"
+  },
+  {
+    "index": 799,
+    "word": "area",
+    "kind": "scene",
+    "cn": "区域，地区"
+  },
+  {
+    "index": 800,
+    "word": "charge",
+    "kind": "scene",
+    "cn": "费用"
+  },
+  {
+    "index": 801,
+    "word": "honor",
+    "kind": "scene",
+    "cn": "尊敬"
+  },
+  {
+    "index": 802,
+    "word": "lunch",
+    "kind": "scene",
+    "cn": "午饭"
+  },
+  {
+    "index": 803,
+    "word": "radio",
+    "kind": "scene",
+    "cn": "收音机"
+  },
+  {
+    "index": 804,
+    "word": "ball",
+    "kind": "scene",
+    "cn": "球"
+  },
+  {
+    "index": 805,
+    "word": "surprise",
+    "kind": "scene",
+    "cn": "惊奇，诧异"
+  },
+  {
+    "index": 806,
+    "word": "key",
+    "kind": "scene",
+    "cn": "钥匙"
+  },
+  {
+    "index": 807,
+    "word": "boat",
+    "kind": "scene",
+    "cn": "小船"
+  },
+  {
+    "index": 808,
+    "word": "gold",
+    "kind": "scene",
+    "cn": "金，黄金"
+  },
+  {
+    "index": 809,
+    "word": "bar",
+    "kind": "scene",
+    "cn": "条，棒"
+  },
+  {
+    "index": 810,
+    "word": "mark",
+    "kind": "scene",
+    "cn": "标志"
+  },
+  {
+    "index": 811,
+    "word": "accident",
+    "kind": "scene",
+    "cn": "事故"
+  },
+  {
+    "index": 812,
+    "word": "government",
+    "kind": "scene",
+    "cn": "政府"
+  },
+  {
+    "index": 813,
+    "word": "eight",
+    "kind": "scene",
+    "cn": "八"
+  },
+  {
+    "index": 814,
+    "word": "cover",
+    "kind": "scene",
+    "cn": "包括"
+  },
+  {
+    "index": 815,
+    "word": "certain",
+    "kind": "glyph",
+    "cn": "某一"
+  },
+  {
+    "index": 816,
+    "word": "deep",
+    "kind": "scene",
+    "cn": "深的"
+  },
+  {
+    "index": 817,
+    "word": "agree",
+    "kind": "scene",
+    "cn": "同意，赞成"
+  },
+  {
+    "index": 818,
+    "word": "detective",
+    "kind": "scene",
+    "cn": "侦探的"
+  },
+  {
+    "index": 819,
+    "word": "major",
+    "kind": "scene",
+    "cn": "较大的"
+  },
+  {
+    "index": 820,
+    "word": "stick",
+    "kind": "scene",
+    "cn": "粘，贴"
+  },
+  {
+    "index": 821,
+    "word": "offer",
+    "kind": "scene",
+    "cn": "提供"
+  },
+  {
+    "index": 822,
+    "word": "difficult",
+    "kind": "scene",
+    "cn": "困难的"
+  },
+  {
+    "index": 823,
+    "word": "smart",
+    "kind": "scene",
+    "cn": "聪明的"
+  },
+  {
+    "index": 824,
+    "word": "personal",
+    "kind": "scene",
+    "cn": "个人的"
+  },
+  {
+    "index": 825,
+    "word": "record",
+    "kind": "scene",
+    "cn": "记录，记载"
+  },
+  {
+    "index": 826,
+    "word": "hide",
+    "kind": "scene",
+    "cn": "把…藏起来，隐藏"
+  },
+  {
+    "index": 827,
+    "word": "whether",
+    "kind": "glyph",
+    "cn": "是否"
+  },
+  {
+    "index": 828,
+    "word": "bank",
+    "kind": "scene",
+    "cn": "银行"
+  },
+  {
+    "index": 829,
+    "word": "trip",
+    "kind": "scene",
+    "cn": "旅行"
+  },
+  {
+    "index": 830,
+    "word": "relax",
+    "kind": "scene",
+    "cn": "放松，休息"
+  },
+  {
+    "index": 831,
+    "word": "america",
+    "kind": "scene",
+    "cn": "美洲"
+  },
+  {
+    "index": 832,
+    "word": "public",
+    "kind": "scene",
+    "cn": "公众的"
+  },
+  {
+    "index": 833,
+    "word": "list",
+    "kind": "scene",
+    "cn": "列表"
+  },
+  {
+    "index": 834,
+    "word": "afternoon",
+    "kind": "scene",
+    "cn": "午后，下午"
+  },
+  {
+    "index": 835,
+    "word": "brain",
+    "kind": "scene",
+    "cn": "头脑，智力"
+  },
+  {
+    "index": 836,
+    "word": "fix",
+    "kind": "scene",
+    "cn": "使固定"
+  },
+  {
+    "index": 837,
+    "word": "proud",
+    "kind": "scene",
+    "cn": "自豪的"
+  },
+  {
+    "index": 838,
+    "word": "tea",
+    "kind": "scene",
+    "cn": "茶"
+  },
+  {
+    "index": 839,
+    "word": "service",
+    "kind": "scene",
+    "cn": "服务，服侍"
+  },
+  {
+    "index": 840,
+    "word": "forward",
+    "kind": "scene",
+    "cn": "向前的"
+  },
+  {
+    "index": 841,
+    "word": "angry",
+    "kind": "scene",
+    "cn": "生气的"
+  },
+  {
+    "index": 842,
+    "word": "park",
+    "kind": "scene",
+    "cn": "公园"
+  },
+  {
+    "index": 843,
+    "word": "soul",
+    "kind": "scene",
+    "cn": "灵魂"
+  },
+  {
+    "index": 844,
+    "word": "rich",
+    "kind": "scene",
+    "cn": "富有的"
+  },
+  {
+    "index": 845,
+    "word": "agent",
+    "kind": "scene",
+    "cn": "代理人， 代理商， 经纪人"
+  },
+  {
+    "index": 846,
+    "word": "blow",
+    "kind": "scene",
+    "cn": "〔风〕吹，刮"
+  },
+  {
+    "index": 847,
+    "word": "dress",
+    "kind": "scene",
+    "cn": "连衣裙"
+  },
+  {
+    "index": 848,
+    "word": "scene",
+    "kind": "scene",
+    "cn": "一场， 一个镜头， 一节"
+  },
+  {
+    "index": 849,
+    "word": "mm",
+    "kind": "glyph",
+    "cn": "缅甸的域名"
+  },
+  {
+    "index": 850,
+    "word": "respect",
+    "kind": "scene",
+    "cn": "尊敬，尊重"
+  },
+  {
+    "index": 851,
+    "word": "ice",
+    "kind": "scene",
+    "cn": "冰"
+  },
+  {
+    "index": 852,
+    "word": "mess",
+    "kind": "scene",
+    "cn": "凌乱的状态， 脏乱的状态"
+  },
+  {
+    "index": 853,
+    "word": "tough",
+    "kind": "scene",
+    "cn": "艰苦的，困难的"
+  },
+  {
+    "index": 854,
+    "word": "church",
+    "kind": "scene",
+    "cn": "教堂"
+  },
+  {
+    "index": 855,
+    "word": "sad",
+    "kind": "scene",
+    "cn": "难过的"
+  },
+  {
+    "index": 856,
+    "word": "cell",
+    "kind": "scene",
+    "cn": "细胞"
+  },
+  {
+    "index": 857,
+    "word": "drunk",
+    "kind": "scene",
+    "cn": "喝酒"
+  },
+  {
+    "index": 858,
+    "word": "share",
+    "kind": "scene",
+    "cn": "分享"
+  },
+  {
+    "index": 859,
+    "word": "camera",
+    "kind": "scene",
+    "cn": "照相机"
+  },
+  {
+    "index": 860,
+    "word": "within",
+    "kind": "scene",
+    "cn": "在……之内"
+  },
+  {
+    "index": 861,
+    "word": "card",
+    "kind": "scene",
+    "cn": "卡片"
+  },
+  {
+    "index": 862,
+    "word": "fly",
+    "kind": "scene",
+    "cn": "放"
+  },
+  {
+    "index": 863,
+    "word": "girlfriend",
+    "kind": "scene",
+    "cn": "女朋友"
+  },
+  {
+    "index": 864,
+    "word": "laugh",
+    "kind": "scene",
+    "cn": "笑"
+  },
+  {
+    "index": 865,
+    "word": "smell",
+    "kind": "scene",
+    "cn": "气味"
+  },
+  {
+    "index": 866,
+    "word": "broken",
+    "kind": "scene",
+    "cn": "破损的"
+  },
+  {
+    "index": 867,
+    "word": "honest",
+    "kind": "scene",
+    "cn": "诚实的，实在的"
+  },
+  {
+    "index": 868,
+    "word": "often",
+    "kind": "scene",
+    "cn": "时常"
+  },
+  {
+    "index": 869,
+    "word": "third",
+    "kind": "scene",
+    "cn": "第三"
+  },
+  {
+    "index": 870,
+    "word": "english",
+    "kind": "scene",
+    "cn": "英国人的"
+  },
+  {
+    "index": 871,
+    "word": "visit",
+    "kind": "scene",
+    "cn": "拜访"
+  },
+  {
+    "index": 872,
+    "word": "judge",
+    "kind": "scene",
+    "cn": "判断"
+  },
+  {
+    "index": 873,
+    "word": "hungry",
+    "kind": "scene",
+    "cn": "饥饿的"
+  },
+  {
+    "index": 874,
+    "word": "dare",
+    "kind": "scene",
+    "cn": "挑战"
+  },
+  {
+    "index": 875,
+    "word": "relationship",
+    "kind": "scene",
+    "cn": "关系"
+  },
+  {
+    "index": 876,
+    "word": "prove",
+    "kind": "scene",
+    "cn": "证明"
+  },
+  {
+    "index": 877,
+    "word": "private",
+    "kind": "scene",
+    "cn": "私人的"
+  },
+  {
+    "index": 878,
+    "word": "wall",
+    "kind": "scene",
+    "cn": "墙壁"
+  },
+  {
+    "index": 879,
+    "word": "seat",
+    "kind": "scene",
+    "cn": "座位"
+  },
+  {
+    "index": 880,
+    "word": "position",
+    "kind": "scene",
+    "cn": "位置，方位"
+  },
+  {
+    "index": 881,
+    "word": "realize",
+    "kind": "scene",
+    "cn": "认识到"
+  },
+  {
+    "index": 882,
+    "word": "especially",
+    "kind": "scene",
+    "cn": "特别"
+  },
+  {
+    "index": 883,
+    "word": "machine",
+    "kind": "scene",
+    "cn": "机械，机器"
+  },
+  {
+    "index": 884,
+    "word": "art",
+    "kind": "scene",
+    "cn": "艺术"
+  },
+  {
+    "index": 885,
+    "word": "pleasure",
+    "kind": "scene",
+    "cn": "快乐"
+  },
+  {
+    "index": 886,
+    "word": "college",
+    "kind": "scene",
+    "cn": "大学"
+  },
+  {
+    "index": 887,
+    "word": "french",
+    "kind": "scene",
+    "cn": "法国人"
+  },
+  {
+    "index": 888,
+    "word": "cry",
+    "kind": "scene",
+    "cn": "叫喊"
+  },
+  {
+    "index": 889,
+    "word": "impossible",
+    "kind": "glyph",
+    "cn": "不可能的， 办不到的"
+  },
+  {
+    "index": 890,
+    "word": "neither",
+    "kind": "glyph",
+    "cn": "也不"
+  },
+  {
+    "index": 891,
+    "word": "accept",
+    "kind": "scene",
+    "cn": "接受"
+  },
+  {
+    "index": 892,
+    "word": "besides",
+    "kind": "scene",
+    "cn": "此外"
+  },
+  {
+    "index": 893,
+    "word": "queen",
+    "kind": "scene",
+    "cn": "女王，王后"
+  },
+  {
+    "index": 894,
+    "word": "carry",
+    "kind": "scene",
+    "cn": "拿，扛"
+  },
+  {
+    "index": 895,
+    "word": "teach",
+    "kind": "scene",
+    "cn": "教"
+  },
+  {
+    "index": 896,
+    "word": "apartment",
+    "kind": "scene",
+    "cn": "公寓"
+  },
+  {
+    "index": 897,
+    "word": "upset",
+    "kind": "scene",
+    "cn": "心烦的， 苦恼的"
+  },
+  {
+    "index": 898,
+    "word": "cute",
+    "kind": "scene",
+    "cn": "可爱的"
+  },
+  {
+    "index": 899,
+    "word": "professor",
+    "kind": "scene",
+    "cn": "教授"
+  },
+  {
+    "index": 900,
+    "word": "joke",
+    "kind": "scene",
+    "cn": "玩笑，笑话"
+  },
+  {
+    "index": 901,
+    "word": "huge",
+    "kind": "scene",
+    "cn": "巨大的"
+  },
+  {
+    "index": 902,
+    "word": "holy",
+    "kind": "scene",
+    "cn": "圣洁的，神圣的"
+  },
+  {
+    "index": 903,
+    "word": "store",
+    "kind": "scene",
+    "cn": "商店"
+  },
+  {
+    "index": 904,
+    "word": "lawyer",
+    "kind": "scene",
+    "cn": "律师"
+  },
+  {
+    "index": 905,
+    "word": "doubt",
+    "kind": "scene",
+    "cn": "怀疑"
+  },
+  {
+    "index": 906,
+    "word": "continue",
+    "kind": "scene",
+    "cn": "继续，延续"
+  },
+  {
+    "index": 907,
+    "word": "appreciate",
+    "kind": "scene",
+    "cn": "欣赏"
+  },
+  {
+    "index": 908,
+    "word": "shop",
+    "kind": "scene",
+    "cn": "购物"
+  },
+  {
+    "index": 909,
+    "word": "village",
+    "kind": "scene",
+    "cn": "村庄"
+  },
+  {
+    "index": 910,
+    "word": "quit",
+    "kind": "scene",
+    "cn": "离开"
+  },
+  {
+    "index": 911,
+    "word": "field",
+    "kind": "scene",
+    "cn": "领域"
+  },
+  {
+    "index": 912,
+    "word": "decision",
+    "kind": "scene",
+    "cn": "决定，决心"
+  },
+  {
+    "index": 913,
+    "word": "south",
+    "kind": "scene",
+    "cn": "南方，南边"
+  },
+  {
+    "index": 914,
+    "word": "slow",
+    "kind": "scene",
+    "cn": "慢的"
+  },
+  {
+    "index": 915,
+    "word": "laughter",
+    "kind": "scene",
+    "cn": "笑"
+  },
+  {
+    "index": 916,
+    "word": "island",
+    "kind": "scene",
+    "cn": "岛"
+  },
+  {
+    "index": 917,
+    "word": "beginning",
+    "kind": "scene",
+    "cn": "开始"
+  },
+  {
+    "index": 918,
+    "word": "cash",
+    "kind": "scene",
+    "cn": "现款，现金"
+  },
+  {
+    "index": 919,
+    "word": "hundred",
+    "kind": "scene",
+    "cn": "一百"
+  },
+  {
+    "index": 920,
+    "word": "whose",
+    "kind": "scene",
+    "cn": "谁的"
+  },
+  {
+    "index": 921,
+    "word": "difference",
+    "kind": "scene",
+    "cn": "差异"
+  },
+  {
+    "index": 922,
+    "word": "plane",
+    "kind": "scene",
+    "cn": "飞机"
+  },
+  {
+    "index": 923,
+    "word": "push",
+    "kind": "scene",
+    "cn": "推动，增加"
+  },
+  {
+    "index": 924,
+    "word": "north",
+    "kind": "scene",
+    "cn": "北，北方"
+  },
+  {
+    "index": 925,
+    "word": "madam",
+    "kind": "scene",
+    "cn": "夫人"
+  },
+  {
+    "index": 926,
+    "word": "gift",
+    "kind": "scene",
+    "cn": "礼物"
+  },
+  {
+    "index": 927,
+    "word": "truck",
+    "kind": "scene",
+    "cn": "卡车"
+  },
+  {
+    "index": 928,
+    "word": "board",
+    "kind": "scene",
+    "cn": "董事会"
+  },
+  {
+    "index": 929,
+    "word": "magic",
+    "kind": "scene",
+    "cn": "巫术"
+  },
+  {
+    "index": 930,
+    "word": "support",
+    "kind": "scene",
+    "cn": "支撑， 扶持， 拥护"
+  },
+  {
+    "index": 931,
+    "word": "partner",
+    "kind": "scene",
+    "cn": "做…的搭档"
+  },
+  {
+    "index": 932,
+    "word": "reach",
+    "kind": "scene",
+    "cn": "达到"
+  },
+  {
+    "index": 933,
+    "word": "immediately",
+    "kind": "scene",
+    "cn": "立即，立刻"
+  },
+  {
+    "index": 934,
+    "word": "thousand",
+    "kind": "scene",
+    "cn": "一千"
+  },
+  {
+    "index": 935,
+    "word": "experience",
+    "kind": "scene",
+    "cn": "经验"
+  },
+  {
+    "index": 936,
+    "word": "cheers",
+    "kind": "scene",
+    "cn": "感谢"
+  },
+  {
+    "index": 937,
+    "word": "victim",
+    "kind": "scene",
+    "cn": "受害人"
+  },
+  {
+    "index": 938,
+    "word": "upon",
+    "kind": "scene",
+    "cn": "在…之上"
+  },
+  {
+    "index": 939,
+    "word": "computer",
+    "kind": "scene",
+    "cn": "计算机"
+  },
+  {
+    "index": 940,
+    "word": "planet",
+    "kind": "scene",
+    "cn": "行星"
+  },
+  {
+    "index": 941,
+    "word": "bus",
+    "kind": "scene",
+    "cn": "公共汽车"
+  },
+  {
+    "index": 942,
+    "word": "dirty",
+    "kind": "scene",
+    "cn": "肮脏的"
+  },
+  {
+    "index": 943,
+    "word": "search",
+    "kind": "scene",
+    "cn": "搜寻"
+  },
+  {
+    "index": 944,
+    "word": "arrest",
+    "kind": "scene",
+    "cn": "逮捕"
+  },
+  {
+    "index": 945,
+    "word": "usually",
+    "kind": "scene",
+    "cn": "通常地"
+  },
+  {
+    "index": 946,
+    "word": "rid",
+    "kind": "scene",
+    "cn": "使摆脱"
+  },
+  {
+    "index": 947,
+    "word": "knock",
+    "kind": "scene",
+    "cn": "敲"
+  },
+  {
+    "index": 948,
+    "word": "owe",
+    "kind": "scene",
+    "cn": "欠"
+  },
+  {
+    "index": 949,
+    "word": "grow",
+    "kind": "scene",
+    "cn": "发展"
+  },
+  {
+    "index": 950,
+    "word": "worst",
+    "kind": "scene",
+    "cn": "adv&"
+  },
+  {
+    "index": 951,
+    "word": "aunt",
+    "kind": "scene",
+    "cn": "阿姨"
+  },
+  {
+    "index": 952,
+    "word": "patient",
+    "kind": "scene",
+    "cn": "有耐心的，能容忍的"
+  },
+  {
+    "index": 953,
+    "word": "fat",
+    "kind": "scene",
+    "cn": "胖的"
+  },
+  {
+    "index": 954,
+    "word": "final",
+    "kind": "scene",
+    "cn": "最终的"
+  },
+  {
+    "index": 955,
+    "word": "summer",
+    "kind": "scene",
+    "cn": "夏天"
+  },
+  {
+    "index": 956,
+    "word": "escape",
+    "kind": "scene",
+    "cn": "逃脱，逃走"
+  },
+  {
+    "index": 957,
+    "word": "everywhere",
+    "kind": "scene",
+    "cn": "处处"
+  },
+  {
+    "index": 958,
+    "word": "address",
+    "kind": "scene",
+    "cn": "演说"
+  },
+  {
+    "index": 959,
+    "word": "match",
+    "kind": "scene",
+    "cn": "使比赛"
+  },
+  {
+    "index": 960,
+    "word": "grand",
+    "kind": "scene",
+    "cn": "宏伟的"
+  },
+  {
+    "index": 961,
+    "word": "nervous",
+    "kind": "scene",
+    "cn": "神经的"
+  },
+  {
+    "index": 962,
+    "word": "choose",
+    "kind": "scene",
+    "cn": "选择， 挑选"
+  },
+  {
+    "index": 963,
+    "word": "themselves",
+    "kind": "scene",
+    "cn": "他们自己"
+  },
+  {
+    "index": 964,
+    "word": "decide",
+    "kind": "scene",
+    "cn": "决定"
+  },
+  {
+    "index": 965,
+    "word": "press",
+    "kind": "scene",
+    "cn": "压， 按， 挤"
+  },
+  {
+    "index": 966,
+    "word": "bother",
+    "kind": "scene",
+    "cn": "打扰，麻烦"
+  },
+  {
+    "index": 967,
+    "word": "blame",
+    "kind": "scene",
+    "cn": "责备"
+  },
+  {
+    "index": 968,
+    "word": "type",
+    "kind": "scene",
+    "cn": "打字"
+  },
+  {
+    "index": 969,
+    "word": "heaven",
+    "kind": "scene",
+    "cn": "天堂"
+  },
+  {
+    "index": 970,
+    "word": "paris",
+    "kind": "scene",
+    "cn": "巴黎"
+  },
+  {
+    "index": 971,
+    "word": "race",
+    "kind": "scene",
+    "cn": "赛跑"
+  },
+  {
+    "index": 972,
+    "word": "risk",
+    "kind": "scene",
+    "cn": "风险"
+  },
+  {
+    "index": 973,
+    "word": "action",
+    "kind": "scene",
+    "cn": "行动"
+  },
+  {
+    "index": 974,
+    "word": "learned",
+    "kind": "scene",
+    "cn": "博学的"
+  },
+  {
+    "index": 975,
+    "word": "price",
+    "kind": "scene",
+    "cn": "价格"
+  },
+  {
+    "index": 976,
+    "word": "otherwise",
+    "kind": "scene",
+    "cn": "否则"
+  },
+  {
+    "index": 977,
+    "word": "fit",
+    "kind": "scene",
+    "cn": "安装"
+  },
+  {
+    "index": 978,
+    "word": "notice",
+    "kind": "scene",
+    "cn": "通知，布告"
+  },
+  {
+    "index": 979,
+    "word": "awesome",
+    "kind": "scene",
+    "cn": "令人敬畏的"
+  },
+  {
+    "index": 980,
+    "word": "director",
+    "kind": "scene",
+    "cn": "主任，主管"
+  },
+  {
+    "index": 981,
+    "word": "guard",
+    "kind": "scene",
+    "cn": "守卫"
+  },
+  {
+    "index": 982,
+    "word": "begin",
+    "kind": "scene",
+    "cn": "开始"
+  },
+  {
+    "index": 983,
+    "word": "spot",
+    "kind": "scene",
+    "cn": "地点， 处所"
+  },
+  {
+    "index": 984,
+    "word": "innocent",
+    "kind": "scene",
+    "cn": "无辜的"
+  },
+  {
+    "index": 985,
+    "word": "herself",
+    "kind": "scene",
+    "cn": "她自己"
+  },
+  {
+    "index": 986,
+    "word": "london",
+    "kind": "scene",
+    "cn": "伦敦"
+  },
+  {
+    "index": 987,
+    "word": "enemy",
+    "kind": "scene",
+    "cn": "敌人，仇敌"
+  },
+  {
+    "index": 988,
+    "word": "battle",
+    "kind": "scene",
+    "cn": "战役"
+  },
+  {
+    "index": 989,
+    "word": "ourselves",
+    "kind": "scene",
+    "cn": "我们自己"
+  },
+  {
+    "index": 990,
+    "word": "allow",
+    "kind": "scene",
+    "cn": "允许"
+  },
+  {
+    "index": 991,
+    "word": "nine",
+    "kind": "scene",
+    "cn": "九"
+  },
+  {
+    "index": 992,
+    "word": "gay",
+    "kind": "scene",
+    "cn": "快乐的"
+  },
+  {
+    "index": 993,
+    "word": "department",
+    "kind": "scene",
+    "cn": "部， 局， 处， 科"
+  },
+  {
+    "index": 994,
+    "word": "guilty",
+    "kind": "scene",
+    "cn": "有罪的"
+  },
+  {
+    "index": 995,
+    "word": "apart",
+    "kind": "scene",
+    "cn": "相距"
+  },
+  {
+    "index": 996,
+    "word": "duty",
+    "kind": "scene",
+    "cn": "责任"
+  },
+  {
+    "index": 997,
+    "word": "suit",
+    "kind": "scene",
+    "cn": "一套衣服"
+  },
+  {
+    "index": 998,
+    "word": "bell",
+    "kind": "scene",
+    "cn": "铃，钟"
+  },
+  {
+    "index": 999,
+    "word": "west",
+    "kind": "scene",
+    "cn": "西"
+  },
+  {
+    "index": 1000,
+    "word": "hero",
+    "kind": "scene",
+    "cn": "英雄， 勇士"
+  },
+  {
+    "index": 1001,
+    "word": "destroy",
+    "kind": "scene",
+    "cn": "破坏， 毁灭"
+  },
+  {
+    "index": 1002,
+    "word": "stage",
+    "kind": "scene",
+    "cn": "舞台， 后台"
+  },
+  {
+    "index": 1003,
+    "word": "bunch",
+    "kind": "scene",
+    "cn": "群"
+  },
+  {
+    "index": 1004,
+    "word": "low",
+    "kind": "scene",
+    "cn": "低的，浅的"
+  },
+  {
+    "index": 1005,
+    "word": "admit",
+    "kind": "scene",
+    "cn": "承认"
+  },
+  {
+    "index": 1006,
+    "word": "witness",
+    "kind": "scene",
+    "cn": "证人"
+  },
+  {
+    "index": 1007,
+    "word": "upstairs",
+    "kind": "scene",
+    "cn": "在楼上，向楼上"
+  },
+  {
+    "index": 1008,
+    "word": "kick",
+    "kind": "scene",
+    "cn": "踢"
+  },
+  {
+    "index": 1009,
+    "word": "twice",
+    "kind": "scene",
+    "cn": "两次"
+  },
+  {
+    "index": 1010,
+    "word": "cross",
+    "kind": "scene",
+    "cn": "交叉，十字"
+  },
+  {
+    "index": 1011,
+    "word": "indeed",
+    "kind": "scene",
+    "cn": "的确"
+  },
+  {
+    "index": 1012,
+    "word": "gas",
+    "kind": "scene",
+    "cn": "气体"
+  },
+  {
+    "index": 1013,
+    "word": "energy",
+    "kind": "scene",
+    "cn": "能量"
+  },
+  {
+    "index": 1014,
+    "word": "pregnant",
+    "kind": "scene",
+    "cn": "怀孕的"
+  },
+  {
+    "index": 1015,
+    "word": "waste",
+    "kind": "scene",
+    "cn": "浪费"
+  },
+  {
+    "index": 1016,
+    "word": "favorite",
+    "kind": "scene",
+    "cn": "特别喜爱的"
+  },
+  {
+    "index": 1017,
+    "word": "taste",
+    "kind": "scene",
+    "cn": "味道"
+  },
+  {
+    "index": 1018,
+    "word": "writing",
+    "kind": "scene",
+    "cn": "书写"
+  },
+  {
+    "index": 1019,
+    "word": "form",
+    "kind": "scene",
+    "cn": "形式，形状"
+  },
+  {
+    "index": 1020,
+    "word": "silly",
+    "kind": "scene",
+    "cn": "愚蠢的"
+  },
+  {
+    "index": 1021,
+    "word": "mention",
+    "kind": "scene",
+    "cn": "提到，谈到"
+  },
+  {
+    "index": 1022,
+    "word": "build",
+    "kind": "scene",
+    "cn": "建筑，建造，盖"
+  },
+  {
+    "index": 1023,
+    "word": "throat",
+    "kind": "scene",
+    "cn": "咽喉， 嗓子"
+  },
+  {
+    "index": 1024,
+    "word": "hole",
+    "kind": "scene",
+    "cn": "洞， 孔眼"
+  },
+  {
+    "index": 1025,
+    "word": "track",
+    "kind": "scene",
+    "cn": "轨道"
+  },
+  {
+    "index": 1026,
+    "word": "lock",
+    "kind": "scene",
+    "cn": "锁，锁上"
+  },
+  {
+    "index": 1027,
+    "word": "above",
+    "kind": "scene",
+    "cn": "在⋯⋯上面"
+  },
+  {
+    "index": 1028,
+    "word": "breakfast",
+    "kind": "scene",
+    "cn": "早餐"
+  },
+  {
+    "index": 1029,
+    "word": "engine",
+    "kind": "scene",
+    "cn": "引擎，发动机"
+  },
+  {
+    "index": 1030,
+    "word": "complete",
+    "kind": "scene",
+    "cn": "完整的"
+  },
+  {
+    "index": 1031,
+    "word": "video",
+    "kind": "scene",
+    "cn": "视频"
+  },
+  {
+    "index": 1032,
+    "word": "however",
+    "kind": "glyph",
+    "cn": "无论如何"
+  },
+  {
+    "index": 1033,
+    "word": "pressure",
+    "kind": "scene",
+    "cn": "对…施加压力"
+  },
+  {
+    "index": 1034,
+    "word": "fresh",
+    "kind": "scene",
+    "cn": "新鲜的"
+  },
+  {
+    "index": 1035,
+    "word": "study",
+    "kind": "scene",
+    "cn": "书房"
+  },
+  {
+    "index": 1036,
+    "word": "burn",
+    "kind": "scene",
+    "cn": "燃烧， 点燃"
+  },
+  {
+    "index": 1037,
+    "word": "reading",
+    "kind": "scene",
+    "cn": "阅读，朗读"
+  },
+  {
+    "index": 1038,
+    "word": "crowd",
+    "kind": "scene",
+    "cn": "聚集， 群集"
+  },
+  {
+    "index": 1039,
+    "word": "treat",
+    "kind": "scene",
+    "cn": "对待，处理"
+  },
+  {
+    "index": 1040,
+    "word": "roll",
+    "kind": "scene",
+    "cn": "滚动"
+  },
+  {
+    "index": 1041,
+    "word": "double",
+    "kind": "scene",
+    "cn": "两倍"
+  },
+  {
+    "index": 1042,
+    "word": "spirit",
+    "kind": "scene",
+    "cn": "精神"
+  },
+  {
+    "index": 1043,
+    "word": "danger",
+    "kind": "scene",
+    "cn": "危险"
+  },
+  {
+    "index": 1044,
+    "word": "cost",
+    "kind": "scene",
+    "cn": "费用"
+  },
+  {
+    "index": 1045,
+    "word": "empty",
+    "kind": "scene",
+    "cn": "空的"
+  },
+  {
+    "index": 1046,
+    "word": "level",
+    "kind": "scene",
+    "cn": "水平"
+  },
+  {
+    "index": 1047,
+    "word": "memory",
+    "kind": "scene",
+    "cn": "记忆，记忆力"
+  },
+  {
+    "index": 1048,
+    "word": "itself",
+    "kind": "scene",
+    "cn": "它自己"
+  },
+  {
+    "index": 1049,
+    "word": "interest",
+    "kind": "scene",
+    "cn": "兴趣，爱好"
+  },
+  {
+    "index": 1050,
+    "word": "following",
+    "kind": "scene",
+    "cn": "下面的"
+  },
+  {
+    "index": 1051,
+    "word": "ray",
+    "kind": "scene",
+    "cn": "光辉， 光线"
+  },
+  {
+    "index": 1052,
+    "word": "band",
+    "kind": "scene",
+    "cn": "乐队"
+  },
+  {
+    "index": 1053,
+    "word": "flight",
+    "kind": "scene",
+    "cn": "航班， 班机"
+  },
+  {
+    "index": 1054,
+    "word": "nature",
+    "kind": "scene",
+    "cn": "自然界"
+  },
+  {
+    "index": 1055,
+    "word": "raise",
+    "kind": "scene",
+    "cn": "提高"
+  },
+  {
+    "index": 1056,
+    "word": "pop",
+    "kind": "glyph",
+    "cn": "突然地从〔某物〕中出来，蹦出，离开，脱落"
+  },
+  {
+    "index": 1057,
+    "word": "neck",
+    "kind": "scene",
+    "cn": "脖子"
+  },
+  {
+    "index": 1058,
+    "word": "suspect",
+    "kind": "scene",
+    "cn": "嫌疑犯"
+  },
+  {
+    "index": 1059,
+    "word": "warm",
+    "kind": "scene",
+    "cn": "温暖的"
+  },
+  {
+    "index": 1060,
+    "word": "extra",
+    "kind": "scene",
+    "cn": "特别地"
+  },
+  {
+    "index": 1061,
+    "word": "heavy",
+    "kind": "scene",
+    "cn": "沉重的"
+  },
+  {
+    "index": 1062,
+    "word": "mommy",
+    "kind": "scene",
+    "cn": "妈咪"
+  },
+  {
+    "index": 1063,
+    "word": "wild",
+    "kind": "scene",
+    "cn": "野生的， 未驯化的"
+  },
+  {
+    "index": 1064,
+    "word": "ridiculous",
+    "kind": "scene",
+    "cn": "可笑的"
+  },
+  {
+    "index": 1065,
+    "word": "simply",
+    "kind": "scene",
+    "cn": "简单地"
+  },
+  {
+    "index": 1066,
+    "word": "animal",
+    "kind": "scene",
+    "cn": "动物"
+  },
+  {
+    "index": 1067,
+    "word": "shooting",
+    "kind": "scene",
+    "cn": "射击"
+  },
+  {
+    "index": 1068,
+    "word": "camp",
+    "kind": "scene",
+    "cn": "野营"
+  },
+  {
+    "index": 1069,
+    "word": "medical",
+    "kind": "scene",
+    "cn": "医学的"
+  },
+  {
+    "index": 1070,
+    "word": "shame",
+    "kind": "scene",
+    "cn": "羞耻，羞愧"
+  },
+  {
+    "index": 1071,
+    "word": "whom",
+    "kind": "scene",
+    "cn": "谁"
+  },
+  {
+    "index": 1072,
+    "word": "famous",
+    "kind": "scene",
+    "cn": "著名的"
+  },
+  {
+    "index": 1073,
+    "word": "asleep",
+    "kind": "scene",
+    "cn": "睡着的"
+  },
+  {
+    "index": 1074,
+    "word": "beauty",
+    "kind": "scene",
+    "cn": "美， 美丽"
+  },
+  {
+    "index": 1075,
+    "word": "driver",
+    "kind": "scene",
+    "cn": "司机"
+  },
+  {
+    "index": 1076,
+    "word": "awful",
+    "kind": "scene",
+    "cn": "极坏的"
+  },
+  {
+    "index": 1077,
+    "word": "large",
+    "kind": "scene",
+    "cn": "大的"
+  },
+  {
+    "index": 1078,
+    "word": "local",
+    "kind": "scene",
+    "cn": "地方性的，本地的"
+  },
+  {
+    "index": 1079,
+    "word": "deserve",
+    "kind": "scene",
+    "cn": "应受，应得"
+  },
+  {
+    "index": 1080,
+    "word": "stone",
+    "kind": "scene",
+    "cn": "石头"
+  },
+  {
+    "index": 1081,
+    "word": "consider",
+    "kind": "scene",
+    "cn": "考虑， 细想"
+  },
+  {
+    "index": 1082,
+    "word": "weekend",
+    "kind": "scene",
+    "cn": "周末"
+  },
+  {
+    "index": 1083,
+    "word": "lay",
+    "kind": "scene",
+    "cn": "躺下"
+  },
+  {
+    "index": 1084,
+    "word": "plenty",
+    "kind": "scene",
+    "cn": "丰富，大量"
+  },
+  {
+    "index": 1085,
+    "word": "willing",
+    "kind": "scene",
+    "cn": "乐意的"
+  },
+  {
+    "index": 1086,
+    "word": "skin",
+    "kind": "scene",
+    "cn": "皮"
+  },
+  {
+    "index": 1087,
+    "word": "excellent",
+    "kind": "scene",
+    "cn": "卓越的"
+  },
+  {
+    "index": 1088,
+    "word": "faith",
+    "kind": "scene",
+    "cn": "信仰"
+  },
+  {
+    "index": 1089,
+    "word": "beg",
+    "kind": "scene",
+    "cn": "乞讨"
+  },
+  {
+    "index": 1090,
+    "word": "opportunity",
+    "kind": "scene",
+    "cn": "机会， 良机"
+  },
+  {
+    "index": 1091,
+    "word": "common",
+    "kind": "scene",
+    "cn": "共同的"
+  },
+  {
+    "index": 1092,
+    "word": "bottom",
+    "kind": "scene",
+    "cn": "底部"
+  },
+  {
+    "index": 1093,
+    "word": "german",
+    "kind": "scene",
+    "cn": "德国的"
+  },
+  {
+    "index": 1094,
+    "word": "justice",
+    "kind": "scene",
+    "cn": "司法，法律制裁"
+  },
+  {
+    "index": 1095,
+    "word": "hall",
+    "kind": "scene",
+    "cn": "大厅"
+  },
+  {
+    "index": 1096,
+    "word": "main",
+    "kind": "scene",
+    "cn": "主要部分，要点"
+  },
+  {
+    "index": 1097,
+    "word": "necessary",
+    "kind": "scene",
+    "cn": "必要的"
+  },
+  {
+    "index": 1098,
+    "word": "although",
+    "kind": "scene",
+    "cn": "尽管"
+  },
+  {
+    "index": 1099,
+    "word": "rose",
+    "kind": "scene",
+    "cn": "玫瑰"
+  },
+  {
+    "index": 1100,
+    "word": "clearly",
+    "kind": "scene",
+    "cn": "清晰地"
+  },
+  {
+    "index": 1101,
+    "word": "hat",
+    "kind": "scene",
+    "cn": "帽子"
+  },
+  {
+    "index": 1102,
+    "word": "corner",
+    "kind": "scene",
+    "cn": "角落，拐角处"
+  },
+  {
+    "index": 1103,
+    "word": "note",
+    "kind": "scene",
+    "cn": "笔记"
+  },
+  {
+    "index": 1104,
+    "word": "due",
+    "kind": "scene",
+    "cn": "到期的"
+  },
+  {
+    "index": 1105,
+    "word": "correct",
+    "kind": "scene",
+    "cn": "改正"
+  },
+  {
+    "index": 1106,
+    "word": "apologize",
+    "kind": "scene",
+    "cn": "道歉"
+  },
+  {
+    "index": 1107,
+    "word": "language",
+    "kind": "scene",
+    "cn": "语言"
+  },
+  {
+    "index": 1108,
+    "word": "fellow",
+    "kind": "scene",
+    "cn": "家伙"
+  },
+  {
+    "index": 1109,
+    "word": "several",
+    "kind": "scene",
+    "cn": "几个的"
+  },
+  {
+    "index": 1110,
+    "word": "leader",
+    "kind": "scene",
+    "cn": "领导者"
+  },
+  {
+    "index": 1111,
+    "word": "restaurant",
+    "kind": "scene",
+    "cn": "餐馆"
+  },
+  {
+    "index": 1112,
+    "word": "east",
+    "kind": "scene",
+    "cn": "东方"
+  },
+  {
+    "index": 1113,
+    "word": "blind",
+    "kind": "scene",
+    "cn": "盲目的"
+  },
+  {
+    "index": 1114,
+    "word": "tight",
+    "kind": "scene",
+    "cn": "紧的"
+  },
+  {
+    "index": 1115,
+    "word": "conversation",
+    "kind": "scene",
+    "cn": "交谈，会话"
+  },
+  {
+    "index": 1116,
+    "word": "nor",
+    "kind": "glyph",
+    "cn": "也不"
+  },
+  {
+    "index": 1117,
+    "word": "speed",
+    "kind": "scene",
+    "cn": "超速，加速"
+  },
+  {
+    "index": 1118,
+    "word": "health",
+    "kind": "scene",
+    "cn": "健康"
+  },
+  {
+    "index": 1119,
+    "word": "advice",
+    "kind": "scene",
+    "cn": "建议"
+  },
+  {
+    "index": 1120,
+    "word": "beyond",
+    "kind": "scene",
+    "cn": "超过"
+  },
+  {
+    "index": 1121,
+    "word": "rule",
+    "kind": "scene",
+    "cn": "统治"
+  },
+  {
+    "index": 1122,
+    "word": "hardly",
+    "kind": "scene",
+    "cn": "几乎不，简直不"
+  },
+  {
+    "index": 1123,
+    "word": "possibly",
+    "kind": "glyph",
+    "cn": "大概， 也许"
+  },
+  {
+    "index": 1124,
+    "word": "cousin",
+    "kind": "scene",
+    "cn": "同辈表亲"
+  },
+  {
+    "index": 1125,
+    "word": "trial",
+    "kind": "scene",
+    "cn": "试验"
+  },
+  {
+    "index": 1126,
+    "word": "emergency",
+    "kind": "scene",
+    "cn": "紧急情况"
+  },
+  {
+    "index": 1127,
+    "word": "ought",
+    "kind": "grammar",
+    "cn": "应该，应当"
+  },
+  {
+    "index": 1128,
+    "word": "somehow",
+    "kind": "glyph",
+    "cn": "以某种方式"
+  },
+  {
+    "index": 1129,
+    "word": "hearing",
+    "kind": "scene",
+    "cn": "听力"
+  },
+  {
+    "index": 1130,
+    "word": "account",
+    "kind": "scene",
+    "cn": "账户"
+  },
+  {
+    "index": 1131,
+    "word": "file",
+    "kind": "scene",
+    "cn": "文件"
+  },
+  {
+    "index": 1132,
+    "word": "tape",
+    "kind": "scene",
+    "cn": "胶带"
+  },
+  {
+    "index": 1133,
+    "word": "powerful",
+    "kind": "scene",
+    "cn": "强大的"
+  },
+  {
+    "index": 1134,
+    "word": "practice",
+    "kind": "scene",
+    "cn": "实践"
+  },
+  {
+    "index": 1135,
+    "word": "manager",
+    "kind": "scene",
+    "cn": "经理"
+  },
+  {
+    "index": 1136,
+    "word": "pardon",
+    "kind": "scene",
+    "cn": "原谅"
+  },
+  {
+    "index": 1137,
+    "word": "vote",
+    "kind": "scene",
+    "cn": "投票，选举"
+  },
+  {
+    "index": 1138,
+    "word": "national",
+    "kind": "scene",
+    "cn": "国家的"
+  },
+  {
+    "index": 1139,
+    "word": "minister",
+    "kind": "scene",
+    "cn": "部长"
+  },
+  {
+    "index": 1140,
+    "word": "super",
+    "kind": "scene",
+    "cn": "极好的， 上等的"
+  },
+  {
+    "index": 1141,
+    "word": "natural",
+    "kind": "scene",
+    "cn": "自然的"
+  },
+  {
+    "index": 1142,
+    "word": "copy",
+    "kind": "scene",
+    "cn": "复制"
+  },
+  {
+    "index": 1143,
+    "word": "plus",
+    "kind": "scene",
+    "cn": "正号，加号"
+  },
+  {
+    "index": 1144,
+    "word": "freedom",
+    "kind": "scene",
+    "cn": "自由，自主"
+  },
+  {
+    "index": 1145,
+    "word": "among",
+    "kind": "scene",
+    "cn": "在…中间"
+  },
+  {
+    "index": 1146,
+    "word": "breath",
+    "kind": "scene",
+    "cn": "呼吸"
+  },
+  {
+    "index": 1147,
+    "word": "operation",
+    "kind": "scene",
+    "cn": "操作"
+  },
+  {
+    "index": 1148,
+    "word": "crew",
+    "kind": "scene",
+    "cn": "队，组"
+  },
+  {
+    "index": 1149,
+    "word": "challenge",
+    "kind": "scene",
+    "cn": "向…挑战"
+  },
+  {
+    "index": 1150,
+    "word": "market",
+    "kind": "scene",
+    "cn": "市场"
+  },
+  {
+    "index": 1151,
+    "word": "towards",
+    "kind": "scene",
+    "cn": "向， 朝， 面对"
+  },
+  {
+    "index": 1152,
+    "word": "student",
+    "kind": "scene",
+    "cn": "\"学生"
+  },
+  {
+    "index": 1153,
+    "word": "strength",
+    "kind": "scene",
+    "cn": "力量"
+  },
+  {
+    "index": 1154,
+    "word": "size",
+    "kind": "scene",
+    "cn": "尺码"
+  },
+  {
+    "index": 1155,
+    "word": "breathe",
+    "kind": "scene",
+    "cn": "呼吸"
+  },
+  {
+    "index": 1156,
+    "word": "color",
+    "kind": "scene",
+    "cn": "颜色"
+  },
+  {
+    "index": 1157,
+    "word": "monster",
+    "kind": "scene",
+    "cn": "巨大的， 庞大的"
+  },
+  {
+    "index": 1158,
+    "word": "loud",
+    "kind": "scene",
+    "cn": "大声的"
+  },
+  {
+    "index": 1159,
+    "word": "photo",
+    "kind": "scene",
+    "cn": "照片"
+  },
+  {
+    "index": 1160,
+    "word": "nearly",
+    "kind": "scene",
+    "cn": "差不多，几乎"
+  },
+  {
+    "index": 1161,
+    "word": "sight",
+    "kind": "scene",
+    "cn": "视力"
+  },
+  {
+    "index": 1162,
+    "word": "bridge",
+    "kind": "scene",
+    "cn": "桥"
+  },
+  {
+    "index": 1163,
+    "word": "horrible",
+    "kind": "scene",
+    "cn": "可怕的"
+  },
+  {
+    "index": 1164,
+    "word": "coach",
+    "kind": "scene",
+    "cn": "教练"
+  },
+  {
+    "index": 1165,
+    "word": "fantastic",
+    "kind": "scene",
+    "cn": "奇异的"
+  },
+  {
+    "index": 1166,
+    "word": "serve",
+    "kind": "scene",
+    "cn": "为…服务"
+  },
+  {
+    "index": 1167,
+    "word": "center",
+    "kind": "scene",
+    "cn": "集中于"
+  },
+  {
+    "index": 1168,
+    "word": "pack",
+    "kind": "scene",
+    "cn": "收拾"
+  },
+  {
+    "index": 1169,
+    "word": "project",
+    "kind": "scene",
+    "cn": "投射， 发射"
+  },
+  {
+    "index": 1170,
+    "word": "training",
+    "kind": "scene",
+    "cn": "训练"
+  },
+  {
+    "index": 1171,
+    "word": "example",
+    "kind": "scene",
+    "cn": "例子"
+  },
+  {
+    "index": 1172,
+    "word": "trick",
+    "kind": "scene",
+    "cn": "诡计"
+  },
+  {
+    "index": 1173,
+    "word": "science",
+    "kind": "scene",
+    "cn": "科学"
+  },
+  {
+    "index": 1174,
+    "word": "travel",
+    "kind": "scene",
+    "cn": "旅行"
+  },
+  {
+    "index": 1175,
+    "word": "character",
+    "kind": "scene",
+    "cn": "性格"
+  },
+  {
+    "index": 1176,
+    "word": "chinese",
+    "kind": "scene",
+    "cn": "中文，汉语"
+  },
+  {
+    "index": 1177,
+    "word": "truly",
+    "kind": "scene",
+    "cn": "真实地，不假"
+  },
+  {
+    "index": 1178,
+    "word": "survive",
+    "kind": "scene",
+    "cn": "幸存"
+  },
+  {
+    "index": 1179,
+    "word": "target",
+    "kind": "scene",
+    "cn": "目标"
+  },
+  {
+    "index": 1180,
+    "word": "feed",
+    "kind": "scene",
+    "cn": "喂， 为…提供食物"
+  },
+  {
+    "index": 1181,
+    "word": "nurse",
+    "kind": "scene",
+    "cn": "护士"
+  },
+  {
+    "index": 1182,
+    "word": "oil",
+    "kind": "scene",
+    "cn": "油"
+  },
+  {
+    "index": 1183,
+    "word": "belong",
+    "kind": "scene",
+    "cn": "属于， 应归入"
+  },
+  {
+    "index": 1184,
+    "word": "remain",
+    "kind": "scene",
+    "cn": "保持"
+  },
+  {
+    "index": 1185,
+    "word": "original",
+    "kind": "scene",
+    "cn": "最初的，原始的"
+  },
+  {
+    "index": 1186,
+    "word": "onto",
+    "kind": "scene",
+    "cn": "在…之上"
+  },
+  {
+    "index": 1187,
+    "word": "credit",
+    "kind": "scene",
+    "cn": "信用，信誉"
+  },
+  {
+    "index": 1188,
+    "word": "discuss",
+    "kind": "scene",
+    "cn": "讨论"
+  },
+  {
+    "index": 1189,
+    "word": "research",
+    "kind": "scene",
+    "cn": "研究"
+  },
+  {
+    "index": 1190,
+    "word": "view",
+    "kind": "scene",
+    "cn": "考虑， 认为"
+  },
+  {
+    "index": 1191,
+    "word": "strike",
+    "kind": "scene",
+    "cn": "打，打击"
+  },
+  {
+    "index": 1192,
+    "word": "fill",
+    "kind": "scene",
+    "cn": "装满，使充满"
+  },
+  {
+    "index": 1193,
+    "word": "condition",
+    "kind": "scene",
+    "cn": "条件"
+  },
+  {
+    "index": 1194,
+    "word": "nowhere",
+    "kind": "scene",
+    "cn": "无处"
+  },
+  {
+    "index": 1195,
+    "word": "turning",
+    "kind": "scene",
+    "cn": "转向"
+  },
+  {
+    "index": 1196,
+    "word": "recognize",
+    "kind": "scene",
+    "cn": "认出"
+  },
+  {
+    "index": 1197,
+    "word": "audience",
+    "kind": "scene",
+    "cn": "观众"
+  },
+  {
+    "index": 1198,
+    "word": "pretend",
+    "kind": "scene",
+    "cn": "假装， 佯作"
+  },
+  {
+    "index": 1199,
+    "word": "society",
+    "kind": "scene",
+    "cn": "社会"
+  },
+  {
+    "index": 1200,
+    "word": "shirt",
+    "kind": "scene",
+    "cn": "衬衫"
+  },
+  {
+    "index": 1201,
+    "word": "comfortable",
+    "kind": "scene",
+    "cn": "舒适的，舒服的"
+  },
+  {
+    "index": 1202,
+    "word": "meaning",
+    "kind": "scene",
+    "cn": "意义"
+  },
+  {
+    "index": 1203,
+    "word": "guest",
+    "kind": "scene",
+    "cn": "客人，宾客"
+  },
+  {
+    "index": 1204,
+    "word": "dry",
+    "kind": "scene",
+    "cn": "干的"
+  },
+  {
+    "index": 1205,
+    "word": "female",
+    "kind": "scene",
+    "cn": "女性的"
+  },
+  {
+    "index": 1206,
+    "word": "pray",
+    "kind": "scene",
+    "cn": "祈祷"
+  },
+  {
+    "index": 1207,
+    "word": "unfortunately",
+    "kind": "scene",
+    "cn": "不幸地"
+  },
+  {
+    "index": 1208,
+    "word": "universe",
+    "kind": "scene",
+    "cn": "宇宙"
+  },
+  {
+    "index": 1209,
+    "word": "prepare",
+    "kind": "scene",
+    "cn": "准备"
+  },
+  {
+    "index": 1210,
+    "word": "opinion",
+    "kind": "scene",
+    "cn": "意见， 主张"
+  },
+  {
+    "index": 1211,
+    "word": "program",
+    "kind": "scene",
+    "cn": "节目单"
+  },
+  {
+    "index": 1212,
+    "word": "heat",
+    "kind": "scene",
+    "cn": "高温"
+  },
+  {
+    "index": 1213,
+    "word": "usual",
+    "kind": "scene",
+    "cn": "通常的，惯例的"
+  },
+  {
+    "index": 1214,
+    "word": "ticket",
+    "kind": "scene",
+    "cn": "加标签于"
+  },
+  {
+    "index": 1215,
+    "word": "prefer",
+    "kind": "glyph",
+    "cn": "更喜欢， 宁愿"
+  },
+  {
+    "index": 1216,
+    "word": "aware",
+    "kind": "scene",
+    "cn": "意识到的"
+  },
+  {
+    "index": 1217,
+    "word": "male",
+    "kind": "scene",
+    "cn": "男性的"
+  },
+  {
+    "index": 1218,
+    "word": "base",
+    "kind": "scene",
+    "cn": "基础"
+  },
+  {
+    "index": 1219,
+    "word": "lift",
+    "kind": "scene",
+    "cn": "举起"
+  },
+  {
+    "index": 1220,
+    "word": "lab",
+    "kind": "scene",
+    "cn": "实验室，研究室"
+  },
+  {
+    "index": 1221,
+    "word": "command",
+    "kind": "scene",
+    "cn": "命令，指挥"
+  },
+  {
+    "index": 1222,
+    "word": "cream",
+    "kind": "scene",
+    "cn": "奶油色的"
+  },
+  {
+    "index": 1223,
+    "word": "create",
+    "kind": "scene",
+    "cn": "创造，创作"
+  },
+  {
+    "index": 1224,
+    "word": "afford",
+    "kind": "scene",
+    "cn": "给予，提供"
+  },
+  {
+    "index": 1225,
+    "word": "sunday",
+    "kind": "scene",
+    "cn": "星期日"
+  },
+  {
+    "index": 1226,
+    "word": "total",
+    "kind": "scene",
+    "cn": "全部的"
+  },
+  {
+    "index": 1227,
+    "word": "france",
+    "kind": "scene",
+    "cn": "法国"
+  },
+  {
+    "index": 1228,
+    "word": "birth",
+    "kind": "scene",
+    "cn": "出生"
+  },
+  {
+    "index": 1229,
+    "word": "british",
+    "kind": "scene",
+    "cn": "英国的"
+  },
+  {
+    "index": 1230,
+    "word": "noise",
+    "kind": "scene",
+    "cn": "噪音"
+  },
+  {
+    "index": 1231,
+    "word": "social",
+    "kind": "scene",
+    "cn": "社会的，社交的"
+  },
+  {
+    "index": 1232,
+    "word": "brilliant",
+    "kind": "scene",
+    "cn": "灿烂的，闪耀的"
+  },
+  {
+    "index": 1233,
+    "word": "tie",
+    "kind": "scene",
+    "cn": "系"
+  },
+  {
+    "index": 1234,
+    "word": "ours",
+    "kind": "scene",
+    "cn": "我们的"
+  },
+  {
+    "index": 1235,
+    "word": "ugly",
+    "kind": "scene",
+    "cn": "丑陋的"
+  },
+  {
+    "index": 1236,
+    "word": "focus",
+    "kind": "scene",
+    "cn": "焦点"
+  },
+  {
+    "index": 1237,
+    "word": "exist",
+    "kind": "glyph",
+    "cn": "存在"
+  },
+  {
+    "index": 1238,
+    "word": "england",
+    "kind": "scene",
+    "cn": "英格兰"
+  },
+  {
+    "index": 1239,
+    "word": "purpose",
+    "kind": "scene",
+    "cn": "目的， 意图"
+  },
+  {
+    "index": 1240,
+    "word": "opening",
+    "kind": "scene",
+    "cn": "开始"
+  },
+  {
+    "index": 1241,
+    "word": "season",
+    "kind": "scene",
+    "cn": "季节"
+  },
+  {
+    "index": 1242,
+    "word": "suggest",
+    "kind": "scene",
+    "cn": "提议，建议"
+  },
+  {
+    "index": 1243,
+    "word": "joy",
+    "kind": "scene",
+    "cn": "欢乐，快乐"
+  },
+  {
+    "index": 1244,
+    "word": "distance",
+    "kind": "scene",
+    "cn": "距离， 间距"
+  },
+  {
+    "index": 1245,
+    "word": "responsibility",
+    "kind": "scene",
+    "cn": "责任，职责"
+  },
+  {
+    "index": 1246,
+    "word": "whenever",
+    "kind": "scene",
+    "cn": "每当"
+  },
+  {
+    "index": 1247,
+    "word": "process",
+    "kind": "scene",
+    "cn": "处理"
+  },
+  {
+    "index": 1248,
+    "word": "sword",
+    "kind": "scene",
+    "cn": "刀，剑"
+  },
+  {
+    "index": 1249,
+    "word": "shower",
+    "kind": "scene",
+    "cn": "淋浴"
+  },
+  {
+    "index": 1250,
+    "word": "weak",
+    "kind": "scene",
+    "cn": "疲软的"
+  },
+  {
+    "index": 1251,
+    "word": "lonely",
+    "kind": "scene",
+    "cn": "寂寞的"
+  },
+  {
+    "index": 1252,
+    "word": "happiness",
+    "kind": "scene",
+    "cn": "幸福"
+  },
+  {
+    "index": 1253,
+    "word": "tiny",
+    "kind": "scene",
+    "cn": "微小的"
+  },
+  {
+    "index": 1254,
+    "word": "pool",
+    "kind": "scene",
+    "cn": "联营"
+  },
+  {
+    "index": 1255,
+    "word": "settle",
+    "kind": "scene",
+    "cn": "解决"
+  },
+  {
+    "index": 1256,
+    "word": "weight",
+    "kind": "scene",
+    "cn": "重量，重力"
+  },
+  {
+    "index": 1257,
+    "word": "bite",
+    "kind": "scene",
+    "cn": "咬"
+  },
+  {
+    "index": 1258,
+    "word": "friday",
+    "kind": "scene",
+    "cn": "星期五"
+  },
+  {
+    "index": 1259,
+    "word": "interview",
+    "kind": "scene",
+    "cn": "接见，采访"
+  },
+  {
+    "index": 1260,
+    "word": "ancient",
+    "kind": "scene",
+    "cn": "古代的"
+  },
+  {
+    "index": 1261,
+    "word": "handsome",
+    "kind": "scene",
+    "cn": "英俊的"
+  },
+  {
+    "index": 1262,
+    "word": "saturday",
+    "kind": "scene",
+    "cn": "星期六"
+  },
+  {
+    "index": 1263,
+    "word": "staff",
+    "kind": "scene",
+    "cn": "为…配备人员， 任职于"
+  },
+  {
+    "index": 1264,
+    "word": "unit",
+    "kind": "scene",
+    "cn": "单位，单元"
+  },
+  {
+    "index": 1265,
+    "word": "fan",
+    "kind": "scene",
+    "cn": "风扇"
+  },
+  {
+    "index": 1266,
+    "word": "gentleman",
+    "kind": "scene",
+    "cn": "先生"
+  },
+  {
+    "index": 1267,
+    "word": "introduce",
+    "kind": "scene",
+    "cn": "介绍"
+  },
+  {
+    "index": 1268,
+    "word": "split",
+    "kind": "scene",
+    "cn": "分离"
+  },
+  {
+    "index": 1269,
+    "word": "add",
+    "kind": "scene",
+    "cn": "加"
+  },
+  {
+    "index": 1270,
+    "word": "alarm",
+    "kind": "scene",
+    "cn": "闹钟"
+  },
+  {
+    "index": 1271,
+    "word": "member",
+    "kind": "scene",
+    "cn": "成员"
+  },
+  {
+    "index": 1272,
+    "word": "enter",
+    "kind": "scene",
+    "cn": "进入"
+  },
+  {
+    "index": 1273,
+    "word": "spanish",
+    "kind": "scene",
+    "cn": "西班牙的"
+  },
+  {
+    "index": 1274,
+    "word": "garden",
+    "kind": "scene",
+    "cn": "花园"
+  },
+  {
+    "index": 1275,
+    "word": "brave",
+    "kind": "scene",
+    "cn": "勇敢的"
+  },
+  {
+    "index": 1276,
+    "word": "model",
+    "kind": "scene",
+    "cn": "模型"
+  },
+  {
+    "index": 1277,
+    "word": "medicine",
+    "kind": "scene",
+    "cn": "药"
+  },
+  {
+    "index": 1278,
+    "word": "access",
+    "kind": "scene",
+    "cn": "使用"
+  },
+  {
+    "index": 1279,
+    "word": "flat",
+    "kind": "scene",
+    "cn": "平的"
+  },
+  {
+    "index": 1280,
+    "word": "easily",
+    "kind": "scene",
+    "cn": "容易地， 不费力地"
+  },
+  {
+    "index": 1281,
+    "word": "weather",
+    "kind": "scene",
+    "cn": "天气"
+  },
+  {
+    "index": 1282,
+    "word": "path",
+    "kind": "scene",
+    "cn": "道路"
+  },
+  {
+    "index": 1283,
+    "word": "soft",
+    "kind": "scene",
+    "cn": "软的，柔软的"
+  },
+  {
+    "index": 1284,
+    "word": "harm",
+    "kind": "scene",
+    "cn": "伤害"
+  },
+  {
+    "index": 1285,
+    "word": "style",
+    "kind": "scene",
+    "cn": "风格， 文体"
+  },
+  {
+    "index": 1286,
+    "word": "signal",
+    "kind": "scene",
+    "cn": "信号"
+  },
+  {
+    "index": 1287,
+    "word": "spare",
+    "kind": "scene",
+    "cn": "备用的"
+  },
+  {
+    "index": 1288,
+    "word": "speech",
+    "kind": "scene",
+    "cn": "演讲"
+  },
+  {
+    "index": 1289,
+    "word": "shake",
+    "kind": "scene",
+    "cn": "n&"
+  },
+  {
+    "index": 1290,
+    "word": "loose",
+    "kind": "scene",
+    "cn": "宽松的"
+  },
+  {
+    "index": 1291,
+    "word": "russian",
+    "kind": "scene",
+    "cn": "俄国的"
+  },
+  {
+    "index": 1292,
+    "word": "lake",
+    "kind": "scene",
+    "cn": "湖"
+  },
+  {
+    "index": 1293,
+    "word": "bright",
+    "kind": "scene",
+    "cn": "明亮的，鲜明的"
+  },
+  {
+    "index": 1294,
+    "word": "roof",
+    "kind": "scene",
+    "cn": "屋顶"
+  },
+  {
+    "index": 1295,
+    "word": "paint",
+    "kind": "scene",
+    "cn": "绘画"
+  },
+  {
+    "index": 1296,
+    "word": "remind",
+    "kind": "scene",
+    "cn": "提醒"
+  },
+  {
+    "index": 1297,
+    "word": "post",
+    "kind": "scene",
+    "cn": "岗位"
+  },
+  {
+    "index": 1298,
+    "word": "sugar",
+    "kind": "scene",
+    "cn": "糖"
+  },
+  {
+    "index": 1299,
+    "word": "damage",
+    "kind": "scene",
+    "cn": "损害"
+  },
+  {
+    "index": 1300,
+    "word": "silence",
+    "kind": "scene",
+    "cn": "沉默"
+  },
+  {
+    "index": 1301,
+    "word": "success",
+    "kind": "scene",
+    "cn": "成功，成就"
+  },
+  {
+    "index": 1302,
+    "word": "wet",
+    "kind": "scene",
+    "cn": "潮湿的"
+  },
+  {
+    "index": 1303,
+    "word": "amount",
+    "kind": "scene",
+    "cn": "合计"
+  },
+  {
+    "index": 1304,
+    "word": "manage",
+    "kind": "scene",
+    "cn": "管理"
+  },
+  {
+    "index": 1305,
+    "word": "safety",
+    "kind": "scene",
+    "cn": "安全"
+  },
+  {
+    "index": 1306,
+    "word": "block",
+    "kind": "scene",
+    "cn": "阻碍"
+  },
+  {
+    "index": 1307,
+    "word": "fancy",
+    "kind": "scene",
+    "cn": "幻想"
+  },
+  {
+    "index": 1308,
+    "word": "chef",
+    "kind": "scene",
+    "cn": "厨师，大师傅"
+  },
+  {
+    "index": 1309,
+    "word": "dig",
+    "kind": "scene",
+    "cn": "挖，掘"
+  },
+  {
+    "index": 1310,
+    "word": "chest",
+    "kind": "scene",
+    "cn": "胸，胸部"
+  },
+  {
+    "index": 1311,
+    "word": "trade",
+    "kind": "scene",
+    "cn": "贸易，交易"
+  },
+  {
+    "index": 1312,
+    "word": "journey",
+    "kind": "scene",
+    "cn": "旅行"
+  },
+  {
+    "index": 1313,
+    "word": "stomach",
+    "kind": "scene",
+    "cn": "胃"
+  },
+  {
+    "index": 1314,
+    "word": "divorce",
+    "kind": "scene",
+    "cn": "离婚"
+  },
+  {
+    "index": 1315,
+    "word": "funeral",
+    "kind": "scene",
+    "cn": "葬礼"
+  },
+  {
+    "index": 1316,
+    "word": "football",
+    "kind": "scene",
+    "cn": "足球，橄榄球"
+  },
+  {
+    "index": 1317,
+    "word": "reality",
+    "kind": "scene",
+    "cn": "现实"
+  },
+  {
+    "index": 1318,
+    "word": "theory",
+    "kind": "scene",
+    "cn": "理论"
+  },
+  {
+    "index": 1319,
+    "word": "gate",
+    "kind": "scene",
+    "cn": "大门"
+  },
+  {
+    "index": 1320,
+    "word": "spread",
+    "kind": "scene",
+    "cn": "展开，伸开"
+  },
+  {
+    "index": 1321,
+    "word": "japanese",
+    "kind": "scene",
+    "cn": "日本的"
+  },
+  {
+    "index": 1322,
+    "word": "sudden",
+    "kind": "scene",
+    "cn": "突然的，意外的"
+  },
+  {
+    "index": 1323,
+    "word": "coat",
+    "kind": "scene",
+    "cn": "大衣"
+  },
+  {
+    "index": 1324,
+    "word": "spring",
+    "kind": "scene",
+    "cn": "春天"
+  },
+  {
+    "index": 1325,
+    "word": "page",
+    "kind": "scene",
+    "cn": "页"
+  },
+  {
+    "index": 1326,
+    "word": "castle",
+    "kind": "scene",
+    "cn": "城堡"
+  },
+  {
+    "index": 1327,
+    "word": "storm",
+    "kind": "scene",
+    "cn": "暴风雨"
+  },
+  {
+    "index": 1328,
+    "word": "personally",
+    "kind": "scene",
+    "cn": "亲自地"
+  },
+  {
+    "index": 1329,
+    "word": "artist",
+    "kind": "scene",
+    "cn": "艺术家， 画家"
+  },
+  {
+    "index": 1330,
+    "word": "hill",
+    "kind": "scene",
+    "cn": "小山"
+  },
+  {
+    "index": 1331,
+    "word": "permission",
+    "kind": "scene",
+    "cn": "许可， 允许"
+  },
+  {
+    "index": 1332,
+    "word": "expensive",
+    "kind": "scene",
+    "cn": "贵的"
+  },
+  {
+    "index": 1333,
+    "word": "forest",
+    "kind": "scene",
+    "cn": "森林"
+  },
+  {
+    "index": 1334,
+    "word": "regret",
+    "kind": "scene",
+    "cn": "遗憾"
+  },
+  {
+    "index": 1335,
+    "word": "lesson",
+    "kind": "scene",
+    "cn": "课"
+  },
+  {
+    "index": 1336,
+    "word": "subject",
+    "kind": "scene",
+    "cn": "主题"
+  },
+  {
+    "index": 1337,
+    "word": "legal",
+    "kind": "scene",
+    "cn": "法律的"
+  },
+  {
+    "index": 1338,
+    "word": "ill",
+    "kind": "scene",
+    "cn": "有病"
+  },
+  {
+    "index": 1339,
+    "word": "owner",
+    "kind": "scene",
+    "cn": "所有者"
+  },
+  {
+    "index": 1340,
+    "word": "loss",
+    "kind": "scene",
+    "cn": "减少"
+  },
+  {
+    "index": 1341,
+    "word": "secretary",
+    "kind": "scene",
+    "cn": "秘书"
+  },
+  {
+    "index": 1342,
+    "word": "likely",
+    "kind": "glyph",
+    "cn": "很可能的"
+  },
+  {
+    "index": 1343,
+    "word": "rent",
+    "kind": "scene",
+    "cn": "租借，租用"
+  },
+  {
+    "index": 1344,
+    "word": "connection",
+    "kind": "scene",
+    "cn": "连接"
+  },
+  {
+    "index": 1345,
+    "word": "assistant",
+    "kind": "scene",
+    "cn": "助理的， 辅助的"
+  },
+  {
+    "index": 1346,
+    "word": "painting",
+    "kind": "scene",
+    "cn": "绘画"
+  },
+  {
+    "index": 1347,
+    "word": "rush",
+    "kind": "scene",
+    "cn": "冲进"
+  },
+  {
+    "index": 1348,
+    "word": "foreign",
+    "kind": "scene",
+    "cn": "外国的"
+  },
+  {
+    "index": 1349,
+    "word": "rough",
+    "kind": "scene",
+    "cn": "粗糙的"
+  },
+  {
+    "index": 1350,
+    "word": "century",
+    "kind": "scene",
+    "cn": "世纪，百年"
+  },
+  {
+    "index": 1351,
+    "word": "pair",
+    "kind": "scene",
+    "cn": "一对，一双，一副"
+  },
+  {
+    "index": 1352,
+    "word": "pocket",
+    "kind": "scene",
+    "cn": "口袋"
+  },
+  {
+    "index": 1353,
+    "word": "farm",
+    "kind": "scene",
+    "cn": "农场"
+  },
+  {
+    "index": 1354,
+    "word": "bike",
+    "kind": "scene",
+    "cn": "自行车"
+  },
+  {
+    "index": 1355,
+    "word": "obvious",
+    "kind": "scene",
+    "cn": "明显的"
+  },
+  {
+    "index": 1356,
+    "word": "professional",
+    "kind": "scene",
+    "cn": "职业的"
+  },
+  {
+    "index": 1357,
+    "word": "goodness",
+    "kind": "scene",
+    "cn": "int. 天哪"
+  },
+  {
+    "index": 1358,
+    "word": "university",
+    "kind": "scene",
+    "cn": "大学"
+  },
+  {
+    "index": 1359,
+    "word": "europe",
+    "kind": "scene",
+    "cn": "欧洲"
+  },
+  {
+    "index": 1360,
+    "word": "ruin",
+    "kind": "scene",
+    "cn": "废墟"
+  },
+  {
+    "index": 1361,
+    "word": "winter",
+    "kind": "scene",
+    "cn": "冬天"
+  },
+  {
+    "index": 1362,
+    "word": "tongue",
+    "kind": "scene",
+    "cn": "舌头"
+  },
+  {
+    "index": 1363,
+    "word": "cancer",
+    "kind": "scene",
+    "cn": "癌症"
+  },
+  {
+    "index": 1364,
+    "word": "ocean",
+    "kind": "scene",
+    "cn": "洋， 海洋"
+  },
+  {
+    "index": 1365,
+    "word": "tour",
+    "kind": "scene",
+    "cn": "n&"
+  },
+  {
+    "index": 1366,
+    "word": "competition",
+    "kind": "scene",
+    "cn": "竞争"
+  },
+  {
+    "index": 1367,
+    "word": "boring",
+    "kind": "scene",
+    "cn": "无聊的"
+  },
+  {
+    "index": 1368,
+    "word": "plant",
+    "kind": "scene",
+    "cn": "植物"
+  },
+  {
+    "index": 1369,
+    "word": "bless",
+    "kind": "scene",
+    "cn": "祝福"
+  },
+  {
+    "index": 1370,
+    "word": "warning",
+    "kind": "scene",
+    "cn": "警告"
+  },
+  {
+    "index": 1371,
+    "word": "crash",
+    "kind": "scene",
+    "cn": "撞碎"
+  },
+  {
+    "index": 1372,
+    "word": "silver",
+    "kind": "scene",
+    "cn": "镀银"
+  },
+  {
+    "index": 1373,
+    "word": "defense",
+    "kind": "scene",
+    "cn": "防卫，防护"
+  },
+  {
+    "index": 1374,
+    "word": "toilet",
+    "kind": "scene",
+    "cn": "厕所，盥洗室"
+  },
+  {
+    "index": 1375,
+    "word": "event",
+    "kind": "scene",
+    "cn": "事件，大事"
+  },
+  {
+    "index": 1376,
+    "word": "shape",
+    "kind": "scene",
+    "cn": "形状"
+  },
+  {
+    "index": 1377,
+    "word": "royal",
+    "kind": "scene",
+    "cn": "皇家的"
+  },
+  {
+    "index": 1378,
+    "word": "cheap",
+    "kind": "scene",
+    "cn": "便宜的"
+  },
+  {
+    "index": 1379,
+    "word": "downstairs",
+    "kind": "scene",
+    "cn": "在楼下"
+  },
+  {
+    "index": 1380,
+    "word": "invite",
+    "kind": "scene",
+    "cn": "邀请，招待"
+  },
+  {
+    "index": 1381,
+    "word": "fortune",
+    "kind": "scene",
+    "cn": "财富"
+  },
+  {
+    "index": 1382,
+    "word": "avoid",
+    "kind": "scene",
+    "cn": "避免"
+  },
+  {
+    "index": 1383,
+    "word": "familiar",
+    "kind": "scene",
+    "cn": "熟悉的"
+  },
+  {
+    "index": 1384,
+    "word": "telephone",
+    "kind": "scene",
+    "cn": "电话"
+  },
+  {
+    "index": 1385,
+    "word": "airport",
+    "kind": "scene",
+    "cn": "机场"
+  },
+  {
+    "index": 1386,
+    "word": "insurance",
+    "kind": "scene",
+    "cn": "保险"
+  },
+  {
+    "index": 1387,
+    "word": "scare",
+    "kind": "scene",
+    "cn": "惊吓"
+  },
+  {
+    "index": 1388,
+    "word": "pleased",
+    "kind": "scene",
+    "cn": "高兴的"
+  },
+  {
+    "index": 1389,
+    "word": "period",
+    "kind": "scene",
+    "cn": "周期，期间"
+  },
+  {
+    "index": 1390,
+    "word": "political",
+    "kind": "scene",
+    "cn": "政治的"
+  },
+  {
+    "index": 1391,
+    "word": "player",
+    "kind": "scene",
+    "cn": "选手， 队员"
+  },
+  {
+    "index": 1392,
+    "word": "repeat",
+    "kind": "scene",
+    "cn": "重复"
+  },
+  {
+    "index": 1393,
+    "word": "statement",
+    "kind": "scene",
+    "cn": "陈述， 声明"
+  },
+  {
+    "index": 1394,
+    "word": "suck",
+    "kind": "scene",
+    "cn": "吸吮"
+  },
+  {
+    "index": 1395,
+    "word": "china",
+    "kind": "scene",
+    "cn": "中国"
+  },
+  {
+    "index": 1396,
+    "word": "delicious",
+    "kind": "scene",
+    "cn": "美味的"
+  },
+  {
+    "index": 1397,
+    "word": "particular",
+    "kind": "glyph",
+    "cn": "特定的， 某一的"
+  },
+  {
+    "index": 1398,
+    "word": "proper",
+    "kind": "scene",
+    "cn": "适当的"
+  },
+  {
+    "index": 1399,
+    "word": "bath",
+    "kind": "scene",
+    "cn": "沐浴"
+  },
+  {
+    "index": 1400,
+    "word": "knowledge",
+    "kind": "scene",
+    "cn": "知识，学问"
+  },
+  {
+    "index": 1401,
+    "word": "celebrate",
+    "kind": "scene",
+    "cn": "庆祝"
+  },
+  {
+    "index": 1402,
+    "word": "map",
+    "kind": "scene",
+    "cn": "地图"
+  },
+  {
+    "index": 1403,
+    "word": "eventually",
+    "kind": "scene",
+    "cn": "最后，终于"
+  },
+  {
+    "index": 1404,
+    "word": "pity",
+    "kind": "scene",
+    "cn": "怜悯，同情"
+  },
+  {
+    "index": 1405,
+    "word": "ashamed",
+    "kind": "scene",
+    "cn": "惭愧的，感到难为情的"
+  },
+  {
+    "index": 1406,
+    "word": "assume",
+    "kind": "scene",
+    "cn": "假定"
+  },
+  {
+    "index": 1407,
+    "word": "rise",
+    "kind": "scene",
+    "cn": "升起， 上升"
+  },
+  {
+    "index": 1408,
+    "word": "request",
+    "kind": "scene",
+    "cn": "请求"
+  },
+  {
+    "index": 1409,
+    "word": "data",
+    "kind": "scene",
+    "cn": "数据"
+  },
+  {
+    "index": 1410,
+    "word": "per",
+    "kind": "scene",
+    "cn": "每"
+  },
+  {
+    "index": 1411,
+    "word": "positive",
+    "kind": "scene",
+    "cn": "积极的， 正面的"
+  },
+  {
+    "index": 1412,
+    "word": "direction",
+    "kind": "scene",
+    "cn": "方向"
+  },
+  {
+    "index": 1413,
+    "word": "useless",
+    "kind": "scene",
+    "cn": "无用的"
+  },
+  {
+    "index": 1414,
+    "word": "meal",
+    "kind": "scene",
+    "cn": "一餐，一顿饭"
+  },
+  {
+    "index": 1415,
+    "word": "deliver",
+    "kind": "scene",
+    "cn": "交付"
+  },
+  {
+    "index": 1416,
+    "word": "temple",
+    "kind": "scene",
+    "cn": "庙宇"
+  },
+  {
+    "index": 1417,
+    "word": "scary",
+    "kind": "scene",
+    "cn": "恐怖的， 吓人的"
+  },
+  {
+    "index": 1418,
+    "word": "regular",
+    "kind": "scene",
+    "cn": "规则的"
+  },
+  {
+    "index": 1419,
+    "word": "official",
+    "kind": "scene",
+    "cn": "官方的， 政府的"
+  },
+  {
+    "index": 1420,
+    "word": "jacket",
+    "kind": "scene",
+    "cn": "夹克衫"
+  },
+  {
+    "index": 1421,
+    "word": "switch",
+    "kind": "scene",
+    "cn": "转换"
+  },
+  {
+    "index": 1422,
+    "word": "chase",
+    "kind": "scene",
+    "cn": "追赶"
+  },
+  {
+    "index": 1423,
+    "word": "role",
+    "kind": "scene",
+    "cn": "角色"
+  },
+  {
+    "index": 1424,
+    "word": "badly",
+    "kind": "glyph",
+    "cn": "非常，很"
+  },
+  {
+    "index": 1425,
+    "word": "tall",
+    "kind": "scene",
+    "cn": "高的"
+  },
+  {
+    "index": 1426,
+    "word": "affair",
+    "kind": "scene",
+    "cn": "事情"
+  },
+  {
+    "index": 1427,
+    "word": "television",
+    "kind": "scene",
+    "cn": "电视，电视机"
+  },
+  {
+    "index": 1428,
+    "word": "shock",
+    "kind": "scene",
+    "cn": "震动， 冲击"
+  },
+  {
+    "index": 1429,
+    "word": "golden",
+    "kind": "scene",
+    "cn": "金色的，黄金般的"
+  },
+  {
+    "index": 1430,
+    "word": "suffer",
+    "kind": "scene",
+    "cn": "遭受"
+  },
+  {
+    "index": 1431,
+    "word": "wherever",
+    "kind": "glyph",
+    "cn": "无论什么地方"
+  },
+  {
+    "index": 1432,
+    "word": "appear",
+    "kind": "scene",
+    "cn": "出现"
+  },
+  {
+    "index": 1433,
+    "word": "chocolate",
+    "kind": "scene",
+    "cn": "巧克力"
+  },
+  {
+    "index": 1434,
+    "word": "clever",
+    "kind": "scene",
+    "cn": "聪明的"
+  },
+  {
+    "index": 1435,
+    "word": "mercy",
+    "kind": "scene",
+    "cn": "仁慈，宽容"
+  },
+  {
+    "index": 1436,
+    "word": "trap",
+    "kind": "scene",
+    "cn": "诱捕"
+  },
+  {
+    "index": 1437,
+    "word": "bang",
+    "kind": "scene",
+    "cn": "刘海"
+  },
+  {
+    "index": 1438,
+    "word": "poison",
+    "kind": "scene",
+    "cn": "污染"
+  },
+  {
+    "index": 1439,
+    "word": "yourselves",
+    "kind": "scene",
+    "cn": "你们自己"
+  },
+  {
+    "index": 1440,
+    "word": "mystery",
+    "kind": "scene",
+    "cn": "秘密， 神秘的事物"
+  },
+  {
+    "index": 1441,
+    "word": "wound",
+    "kind": "scene",
+    "cn": "创伤，伤口"
+  },
+  {
+    "index": 1442,
+    "word": "traffic",
+    "kind": "scene",
+    "cn": "交通"
+  },
+  {
+    "index": 1443,
+    "word": "courage",
+    "kind": "scene",
+    "cn": "勇气"
+  },
+  {
+    "index": 1444,
+    "word": "hunt",
+    "kind": "scene",
+    "cn": "打猎"
+  },
+  {
+    "index": 1445,
+    "word": "indian",
+    "kind": "scene",
+    "cn": "印度的"
+  },
+  {
+    "index": 1446,
+    "word": "rat",
+    "kind": "scene",
+    "cn": "鼠"
+  },
+  {
+    "index": 1447,
+    "word": "italian",
+    "kind": "scene",
+    "cn": "意大利的"
+  },
+  {
+    "index": 1448,
+    "word": "disease",
+    "kind": "scene",
+    "cn": "病， 疾病"
+  },
+  {
+    "index": 1449,
+    "word": "winner",
+    "kind": "scene",
+    "cn": "胜利者"
+  },
+  {
+    "index": 1450,
+    "word": "appointment",
+    "kind": "scene",
+    "cn": "约会"
+  },
+  {
+    "index": 1451,
+    "word": "monday",
+    "kind": "scene",
+    "cn": "星期一"
+  },
+  {
+    "index": 1452,
+    "word": "physical",
+    "kind": "scene",
+    "cn": "物理的"
+  },
+  {
+    "index": 1453,
+    "word": "nation",
+    "kind": "scene",
+    "cn": "国家"
+  },
+  {
+    "index": 1454,
+    "word": "healthy",
+    "kind": "scene",
+    "cn": "健康的"
+  },
+  {
+    "index": 1455,
+    "word": "victory",
+    "kind": "scene",
+    "cn": "胜利"
+  },
+  {
+    "index": 1456,
+    "word": "disgusting",
+    "kind": "scene",
+    "cn": "令人厌恶的"
+  },
+  {
+    "index": 1457,
+    "word": "palace",
+    "kind": "scene",
+    "cn": "宫殿"
+  },
+  {
+    "index": 1458,
+    "word": "below",
+    "kind": "scene",
+    "cn": "在下面，在较低处"
+  },
+  {
+    "index": 1459,
+    "word": "shopping",
+    "kind": "scene",
+    "cn": "购物，买东西"
+  },
+  {
+    "index": 1460,
+    "word": "march",
+    "kind": "scene",
+    "cn": "三月"
+  },
+  {
+    "index": 1461,
+    "word": "midnight",
+    "kind": "scene",
+    "cn": "午夜，半夜12点钟"
+  },
+  {
+    "index": 1462,
+    "word": "advantage",
+    "kind": "scene",
+    "cn": "优点， 好处， 优势"
+  },
+  {
+    "index": 1463,
+    "word": "pure",
+    "kind": "scene",
+    "cn": "纯的"
+  },
+  {
+    "index": 1464,
+    "word": "india",
+    "kind": "scene",
+    "cn": "印度"
+  },
+  {
+    "index": 1465,
+    "word": "aside",
+    "kind": "scene",
+    "cn": "离开，撇开"
+  },
+  {
+    "index": 1466,
+    "word": "mail",
+    "kind": "scene",
+    "cn": "邮件"
+  },
+  {
+    "index": 1467,
+    "word": "dawn",
+    "kind": "scene",
+    "cn": "黎明"
+  },
+  {
+    "index": 1468,
+    "word": "effect",
+    "kind": "scene",
+    "cn": "影响"
+  },
+  {
+    "index": 1469,
+    "word": "spell",
+    "kind": "scene",
+    "cn": "咒语， 符咒"
+  },
+  {
+    "index": 1470,
+    "word": "wood",
+    "kind": "scene",
+    "cn": "木材"
+  },
+  {
+    "index": 1471,
+    "word": "awake",
+    "kind": "scene",
+    "cn": "醒着的"
+  },
+  {
+    "index": 1472,
+    "word": "vacation",
+    "kind": "scene",
+    "cn": "假期"
+  },
+  {
+    "index": 1473,
+    "word": "modern",
+    "kind": "scene",
+    "cn": "现代的，近代的"
+  },
+  {
+    "index": 1474,
+    "word": "firm",
+    "kind": "scene",
+    "cn": "坚实的， 结实的"
+  },
+  {
+    "index": 1475,
+    "word": "talent",
+    "kind": "scene",
+    "cn": "天资， 才能"
+  },
+  {
+    "index": 1476,
+    "word": "piano",
+    "kind": "scene",
+    "cn": "钢琴"
+  },
+  {
+    "index": 1477,
+    "word": "license",
+    "kind": "scene",
+    "cn": "执照，许可证"
+  },
+  {
+    "index": 1478,
+    "word": "honour",
+    "kind": "scene",
+    "cn": "荣誉"
+  },
+  {
+    "index": 1479,
+    "word": "concern",
+    "kind": "scene",
+    "cn": "涉及，关系到"
+  },
+  {
+    "index": 1480,
+    "word": "available",
+    "kind": "scene",
+    "cn": "可获得的"
+  },
+  {
+    "index": 1481,
+    "word": "factory",
+    "kind": "scene",
+    "cn": "工厂"
+  },
+  {
+    "index": 1482,
+    "word": "value",
+    "kind": "scene",
+    "cn": "值"
+  },
+  {
+    "index": 1483,
+    "word": "central",
+    "kind": "scene",
+    "cn": "中心的"
+  },
+  {
+    "index": 1484,
+    "word": "union",
+    "kind": "scene",
+    "cn": "联盟，协会"
+  },
+  {
+    "index": 1485,
+    "word": "studio",
+    "kind": "scene",
+    "cn": "工作室"
+  },
+  {
+    "index": 1486,
+    "word": "media",
+    "kind": "scene",
+    "cn": "媒体"
+  },
+  {
+    "index": 1487,
+    "word": "taxi",
+    "kind": "scene",
+    "cn": "出租汽车"
+  },
+  {
+    "index": 1488,
+    "word": "iron",
+    "kind": "scene",
+    "cn": "熨斗"
+  },
+  {
+    "index": 1489,
+    "word": "desire",
+    "kind": "scene",
+    "cn": "欲望"
+  },
+  {
+    "index": 1490,
+    "word": "rob",
+    "kind": "scene",
+    "cn": "抢劫"
+  },
+  {
+    "index": 1491,
+    "word": "pride",
+    "kind": "scene",
+    "cn": "自豪"
+  },
+  {
+    "index": 1492,
+    "word": "swim",
+    "kind": "scene",
+    "cn": "游泳"
+  },
+  {
+    "index": 1493,
+    "word": "christian",
+    "kind": "scene",
+    "cn": "基督徒，信徒"
+  },
+  {
+    "index": 1494,
+    "word": "hook",
+    "kind": "scene",
+    "cn": "挂钩，吊钩"
+  },
+  {
+    "index": 1495,
+    "word": "protection",
+    "kind": "scene",
+    "cn": "保护"
+  },
+  {
+    "index": 1496,
+    "word": "treatment",
+    "kind": "scene",
+    "cn": "治疗，疗法"
+  },
+  {
+    "index": 1497,
+    "word": "metal",
+    "kind": "scene",
+    "cn": "金属"
+  },
+  {
+    "index": 1498,
+    "word": "disappear",
+    "kind": "scene",
+    "cn": "消失"
+  },
+  {
+    "index": 1499,
+    "word": "grateful",
+    "kind": "scene",
+    "cn": "感谢的"
+  },
+  {
+    "index": 1500,
+    "word": "extremely",
+    "kind": "glyph",
+    "cn": "非常，极其"
+  },
+  {
+    "index": 1501,
+    "word": "treasure",
+    "kind": "scene",
+    "cn": "财富，财产"
+  },
+  {
+    "index": 1502,
+    "word": "rescue",
+    "kind": "scene",
+    "cn": "营救"
+  },
+  {
+    "index": 1503,
+    "word": "result",
+    "kind": "scene",
+    "cn": "结果"
+  },
+  {
+    "index": 1504,
+    "word": "suffering",
+    "kind": "scene",
+    "cn": "受难"
+  },
+  {
+    "index": 1505,
+    "word": "text",
+    "kind": "scene",
+    "cn": "文本"
+  },
+  {
+    "index": 1506,
+    "word": "remove",
+    "kind": "scene",
+    "cn": "移动，迁移"
+  },
+  {
+    "index": 1507,
+    "word": "performance",
+    "kind": "scene",
+    "cn": "性能"
+  },
+  {
+    "index": 1508,
+    "word": "rate",
+    "kind": "scene",
+    "cn": "比率，率"
+  },
+  {
+    "index": 1509,
+    "word": "deeply",
+    "kind": "scene",
+    "cn": "深刻地"
+  },
+  {
+    "index": 1510,
+    "word": "scream",
+    "kind": "scene",
+    "cn": "尖叫"
+  },
+  {
+    "index": 1511,
+    "word": "desert",
+    "kind": "scene",
+    "cn": "遗弃"
+  },
+  {
+    "index": 1512,
+    "word": "vehicle",
+    "kind": "scene",
+    "cn": "车辆"
+  },
+  {
+    "index": 1513,
+    "word": "illegal",
+    "kind": "scene",
+    "cn": "非法的"
+  },
+  {
+    "index": 1514,
+    "word": "unbelievable",
+    "kind": "scene",
+    "cn": "难以置信的"
+  },
+  {
+    "index": 1515,
+    "word": "zero",
+    "kind": "scene",
+    "cn": "零点，零度 num. 零"
+  },
+  {
+    "index": 1516,
+    "word": "curious",
+    "kind": "scene",
+    "cn": "好奇的，有求知欲的"
+  },
+  {
+    "index": 1517,
+    "word": "candy",
+    "kind": "scene",
+    "cn": "糖果"
+  },
+  {
+    "index": 1518,
+    "word": "bone",
+    "kind": "scene",
+    "cn": "骨"
+  },
+  {
+    "index": 1519,
+    "word": "edge",
+    "kind": "scene",
+    "cn": "边缘"
+  },
+  {
+    "index": 1520,
+    "word": "load",
+    "kind": "scene",
+    "cn": "负载，负荷"
+  },
+  {
+    "index": 1521,
+    "word": "boom",
+    "kind": "scene",
+    "cn": "使兴旺"
+  },
+  {
+    "index": 1522,
+    "word": "former",
+    "kind": "scene",
+    "cn": "从前的，前者的"
+  },
+  {
+    "index": 1523,
+    "word": "holiday",
+    "kind": "scene",
+    "cn": "节日"
+  },
+  {
+    "index": 1524,
+    "word": "arrive",
+    "kind": "scene",
+    "cn": "到达"
+  },
+  {
+    "index": 1525,
+    "word": "tip",
+    "kind": "scene",
+    "cn": "给小费"
+  },
+  {
+    "index": 1526,
+    "word": "fail",
+    "kind": "scene",
+    "cn": "失败，不及格"
+  },
+  {
+    "index": 1527,
+    "word": "bride",
+    "kind": "scene",
+    "cn": "新娘"
+  },
+  {
+    "index": 1528,
+    "word": "penny",
+    "kind": "scene",
+    "cn": "便士， 分"
+  },
+  {
+    "index": 1529,
+    "word": "friendship",
+    "kind": "scene",
+    "cn": "友谊"
+  },
+  {
+    "index": 1530,
+    "word": "desperate",
+    "kind": "glyph",
+    "cn": "不顾一切的"
+  },
+  {
+    "index": 1531,
+    "word": "refuse",
+    "kind": "scene",
+    "cn": "垃圾"
+  },
+  {
+    "index": 1532,
+    "word": "solve",
+    "kind": "scene",
+    "cn": "解决， 处理"
+  },
+  {
+    "index": 1533,
+    "word": "theme",
+    "kind": "scene",
+    "cn": "主题， 题目"
+  },
+  {
+    "index": 1534,
+    "word": "loving",
+    "kind": "scene",
+    "cn": "爱的"
+  },
+  {
+    "index": 1535,
+    "word": "properly",
+    "kind": "scene",
+    "cn": "适当地"
+  },
+  {
+    "index": 1536,
+    "word": "surface",
+    "kind": "scene",
+    "cn": "表面"
+  },
+  {
+    "index": 1537,
+    "word": "false",
+    "kind": "scene",
+    "cn": "错误的"
+  },
+  {
+    "index": 1538,
+    "word": "cast",
+    "kind": "scene",
+    "cn": "投，抛"
+  },
+  {
+    "index": 1539,
+    "word": "junior",
+    "kind": "scene",
+    "cn": "年少的"
+  },
+  {
+    "index": 1540,
+    "word": "silent",
+    "kind": "scene",
+    "cn": "沉默的"
+  },
+  {
+    "index": 1541,
+    "word": "germany",
+    "kind": "scene",
+    "cn": "德国"
+  },
+  {
+    "index": 1542,
+    "word": "africa",
+    "kind": "scene",
+    "cn": "非洲"
+  },
+  {
+    "index": 1543,
+    "word": "intelligence",
+    "kind": "scene",
+    "cn": "智力"
+  },
+  {
+    "index": 1544,
+    "word": "borrow",
+    "kind": "scene",
+    "cn": "借"
+  },
+  {
+    "index": 1545,
+    "word": "popular",
+    "kind": "scene",
+    "cn": "流行的，通俗的"
+  },
+  {
+    "index": 1546,
+    "word": "warn",
+    "kind": "scene",
+    "cn": "警告，提醒"
+  },
+  {
+    "index": 1547,
+    "word": "dust",
+    "kind": "scene",
+    "cn": "灰尘"
+  },
+  {
+    "index": 1548,
+    "word": "stranger",
+    "kind": "scene",
+    "cn": "陌生人"
+  },
+  {
+    "index": 1549,
+    "word": "tear",
+    "kind": "scene",
+    "cn": "扯破， 撕开"
+  },
+  {
+    "index": 1550,
+    "word": "internet",
+    "kind": "scene",
+    "cn": "互联网"
+  },
+  {
+    "index": 1551,
+    "word": "therefore",
+    "kind": "glyph",
+    "cn": "因此， 所以"
+  },
+  {
+    "index": 1552,
+    "word": "technology",
+    "kind": "scene",
+    "cn": "技术"
+  },
+  {
+    "index": 1553,
+    "word": "toast",
+    "kind": "scene",
+    "cn": "烘， 烤"
+  },
+  {
+    "index": 1554,
+    "word": "wise",
+    "kind": "scene",
+    "cn": "明智的"
+  },
+  {
+    "index": 1555,
+    "word": "april",
+    "kind": "scene",
+    "cn": "四月"
+  },
+  {
+    "index": 1556,
+    "word": "wolf",
+    "kind": "scene",
+    "cn": "狼"
+  },
+  {
+    "index": 1557,
+    "word": "precious",
+    "kind": "scene",
+    "cn": "宝贵的"
+  },
+  {
+    "index": 1558,
+    "word": "coast",
+    "kind": "scene",
+    "cn": "滑行"
+  },
+  {
+    "index": 1559,
+    "word": "material",
+    "kind": "scene",
+    "cn": "物质的， 实际的"
+  },
+  {
+    "index": 1560,
+    "word": "uniform",
+    "kind": "glyph",
+    "cn": "相同的， 一致的"
+  },
+  {
+    "index": 1561,
+    "word": "exchange",
+    "kind": "scene",
+    "cn": "调换，"
+  },
+  {
+    "index": 1562,
+    "word": "convince",
+    "kind": "scene",
+    "cn": "说服"
+  },
+  {
+    "index": 1563,
+    "word": "beast",
+    "kind": "scene",
+    "cn": "野兽"
+  },
+  {
+    "index": 1564,
+    "word": "drag",
+    "kind": "scene",
+    "cn": "拖累"
+  },
+  {
+    "index": 1565,
+    "word": "cab",
+    "kind": "scene",
+    "cn": "驾驶室"
+  },
+  {
+    "index": 1566,
+    "word": "ordinary",
+    "kind": "scene",
+    "cn": "普通的"
+  },
+  {
+    "index": 1567,
+    "word": "successful",
+    "kind": "scene",
+    "cn": "成功的"
+  },
+  {
+    "index": 1568,
+    "word": "japan",
+    "kind": "scene",
+    "cn": "日本"
+  },
+  {
+    "index": 1569,
+    "word": "creature",
+    "kind": "scene",
+    "cn": "生物， 动物， 人"
+  },
+  {
+    "index": 1570,
+    "word": "fourth",
+    "kind": "scene",
+    "cn": "第四"
+  },
+  {
+    "index": 1571,
+    "word": "separate",
+    "kind": "scene",
+    "cn": "使分离"
+  },
+  {
+    "index": 1572,
+    "word": "exact",
+    "kind": "scene",
+    "cn": "准确的，精密的"
+  },
+  {
+    "index": 1573,
+    "word": "goal",
+    "kind": "scene",
+    "cn": "射门"
+  },
+  {
+    "index": 1574,
+    "word": "expert",
+    "kind": "scene",
+    "cn": "熟练的"
+  },
+  {
+    "index": 1575,
+    "word": "direct",
+    "kind": "scene",
+    "cn": "直接的"
+  },
+  {
+    "index": 1576,
+    "word": "score",
+    "kind": "scene",
+    "cn": "分数"
+  },
+  {
+    "index": 1577,
+    "word": "row",
+    "kind": "scene",
+    "cn": "行，排"
+  },
+  {
+    "index": 1578,
+    "word": "twenty",
+    "kind": "scene",
+    "cn": "二十"
+  },
+  {
+    "index": 1579,
+    "word": "receive",
+    "kind": "scene",
+    "cn": "收到"
+  },
+  {
+    "index": 1580,
+    "word": "section",
+    "kind": "scene",
+    "cn": "截面"
+  },
+  {
+    "index": 1581,
+    "word": "pilot",
+    "kind": "scene",
+    "cn": "飞行员"
+  },
+  {
+    "index": 1582,
+    "word": "darkness",
+    "kind": "scene",
+    "cn": "黑暗"
+  },
+  {
+    "index": 1583,
+    "word": "sale",
+    "kind": "scene",
+    "cn": "特价销售"
+  },
+  {
+    "index": 1584,
+    "word": "cure",
+    "kind": "scene",
+    "cn": "治疗"
+  },
+  {
+    "index": 1585,
+    "word": "spoken",
+    "kind": "scene",
+    "cn": "口头的， 口语的"
+  },
+  {
+    "index": 1586,
+    "word": "rare",
+    "kind": "scene",
+    "cn": "稀有的"
+  },
+  {
+    "index": 1587,
+    "word": "grade",
+    "kind": "scene",
+    "cn": "年级"
+  },
+  {
+    "index": 1588,
+    "word": "wide",
+    "kind": "scene",
+    "cn": "广泛的"
+  },
+  {
+    "index": 1589,
+    "word": "tower",
+    "kind": "scene",
+    "cn": "塔"
+  },
+  {
+    "index": 1590,
+    "word": "solution",
+    "kind": "scene",
+    "cn": "解决， 解答， 解决办法"
+  },
+  {
+    "index": 1591,
+    "word": "schedule",
+    "kind": "scene",
+    "cn": "工作计划"
+  },
+  {
+    "index": 1592,
+    "word": "wheel",
+    "kind": "scene",
+    "cn": "车轮"
+  },
+  {
+    "index": 1593,
+    "word": "fruit",
+    "kind": "scene",
+    "cn": "水果"
+  },
+  {
+    "index": 1594,
+    "word": "sacrifice",
+    "kind": "scene",
+    "cn": "牺牲"
+  },
+  {
+    "index": 1595,
+    "word": "range",
+    "kind": "scene",
+    "cn": "范围"
+  },
+  {
+    "index": 1596,
+    "word": "button",
+    "kind": "scene",
+    "cn": "按钮"
+  },
+  {
+    "index": 1597,
+    "word": "pie",
+    "kind": "scene",
+    "cn": "馅饼"
+  },
+  {
+    "index": 1598,
+    "word": "effort",
+    "kind": "scene",
+    "cn": "努力"
+  },
+  {
+    "index": 1599,
+    "word": "youth",
+    "kind": "scene",
+    "cn": "青年"
+  },
+  {
+    "index": 1600,
+    "word": "garage",
+    "kind": "scene",
+    "cn": "车库"
+  },
+  {
+    "index": 1601,
+    "word": "parking",
+    "kind": "scene",
+    "cn": "停车"
+  },
+  {
+    "index": 1602,
+    "word": "ambulance",
+    "kind": "scene",
+    "cn": "救护车"
+  },
+  {
+    "index": 1603,
+    "word": "progress",
+    "kind": "scene",
+    "cn": "进步，发展"
+  },
+  {
+    "index": 1604,
+    "word": "unusual",
+    "kind": "scene",
+    "cn": "不平常的， 少有的"
+  },
+  {
+    "index": 1605,
+    "word": "stairs",
+    "kind": "scene",
+    "cn": "楼梯"
+  },
+  {
+    "index": 1606,
+    "word": "campaign",
+    "kind": "scene",
+    "cn": "作战"
+  },
+  {
+    "index": 1607,
+    "word": "reporter",
+    "kind": "scene",
+    "cn": "记者"
+  },
+  {
+    "index": 1608,
+    "word": "equipment",
+    "kind": "scene",
+    "cn": "装备， 配备"
+  },
+  {
+    "index": 1609,
+    "word": "mass",
+    "kind": "scene",
+    "cn": "块，团"
+  },
+  {
+    "index": 1610,
+    "word": "alien",
+    "kind": "scene",
+    "cn": "外国的"
+  },
+  {
+    "index": 1611,
+    "word": "route",
+    "kind": "scene",
+    "cn": "路线， 路程"
+  },
+  {
+    "index": 1612,
+    "word": "defend",
+    "kind": "scene",
+    "cn": "辩护"
+  },
+  {
+    "index": 1613,
+    "word": "magazine",
+    "kind": "scene",
+    "cn": "杂志"
+  },
+  {
+    "index": 1614,
+    "word": "rude",
+    "kind": "scene",
+    "cn": "粗鲁的， 无礼的"
+  },
+  {
+    "index": 1615,
+    "word": "merry",
+    "kind": "scene",
+    "cn": "愉快的"
+  },
+  {
+    "index": 1616,
+    "word": "zone",
+    "kind": "scene",
+    "cn": "地带"
+  },
+  {
+    "index": 1617,
+    "word": "senior",
+    "kind": "scene",
+    "cn": "高级的"
+  },
+  {
+    "index": 1618,
+    "word": "freeze",
+    "kind": "scene",
+    "cn": "结冰，冻结"
+  },
+  {
+    "index": 1619,
+    "word": "emperor",
+    "kind": "scene",
+    "cn": "皇帝，君主"
+  },
+  {
+    "index": 1620,
+    "word": "incident",
+    "kind": "scene",
+    "cn": "事件，事变"
+  },
+  {
+    "index": 1621,
+    "word": "snake",
+    "kind": "scene",
+    "cn": "蛇"
+  },
+  {
+    "index": 1622,
+    "word": "mexico",
+    "kind": "scene",
+    "cn": "墨西哥"
+  },
+  {
+    "index": 1623,
+    "word": "actor",
+    "kind": "scene",
+    "cn": "男演员"
+  },
+  {
+    "index": 1624,
+    "word": "newspaper",
+    "kind": "scene",
+    "cn": "报纸"
+  },
+  {
+    "index": 1625,
+    "word": "sentence",
+    "kind": "scene",
+    "cn": "句子，命题"
+  },
+  {
+    "index": 1626,
+    "word": "leading",
+    "kind": "scene",
+    "cn": "领导的"
+  },
+  {
+    "index": 1627,
+    "word": "friendly",
+    "kind": "scene",
+    "cn": "友好的"
+  },
+  {
+    "index": 1628,
+    "word": "anger",
+    "kind": "scene",
+    "cn": "怒，愤怒"
+  },
+  {
+    "index": 1629,
+    "word": "spy",
+    "kind": "scene",
+    "cn": "侦察"
+  },
+  {
+    "index": 1630,
+    "word": "sharp",
+    "kind": "scene",
+    "cn": "急剧的"
+  },
+  {
+    "index": 1631,
+    "word": "shadow",
+    "kind": "scene",
+    "cn": "影子"
+  },
+  {
+    "index": 1632,
+    "word": "elevator",
+    "kind": "scene",
+    "cn": "电梯"
+  },
+  {
+    "index": 1633,
+    "word": "kingdom",
+    "kind": "scene",
+    "cn": "王国"
+  },
+  {
+    "index": 1634,
+    "word": "wave",
+    "kind": "scene",
+    "cn": "挥手示意"
+  },
+  {
+    "index": 1635,
+    "word": "attitude",
+    "kind": "scene",
+    "cn": "态度"
+  },
+  {
+    "index": 1636,
+    "word": "negative",
+    "kind": "scene",
+    "cn": "否定的"
+  },
+  {
+    "index": 1637,
+    "word": "screen",
+    "kind": "scene",
+    "cn": "屏，幕"
+  },
+  {
+    "index": 1638,
+    "word": "bored",
+    "kind": "scene",
+    "cn": "无聊的， 无趣的"
+  },
+  {
+    "index": 1639,
+    "word": "similar",
+    "kind": "scene",
+    "cn": "相似的"
+  },
+  {
+    "index": 1640,
+    "word": "understanding",
+    "kind": "scene",
+    "cn": "谅解，理解"
+  },
+  {
+    "index": 1641,
+    "word": "chain",
+    "kind": "scene",
+    "cn": "链"
+  },
+  {
+    "index": 1642,
+    "word": "collect",
+    "kind": "scene",
+    "cn": "收集"
+  },
+  {
+    "index": 1643,
+    "word": "writer",
+    "kind": "scene",
+    "cn": "作者， 作家"
+  },
+  {
+    "index": 1644,
+    "word": "empire",
+    "kind": "scene",
+    "cn": "帝国"
+  },
+  {
+    "index": 1645,
+    "word": "international",
+    "kind": "scene",
+    "cn": "国际组织"
+  },
+  {
+    "index": 1646,
+    "word": "hire",
+    "kind": "scene",
+    "cn": "雇用，租用"
+  },
+  {
+    "index": 1647,
+    "word": "hug",
+    "kind": "scene",
+    "cn": "拥抱"
+  },
+  {
+    "index": 1648,
+    "word": "design",
+    "kind": "scene",
+    "cn": "设计"
+  },
+  {
+    "index": 1649,
+    "word": "movement",
+    "kind": "scene",
+    "cn": "运动"
+  },
+  {
+    "index": 1650,
+    "word": "thunder",
+    "kind": "scene",
+    "cn": "雷"
+  },
+  {
+    "index": 1651,
+    "word": "object",
+    "kind": "scene",
+    "cn": "目标"
+  },
+  {
+    "index": 1652,
+    "word": "politics",
+    "kind": "scene",
+    "cn": "政治，政治学"
+  },
+  {
+    "index": 1653,
+    "word": "climb",
+    "kind": "scene",
+    "cn": "爬"
+  },
+  {
+    "index": 1654,
+    "word": "conference",
+    "kind": "scene",
+    "cn": "会议"
+  },
+  {
+    "index": 1655,
+    "word": "provide",
+    "kind": "scene",
+    "cn": "提供"
+  },
+  {
+    "index": 1656,
+    "word": "seek",
+    "kind": "scene",
+    "cn": "寻找， 追求"
+  },
+  {
+    "index": 1657,
+    "word": "earn",
+    "kind": "scene",
+    "cn": "赚，赚得"
+  },
+  {
+    "index": 1658,
+    "word": "trash",
+    "kind": "scene",
+    "cn": "垃圾， 废物"
+  },
+  {
+    "index": 1659,
+    "word": "valley",
+    "kind": "scene",
+    "cn": "山谷"
+  },
+  {
+    "index": 1660,
+    "word": "fashion",
+    "kind": "scene",
+    "cn": "流行款式， 时兴式样"
+  },
+  {
+    "index": 1661,
+    "word": "prize",
+    "kind": "scene",
+    "cn": "奖品"
+  },
+  {
+    "index": 1662,
+    "word": "debt",
+    "kind": "scene",
+    "cn": "债务"
+  },
+  {
+    "index": 1663,
+    "word": "wire",
+    "kind": "scene",
+    "cn": "电线"
+  },
+  {
+    "index": 1664,
+    "word": "approach",
+    "kind": "scene",
+    "cn": "方法"
+  },
+  {
+    "index": 1665,
+    "word": "percent",
+    "kind": "scene",
+    "cn": "百分比，百分率"
+  },
+  {
+    "index": 1666,
+    "word": "tail",
+    "kind": "scene",
+    "cn": "尾巴"
+  },
+  {
+    "index": 1667,
+    "word": "education",
+    "kind": "scene",
+    "cn": "教育"
+  },
+  {
+    "index": 1668,
+    "word": "library",
+    "kind": "scene",
+    "cn": "图书馆"
+  },
+  {
+    "index": 1669,
+    "word": "tank",
+    "kind": "scene",
+    "cn": "坦克"
+  },
+  {
+    "index": 1670,
+    "word": "authority",
+    "kind": "scene",
+    "cn": "权力，管辖权"
+  },
+  {
+    "index": 1671,
+    "word": "failure",
+    "kind": "scene",
+    "cn": "失败"
+  },
+  {
+    "index": 1672,
+    "word": "glory",
+    "kind": "scene",
+    "cn": "光荣，荣誉"
+  },
+  {
+    "index": 1673,
+    "word": "agency",
+    "kind": "scene",
+    "cn": "代理，中介"
+  },
+  {
+    "index": 1674,
+    "word": "border",
+    "kind": "scene",
+    "cn": "给…加上边， 围"
+  },
+  {
+    "index": 1675,
+    "word": "rope",
+    "kind": "scene",
+    "cn": "绳，绳索"
+  },
+  {
+    "index": 1676,
+    "word": "reputation",
+    "kind": "scene",
+    "cn": "名声，名誉"
+  },
+  {
+    "index": 1677,
+    "word": "yard",
+    "kind": "scene",
+    "cn": "院子"
+  },
+  {
+    "index": 1678,
+    "word": "lack",
+    "kind": "scene",
+    "cn": "缺乏"
+  },
+  {
+    "index": 1679,
+    "word": "actual",
+    "kind": "scene",
+    "cn": "真实的，实际的"
+  },
+  {
+    "index": 1680,
+    "word": "mental",
+    "kind": "scene",
+    "cn": "精神的"
+  },
+  {
+    "index": 1681,
+    "word": "salt",
+    "kind": "scene",
+    "cn": "盐"
+  },
+  {
+    "index": 1682,
+    "word": "flesh",
+    "kind": "scene",
+    "cn": "肉"
+  },
+  {
+    "index": 1683,
+    "word": "secure",
+    "kind": "scene",
+    "cn": "安全的"
+  },
+  {
+    "index": 1684,
+    "word": "federal",
+    "kind": "scene",
+    "cn": "联邦的"
+  },
+  {
+    "index": 1685,
+    "word": "sand",
+    "kind": "scene",
+    "cn": "沙"
+  },
+  {
+    "index": 1686,
+    "word": "reward",
+    "kind": "scene",
+    "cn": "报酬"
+  },
+  {
+    "index": 1687,
+    "word": "theater",
+    "kind": "scene",
+    "cn": "戏院， 剧场"
+  },
+  {
+    "index": 1688,
+    "word": "commit",
+    "kind": "scene",
+    "cn": "犯罪，做错事"
+  },
+  {
+    "index": 1689,
+    "word": "extraordinary",
+    "kind": "scene",
+    "cn": "非凡的"
+  },
+  {
+    "index": 1690,
+    "word": "opposite",
+    "kind": "scene",
+    "cn": "对面的，对立的，相反的"
+  },
+  {
+    "index": 1691,
+    "word": "chat",
+    "kind": "scene",
+    "cn": "n&"
+  },
+  {
+    "index": 1692,
+    "word": "bay",
+    "kind": "scene",
+    "cn": "海湾"
+  },
+  {
+    "index": 1693,
+    "word": "slip",
+    "kind": "scene",
+    "cn": "滑动"
+  },
+  {
+    "index": 1694,
+    "word": "disappointed",
+    "kind": "scene",
+    "cn": "失望的"
+  },
+  {
+    "index": 1695,
+    "word": "background",
+    "kind": "scene",
+    "cn": "背景"
+  },
+  {
+    "index": 1696,
+    "word": "garbage",
+    "kind": "scene",
+    "cn": "垃圾"
+  },
+  {
+    "index": 1697,
+    "word": "panic",
+    "kind": "scene",
+    "cn": "恐慌，惊慌"
+  },
+  {
+    "index": 1698,
+    "word": "belt",
+    "kind": "scene",
+    "cn": "地带， 地区"
+  },
+  {
+    "index": 1699,
+    "word": "agreement",
+    "kind": "scene",
+    "cn": "协议"
+  },
+  {
+    "index": 1700,
+    "word": "ability",
+    "kind": "scene",
+    "cn": "能力，能耐"
+  },
+  {
+    "index": 1701,
+    "word": "culture",
+    "kind": "scene",
+    "cn": "文化，文明"
+  },
+  {
+    "index": 1702,
+    "word": "task",
+    "kind": "scene",
+    "cn": "分派任务"
+  },
+  {
+    "index": 1703,
+    "word": "solid",
+    "kind": "scene",
+    "cn": "固体的"
+  },
+  {
+    "index": 1704,
+    "word": "doll",
+    "kind": "scene",
+    "cn": "洋娃娃"
+  },
+  {
+    "index": 1705,
+    "word": "intend",
+    "kind": "scene",
+    "cn": "想要， 打算"
+  },
+  {
+    "index": 1706,
+    "word": "district",
+    "kind": "scene",
+    "cn": "地区， 区域"
+  },
+  {
+    "index": 1707,
+    "word": "ignore",
+    "kind": "scene",
+    "cn": "驳回诉讼"
+  },
+  {
+    "index": 1708,
+    "word": "useful",
+    "kind": "scene",
+    "cn": "有用的，有益的"
+  },
+  {
+    "index": 1709,
+    "word": "attempt",
+    "kind": "scene",
+    "cn": "n&"
+  },
+  {
+    "index": 1710,
+    "word": "guarantee",
+    "kind": "scene",
+    "cn": "vt&"
+  },
+  {
+    "index": 1711,
+    "word": "gather",
+    "kind": "scene",
+    "cn": "收集"
+  },
+  {
+    "index": 1712,
+    "word": "policy",
+    "kind": "scene",
+    "cn": "政策，方针"
+  },
+  {
+    "index": 1713,
+    "word": "maid",
+    "kind": "scene",
+    "cn": "女仆"
+  },
+  {
+    "index": 1714,
+    "word": "childhood",
+    "kind": "scene",
+    "cn": "童年时期"
+  },
+  {
+    "index": 1715,
+    "word": "bow",
+    "kind": "scene",
+    "cn": "n&"
+  },
+  {
+    "index": 1716,
+    "word": "chick",
+    "kind": "scene",
+    "cn": "小鸡"
+  },
+  {
+    "index": 1717,
+    "word": "disaster",
+    "kind": "scene",
+    "cn": "灾难，灾祸"
+  },
+  {
+    "index": 1718,
+    "word": "revolution",
+    "kind": "scene",
+    "cn": "革命"
+  },
+  {
+    "index": 1719,
+    "word": "online",
+    "kind": "scene",
+    "cn": "在线的"
+  },
+  {
+    "index": 1720,
+    "word": "heavily",
+    "kind": "scene",
+    "cn": "沉重地"
+  },
+  {
+    "index": 1721,
+    "word": "coincidence",
+    "kind": "scene",
+    "cn": "巧合"
+  },
+  {
+    "index": 1722,
+    "word": "perform",
+    "kind": "scene",
+    "cn": "做， 履行， 完成"
+  },
+  {
+    "index": 1723,
+    "word": "thin",
+    "kind": "scene",
+    "cn": "瘦的"
+  },
+  {
+    "index": 1724,
+    "word": "identity",
+    "kind": "scene",
+    "cn": "身份"
+  },
+  {
+    "index": 1725,
+    "word": "potential",
+    "kind": "scene",
+    "cn": "潜能"
+  },
+  {
+    "index": 1726,
+    "word": "committee",
+    "kind": "scene",
+    "cn": "委员会"
+  },
+  {
+    "index": 1727,
+    "word": "dozen",
+    "kind": "scene",
+    "cn": "十二个，一打"
+  },
+  {
+    "index": 1728,
+    "word": "advance",
+    "kind": "scene",
+    "cn": "发展"
+  },
+  {
+    "index": 1729,
+    "word": "hunter",
+    "kind": "scene",
+    "cn": "猎人"
+  },
+  {
+    "index": 1730,
+    "word": "latest",
+    "kind": "scene",
+    "cn": "最近的"
+  },
+  {
+    "index": 1731,
+    "word": "swing",
+    "kind": "scene",
+    "cn": "摇摆"
+  },
+  {
+    "index": 1732,
+    "word": "capital",
+    "kind": "scene",
+    "cn": "首都，省会"
+  },
+  {
+    "index": 1733,
+    "word": "dirt",
+    "kind": "scene",
+    "cn": "污垢，泥土"
+  },
+  {
+    "index": 1734,
+    "word": "whistle",
+    "kind": "scene",
+    "cn": "口哨"
+  },
+  {
+    "index": 1735,
+    "word": "urgent",
+    "kind": "scene",
+    "cn": "紧急的"
+  },
+  {
+    "index": 1736,
+    "word": "explanation",
+    "kind": "scene",
+    "cn": "说明，解释"
+  },
+  {
+    "index": 1737,
+    "word": "unique",
+    "kind": "scene",
+    "cn": "独特的，稀罕的"
+  },
+  {
+    "index": 1738,
+    "word": "billion",
+    "kind": "scene",
+    "cn": "十亿"
+  },
+  {
+    "index": 1739,
+    "word": "production",
+    "kind": "scene",
+    "cn": "成果"
+  },
+  {
+    "index": 1740,
+    "word": "slave",
+    "kind": "scene",
+    "cn": "奴隶"
+  },
+  {
+    "index": 1741,
+    "word": "cruel",
+    "kind": "scene",
+    "cn": "残酷的，残忍的"
+  },
+  {
+    "index": 1742,
+    "word": "mask",
+    "kind": "scene",
+    "cn": "面具"
+  },
+  {
+    "index": 1743,
+    "word": "behave",
+    "kind": "scene",
+    "cn": "表现"
+  },
+  {
+    "index": 1744,
+    "word": "bury",
+    "kind": "scene",
+    "cn": "埋葬"
+  },
+  {
+    "index": 1745,
+    "word": "struggle",
+    "kind": "scene",
+    "cn": "奋斗，努力"
+  },
+  {
+    "index": 1746,
+    "word": "dish",
+    "kind": "scene",
+    "cn": "盘"
+  },
+  {
+    "index": 1747,
+    "word": "channel",
+    "kind": "scene",
+    "cn": "引导，开导"
+  },
+  {
+    "index": 1748,
+    "word": "swimming",
+    "kind": "scene",
+    "cn": "游泳"
+  },
+  {
+    "index": 1749,
+    "word": "daily",
+    "kind": "scene",
+    "cn": "日常的"
+  },
+  {
+    "index": 1750,
+    "word": "basement",
+    "kind": "scene",
+    "cn": "地下室"
+  },
+  {
+    "index": 1751,
+    "word": "quarter",
+    "kind": "scene",
+    "cn": "四分之一"
+  },
+  {
+    "index": 1752,
+    "word": "bound",
+    "kind": "scene",
+    "cn": "有义务的"
+  },
+  {
+    "index": 1753,
+    "word": "navy",
+    "kind": "scene",
+    "cn": "海军"
+  },
+  {
+    "index": 1754,
+    "word": "article",
+    "kind": "scene",
+    "cn": "文章"
+  },
+  {
+    "index": 1755,
+    "word": "guide",
+    "kind": "scene",
+    "cn": "指南"
+  },
+  {
+    "index": 1756,
+    "word": "quality",
+    "kind": "scene",
+    "cn": "优良的， 优质的"
+  },
+  {
+    "index": 1757,
+    "word": "cheer",
+    "kind": "scene",
+    "cn": "欢呼"
+  },
+  {
+    "index": 1758,
+    "word": "shoe",
+    "kind": "scene",
+    "cn": "鞋"
+  },
+  {
+    "index": 1759,
+    "word": "title",
+    "kind": "scene",
+    "cn": "冠军"
+  },
+  {
+    "index": 1760,
+    "word": "shy",
+    "kind": "scene",
+    "cn": "羞怯的"
+  },
+  {
+    "index": 1761,
+    "word": "punishment",
+    "kind": "scene",
+    "cn": "惩罚"
+  },
+  {
+    "index": 1762,
+    "word": "fever",
+    "kind": "scene",
+    "cn": "发烧，发热"
+  },
+  {
+    "index": 1763,
+    "word": "flash",
+    "kind": "scene",
+    "cn": "使闪光"
+  },
+  {
+    "index": 1764,
+    "word": "supply",
+    "kind": "scene",
+    "cn": "供给，补给"
+  },
+  {
+    "index": 1765,
+    "word": "sensitive",
+    "kind": "scene",
+    "cn": "敏感的"
+  },
+  {
+    "index": 1766,
+    "word": "dollar",
+    "kind": "scene",
+    "cn": "元"
+  },
+  {
+    "index": 1767,
+    "word": "demand",
+    "kind": "scene",
+    "cn": "要求"
+  },
+  {
+    "index": 1768,
+    "word": "museum",
+    "kind": "scene",
+    "cn": "博物馆"
+  },
+  {
+    "index": 1769,
+    "word": "unknown",
+    "kind": "scene",
+    "cn": "未知的"
+  },
+  {
+    "index": 1770,
+    "word": "adult",
+    "kind": "scene",
+    "cn": "发育成熟的"
+  },
+  {
+    "index": 1771,
+    "word": "steady",
+    "kind": "scene",
+    "cn": "稳定的"
+  },
+  {
+    "index": 1772,
+    "word": "package",
+    "kind": "scene",
+    "cn": "包，包裹"
+  },
+  {
+    "index": 1773,
+    "word": "thursday",
+    "kind": "scene",
+    "cn": "星期四"
+  },
+  {
+    "index": 1774,
+    "word": "possibility",
+    "kind": "glyph",
+    "cn": "可能性"
+  },
+  {
+    "index": 1775,
+    "word": "civil",
+    "kind": "scene",
+    "cn": "公民的"
+  },
+  {
+    "index": 1776,
+    "word": "june",
+    "kind": "scene",
+    "cn": "六月"
+  },
+  {
+    "index": 1777,
+    "word": "baseball",
+    "kind": "scene",
+    "cn": "棒球"
+  },
+  {
+    "index": 1778,
+    "word": "express",
+    "kind": "scene",
+    "cn": "表达"
+  },
+  {
+    "index": 1779,
+    "word": "tuesday",
+    "kind": "scene",
+    "cn": "星期二"
+  },
+  {
+    "index": 1780,
+    "word": "shine",
+    "kind": "scene",
+    "cn": "照耀"
+  },
+  {
+    "index": 1781,
+    "word": "argue",
+    "kind": "scene",
+    "cn": "争论， 争吵， 争辩"
+  },
+  {
+    "index": 1782,
+    "word": "collection",
+    "kind": "scene",
+    "cn": "采集，聚集"
+  },
+  {
+    "index": 1783,
+    "word": "accent",
+    "kind": "scene",
+    "cn": "口音"
+  },
+  {
+    "index": 1784,
+    "word": "embarrassed",
+    "kind": "scene",
+    "cn": "尴尬的， 为难的"
+  },
+  {
+    "index": 1785,
+    "word": "mobile",
+    "kind": "scene",
+    "cn": "可移动的"
+  },
+  {
+    "index": 1786,
+    "word": "customer",
+    "kind": "scene",
+    "cn": "顾客"
+  },
+  {
+    "index": 1787,
+    "word": "charity",
+    "kind": "scene",
+    "cn": "慈善， 施舍"
+  },
+  {
+    "index": 1788,
+    "word": "flag",
+    "kind": "scene",
+    "cn": "标记"
+  },
+  {
+    "index": 1789,
+    "word": "italy",
+    "kind": "scene",
+    "cn": "意大利"
+  },
+  {
+    "index": 1790,
+    "word": "balance",
+    "kind": "scene",
+    "cn": "使平衡， 使均衡"
+  },
+  {
+    "index": 1791,
+    "word": "nuclear",
+    "kind": "scene",
+    "cn": "原子能的"
+  },
+  {
+    "index": 1792,
+    "word": "wallet",
+    "kind": "scene",
+    "cn": "皮夹子"
+  },
+  {
+    "index": 1793,
+    "word": "shout",
+    "kind": "scene",
+    "cn": "呼喊"
+  },
+  {
+    "index": 1794,
+    "word": "impression",
+    "kind": "scene",
+    "cn": "印象"
+  },
+  {
+    "index": 1795,
+    "word": "favour",
+    "kind": "scene",
+    "cn": "偏爱"
+  },
+  {
+    "index": 1796,
+    "word": "network",
+    "kind": "scene",
+    "cn": "网络"
+  },
+  {
+    "index": 1797,
+    "word": "version",
+    "kind": "scene",
+    "cn": "版本"
+  },
+  {
+    "index": 1798,
+    "word": "concert",
+    "kind": "scene",
+    "cn": "音乐会"
+  },
+  {
+    "index": 1799,
+    "word": "singer",
+    "kind": "scene",
+    "cn": "歌手"
+  },
+  {
+    "index": 1800,
+    "word": "diamond",
+    "kind": "scene",
+    "cn": "钻石，金刚石"
+  },
+  {
+    "index": 1801,
+    "word": "defeat",
+    "kind": "scene",
+    "cn": "击败，战胜"
+  },
+  {
+    "index": 1802,
+    "word": "wounded",
+    "kind": "scene",
+    "cn": "受伤的"
+  },
+  {
+    "index": 1803,
+    "word": "ceremony",
+    "kind": "scene",
+    "cn": "典礼，仪式"
+  },
+  {
+    "index": 1804,
+    "word": "league",
+    "kind": "scene",
+    "cn": "联盟"
+  },
+  {
+    "index": 1805,
+    "word": "specific",
+    "kind": "scene",
+    "cn": "特定的，特有的"
+  },
+  {
+    "index": 1806,
+    "word": "plastic",
+    "kind": "scene",
+    "cn": "塑料的"
+  },
+  {
+    "index": 1807,
+    "word": "fifth",
+    "kind": "scene",
+    "cn": "第五"
+  },
+  {
+    "index": 1808,
+    "word": "term",
+    "kind": "scene",
+    "cn": "术语"
+  },
+  {
+    "index": 1809,
+    "word": "self",
+    "kind": "scene",
+    "cn": "自己，自我"
+  },
+  {
+    "index": 1810,
+    "word": "mysterious",
+    "kind": "glyph",
+    "cn": "神秘的， 难以理解的"
+  },
+  {
+    "index": 1811,
+    "word": "entrance",
+    "kind": "scene",
+    "cn": "入口"
+  },
+  {
+    "index": 1812,
+    "word": "neighbor",
+    "kind": "scene",
+    "cn": "邻居"
+  },
+  {
+    "index": 1813,
+    "word": "aboard",
+    "kind": "scene",
+    "cn": "在飞机上"
+  },
+  {
+    "index": 1814,
+    "word": "sweat",
+    "kind": "scene",
+    "cn": "使出汗"
+  },
+  {
+    "index": 1815,
+    "word": "afterwards",
+    "kind": "scene",
+    "cn": "后来"
+  },
+  {
+    "index": 1816,
+    "word": "comfort",
+    "kind": "scene",
+    "cn": "安慰"
+  },
+  {
+    "index": 1817,
+    "word": "gym",
+    "kind": "scene",
+    "cn": "体育馆"
+  },
+  {
+    "index": 1818,
+    "word": "stress",
+    "kind": "scene",
+    "cn": "强调， 着重"
+  },
+  {
+    "index": 1819,
+    "word": "cave",
+    "kind": "scene",
+    "cn": "山洞"
+  },
+  {
+    "index": 1820,
+    "word": "wing",
+    "kind": "scene",
+    "cn": "翼"
+  },
+  {
+    "index": 1821,
+    "word": "arrange",
+    "kind": "scene",
+    "cn": "安排"
+  },
+  {
+    "index": 1822,
+    "word": "comrade",
+    "kind": "scene",
+    "cn": "同志"
+  },
+  {
+    "index": 1823,
+    "word": "noble",
+    "kind": "scene",
+    "cn": "高尚的"
+  },
+  {
+    "index": 1824,
+    "word": "legend",
+    "kind": "scene",
+    "cn": "传说"
+  },
+  {
+    "index": 1825,
+    "word": "golf",
+    "kind": "scene",
+    "cn": "高尔夫球"
+  },
+  {
+    "index": 1826,
+    "word": "fox",
+    "kind": "scene",
+    "cn": "欺骗"
+  },
+  {
+    "index": 1827,
+    "word": "tax",
+    "kind": "scene",
+    "cn": "向…课税"
+  },
+  {
+    "index": 1828,
+    "word": "insist",
+    "kind": "scene",
+    "cn": "坚持，强调"
+  },
+  {
+    "index": 1829,
+    "word": "classic",
+    "kind": "scene",
+    "cn": "经典的"
+  },
+  {
+    "index": 1830,
+    "word": "selfish",
+    "kind": "scene",
+    "cn": "自私的"
+  },
+  {
+    "index": 1831,
+    "word": "bat",
+    "kind": "scene",
+    "cn": "蝙蝠"
+  },
+  {
+    "index": 1832,
+    "word": "print",
+    "kind": "scene",
+    "cn": "印刷业"
+  },
+  {
+    "index": 1833,
+    "word": "champion",
+    "kind": "scene",
+    "cn": "拥护"
+  },
+  {
+    "index": 1834,
+    "word": "lifetime",
+    "kind": "scene",
+    "cn": "一生"
+  },
+  {
+    "index": 1835,
+    "word": "throughout",
+    "kind": "scene",
+    "cn": "自始至终，到处"
+  },
+  {
+    "index": 1836,
+    "word": "toward",
+    "kind": "scene",
+    "cn": "向， 朝， 面对"
+  },
+  {
+    "index": 1837,
+    "word": "sauce",
+    "kind": "scene",
+    "cn": "沙司"
+  },
+  {
+    "index": 1838,
+    "word": "experiment",
+    "kind": "scene",
+    "cn": "尝试"
+  },
+  {
+    "index": 1839,
+    "word": "describe",
+    "kind": "scene",
+    "cn": "描述，形容"
+  },
+  {
+    "index": 1840,
+    "word": "cheat",
+    "kind": "scene",
+    "cn": "欺骗"
+  },
+  {
+    "index": 1841,
+    "word": "attend",
+    "kind": "scene",
+    "cn": "出席"
+  },
+  {
+    "index": 1842,
+    "word": "homework",
+    "kind": "scene",
+    "cn": "作业"
+  },
+  {
+    "index": 1843,
+    "word": "servant",
+    "kind": "scene",
+    "cn": "仆人，佣人"
+  },
+  {
+    "index": 1844,
+    "word": "cap",
+    "kind": "scene",
+    "cn": "帽子"
+  },
+  {
+    "index": 1845,
+    "word": "steel",
+    "kind": "scene",
+    "cn": "钢铁"
+  },
+  {
+    "index": 1846,
+    "word": "wipe",
+    "kind": "scene",
+    "cn": "擦"
+  },
+  {
+    "index": 1847,
+    "word": "generation",
+    "kind": "scene",
+    "cn": "一代"
+  },
+  {
+    "index": 1848,
+    "word": "industry",
+    "kind": "scene",
+    "cn": "产业"
+  },
+  {
+    "index": 1849,
+    "word": "bond",
+    "kind": "scene",
+    "cn": "债券"
+  },
+  {
+    "index": 1850,
+    "word": "brand",
+    "kind": "scene",
+    "cn": "铭刻于，铭记"
+  },
+  {
+    "index": 1851,
+    "word": "degree",
+    "kind": "scene",
+    "cn": "度"
+  },
+  {
+    "index": 1852,
+    "word": "painful",
+    "kind": "scene",
+    "cn": "痛苦的"
+  },
+  {
+    "index": 1853,
+    "word": "religion",
+    "kind": "scene",
+    "cn": "宗教"
+  },
+  {
+    "index": 1854,
+    "word": "influence",
+    "kind": "scene",
+    "cn": "影响"
+  },
+  {
+    "index": 1855,
+    "word": "fuel",
+    "kind": "scene",
+    "cn": "得到燃料"
+  },
+  {
+    "index": 1856,
+    "word": "drawing",
+    "kind": "scene",
+    "cn": "图画"
+  },
+  {
+    "index": 1857,
+    "word": "exercise",
+    "kind": "scene",
+    "cn": "活动"
+  },
+  {
+    "index": 1858,
+    "word": "attractive",
+    "kind": "scene",
+    "cn": "吸引人的"
+  },
+  {
+    "index": 1859,
+    "word": "virus",
+    "kind": "scene",
+    "cn": "病毒"
+  },
+  {
+    "index": 1860,
+    "word": "plain",
+    "kind": "scene",
+    "cn": "平的"
+  },
+  {
+    "index": 1861,
+    "word": "recent",
+    "kind": "scene",
+    "cn": "最近的"
+  },
+  {
+    "index": 1862,
+    "word": "sacred",
+    "kind": "scene",
+    "cn": "神的"
+  },
+  {
+    "index": 1863,
+    "word": "robot",
+    "kind": "scene",
+    "cn": "机器人"
+  },
+  {
+    "index": 1864,
+    "word": "confirm",
+    "kind": "scene",
+    "cn": "确认"
+  },
+  {
+    "index": 1865,
+    "word": "mile",
+    "kind": "scene",
+    "cn": "英里"
+  },
+  {
+    "index": 1866,
+    "word": "division",
+    "kind": "scene",
+    "cn": "除法"
+  },
+  {
+    "index": 1867,
+    "word": "scratch",
+    "kind": "scene",
+    "cn": "擦伤"
+  },
+  {
+    "index": 1868,
+    "word": "ending",
+    "kind": "scene",
+    "cn": "结局"
+  },
+  {
+    "index": 1869,
+    "word": "russia",
+    "kind": "scene",
+    "cn": "俄国， 俄罗斯"
+  },
+  {
+    "index": 1870,
+    "word": "valuable",
+    "kind": "scene",
+    "cn": "有价值的"
+  },
+  {
+    "index": 1871,
+    "word": "distant",
+    "kind": "scene",
+    "cn": "遥远的"
+  },
+  {
+    "index": 1872,
+    "word": "electricity",
+    "kind": "scene",
+    "cn": "电力"
+  },
+  {
+    "index": 1873,
+    "word": "centre",
+    "kind": "scene",
+    "cn": "以…为中心"
+  },
+  {
+    "index": 1874,
+    "word": "seal",
+    "kind": "scene",
+    "cn": "封， 密封"
+  },
+  {
+    "index": 1875,
+    "word": "standard",
+    "kind": "scene",
+    "cn": "标准"
+  },
+  {
+    "index": 1876,
+    "word": "inform",
+    "kind": "scene",
+    "cn": "通知"
+  },
+  {
+    "index": 1877,
+    "word": "gentle",
+    "kind": "scene",
+    "cn": "温柔的， 慈祥的"
+  },
+  {
+    "index": 1878,
+    "word": "status",
+    "kind": "scene",
+    "cn": "地位"
+  },
+  {
+    "index": 1879,
+    "word": "purse",
+    "kind": "scene",
+    "cn": "手提袋"
+  },
+  {
+    "index": 1880,
+    "word": "construction",
+    "kind": "scene",
+    "cn": "建设"
+  },
+  {
+    "index": 1881,
+    "word": "exit",
+    "kind": "scene",
+    "cn": "出口，通道"
+  },
+  {
+    "index": 1882,
+    "word": "cancel",
+    "kind": "scene",
+    "cn": "取消"
+  },
+  {
+    "index": 1883,
+    "word": "argument",
+    "kind": "scene",
+    "cn": "论证"
+  },
+  {
+    "index": 1884,
+    "word": "turkey",
+    "kind": "scene",
+    "cn": "火鸡"
+  },
+  {
+    "index": 1885,
+    "word": "clinic",
+    "kind": "scene",
+    "cn": "临床"
+  },
+  {
+    "index": 1886,
+    "word": "vice",
+    "kind": "scene",
+    "cn": "恶习"
+  },
+  {
+    "index": 1887,
+    "word": "toy",
+    "kind": "scene",
+    "cn": "玩具"
+  },
+  {
+    "index": 1888,
+    "word": "everyday",
+    "kind": "scene",
+    "cn": "每天的，日常的"
+  },
+  {
+    "index": 1889,
+    "word": "generous",
+    "kind": "scene",
+    "cn": "慷慨的，大方的"
+  },
+  {
+    "index": 1890,
+    "word": "gain",
+    "kind": "scene",
+    "cn": "增加"
+  },
+  {
+    "index": 1891,
+    "word": "jungle",
+    "kind": "scene",
+    "cn": "丛林， 密林"
+  },
+  {
+    "index": 1892,
+    "word": "link",
+    "kind": "scene",
+    "cn": "链环，环节"
+  },
+  {
+    "index": 1893,
+    "word": "underground",
+    "kind": "scene",
+    "cn": "在地下"
+  },
+  {
+    "index": 1894,
+    "word": "product",
+    "kind": "scene",
+    "cn": "产品， 产物"
+  },
+  {
+    "index": 1895,
+    "word": "beef",
+    "kind": "scene",
+    "cn": "牛肉"
+  },
+  {
+    "index": 1896,
+    "word": "religious",
+    "kind": "scene",
+    "cn": "宗教的"
+  },
+  {
+    "index": 1897,
+    "word": "chip",
+    "kind": "scene",
+    "cn": "削下"
+  },
+  {
+    "index": 1898,
+    "word": "routine",
+    "kind": "scene",
+    "cn": "程序"
+  },
+  {
+    "index": 1899,
+    "word": "temperature",
+    "kind": "scene",
+    "cn": "温度"
+  },
+  {
+    "index": 1900,
+    "word": "equal",
+    "kind": "scene",
+    "cn": "平等的"
+  },
+  {
+    "index": 1901,
+    "word": "spit",
+    "kind": "scene",
+    "cn": "吐痰"
+  },
+  {
+    "index": 1902,
+    "word": "port",
+    "kind": "scene",
+    "cn": "港口，口岸"
+  },
+  {
+    "index": 1903,
+    "word": "nephew",
+    "kind": "scene",
+    "cn": "侄子"
+  },
+  {
+    "index": 1904,
+    "word": "patience",
+    "kind": "scene",
+    "cn": "耐性，耐心"
+  },
+  {
+    "index": 1905,
+    "word": "foolish",
+    "kind": "scene",
+    "cn": "愚蠢的"
+  },
+  {
+    "index": 1906,
+    "word": "tokyo",
+    "kind": "scene",
+    "cn": "东京"
+  },
+  {
+    "index": 1907,
+    "word": "costume",
+    "kind": "scene",
+    "cn": "戏装"
+  },
+  {
+    "index": 1908,
+    "word": "pet",
+    "kind": "scene",
+    "cn": "宠物"
+  },
+  {
+    "index": 1909,
+    "word": "cage",
+    "kind": "scene",
+    "cn": "笼子"
+  },
+  {
+    "index": 1910,
+    "word": "spain",
+    "kind": "scene",
+    "cn": "西班牙"
+  },
+  {
+    "index": 1911,
+    "word": "awkward",
+    "kind": "scene",
+    "cn": "尴尬的"
+  },
+  {
+    "index": 1912,
+    "word": "pattern",
+    "kind": "scene",
+    "cn": "模式"
+  },
+  {
+    "index": 1913,
+    "word": "concentrate",
+    "kind": "scene",
+    "cn": "全神贯注，全力以赴"
+  },
+  {
+    "index": 1914,
+    "word": "aim",
+    "kind": "scene",
+    "cn": "瞄准， 对准"
+  },
+  {
+    "index": 1915,
+    "word": "thick",
+    "kind": "scene",
+    "cn": "最拥挤部分"
+  },
+  {
+    "index": 1916,
+    "word": "sport",
+    "kind": "scene",
+    "cn": "体育运动"
+  },
+  {
+    "index": 1917,
+    "word": "basic",
+    "kind": "scene",
+    "cn": "基本的"
+  },
+  {
+    "index": 1918,
+    "word": "electric",
+    "kind": "scene",
+    "cn": "电的"
+  },
+  {
+    "index": 1919,
+    "word": "pleasant",
+    "kind": "scene",
+    "cn": "令人愉快的，舒适的"
+  },
+  {
+    "index": 1920,
+    "word": "nail",
+    "kind": "scene",
+    "cn": "钉"
+  },
+  {
+    "index": 1921,
+    "word": "environment",
+    "kind": "scene",
+    "cn": "环境，外界"
+  },
+  {
+    "index": 1922,
+    "word": "western",
+    "kind": "scene",
+    "cn": "西方的，西部的"
+  },
+  {
+    "index": 1923,
+    "word": "average",
+    "kind": "scene",
+    "cn": "平均"
+  },
+  {
+    "index": 1924,
+    "word": "ease",
+    "kind": "scene",
+    "cn": "减轻，缓和"
+  },
+  {
+    "index": 1925,
+    "word": "interrupt",
+    "kind": "scene",
+    "cn": "中断"
+  },
+  {
+    "index": 1926,
+    "word": "anniversary",
+    "kind": "scene",
+    "cn": "周年纪念日"
+  },
+  {
+    "index": 1927,
+    "word": "fetch",
+    "kind": "scene",
+    "cn": "取来"
+  },
+  {
+    "index": 1928,
+    "word": "complex",
+    "kind": "scene",
+    "cn": "复杂的"
+  },
+  {
+    "index": 1929,
+    "word": "replace",
+    "kind": "scene",
+    "cn": "取代，代替"
+  },
+  {
+    "index": 1930,
+    "word": "prayer",
+    "kind": "scene",
+    "cn": "祈祷，祷告"
+  },
+  {
+    "index": 1931,
+    "word": "skip",
+    "kind": "scene",
+    "cn": "跳跃"
+  },
+  {
+    "index": 1932,
+    "word": "tune",
+    "kind": "scene",
+    "cn": "曲调"
+  },
+  {
+    "index": 1933,
+    "word": "woo",
+    "kind": "scene",
+    "cn": "追求"
+  },
+  {
+    "index": 1934,
+    "word": "conscience",
+    "kind": "scene",
+    "cn": "道德心，良心"
+  },
+  {
+    "index": 1935,
+    "word": "unhappy",
+    "kind": "scene",
+    "cn": "不快乐的"
+  },
+  {
+    "index": 1936,
+    "word": "booth",
+    "kind": "scene",
+    "cn": "货摊"
+  },
+  {
+    "index": 1937,
+    "word": "behalf",
+    "kind": "scene",
+    "cn": "代表"
+  },
+  {
+    "index": 1938,
+    "word": "reasonable",
+    "kind": "scene",
+    "cn": "合理的，公道的"
+  },
+  {
+    "index": 1939,
+    "word": "trunk",
+    "kind": "scene",
+    "cn": "树干"
+  },
+  {
+    "index": 1940,
+    "word": "festival",
+    "kind": "scene",
+    "cn": "节日"
+  },
+  {
+    "index": 1941,
+    "word": "tradition",
+    "kind": "scene",
+    "cn": "惯例，传统"
+  },
+  {
+    "index": 1942,
+    "word": "beside",
+    "kind": "scene",
+    "cn": "在旁边"
+  },
+  {
+    "index": 1943,
+    "word": "bishop",
+    "kind": "scene",
+    "cn": "主教"
+  },
+  {
+    "index": 1944,
+    "word": "ouch",
+    "kind": "scene",
+    "cn": "扣环 int. 哎哟"
+  },
+  {
+    "index": 1945,
+    "word": "nearby",
+    "kind": "scene",
+    "cn": "在附近"
+  },
+  {
+    "index": 1946,
+    "word": "benefit",
+    "kind": "scene",
+    "cn": "利益，好处"
+  },
+  {
+    "index": 1947,
+    "word": "adventure",
+    "kind": "scene",
+    "cn": "冒险"
+  },
+  {
+    "index": 1948,
+    "word": "apology",
+    "kind": "scene",
+    "cn": "道歉"
+  },
+  {
+    "index": 1949,
+    "word": "unlike",
+    "kind": "glyph",
+    "cn": "不同的，不相似的"
+  },
+  {
+    "index": 1950,
+    "word": "thus",
+    "kind": "scene",
+    "cn": "因此"
+  },
+  {
+    "index": 1951,
+    "word": "clay",
+    "kind": "scene",
+    "cn": "粘土"
+  },
+  {
+    "index": 1952,
+    "word": "pipe",
+    "kind": "scene",
+    "cn": "管"
+  },
+  {
+    "index": 1953,
+    "word": "goods",
+    "kind": "scene",
+    "cn": "商品"
+  },
+  {
+    "index": 1954,
+    "word": "favourite",
+    "kind": "scene",
+    "cn": "特别喜欢的"
+  },
+  {
+    "index": 1955,
+    "word": "salad",
+    "kind": "scene",
+    "cn": "沙拉"
+  },
+  {
+    "index": 1956,
+    "word": "atmosphere",
+    "kind": "scene",
+    "cn": "气氛"
+  },
+  {
+    "index": 1957,
+    "word": "mouse",
+    "kind": "scene",
+    "cn": "老鼠"
+  },
+  {
+    "index": 1958,
+    "word": "downtown",
+    "kind": "scene",
+    "cn": "往闹市区"
+  },
+  {
+    "index": 1959,
+    "word": "organization",
+    "kind": "scene",
+    "cn": "组织"
+  },
+  {
+    "index": 1960,
+    "word": "exam",
+    "kind": "scene",
+    "cn": "考试"
+  },
+  {
+    "index": 1961,
+    "word": "cock",
+    "kind": "scene",
+    "cn": "公鸡"
+  },
+  {
+    "index": 1962,
+    "word": "comment",
+    "kind": "scene",
+    "cn": "评论"
+  },
+  {
+    "index": 1963,
+    "word": "activity",
+    "kind": "scene",
+    "cn": "活动"
+  },
+  {
+    "index": 1964,
+    "word": "habit",
+    "kind": "scene",
+    "cn": "习惯，习性"
+  },
+  {
+    "index": 1965,
+    "word": "shelter",
+    "kind": "scene",
+    "cn": "庇护"
+  },
+  {
+    "index": 1966,
+    "word": "flow",
+    "kind": "scene",
+    "cn": "流动，涌流"
+  },
+  {
+    "index": 1967,
+    "word": "prevent",
+    "kind": "scene",
+    "cn": "预防，防止"
+  },
+  {
+    "index": 1968,
+    "word": "lend",
+    "kind": "scene",
+    "cn": "把…借给， 出借"
+  },
+  {
+    "index": 1969,
+    "word": "produce",
+    "kind": "scene",
+    "cn": "生产"
+  },
+  {
+    "index": 1970,
+    "word": "laundry",
+    "kind": "scene",
+    "cn": "洗衣店，洗衣房"
+  },
+  {
+    "index": 1971,
+    "word": "existence",
+    "kind": "glyph",
+    "cn": "存在，实在"
+  },
+  {
+    "index": 1972,
+    "word": "belly",
+    "kind": "scene",
+    "cn": "腹部"
+  },
+  {
+    "index": 1973,
+    "word": "ward",
+    "kind": "scene",
+    "cn": "病房"
+  },
+  {
+    "index": 1974,
+    "word": "actress",
+    "kind": "scene",
+    "cn": "女演员"
+  },
+  {
+    "index": 1975,
+    "word": "chairman",
+    "kind": "scene",
+    "cn": "主席，会长"
+  },
+  {
+    "index": 1976,
+    "word": "fence",
+    "kind": "scene",
+    "cn": "围住， 隔开"
+  },
+  {
+    "index": 1977,
+    "word": "confident",
+    "kind": "scene",
+    "cn": "确信的， 肯定的"
+  },
+  {
+    "index": 1978,
+    "word": "mistaken",
+    "kind": "scene",
+    "cn": "错误的"
+  },
+  {
+    "index": 1979,
+    "word": "limit",
+    "kind": "scene",
+    "cn": "限制"
+  },
+  {
+    "index": 1980,
+    "word": "uncomfortable",
+    "kind": "scene",
+    "cn": "不舒服的"
+  },
+  {
+    "index": 1981,
+    "word": "wednesday",
+    "kind": "scene",
+    "cn": "星期三"
+  },
+  {
+    "index": 1982,
+    "word": "policeman",
+    "kind": "scene",
+    "cn": "警察，警员"
+  },
+  {
+    "index": 1983,
+    "word": "greek",
+    "kind": "scene",
+    "cn": "希腊语"
+  },
+  {
+    "index": 1984,
+    "word": "merely",
+    "kind": "scene",
+    "cn": "仅仅，只不过"
+  },
+  {
+    "index": 1985,
+    "word": "underwear",
+    "kind": "scene",
+    "cn": "内衣物"
+  },
+  {
+    "index": 1986,
+    "word": "reveal",
+    "kind": "scene",
+    "cn": "揭露， 揭示"
+  },
+  {
+    "index": 1987,
+    "word": "colour",
+    "kind": "scene",
+    "cn": "把…涂颜色，粉饰"
+  },
+  {
+    "index": 1988,
+    "word": "worker",
+    "kind": "scene",
+    "cn": "工人"
+  },
+  {
+    "index": 1989,
+    "word": "relief",
+    "kind": "scene",
+    "cn": "救济"
+  },
+  {
+    "index": 1990,
+    "word": "host",
+    "kind": "scene",
+    "cn": "主人"
+  },
+  {
+    "index": 1991,
+    "word": "circus",
+    "kind": "scene",
+    "cn": "马戏"
+  },
+  {
+    "index": 1992,
+    "word": "mud",
+    "kind": "scene",
+    "cn": "泥"
+  },
+  {
+    "index": 1993,
+    "word": "pulse",
+    "kind": "scene",
+    "cn": "脉冲"
+  },
+  {
+    "index": 1994,
+    "word": "ad",
+    "kind": "glyph",
+    "cn": "公元"
+  },
+  {
+    "index": 1995,
+    "word": "hers",
+    "kind": "scene",
+    "cn": "她的"
+  },
+  {
+    "index": 1996,
+    "word": "signature",
+    "kind": "scene",
+    "cn": "署名"
+  },
+  {
+    "index": 1997,
+    "word": "complain",
+    "kind": "scene",
+    "cn": "抱怨， 诉苦"
+  },
+  {
+    "index": 1998,
+    "word": "monitor",
+    "kind": "scene",
+    "cn": "监视器"
+  },
+  {
+    "index": 1999,
+    "word": "britain",
+    "kind": "scene",
+    "cn": "英国"
+  },
+  {
+    "index": 2000,
+    "word": "yell",
+    "kind": "scene",
+    "cn": "大叫，叫喊"
+  }
+]

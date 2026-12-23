@@ -1,0 +1,302 @@
+[
+  {
+    "word": "schoolbag",
+    "meaningCn": "书包",
+    "kind": "noun"
+  },
+  {
+    "word": "paper",
+    "meaningCn": "纸",
+    "kind": "noun"
+  },
+  {
+    "word": "notebook",
+    "meaningCn": "笔记本",
+    "kind": "noun"
+  },
+  {
+    "word": "crayon",
+    "meaningCn": "蜡笔",
+    "kind": "noun"
+  },
+  {
+    "word": "scissors",
+    "meaningCn": "pl. 剪刀",
+    "kind": "noun"
+  },
+  {
+    "word": "sun",
+    "meaningCn": "太阳",
+    "kind": "noun"
+  },
+  {
+    "word": "moon",
+    "meaningCn": "月亮",
+    "kind": "noun"
+  },
+  {
+    "word": "sky",
+    "meaningCn": "天空",
+    "kind": "noun"
+  },
+  {
+    "word": "cloud",
+    "meaningCn": "云",
+    "kind": "noun"
+  },
+  {
+    "word": "rain",
+    "meaningCn": "雨",
+    "kind": "noun"
+  },
+  {
+    "word": "snow",
+    "meaningCn": "雪",
+    "kind": "noun"
+  },
+  {
+    "word": "wind",
+    "meaningCn": "风",
+    "kind": "noun"
+  },
+  {
+    "word": "tree",
+    "meaningCn": "树",
+    "kind": "noun"
+  },
+  {
+    "word": "flower",
+    "meaningCn": "花",
+    "kind": "noun"
+  },
+  {
+    "word": "grass",
+    "meaningCn": "草坪",
+    "kind": "noun"
+  },
+  {
+    "word": "river",
+    "meaningCn": "河",
+    "kind": "noun"
+  },
+  {
+    "word": "mountain",
+    "meaningCn": "山",
+    "kind": "noun"
+  },
+  {
+    "word": "sea",
+    "meaningCn": "大海",
+    "kind": "noun"
+  },
+  {
+    "word": "beach",
+    "meaningCn": "沙滩",
+    "kind": "noun"
+  },
+  {
+    "word": "leaf",
+    "meaningCn": "叶",
+    "kind": "noun"
+  },
+  {
+    "word": "you",
+    "meaningCn": "你",
+    "kind": "func"
+  },
+  {
+    "word": "i",
+    "meaningCn": "我",
+    "kind": "func"
+  },
+  {
+    "word": "the",
+    "meaningCn": "这",
+    "kind": "func"
+  },
+  {
+    "word": "to",
+    "meaningCn": "到",
+    "kind": "func"
+  },
+  {
+    "word": "a",
+    "meaningCn": "一个",
+    "kind": "noun"
+  },
+  {
+    "word": "it",
+    "meaningCn": "它",
+    "kind": "func"
+  },
+  {
+    "word": "and",
+    "meaningCn": "和",
+    "kind": "func"
+  },
+  {
+    "word": "that",
+    "meaningCn": "那个",
+    "kind": "adj"
+  },
+  {
+    "word": "of",
+    "meaningCn": "……的",
+    "kind": "func"
+  },
+  {
+    "word": "is",
+    "meaningCn": "是",
+    "kind": "noun"
+  },
+  {
+    "word": "in",
+    "meaningCn": "在……里面",
+    "kind": "func"
+  },
+  {
+    "word": "what",
+    "meaningCn": "什么",
+    "kind": "func"
+  },
+  {
+    "word": "we",
+    "meaningCn": "我们",
+    "kind": "func"
+  },
+  {
+    "word": "me",
+    "meaningCn": "我",
+    "kind": "func"
+  },
+  {
+    "word": "this",
+    "meaningCn": "这个",
+    "kind": "func"
+  },
+  {
+    "word": "he",
+    "meaningCn": "他",
+    "kind": "func"
+  },
+  {
+    "word": "for",
+    "meaningCn": "为了",
+    "kind": "func"
+  },
+  {
+    "word": "my",
+    "meaningCn": "我的",
+    "kind": "func"
+  },
+  {
+    "word": "on",
+    "meaningCn": "在……上面",
+    "kind": "func"
+  },
+  {
+    "word": "have",
+    "meaningCn": "有",
+    "kind": "verb"
+  },
+  {
+    "word": "your",
+    "meaningCn": "你的",
+    "kind": "func"
+  },
+  {
+    "word": "do",
+    "meaningCn": "做",
+    "kind": "verb"
+  },
+  {
+    "word": "no",
+    "meaningCn": "不",
+    "kind": "noun"
+  },
+  {
+    "word": "not",
+    "meaningCn": "不",
+    "kind": "adv"
+  },
+  {
+    "word": "be",
+    "meaningCn": "是",
+    "kind": "verb"
+  },
+  {
+    "word": "are",
+    "meaningCn": "是",
+    "kind": "noun"
+  },
+  {
+    "word": "know",
+    "meaningCn": "知道",
+    "kind": "verb"
+  },
+  {
+    "word": "can",
+    "meaningCn": "能",
+    "kind": "verb"
+  },
+  {
+    "word": "with",
+    "meaningCn": "和",
+    "kind": "func"
+  },
+  {
+    "word": "but",
+    "meaningCn": "但是",
+    "kind": "func"
+  },
+  {
+    "word": "all",
+    "meaningCn": "全部；所有",
+    "kind": "adj"
+  },
+  {
+    "word": "so",
+    "meaningCn": "所以；这么",
+    "kind": "adv"
+  },
+  {
+    "word": "just",
+    "meaningCn": "刚刚；只是",
+    "kind": "adj"
+  },
+  {
+    "word": "there",
+    "meaningCn": "那里",
+    "kind": "adv"
+  },
+  {
+    "word": "here",
+    "meaningCn": "这里",
+    "kind": "adv"
+  },
+  {
+    "word": "they",
+    "meaningCn": "他们；她们",
+    "kind": "func"
+  },
+  {
+    "word": "like",
+    "meaningCn": "喜欢",
+    "kind": "adj"
+  },
+  {
+    "word": "get",
+    "meaningCn": "得到",
+    "kind": "verb"
+  },
+  {
+    "word": "she",
+    "meaningCn": "她",
+    "kind": "func"
+  },
+  {
+    "word": "go",
+    "meaningCn": "去；走",
+    "kind": "verb"
+  }
+]

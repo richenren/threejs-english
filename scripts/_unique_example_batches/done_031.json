@@ -1,0 +1,762 @@
+{
+  "season": {
+    "examples": [
+      {
+        "en": "Autumn is my favorite cool season.",
+        "cn": "秋天是我最爱的凉爽季节。",
+        "sense": "季节"
+      },
+      {
+        "en": "Soccer season starts after summer.",
+        "cn": "足球赛季夏后开始。",
+        "sense": "季节"
+      },
+      {
+        "en": "Each season brings different birds.",
+        "cn": "每季带来不同鸟类。",
+        "sense": "季节"
+      }
+    ]
+  },
+  "suggest": {
+    "examples": [
+      {
+        "en": "Doctors suggest rest when you cough.",
+        "cn": "咳嗽时医生建议休息。",
+        "sense": "提议，建议"
+      },
+      {
+        "en": "I suggest we walk instead today.",
+        "cn": "我建议今天改走路。",
+        "sense": "提议，建议"
+      },
+      {
+        "en": "Maps suggest a safer river path.",
+        "cn": "地图建议更安全的河边小路。",
+        "sense": "提议，建议"
+      }
+    ]
+  },
+  "joy": {
+    "examples": [
+      {
+        "en": "Shared joy doubled after the win.",
+        "cn": "胜利后共享的喜悦加倍。",
+        "sense": "欢乐，快乐"
+      },
+      {
+        "en": "Small joys hide in daily walks.",
+        "cn": "日常散步里藏着小快乐。",
+        "sense": "欢乐，快乐"
+      },
+      {
+        "en": "Music filled the room with joy.",
+        "cn": "音乐让房间充满欢乐。",
+        "sense": "欢乐，快乐"
+      }
+    ]
+  },
+  "distance": {
+    "examples": [
+      {
+        "en": "Keep a safe distance from bears.",
+        "cn": "与熊保持安全距离。",
+        "sense": "距离， 间距"
+      },
+      {
+        "en": "Distance running builds strong legs.",
+        "cn": "长跑练出结实腿。",
+        "sense": "距离， 间距"
+      },
+      {
+        "en": "Measure the distance between two trees.",
+        "cn": "量两棵树之间的距离。",
+        "sense": "距离， 间距"
+      }
+    ]
+  },
+  "responsibility": {
+    "examples": [
+      {
+        "en": "Feeding pets is big responsibility.",
+        "cn": "喂宠物责任很大。",
+        "sense": "责任，职责"
+      },
+      {
+        "en": "Class jobs teach shared responsibility.",
+        "cn": "班级职务教共同责任。",
+        "sense": "责任，职责"
+      },
+      {
+        "en": "With freedom comes responsibility too.",
+        "cn": "自由也伴随责任。",
+        "sense": "责任，职责"
+      }
+    ]
+  },
+  "whenever": {
+    "examples": [
+      {
+        "en": "Call whenever you need a ride.",
+        "cn": "需要搭车随时打电话。",
+        "sense": "每当"
+      },
+      {
+        "en": "Whenever it snows, we sled outside.",
+        "cn": "每当下雪我们就去外面滑雪橇。",
+        "sense": "每当"
+      },
+      {
+        "en": "Smile whenever you meet the librarian.",
+        "cn": "见到图书管理员就微笑。",
+        "sense": "每当"
+      }
+    ]
+  },
+  "process": {
+    "examples": [
+      {
+        "en": "Follow each step in the process.",
+        "cn": "按流程走每一步。",
+        "sense": "处理"
+      },
+      {
+        "en": "Cheese process takes time and patience.",
+        "cn": "奶酪制作过程费时耐心。",
+        "sense": "处理"
+      },
+      {
+        "en": "We process forms at the desk.",
+        "cn": "我们在服务台处理表格。",
+        "sense": "处理"
+      }
+    ]
+  },
+  "sword": {
+    "examples": [
+      {
+        "en": "The museum sword stayed behind glass.",
+        "cn": "博物馆剑在玻璃后。",
+        "sense": "刀，剑"
+      },
+      {
+        "en": "Knights in tales carry shiny swords.",
+        "cn": "故事里的骑士持亮剑。",
+        "sense": "刀，剑"
+      },
+      {
+        "en": "Foam sword battles are safe fun.",
+        "cn": "泡沫剑对战安全又有趣。",
+        "sense": "刀，剑"
+      }
+    ]
+  },
+  "shower": {
+    "examples": [
+      {
+        "en": "A quick shower washed off sand.",
+        "cn": "快淋浴冲掉沙子。",
+        "sense": "淋浴"
+      },
+      {
+        "en": "April brings gentle rain showers.",
+        "cn": "四月常有轻柔的阵雨。",
+        "sense": "淋浴"
+      },
+      {
+        "en": "Save water during short showers.",
+        "cn": "短淋浴省水。",
+        "sense": "淋浴"
+      }
+    ]
+  },
+  "weak": {
+    "examples": [
+      {
+        "en": "The weak branch broke under snow.",
+        "cn": "细枝被雪压断。",
+        "sense": "疲软的"
+      },
+      {
+        "en": "Feel weak after skipping breakfast.",
+        "cn": "不吃早餐会发虚。",
+        "sense": "疲软的"
+      },
+      {
+        "en": "Weak tea suits bedtime best.",
+        "cn": "淡茶最适合睡前喝。",
+        "sense": "疲软的"
+      }
+    ]
+  },
+  "lonely": {
+    "examples": [
+      {
+        "en": "The lonely bench waited in fog.",
+        "cn": "雾中孤零零的长椅空等。",
+        "sense": "寂寞的"
+      },
+      {
+        "en": "Pets feel lonely when left alone.",
+        "cn": "宠物独处会感到孤单。",
+        "sense": "寂寞的"
+      },
+      {
+        "en": "A friendly wave helps lonely newcomers.",
+        "cn": "友善挥手帮孤单的新生。",
+        "sense": "寂寞的"
+      }
+    ]
+  },
+  "happiness": {
+    "examples": [
+      {
+        "en": "Shared happiness grew at the picnic.",
+        "cn": "野餐时共享的幸福增长。",
+        "sense": "幸福"
+      },
+      {
+        "en": "Small gifts brought quiet happiness.",
+        "cn": "小礼物带来静静的幸福。",
+        "sense": "幸福"
+      },
+      {
+        "en": "Kind words spread happiness in hall.",
+        "cn": "大厅里善意传播幸福。",
+        "sense": "幸福"
+      }
+    ]
+  },
+  "tiny": {
+    "examples": [
+      {
+        "en": "A tiny ant carried a crumb.",
+        "cn": "小蚂蚁搬着碎屑。",
+        "sense": "微小的"
+      },
+      {
+        "en": "Tiny seeds became tall sunflowers.",
+        "cn": "小种子长成高向日葵。",
+        "sense": "微小的"
+      },
+      {
+        "en": "Hold the tiny frog very gently.",
+        "cn": "非常轻地托住小青蛙。",
+        "sense": "微小的"
+      }
+    ]
+  },
+  "pool": {
+    "examples": [
+      {
+        "en": "Kids splashed in the shallow pool.",
+        "cn": "孩子在浅水池戏水。",
+        "sense": "联营"
+      },
+      {
+        "en": "Leaves formed a pool after rain.",
+        "cn": "雨后叶面积了一洼水。",
+        "sense": "联营"
+      },
+      {
+        "en": "Car pool saves gas for families.",
+        "cn": "拼车帮家庭省油。",
+        "sense": "联营"
+      }
+    ]
+  },
+  "settle": {
+    "examples": [
+      {
+        "en": "Let dust settle before you sweep.",
+        "cn": "扫地前让灰尘落下。",
+        "sense": "解决"
+      },
+      {
+        "en": "Birds settle on wires at dusk.",
+        "cn": "黄昏鸟停电线上。",
+        "sense": "解决"
+      },
+      {
+        "en": "We settle fights with calm talk.",
+        "cn": "我们用平静交谈化解争执。",
+        "sense": "解决"
+      }
+    ]
+  },
+  "weight": {
+    "examples": [
+      {
+        "en": "Check the weight before you lift.",
+        "cn": "抬前先看重量。",
+        "sense": "重量，重力"
+      },
+      {
+        "en": "Feathers have little weight in hand.",
+        "cn": "羽毛在手里几乎没重量。",
+        "sense": "重量，重力"
+      },
+      {
+        "en": "Extra weight slowed the small cart.",
+        "cn": "额外重量拖慢小车。",
+        "sense": "重量，重力"
+      }
+    ]
+  },
+  "bite": {
+    "examples": [
+      {
+        "en": "One mosquito bite itched all day.",
+        "cn": "一个蚊包痒了一整天。",
+        "sense": "咬"
+      },
+      {
+        "en": "Take a small bite and chew slowly.",
+        "cn": "小咬一口慢慢嚼。",
+        "sense": "咬"
+      },
+      {
+        "en": "Dog bite wounds need doctor care.",
+        "cn": "狗咬伤要看医生。",
+        "sense": "咬"
+      }
+    ]
+  },
+  "friday": {
+    "examples": [
+      {
+        "en": "Friday means pizza night at home.",
+        "cn": "周五意味着在家披萨夜。",
+        "sense": "星期五"
+      },
+      {
+        "en": "Our test is due this Friday.",
+        "cn": "测验这周五交。",
+        "sense": "星期五"
+      },
+      {
+        "en": "Friday assembly honors student helpers.",
+        "cn": "周五集会表彰学生助手。",
+        "sense": "星期五"
+      }
+    ]
+  },
+  "interview": {
+    "examples": [
+      {
+        "en": "The interview lasted ten friendly minutes.",
+        "cn": "采访持续了十分钟很友好。",
+        "sense": "接见，采访"
+      },
+      {
+        "en": "Prepare questions for the author interview.",
+        "cn": "为作者采访准备问题。",
+        "sense": "接见，采访"
+      },
+      {
+        "en": "Radio interview shared storm safety tips.",
+        "cn": "电台采访分享暴风雨安全提示。",
+        "sense": "接见，采访"
+      }
+    ]
+  },
+  "ancient": {
+    "examples": [
+      {
+        "en": "Ancient walls still stand in Rome.",
+        "cn": "古罗马墙仍矗立。",
+        "sense": "古代的"
+      },
+      {
+        "en": "We studied ancient Egypt in class.",
+        "cn": "我们在课上学古埃及。",
+        "sense": "古代的"
+      },
+      {
+        "en": "Ancient trees shade the old path.",
+        "cn": "古树遮着旧小路。",
+        "sense": "古代的"
+      }
+    ]
+  },
+  "handsome": {
+    "examples": [
+      {
+        "en": "The handsome clock tower chimes noon.",
+        "cn": "精美的钟塔正午报时。",
+        "sense": "英俊的"
+      },
+      {
+        "en": "A handsome map hung in hall.",
+        "cn": "大厅里挂着精美地图。",
+        "sense": "英俊的"
+      },
+      {
+        "en": "Grandpa looked handsome in his suit.",
+        "cn": "爷爷穿西装很精神。",
+        "sense": "英俊的"
+      }
+    ]
+  },
+  "saturday": {
+    "examples": [
+      {
+        "en": "Saturday markets sell fresh berries.",
+        "cn": "周六市场卖新鲜浆果。",
+        "sense": "星期六"
+      },
+      {
+        "en": "We sleep late on rainy Saturday.",
+        "cn": "雨天周六我们睡懒觉。",
+        "sense": "星期六"
+      },
+      {
+        "en": "Saturday soccer starts at nine.",
+        "cn": "周六足球九点开。",
+        "sense": "星期六"
+      }
+    ]
+  },
+  "staff": {
+    "examples": [
+      {
+        "en": "Office staff sorted mail by class.",
+        "cn": "办公室员工按班级分拣邮件。",
+        "sense": "为…配备人员， 任职于"
+      },
+      {
+        "en": "Hospital staff wear colorful badges.",
+        "cn": "医院员工戴彩色胸牌。",
+        "sense": "为…配备人员， 任职于"
+      },
+      {
+        "en": "Camp staff led songs after dinner.",
+        "cn": "营地工作人员晚饭后领唱。",
+        "sense": "为…配备人员， 任职于"
+      }
+    ]
+  },
+  "unit": {
+    "examples": [
+      {
+        "en": "Measure each unit in centimeters.",
+        "cn": "以厘米测量每个单位。",
+        "sense": "单位，单元"
+      },
+      {
+        "en": "Our math unit covers fractions now.",
+        "cn": "我们数学单元正在学分数。",
+        "sense": "单位，单元"
+      },
+      {
+        "en": "One housing unit faces the park.",
+        "cn": "一套住房朝公园。",
+        "sense": "单位，单元"
+      }
+    ]
+  },
+  "fan": {
+    "examples": [
+      {
+        "en": "The ceiling fan cooled the room.",
+        "cn": "吊扇让房间凉快。",
+        "sense": "风扇"
+      },
+      {
+        "en": "She is a fan of jazz.",
+        "cn": "她是爵士乐迷。",
+        "sense": "风扇"
+      },
+      {
+        "en": "Hand fan fluttered in hot parade.",
+        "cn": "游行中手扇轻轻摇动。",
+        "sense": "风扇"
+      }
+    ]
+  },
+  "gentleman": {
+    "examples": [
+      {
+        "en": "The gentleman held the door open.",
+        "cn": "那位先生扶着门。",
+        "sense": "先生"
+      },
+      {
+        "en": "A true gentleman listens with patience.",
+        "cn": "真绅士耐心倾听。",
+        "sense": "先生"
+      },
+      {
+        "en": "The old gentleman fed park pigeons.",
+        "cn": "老先生喂公园鸽子。",
+        "sense": "先生"
+      }
+    ]
+  },
+  "introduce": {
+    "examples": [
+      {
+        "en": "Let me introduce my lab partner.",
+        "cn": "让我介绍实验搭档。",
+        "sense": "介绍"
+      },
+      {
+        "en": "Teachers introduce new words each week.",
+        "cn": "老师每周介绍新词。",
+        "sense": "介绍"
+      },
+      {
+        "en": "May I introduce our guest speaker?",
+        "cn": "我可以介绍嘉宾吗？",
+        "sense": "介绍"
+      }
+    ]
+  },
+  "split": {
+    "examples": [
+      {
+        "en": "Split the bill evenly among friends.",
+        "cn": "朋友间平均分账。",
+        "sense": "分离"
+      },
+      {
+        "en": "Lightning split the dark sky wide.",
+        "cn": "闪电划开夜空。",
+        "sense": "分离"
+      },
+      {
+        "en": "Split logs carefully with adult help.",
+        "cn": "在大人帮助下劈柴。",
+        "sense": "分离"
+      }
+    ]
+  },
+  "add": {
+    "examples": [
+      {
+        "en": "Add two plus three on paper.",
+        "cn": "在纸上算二加三。",
+        "sense": "加"
+      },
+      {
+        "en": "Add blue paint to make purple.",
+        "cn": "加蓝颜料变紫色。",
+        "sense": "加"
+      },
+      {
+        "en": "Please add your name to list.",
+        "cn": "请在名单上加名字。",
+        "sense": "加"
+      }
+    ]
+  },
+  "alarm": {
+    "examples": [
+      {
+        "en": "Set the alarm for six tomorrow.",
+        "cn": "明早六点设闹钟。",
+        "sense": "闹钟"
+      },
+      {
+        "en": "Fire alarm drills happen each month.",
+        "cn": "每月有火警演练。",
+        "sense": "闹钟"
+      },
+      {
+        "en": "The alarm beeped until I woke.",
+        "cn": "闹钟响到我醒来。",
+        "sense": "闹钟"
+      }
+    ]
+  },
+  "member": {
+    "examples": [
+      {
+        "en": "Each club member signed the pledge.",
+        "cn": "每位社团成员签了承诺书。",
+        "sense": "成员"
+      },
+      {
+        "en": "Family member stories filled the album.",
+        "cn": "家人故事填满相册。",
+        "sense": "成员"
+      },
+      {
+        "en": "Become a library member for free.",
+        "cn": "免费成为图书馆会员。",
+        "sense": "成员"
+      }
+    ]
+  },
+  "enter": {
+    "examples": [
+      {
+        "en": "Enter the code to open gate.",
+        "cn": "输入密码打开大门。",
+        "sense": "进入"
+      },
+      {
+        "en": "Do not enter when lights flash red.",
+        "cn": "红灯闪时不要进入。",
+        "sense": "进入"
+      },
+      {
+        "en": "Enter quietly during the concert.",
+        "cn": "音乐会期间安静入场。",
+        "sense": "进入"
+      }
+    ]
+  },
+  "spanish": {
+    "examples": [
+      {
+        "en": "Spanish class counts to twenty.",
+        "cn": "西班牙语课数到二十。",
+        "sense": "西班牙的"
+      },
+      {
+        "en": "We tried Spanish rice at lunch.",
+        "cn": "午餐我们尝了西班牙饭。",
+        "sense": "西班牙的"
+      },
+      {
+        "en": "Spanish guitars sound warm and bright.",
+        "cn": "西班牙吉他声温暖明亮。",
+        "sense": "西班牙的"
+      }
+    ]
+  },
+  "garden": {
+    "examples": [
+      {
+        "en": "Bees buzzed around the herb garden.",
+        "cn": "蜜蜂在香草花园嗡嗡飞。",
+        "sense": "花园"
+      },
+      {
+        "en": "Kids weed the school garden weekly.",
+        "cn": "孩子每周给校花园除草。",
+        "sense": "花园"
+      },
+      {
+        "en": "Garden paths glow under string lights.",
+        "cn": "花园小路串灯闪亮。",
+        "sense": "花园"
+      }
+    ]
+  },
+  "brave": {
+    "examples": [
+      {
+        "en": "Brave firefighters ran toward smoke.",
+        "cn": "勇敢消防员朝烟跑去。",
+        "sense": "勇敢的"
+      },
+      {
+        "en": "It is brave to say sorry first.",
+        "cn": "先道歉需要勇气。",
+        "sense": "勇敢的"
+      },
+      {
+        "en": "The brave pup barked at strangers.",
+        "cn": "勇敢小狗对陌生人吠叫。",
+        "sense": "勇敢的"
+      }
+    ]
+  },
+  "model": {
+    "examples": [
+      {
+        "en": "Build a model plane from kits.",
+        "cn": "用套件做模型飞机。",
+        "sense": "模型"
+      },
+      {
+        "en": "She is a role model at school.",
+        "cn": "她是学校榜样。",
+        "sense": "模型"
+      },
+      {
+        "en": "Clay model dried in the sun.",
+        "cn": "粘土模型在阳光下干。",
+        "sense": "模型"
+      }
+    ]
+  },
+  "medicine": {
+    "examples": [
+      {
+        "en": "Take medicine with water after meals.",
+        "cn": "饭后用水服药。",
+        "sense": "药"
+      },
+      {
+        "en": "Honey soothes sore throats like medicine.",
+        "cn": "蜂蜜像药一样润喉。",
+        "sense": "药"
+      },
+      {
+        "en": "Keep medicine locked away from toddlers.",
+        "cn": "药要锁好远离幼儿。",
+        "sense": "药"
+      }
+    ]
+  },
+  "access": {
+    "examples": [
+      {
+        "en": "Students gain access with library cards.",
+        "cn": "学生用借书证进入。",
+        "sense": "使用"
+      },
+      {
+        "en": "Wheelchair access uses the side ramp.",
+        "cn": "轮椅通道走侧面坡道。",
+        "sense": "使用"
+      },
+      {
+        "en": "Online access helps with homework research.",
+        "cn": "上网权限帮助作业查阅。",
+        "sense": "使用"
+      }
+    ]
+  },
+  "flat": {
+    "examples": [
+      {
+        "en": "The tire went flat on highway.",
+        "cn": "公路上轮胎瘪了。",
+        "sense": "平的"
+      },
+      {
+        "en": "Roll dough flat with a pin.",
+        "cn": "用擀面杖擀平面团。",
+        "sense": "平的"
+      },
+      {
+        "en": "Flat land suits long bike rides.",
+        "cn": "平坦地适合长途骑车。",
+        "sense": "平的"
+      }
+    ]
+  },
+  "easily": {
+    "examples": [
+      {
+        "en": "She easily solved the crossword clue.",
+        "cn": "她轻松解出填字线索。",
+        "sense": "容易地， 不费力地"
+      },
+      {
+        "en": "Doors open easily after oiling hinges.",
+        "cn": "铰链上油后门容易开。",
+        "sense": "容易地， 不费力地"
+      },
+      {
+        "en": "We easily found seats near front.",
+        "cn": "我们轻松找到前排座位。",
+        "sense": "容易地， 不费力地"
+      }
+    ]
+  }
+}

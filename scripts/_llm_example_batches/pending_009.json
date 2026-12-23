@@ -1,0 +1,302 @@
+[
+  {
+    "word": "behind",
+    "meaningCn": "在⋯⋯后面",
+    "kind": "adv"
+  },
+  {
+    "word": "almost",
+    "meaningCn": "差不多，几乎",
+    "kind": "adv"
+  },
+  {
+    "word": "truth",
+    "meaningCn": "真理",
+    "kind": "noun"
+  },
+  {
+    "word": "able",
+    "meaningCn": "能",
+    "kind": "adj"
+  },
+  {
+    "word": "lady",
+    "meaningCn": "女士，夫人",
+    "kind": "noun"
+  },
+  {
+    "word": "anymore",
+    "meaningCn": "再， 更， 还",
+    "kind": "adv"
+  },
+  {
+    "word": "shot",
+    "meaningCn": "发射",
+    "kind": "noun"
+  },
+  {
+    "word": "reason",
+    "meaningCn": "推断， 分析",
+    "kind": "noun"
+  },
+  {
+    "word": "trouble",
+    "meaningCn": "麻烦",
+    "kind": "noun"
+  },
+  {
+    "word": "break",
+    "meaningCn": "打破",
+    "kind": "noun"
+  },
+  {
+    "word": "city",
+    "meaningCn": "城市，都市",
+    "kind": "noun"
+  },
+  {
+    "word": "town",
+    "meaningCn": "城镇，市镇",
+    "kind": "noun"
+  },
+  {
+    "word": "trust",
+    "meaningCn": "信任，信赖",
+    "kind": "noun"
+  },
+  {
+    "word": "office",
+    "meaningCn": "办公室",
+    "kind": "noun"
+  },
+  {
+    "word": "question",
+    "meaningCn": "问题，疑问",
+    "kind": "noun"
+  },
+  {
+    "word": "yours",
+    "meaningCn": "你的",
+    "kind": "func"
+  },
+  {
+    "word": "welcome",
+    "meaningCn": "受欢迎的",
+    "kind": "noun"
+  },
+  {
+    "word": "high",
+    "meaningCn": "高的",
+    "kind": "noun"
+  },
+  {
+    "word": "couple",
+    "meaningCn": "对",
+    "kind": "noun"
+  },
+  {
+    "word": "half",
+    "meaningCn": "一半",
+    "kind": "noun"
+  },
+  {
+    "word": "cool",
+    "meaningCn": "凉的",
+    "kind": "noun"
+  },
+  {
+    "word": "free",
+    "meaningCn": "免费的",
+    "kind": "adj"
+  },
+  {
+    "word": "either",
+    "meaningCn": "两者之中任一的",
+    "kind": "adj"
+  },
+  {
+    "word": "power",
+    "meaningCn": "力量，能力",
+    "kind": "noun"
+  },
+  {
+    "word": "bye",
+    "meaningCn": "int. 再见",
+    "kind": "noun"
+  },
+  {
+    "word": "buy",
+    "meaningCn": "买",
+    "kind": "verb"
+  },
+  {
+    "word": "honey",
+    "meaningCn": "蜜， 蜂蜜",
+    "kind": "noun"
+  },
+  {
+    "word": "front",
+    "meaningCn": "正面",
+    "kind": "noun"
+  },
+  {
+    "word": "team",
+    "meaningCn": "队",
+    "kind": "noun"
+  },
+  {
+    "word": "answer",
+    "meaningCn": "回答",
+    "kind": "noun"
+  },
+  {
+    "word": "line",
+    "meaningCn": "路线，航线",
+    "kind": "noun"
+  },
+  {
+    "word": "send",
+    "meaningCn": "邮寄",
+    "kind": "verb"
+  },
+  {
+    "word": "news",
+    "meaningCn": "新闻，消息",
+    "kind": "noun"
+  },
+  {
+    "word": "stupid",
+    "meaningCn": "愚蠢的",
+    "kind": "adj"
+  },
+  {
+    "word": "hurry",
+    "meaningCn": "匆忙，急忙",
+    "kind": "noun"
+  },
+  {
+    "word": "full",
+    "meaningCn": "完全的，完整的",
+    "kind": "noun"
+  },
+  {
+    "word": "save",
+    "meaningCn": "节省",
+    "kind": "noun"
+  },
+  {
+    "word": "sometimes",
+    "meaningCn": "有时",
+    "kind": "adv"
+  },
+  {
+    "word": "become",
+    "meaningCn": "变成",
+    "kind": "verb"
+  },
+  {
+    "word": "along",
+    "meaningCn": "一起",
+    "kind": "adv"
+  },
+  {
+    "word": "hate",
+    "meaningCn": "憎恨",
+    "kind": "noun"
+  },
+  {
+    "word": "food",
+    "meaningCn": "食物",
+    "kind": "noun"
+  },
+  {
+    "word": "outside",
+    "meaningCn": "在户外",
+    "kind": "noun"
+  },
+  {
+    "word": "light",
+    "meaningCn": "电灯",
+    "kind": "noun"
+  },
+  {
+    "word": "country",
+    "meaningCn": "国家",
+    "kind": "noun"
+  },
+  {
+    "word": "clear",
+    "meaningCn": "清楚的",
+    "kind": "adj"
+  },
+  {
+    "word": "order",
+    "meaningCn": "命令",
+    "kind": "noun"
+  },
+  {
+    "word": "fact",
+    "meaningCn": "事实",
+    "kind": "noun"
+  },
+  {
+    "word": "captain",
+    "meaningCn": "队长，首领",
+    "kind": "noun"
+  },
+  {
+    "word": "six",
+    "meaningCn": "六",
+    "kind": "func"
+  },
+  {
+    "word": "hot",
+    "meaningCn": "热的",
+    "kind": "adj"
+  },
+  {
+    "word": "funny",
+    "meaningCn": "滑稽的",
+    "kind": "adj"
+  },
+  {
+    "word": "alive",
+    "meaningCn": "活着的",
+    "kind": "adj"
+  },
+  {
+    "word": "pick",
+    "meaningCn": "摘",
+    "kind": "noun"
+  },
+  {
+    "word": "feeling",
+    "meaningCn": "感觉，触觉",
+    "kind": "noun"
+  },
+  {
+    "word": "living",
+    "meaningCn": "活的",
+    "kind": "noun"
+  },
+  {
+    "word": "cause",
+    "meaningCn": "原因",
+    "kind": "noun"
+  },
+  {
+    "word": "ahead",
+    "meaningCn": "向前",
+    "kind": "adj"
+  },
+  {
+    "word": "lose",
+    "meaningCn": "失去， 损失",
+    "kind": "verb"
+  },
+  {
+    "word": "king",
+    "meaningCn": "国王",
+    "kind": "noun"
+  }
+]

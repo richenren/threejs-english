@@ -1,0 +1,202 @@
+[
+  {
+    "word": "write",
+    "meaningCn": "写",
+    "kind": "verb"
+  },
+  {
+    "word": "draw",
+    "meaningCn": "画",
+    "kind": "verb"
+  },
+  {
+    "word": "sing",
+    "meaningCn": "唱",
+    "kind": "verb"
+  },
+  {
+    "word": "dance",
+    "meaningCn": "跳舞",
+    "kind": "noun"
+  },
+  {
+    "word": "play",
+    "meaningCn": "玩",
+    "kind": "noun"
+  },
+  {
+    "word": "open",
+    "meaningCn": "打开",
+    "kind": "noun"
+  },
+  {
+    "word": "close",
+    "meaningCn": "紧密的",
+    "kind": "noun"
+  },
+  {
+    "word": "wash",
+    "meaningCn": "洗",
+    "kind": "noun"
+  },
+  {
+    "word": "cook",
+    "meaningCn": "厨师",
+    "kind": "noun"
+  },
+  {
+    "word": "cut",
+    "meaningCn": "切， 剪",
+    "kind": "noun"
+  },
+  {
+    "word": "mix",
+    "meaningCn": "使混合，配制",
+    "kind": "noun"
+  },
+  {
+    "word": "pour",
+    "meaningCn": "灌， 倒",
+    "kind": "noun"
+  },
+  {
+    "word": "smile",
+    "meaningCn": "微笑",
+    "kind": "noun"
+  },
+  {
+    "word": "listen",
+    "meaningCn": "听，倾听",
+    "kind": "verb"
+  },
+  {
+    "word": "look",
+    "meaningCn": "看",
+    "kind": "noun"
+  },
+  {
+    "word": "book",
+    "meaningCn": "书",
+    "kind": "noun"
+  },
+  {
+    "word": "pencil",
+    "meaningCn": "铅笔",
+    "kind": "noun"
+  },
+  {
+    "word": "pen",
+    "meaningCn": "钢笔",
+    "kind": "noun"
+  },
+  {
+    "word": "eraser",
+    "meaningCn": "擦子",
+    "kind": "noun"
+  },
+  {
+    "word": "ruler",
+    "meaningCn": "统治者",
+    "kind": "noun"
+  },
+  {
+    "word": "schoolbag",
+    "meaningCn": "书包",
+    "kind": "noun"
+  },
+  {
+    "word": "paper",
+    "meaningCn": "纸",
+    "kind": "noun"
+  },
+  {
+    "word": "notebook",
+    "meaningCn": "笔记本",
+    "kind": "noun"
+  },
+  {
+    "word": "crayon",
+    "meaningCn": "蜡笔",
+    "kind": "noun"
+  },
+  {
+    "word": "scissors",
+    "meaningCn": "pl. 剪刀",
+    "kind": "noun"
+  },
+  {
+    "word": "sun",
+    "meaningCn": "太阳",
+    "kind": "noun"
+  },
+  {
+    "word": "moon",
+    "meaningCn": "月亮",
+    "kind": "noun"
+  },
+  {
+    "word": "sky",
+    "meaningCn": "天空",
+    "kind": "noun"
+  },
+  {
+    "word": "cloud",
+    "meaningCn": "云",
+    "kind": "noun"
+  },
+  {
+    "word": "rain",
+    "meaningCn": "雨",
+    "kind": "noun"
+  },
+  {
+    "word": "snow",
+    "meaningCn": "雪",
+    "kind": "noun"
+  },
+  {
+    "word": "wind",
+    "meaningCn": "风",
+    "kind": "noun"
+  },
+  {
+    "word": "tree",
+    "meaningCn": "树",
+    "kind": "noun"
+  },
+  {
+    "word": "flower",
+    "meaningCn": "花",
+    "kind": "noun"
+  },
+  {
+    "word": "grass",
+    "meaningCn": "草坪",
+    "kind": "noun"
+  },
+  {
+    "word": "river",
+    "meaningCn": "河",
+    "kind": "noun"
+  },
+  {
+    "word": "mountain",
+    "meaningCn": "山",
+    "kind": "noun"
+  },
+  {
+    "word": "sea",
+    "meaningCn": "大海",
+    "kind": "noun"
+  },
+  {
+    "word": "beach",
+    "meaningCn": "沙滩",
+    "kind": "noun"
+  },
+  {
+    "word": "leaf",
+    "meaningCn": "叶",
+    "kind": "noun"
+  }
+]

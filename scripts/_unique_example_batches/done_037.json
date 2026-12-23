@@ -1,0 +1,762 @@
+{
+  "factory": {
+    "examples": [
+      {
+        "en": "Factory whistles marked the morning shift.",
+        "cn": "工厂汽笛标志着早班开始。",
+        "sense": "工厂"
+      },
+      {
+        "en": "Smoke rose gently from the brick factory.",
+        "cn": "砖厂轻轻升起烟。",
+        "sense": "工厂"
+      },
+      {
+        "en": "Guides explained the toy factory lines.",
+        "cn": "导游讲解玩具工厂生产线。",
+        "sense": "工厂"
+      }
+    ]
+  },
+  "value": {
+    "examples": [
+      {
+        "en": "Honest friends hold great value.",
+        "cn": "诚实的朋友很有价值。",
+        "sense": "值；价值"
+      },
+      {
+        "en": "Check the value printed on the tag.",
+        "cn": "看看标签上印的价格。",
+        "sense": "值；价值"
+      },
+      {
+        "en": "Practice adds value to every lesson.",
+        "cn": "练习给每节课增添价值。",
+        "sense": "值；价值"
+      }
+    ]
+  },
+  "central": {
+    "examples": [
+      {
+        "en": "Central park hosts summer music nights.",
+        "cn": "中心公园举办夏夜音乐会。",
+        "sense": "中心的"
+      },
+      {
+        "en": "Central heating warmed the whole dorm.",
+        "cn": "中央供暖暖了整栋宿舍。",
+        "sense": "中心的"
+      },
+      {
+        "en": "Map pin marks central city square.",
+        "cn": "地图针标出市中心广场。",
+        "sense": "中心的"
+      }
+    ]
+  },
+  "union": {
+    "examples": [
+      {
+        "en": "Worker union fought for safer rules.",
+        "cn": "工会争取更安全的规定。",
+        "sense": "联盟；协会"
+      },
+      {
+        "en": "Union of clubs planned a joint fair.",
+        "cn": "社团联合会策划联合集市。",
+        "sense": "联盟；协会"
+      },
+      {
+        "en": "Stars form union patterns in sky.",
+        "cn": "星星在天空组成组合图案。",
+        "sense": "联盟；协会"
+      }
+    ]
+  },
+  "studio": {
+    "examples": [
+      {
+        "en": "Art studio smelled like fresh paint.",
+        "cn": "画室闻起来像新漆。",
+        "sense": "工作室"
+      },
+      {
+        "en": "Radio studio lights blinked red recording.",
+        "cn": "录音室红灯闪烁正在录制。",
+        "sense": "工作室"
+      },
+      {
+        "en": "Dance studio mirrors lined the wall.",
+        "cn": "舞蹈工作室镜子贴满墙。",
+        "sense": "工作室"
+      }
+    ]
+  },
+  "media": {
+    "examples": [
+      {
+        "en": "Social media buzzed about the eclipse.",
+        "cn": "社交媒体热议日食。",
+        "sense": "媒体"
+      },
+      {
+        "en": "Media trucks parked near the stadium.",
+        "cn": "媒体车停在体育场旁。",
+        "sense": "媒体"
+      },
+      {
+        "en": "Class media project filmed local birds.",
+        "cn": "班级媒体项目拍摄了当地鸟类。",
+        "sense": "媒体"
+      }
+    ]
+  },
+  "taxi": {
+    "examples": [
+      {
+        "en": "Yellow taxi honked in the rain.",
+        "cn": "黄色出租车在雨中按喇叭。",
+        "sense": "出租汽车"
+      },
+      {
+        "en": "We hailed taxi after the late show.",
+        "cn": "晚场结束后我们拦了出租车。",
+        "sense": "出租汽车"
+      },
+      {
+        "en": "Taxi meter ticked during traffic jam.",
+        "cn": "堵车时出租车计价器跳动。",
+        "sense": "出租汽车"
+      }
+    ]
+  },
+  "iron": {
+    "examples": [
+      {
+        "en": "Hot iron smoothed wrinkled scout uniforms.",
+        "cn": "热熨斗烫平皱的童子军制服。",
+        "sense": "熨斗；铁"
+      },
+      {
+        "en": "Gate made of iron resisted the rust.",
+        "cn": "铁门抗住了锈蚀。",
+        "sense": "熨斗；铁"
+      },
+      {
+        "en": "Mom irons shirts before picture day.",
+        "cn": "拍照日前妈妈熨衬衫。",
+        "sense": "熨斗；铁"
+      }
+    ]
+  },
+  "desire": {
+    "examples": [
+      {
+        "en": "Strong desire pushed her up the hill.",
+        "cn": "强烈愿望推着她爬上山。",
+        "sense": "欲望；渴望"
+      },
+      {
+        "en": "Desire for fairness guided the vote.",
+        "cn": "对公平的渴望引导了投票。",
+        "sense": "欲望；渴望"
+      },
+      {
+        "en": "Hidden desire surfaced in her diary.",
+        "cn": "隐藏的愿望在日记里浮现。",
+        "sense": "欲望；渴望"
+      }
+    ]
+  },
+  "rob": {
+    "examples": [
+      {
+        "en": "Thieves rob shops when guards sleep.",
+        "cn": "守卫睡着时小偷抢商店。",
+        "sense": "抢劫"
+      },
+      {
+        "en": "Never rob birds of their nests.",
+        "cn": "绝不要抢走鸟巢。",
+        "sense": "抢劫"
+      },
+      {
+        "en": "Storm clouds rob sky of blue.",
+        "cn": "暴云夺走了天空的蓝色。",
+        "sense": "抢劫"
+      }
+    ]
+  },
+  "pride": {
+    "examples": [
+      {
+        "en": "Quiet pride filled the graduation hall.",
+        "cn": "安静的自豪充满毕业典礼厅。",
+        "sense": "自豪；狮群"
+      },
+      {
+        "en": "Take pride in honest hard work.",
+        "cn": "为诚实努力感到自豪。",
+        "sense": "自豪；狮群"
+      },
+      {
+        "en": "Lion pride rested under acacia trees.",
+        "cn": "狮群在金合欢树下休息。",
+        "sense": "自豪；狮群"
+      }
+    ]
+  },
+  "swim": {
+    "examples": [
+      {
+        "en": "Ducks swim circles in the pond.",
+        "cn": "鸭子在池塘里游圈。",
+        "sense": "游泳"
+      },
+      {
+        "en": "We swim laps before breakfast camp.",
+        "cn": "营地早餐前我们游几圈。",
+        "sense": "游泳"
+      },
+      {
+        "en": "Fish swim upstream against cold current.",
+        "cn": "鱼逆流而上游。",
+        "sense": "游泳"
+      }
+    ]
+  },
+  "christian": {
+    "examples": [
+      {
+        "en": "Christian choir sang at the festival.",
+        "cn": "基督徒合唱队在节日歌唱。",
+        "sense": "基督徒；信徒"
+      },
+      {
+        "en": "Ancient Christian symbols carved in stone.",
+        "cn": "古代基督教符号刻在石上。",
+        "sense": "基督徒；信徒"
+      },
+      {
+        "en": "Christian holiday lights lined the street.",
+        "cn": "基督教节日灯串排满街道。",
+        "sense": "基督徒；信徒"
+      }
+    ]
+  },
+  "hook": {
+    "examples": [
+      {
+        "en": "Coat hook bent under heavy backpacks.",
+        "cn": "衣帽钩在重书包下弯了。",
+        "sense": "挂钩；吊钩"
+      },
+      {
+        "en": "Fishermen bait each sharp metal hook.",
+        "cn": "渔民给每个锋利的金属钩上饵。",
+        "sense": "挂钩；吊钩"
+      },
+      {
+        "en": "Story hook grabbed readers on page one.",
+        "cn": "故事开篇钩子抓住读者。",
+        "sense": "挂钩；吊钩"
+      }
+    ]
+  },
+  "protection": {
+    "examples": [
+      {
+        "en": "Helmets offer head protection on bikes.",
+        "cn": "头盔在骑车时保护头部。",
+        "sense": "保护"
+      },
+      {
+        "en": "Sunscreen gives skin protection at beach.",
+        "cn": "防晒霜在海滩保护皮肤。",
+        "sense": "保护"
+      },
+      {
+        "en": "Rainforest trees give animal protection.",
+        "cn": "雨林树为动物提供庇护。",
+        "sense": "保护"
+      }
+    ]
+  },
+  "treatment": {
+    "examples": [
+      {
+        "en": "Warm treatment soothed the sprained ankle.",
+        "cn": "热敷缓解了扭伤的脚踝。",
+        "sense": "治疗；疗法；对待"
+      },
+      {
+        "en": "Fair treatment matters in every classroom.",
+        "cn": "公平对待在每间教室都很重要。",
+        "sense": "治疗；疗法；对待"
+      },
+      {
+        "en": "Doctor planned treatment after the x-ray.",
+        "cn": "医生在拍片后制定治疗方案。",
+        "sense": "治疗；疗法；对待"
+      }
+    ]
+  },
+  "metal": {
+    "examples": [
+      {
+        "en": "Metal swings creaked in the playground.",
+        "cn": "金属秋千在操场吱呀响。",
+        "sense": "金属"
+      },
+      {
+        "en": "Magnet picked up tiny metal shavings.",
+        "cn": "磁铁吸起细小金属屑。",
+        "sense": "金属"
+      },
+      {
+        "en": "Metal bridge shimmered over the river.",
+        "cn": "金属桥在河上闪光。",
+        "sense": "金属"
+      }
+    ]
+  },
+  "disappear": {
+    "examples": [
+      {
+        "en": "Cookies disappear whenever cousins visit.",
+        "cn": "表亲来访时饼干就消失。",
+        "sense": "消失"
+      },
+      {
+        "en": "Fog made the lighthouse disappear.",
+        "cn": "雾让灯塔消失了。",
+        "sense": "消失"
+      },
+      {
+        "en": "Magic trick made coins disappear fast.",
+        "cn": "魔术让硬币快速消失。",
+        "sense": "消失"
+      }
+    ]
+  },
+  "grateful": {
+    "examples": [
+      {
+        "en": "Grateful notes covered the nurse desk.",
+        "cn": "感谢卡堆满护士台。",
+        "sense": "感谢的"
+      },
+      {
+        "en": "We felt grateful for dry shelter.",
+        "cn": "我们对干燥遮处心怀感激。",
+        "sense": "感谢的"
+      },
+      {
+        "en": "Grateful smiles followed the surprise gift.",
+        "cn": "惊喜礼物后是感激的笑容。",
+        "sense": "感谢的"
+      }
+    ]
+  },
+  "extremely": {
+    "examples": [
+      {
+        "en": "Wind was extremely strong on the ridge.",
+        "cn": "山脊上风极其猛烈。",
+        "sense": "非常；极其"
+      },
+      {
+        "en": "She was extremely careful with glass.",
+        "cn": "她拿玻璃极其小心。",
+        "sense": "非常；极其"
+      },
+      {
+        "en": "Puzzle proved extremely hard for beginners.",
+        "cn": "拼图对新手极其难。",
+        "sense": "非常；极其"
+      }
+    ]
+  },
+  "treasure": {
+    "examples": [
+      {
+        "en": "Pirates drew maps to hidden treasure.",
+        "cn": "海盗画地图找隐藏的宝藏。",
+        "sense": "财富；财产；珍宝"
+      },
+      {
+        "en": "Family treasure includes grandma's ring.",
+        "cn": "家族财宝包括奶奶的戒指。",
+        "sense": "财富；财产；珍宝"
+      },
+      {
+        "en": "Kids treasure bedtime stories from dad.",
+        "cn": "孩子们珍藏爸爸讲的睡前故事。",
+        "sense": "财富；财产；珍宝"
+      }
+    ]
+  },
+  "rescue": {
+    "examples": [
+      {
+        "en": "Fire crew rescue cat from tall tree.",
+        "cn": "消防队从高树救下猫。",
+        "sense": "营救"
+      },
+      {
+        "en": "Coast guard rescue boat cut through waves.",
+        "cn": "海岸警卫营救艇破浪前行。",
+        "sense": "营救"
+      },
+      {
+        "en": "Neighbors rescue packages from pouring rain.",
+        "cn": "邻居从大雨中抢救包裹。",
+        "sense": "营救"
+      }
+    ]
+  },
+  "result": {
+    "examples": [
+      {
+        "en": "Test result arrived in sealed envelope.",
+        "cn": "测试结果装在密封信封里。",
+        "sense": "结果"
+      },
+      {
+        "en": "Hard practice brought a better result.",
+        "cn": "刻苦练习带来更好结果。",
+        "sense": "结果"
+      },
+      {
+        "en": "Experiment result surprised the whole class.",
+        "cn": "实验结果让全班惊讶。",
+        "sense": "结果"
+      }
+    ]
+  },
+  "suffering": {
+    "examples": [
+      {
+        "en": "Drought brought suffering to farm towns.",
+        "cn": "干旱给农场小镇带来苦难。",
+        "sense": "受难；痛苦"
+      },
+      {
+        "en": "Kind words ease someone's quiet suffering.",
+        "cn": "善意的话能减轻旁人的痛苦。",
+        "sense": "受难；痛苦"
+      },
+      {
+        "en": "Nurses ease suffering with gentle care.",
+        "cn": "护士用温柔护理减轻痛苦。",
+        "sense": "受难；痛苦"
+      }
+    ]
+  },
+  "text": {
+    "examples": [
+      {
+        "en": "Ancient text carved into temple stone.",
+        "cn": "古代文字刻在庙石上。",
+        "sense": "文本；短信"
+      },
+      {
+        "en": "She sent text about the bus delay.",
+        "cn": "她发了关于公交延误的短信。",
+        "sense": "文本；短信"
+      },
+      {
+        "en": "Highlight key text before the quiz.",
+        "cn": "小测前标出关键文本。",
+        "sense": "文本；短信"
+      }
+    ]
+  },
+  "remove": {
+    "examples": [
+      {
+        "en": "Remove muddy shoes before entering hall.",
+        "cn": "进大厅前脱掉泥鞋。",
+        "sense": "移动；迁移；移除"
+      },
+      {
+        "en": "Workers remove old posters from walls.",
+        "cn": "工人从墙上移除旧海报。",
+        "sense": "移动；迁移；移除"
+      },
+      {
+        "en": "Please remove hats during the anthem.",
+        "cn": "唱国歌时请摘下帽子。",
+        "sense": "移动；迁移；移除"
+      }
+    ]
+  },
+  "performance": {
+    "examples": [
+      {
+        "en": "School performance ended with loud applause.",
+        "cn": "学校表演在热烈掌声中结束。",
+        "sense": "表演；性能"
+      },
+      {
+        "en": "Engine performance improved after the tune-up.",
+        "cn": "调校后引擎性能提高了。",
+        "sense": "表演；性能"
+      },
+      {
+        "en": "Her piano performance moved the audience.",
+        "cn": "她的钢琴表演打动了观众。",
+        "sense": "表演；性能"
+      }
+    ]
+  },
+  "rate": {
+    "examples": [
+      {
+        "en": "Heart rate monitor beeped during jogging.",
+        "cn": "慢跑时心率 monitor 嘀嘀响。",
+        "sense": "比率；率；速度"
+      },
+      {
+        "en": "Exchange rate changed before our trip.",
+        "cn": "旅行前汇率变了。",
+        "sense": "比率；率；速度"
+      },
+      {
+        "en": "Growth rate of bamboo amazed scientists.",
+        "cn": "竹子生长速度让科学家惊叹。",
+        "sense": "比率；率；速度"
+      }
+    ]
+  },
+  "deeply": {
+    "examples": [
+      {
+        "en": "Snow deeply covered the hiking trail.",
+        "cn": "雪深深覆盖了徒步小径。",
+        "sense": "深刻地；深深地"
+      },
+      {
+        "en": "She breathed deeply before the speech.",
+        "cn": "演讲前她深深呼吸。",
+        "sense": "深刻地；深深地"
+      },
+      {
+        "en": "Story deeply moved even tough coaches.",
+        "cn": "故事深深打动了严厉的教练。",
+        "sense": "深刻地；深深地"
+      }
+    ]
+  },
+  "scream": {
+    "examples": [
+      {
+        "en": "Roller coaster scream echoed over park.",
+        "cn": "过山车尖叫响彻公园。",
+        "sense": "尖叫"
+      },
+      {
+        "en": "Do not scream inside the library.",
+        "cn": "图书馆里不要尖叫。",
+        "sense": "尖叫"
+      },
+      {
+        "en": "Sudden scream came from the dark alley.",
+        "cn": "黑暗小巷突然传来尖叫。",
+        "sense": "尖叫"
+      }
+    ]
+  },
+  "desert": {
+    "examples": [
+      {
+        "en": "Camels cross hot desert under stars.",
+        "cn": "骆驼在星空下穿越炎热沙漠。",
+        "sense": "沙漠；遗弃"
+      },
+      {
+        "en": "Never desert friends when they struggle.",
+        "cn": "朋友困难时不要抛弃他们。",
+        "sense": "沙漠；遗弃"
+      },
+      {
+        "en": "Abandoned town looked like a desert.",
+        "cn": "废弃小镇看起来像沙漠。",
+        "sense": "沙漠；遗弃"
+      }
+    ]
+  },
+  "vehicle": {
+    "examples": [
+      {
+        "en": "Emergency vehicle sped through red lights.",
+        "cn": "紧急车辆闯红灯疾驰。",
+        "sense": "车辆"
+      },
+      {
+        "en": "Each vehicle stopped at the checkpoint.",
+        "cn": "每辆车在检查站停下。",
+        "sense": "车辆"
+      },
+      {
+        "en": "Electric vehicle charged behind the school.",
+        "cn": "电动车在学校后面充电。",
+        "sense": "车辆"
+      }
+    ]
+  },
+  "illegal": {
+    "examples": [
+      {
+        "en": "Illegal fireworks shook the quiet block.",
+        "cn": "非法烟花惊动安静的街区。",
+        "sense": "非法的"
+      },
+      {
+        "en": "Copying tests is illegal and unfair.",
+        "cn": "抄袭测验非法又不公平。",
+        "sense": "非法的"
+      },
+      {
+        "en": "Signs warn about illegal parking spots.",
+        "cn": "标牌警告非法停车点。",
+        "sense": "非法的"
+      }
+    ]
+  },
+  "unbelievable": {
+    "examples": [
+      {
+        "en": "Unbelievable catch saved the whole game.",
+        "cn": "难以置信的接球拯救了整场比赛。",
+        "sense": "难以置信的"
+      },
+      {
+        "en": "Magic show tricks looked unbelievable tonight.",
+        "cn": "今晚魔术看起来难以置信。",
+        "sense": "难以置信的"
+      },
+      {
+        "en": "Unbelievable luck found our lost keys.",
+        "cn": "难以置信的好运找到了丢失的钥匙。",
+        "sense": "难以置信的"
+      }
+    ]
+  },
+  "zero": {
+    "examples": [
+      {
+        "en": "Thermometer hit zero during the blizzard.",
+        "cn": "暴风雪时温度计到零度。",
+        "sense": "零点；零度；零"
+      },
+      {
+        "en": "Score stayed at zero until halftime.",
+        "cn": "比分半场前一直是零。",
+        "sense": "零点；零度；零"
+      },
+      {
+        "en": "Subtract until the answer reaches zero.",
+        "cn": "一直减到答案变成零。",
+        "sense": "零点；零度；零"
+      }
+    ]
+  },
+  "curious": {
+    "examples": [
+      {
+        "en": "Curious kitten pawed at the yarn.",
+        "cn": "好奇的小猫拨弄毛线。",
+        "sense": "好奇的；有求知欲的"
+      },
+      {
+        "en": "Curious students asked about black holes.",
+        "cn": "好奇的学生问黑洞的事。",
+        "sense": "好奇的；有求知欲的"
+      },
+      {
+        "en": "Stay curious when experiments fail.",
+        "cn": "实验失败时保持好奇心。",
+        "sense": "好奇的；有求知欲的"
+      }
+    ]
+  },
+  "candy": {
+    "examples": [
+      {
+        "en": "Sticky candy glued my teeth together.",
+        "cn": "黏糖把我的牙粘在一起。",
+        "sense": "糖果"
+      },
+      {
+        "en": "Halloween candy filled three plastic buckets.",
+        "cn": "万圣节糖果装满三个塑料桶。",
+        "sense": "糖果"
+      },
+      {
+        "en": "Share candy evenly among the team.",
+        "cn": "把糖果平均分给小队。",
+        "sense": "糖果"
+      }
+    ]
+  },
+  "bone": {
+    "examples": [
+      {
+        "en": "Dog buried bone under the porch.",
+        "cn": "狗把骨头埋在门廊下。",
+        "sense": "骨"
+      },
+      {
+        "en": "Fossil bone rested in museum glass.",
+        "cn": "化石骨头放在博物馆玻璃柜里。",
+        "sense": "骨"
+      },
+      {
+        "en": "Fish bone stuck between my teeth.",
+        "cn": "鱼刺卡在我牙缝里。",
+        "sense": "骨"
+      }
+    ]
+  },
+  "edge": {
+    "examples": [
+      {
+        "en": "Stand back from cliff edge winds.",
+        "cn": "远离悬崖边的风。",
+        "sense": "边缘"
+      },
+      {
+        "en": "Knife edge must stay away from fingers.",
+        "cn": "刀刃必须远离手指。",
+        "sense": "边缘"
+      },
+      {
+        "en": "Paper edge cut my thumb slightly.",
+        "cn": "纸边稍微划破了我的拇指。",
+        "sense": "边缘"
+      }
+    ]
+  },
+  "load": {
+    "examples": [
+      {
+        "en": "Truck load of hay blocked the lane.",
+        "cn": "一卡车干草堵住了小路。",
+        "sense": "负载；负荷；装载"
+      },
+      {
+        "en": "Heavy load made the rope snap.",
+        "cn": "过重负载让绳子断了。",
+        "sense": "负载；负荷；装载"
+      },
+      {
+        "en": "Load dishes carefully into the washer.",
+        "cn": "小心把碗碟装进洗碗机。",
+        "sense": "负载；负荷；装载"
+      }
+    ]
+  }
+}

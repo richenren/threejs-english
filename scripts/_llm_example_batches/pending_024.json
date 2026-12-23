@@ -1,0 +1,302 @@
+[
+  {
+    "word": "wound",
+    "meaningCn": "创伤，伤口",
+    "kind": "noun"
+  },
+  {
+    "word": "traffic",
+    "meaningCn": "交通",
+    "kind": "noun"
+  },
+  {
+    "word": "courage",
+    "meaningCn": "勇气",
+    "kind": "noun"
+  },
+  {
+    "word": "hunt",
+    "meaningCn": "打猎",
+    "kind": "noun"
+  },
+  {
+    "word": "indian",
+    "meaningCn": "印度的",
+    "kind": "noun"
+  },
+  {
+    "word": "rat",
+    "meaningCn": "鼠",
+    "kind": "noun"
+  },
+  {
+    "word": "italian",
+    "meaningCn": "意大利的",
+    "kind": "noun"
+  },
+  {
+    "word": "disease",
+    "meaningCn": "病， 疾病",
+    "kind": "noun"
+  },
+  {
+    "word": "winner",
+    "meaningCn": "胜利者",
+    "kind": "noun"
+  },
+  {
+    "word": "appointment",
+    "meaningCn": "约会",
+    "kind": "noun"
+  },
+  {
+    "word": "monday",
+    "meaningCn": "星期一",
+    "kind": "noun"
+  },
+  {
+    "word": "physical",
+    "meaningCn": "物理的",
+    "kind": "adj"
+  },
+  {
+    "word": "nation",
+    "meaningCn": "国家",
+    "kind": "noun"
+  },
+  {
+    "word": "healthy",
+    "meaningCn": "健康的",
+    "kind": "adj"
+  },
+  {
+    "word": "victory",
+    "meaningCn": "胜利",
+    "kind": "noun"
+  },
+  {
+    "word": "disgusting",
+    "meaningCn": "令人厌恶的",
+    "kind": "adj"
+  },
+  {
+    "word": "palace",
+    "meaningCn": "宫殿",
+    "kind": "noun"
+  },
+  {
+    "word": "below",
+    "meaningCn": "在下面，在较低处",
+    "kind": "func"
+  },
+  {
+    "word": "shopping",
+    "meaningCn": "购物，买东西",
+    "kind": "noun"
+  },
+  {
+    "word": "march",
+    "meaningCn": "三月",
+    "kind": "noun"
+  },
+  {
+    "word": "midnight",
+    "meaningCn": "午夜，半夜12点钟",
+    "kind": "noun"
+  },
+  {
+    "word": "advantage",
+    "meaningCn": "优点， 好处， 优势",
+    "kind": "noun"
+  },
+  {
+    "word": "pure",
+    "meaningCn": "纯的",
+    "kind": "adj"
+  },
+  {
+    "word": "india",
+    "meaningCn": "印度",
+    "kind": "noun"
+  },
+  {
+    "word": "aside",
+    "meaningCn": "离开，撇开",
+    "kind": "noun"
+  },
+  {
+    "word": "mail",
+    "meaningCn": "邮件",
+    "kind": "noun"
+  },
+  {
+    "word": "dawn",
+    "meaningCn": "黎明",
+    "kind": "noun"
+  },
+  {
+    "word": "effect",
+    "meaningCn": "影响",
+    "kind": "noun"
+  },
+  {
+    "word": "spell",
+    "meaningCn": "咒语， 符咒",
+    "kind": "noun"
+  },
+  {
+    "word": "wood",
+    "meaningCn": "木材",
+    "kind": "noun"
+  },
+  {
+    "word": "awake",
+    "meaningCn": "醒着的",
+    "kind": "adj"
+  },
+  {
+    "word": "vacation",
+    "meaningCn": "假期",
+    "kind": "noun"
+  },
+  {
+    "word": "modern",
+    "meaningCn": "现代的，近代的",
+    "kind": "noun"
+  },
+  {
+    "word": "firm",
+    "meaningCn": "坚实的， 结实的",
+    "kind": "noun"
+  },
+  {
+    "word": "talent",
+    "meaningCn": "天资， 才能",
+    "kind": "noun"
+  },
+  {
+    "word": "piano",
+    "meaningCn": "钢琴",
+    "kind": "noun"
+  },
+  {
+    "word": "license",
+    "meaningCn": "执照，许可证",
+    "kind": "noun"
+  },
+  {
+    "word": "honour",
+    "meaningCn": "荣誉",
+    "kind": "noun"
+  },
+  {
+    "word": "concern",
+    "meaningCn": "涉及，关系到",
+    "kind": "noun"
+  },
+  {
+    "word": "available",
+    "meaningCn": "可获得的",
+    "kind": "adj"
+  },
+  {
+    "word": "factory",
+    "meaningCn": "工厂",
+    "kind": "noun"
+  },
+  {
+    "word": "value",
+    "meaningCn": "值",
+    "kind": "noun"
+  },
+  {
+    "word": "central",
+    "meaningCn": "中心的",
+    "kind": "adj"
+  },
+  {
+    "word": "union",
+    "meaningCn": "联盟，协会",
+    "kind": "noun"
+  },
+  {
+    "word": "studio",
+    "meaningCn": "工作室",
+    "kind": "noun"
+  },
+  {
+    "word": "media",
+    "meaningCn": "媒体",
+    "kind": "noun"
+  },
+  {
+    "word": "taxi",
+    "meaningCn": "出租汽车",
+    "kind": "noun"
+  },
+  {
+    "word": "iron",
+    "meaningCn": "熨斗",
+    "kind": "noun"
+  },
+  {
+    "word": "desire",
+    "meaningCn": "欲望",
+    "kind": "noun"
+  },
+  {
+    "word": "rob",
+    "meaningCn": "抢劫",
+    "kind": "verb"
+  },
+  {
+    "word": "pride",
+    "meaningCn": "自豪",
+    "kind": "noun"
+  },
+  {
+    "word": "swim",
+    "meaningCn": "游泳",
+    "kind": "noun"
+  },
+  {
+    "word": "christian",
+    "meaningCn": "基督徒，信徒",
+    "kind": "noun"
+  },
+  {
+    "word": "hook",
+    "meaningCn": "挂钩，吊钩",
+    "kind": "noun"
+  },
+  {
+    "word": "protection",
+    "meaningCn": "保护",
+    "kind": "noun"
+  },
+  {
+    "word": "treatment",
+    "meaningCn": "治疗，疗法",
+    "kind": "noun"
+  },
+  {
+    "word": "metal",
+    "meaningCn": "金属",
+    "kind": "noun"
+  },
+  {
+    "word": "disappear",
+    "meaningCn": "消失",
+    "kind": "verb"
+  },
+  {
+    "word": "grateful",
+    "meaningCn": "感谢的",
+    "kind": "adj"
+  },
+  {
+    "word": "extremely",
+    "meaningCn": "非常，极其",
+    "kind": "adv"
+  }
+]

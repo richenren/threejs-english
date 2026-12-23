@@ -1,0 +1,282 @@
+{
+  "blanket": {
+    "examples": [
+      {"en": "Cozy blanket keeps toes warm.", "cn": "舒服的毯子让脚趾暖和。", "sense": "毛毯"},
+      {"en": "Build blanket fort in the living room.", "cn": "在客厅搭毯子堡垒。", "sense": "毛毯"},
+      {"en": "Striped blanket smells like laundry soap.", "cn": "条纹毯子有洗衣皂的味道。", "sense": "毛毯"}
+    ]
+  },
+  "sofa": {
+    "examples": [
+      {"en": "Cat naps on the soft sofa.", "cn": "猫在软沙发上打盹。", "sense": "沙发"},
+      {"en": "Sofa cushions sink when I jump.", "cn": "我一跳沙发垫就陷下去。", "sense": "沙发"},
+      {"en": "We snuggle on sofa for cartoons.", "cn": "我们挤在沙发上看卡通。", "sense": "沙发"}
+    ]
+  },
+  "lamp": {
+    "examples": [
+      {"en": "Bedside lamp glows like a moon.", "cn": "床头灯像月亮一样亮。", "sense": "灯"},
+      {"en": "Click lamp off after reading.", "cn": "读完书后关掉灯。", "sense": "灯"},
+      {"en": "Dusty lamp shade needs a wipe.", "cn": "落灰的灯罩要擦一擦。", "sense": "灯"}
+    ]
+  },
+  "clock": {
+    "examples": [
+      {"en": "Alarm clock buzzes at seven.", "cn": "闹钟七点嗡嗡响。", "sense": "时钟"},
+      {"en": "Kitchen clock ticks above the stove.", "cn": "厨房钟在炉子上方滴答响。", "sense": "时钟"},
+      {"en": "Grandpa winds the old clock.", "cn": "爷爷给老钟上发条。", "sense": "时钟"}
+    ]
+  },
+  "mirror": {
+    "examples": [
+      {"en": "Foggy mirror hides my silly face.", "cn": "雾蒙蒙的镜子藏住我的鬼脸。", "sense": "镜子"},
+      {"en": "Wipe mirror after a hot shower.", "cn": "热水澡后擦擦镜子。", "sense": "镜子"},
+      {"en": "Mirror reflects rainbow sticker lights.", "cn": "镜子映出彩虹贴纸的光。", "sense": "镜子"}
+    ]
+  },
+  "desk": {
+    "examples": [
+      {"en": "Pencils scatter across my desk.", "cn": "铅笔散满我的书桌。", "sense": "书桌"},
+      {"en": "Desk lamp helps me draw stars.", "cn": "台灯帮我画星星。", "sense": "书桌"},
+      {"en": "Clear desk before homework time.", "cn": "写作业前清空书桌。", "sense": "书桌"}
+    ]
+  },
+  "shelf": {
+    "examples": [
+      {"en": "Trophy shelf holds my medals.", "cn": "奖杯架放着我的奖牌。", "sense": "架子"},
+      {"en": "Books lean on the wooden shelf.", "cn": "书靠在木架子上。", "sense": "架子"},
+      {"en": "Dust the top shelf carefully.", "cn": "小心擦最上面那层架子。", "sense": "架子"}
+    ]
+  },
+  "carpet": {
+    "examples": [
+      {"en": "Carpet fibers tickle bare feet.", "cn": "地毯毛扎得光脚痒痒的。", "sense": "地毯"},
+      {"en": "Toy cars race on hallway carpet.", "cn": "玩具车在走廊地毯上比赛。", "sense": "地毯"},
+      {"en": "Vacuum carpet after the party.", "cn": "派对后吸地毯。", "sense": "地毯"}
+    ]
+  },
+  "towel": {
+    "examples": [
+      {"en": "Beach towel flaps in wind.", "cn": "沙滩巾在风中啪啪响。", "sense": "手巾"},
+      {"en": "Dry hair with a fluffy towel.", "cn": "用蓬松毛巾擦干头发。", "sense": "手巾"},
+      {"en": "Hang wet towel on the rack.", "cn": "湿毛巾挂在架子上。", "sense": "手巾"}
+    ]
+  },
+  "soap": {
+    "examples": [
+      {"en": "Bubble soap floats in the tub.", "cn": "肥皂泡漂在浴缸里。", "sense": "肥皂"},
+      {"en": "Rub soap until hands foam up.", "cn": "搓肥皂直到手上起泡沫。", "sense": "肥皂"},
+      {"en": "Fish-shaped soap smells like lemon.", "cn": "鱼形肥皂有柠檬味。", "sense": "肥皂"}
+    ]
+  },
+  "mother": {
+    "examples": [
+      {"en": "Mother hums while folding clothes.", "cn": "妈妈叠衣服时哼歌。", "sense": "母亲"},
+      {"en": "Mother bandaged my scraped knee.", "cn": "妈妈给我擦伤的膝盖包扎。", "sense": "母亲"},
+      {"en": "Mother reads bedtime stories softly.", "cn": "妈妈轻声读睡前故事。", "sense": "母亲"}
+    ]
+  },
+  "father": {
+    "examples": [
+      {"en": "Father fixes my wobbly bike.", "cn": "爸爸修我晃来晃去的自行车。", "sense": "父亲"},
+      {"en": "Father tosses me high at park.", "cn": "爸爸在公园把我高高抛起。", "sense": "父亲"},
+      {"en": "Father teaches me to tie shoes.", "cn": "爸爸教我系鞋带。", "sense": "父亲"}
+    ]
+  },
+  "sister": {
+    "examples": [
+      {"en": "Sister braids my hair before school.", "cn": "姐姐上学前给我编辫子。", "sense": "姐"},
+      {"en": "Sister and I share secret jokes.", "cn": "姐姐和我有秘密笑话。", "sense": "姐"},
+      {"en": "Older sister helps with math homework.", "cn": "姐姐帮忙做数学作业。", "sense": "姐"}
+    ]
+  },
+  "brother": {
+    "examples": [
+      {"en": "Brother built a tall block tower.", "cn": "哥哥搭了很高的积木塔。", "sense": "兄"},
+      {"en": "Brother raced me to the gate.", "cn": "哥哥和我赛跑到大门。", "sense": "兄"},
+      {"en": "Little brother lost his mitten.", "cn": "弟弟丢了一只手套。", "sense": "兄"}
+    ]
+  },
+  "grandma": {
+    "examples": [
+      {"en": "Grandma knits scarves in winter.", "cn": "奶奶冬天织围巾。", "sense": "祖母"},
+      {"en": "Grandma tells stories about old days.", "cn": "奶奶讲以前的故事。", "sense": "祖母"},
+      {"en": "Grandma sneaks extra cookies sometimes.", "cn": "奶奶有时偷偷多给饼干。", "sense": "祖母"}
+    ]
+  },
+  "grandpa": {
+    "examples": [
+      {"en": "Grandpa walks slow with a cane.", "cn": "爷爷拄着拐杖慢慢走。", "sense": "祖父"},
+      {"en": "Grandpa teaches chess on Sundays.", "cn": "爷爷周日教下棋。", "sense": "祖父"},
+      {"en": "Grandpa whistles while watering plants.", "cn": "爷爷浇花时吹口哨。", "sense": "祖父"}
+    ]
+  },
+  "baby": {
+    "examples": [
+      {"en": "Baby gurgles in the stroller.", "cn": "婴儿在婴儿车里咯咯响。", "sense": "婴儿，婴孩"},
+      {"en": "Baby reaches for shiny keys.", "cn": "宝宝伸手够亮闪闪的钥匙。", "sense": "婴儿，婴孩"},
+      {"en": "Baby naps while music plays softly.", "cn": "轻音乐响时宝宝打盹。", "sense": "婴儿，婴孩"}
+    ]
+  },
+  "friend": {
+    "examples": [
+      {"en": "Friend saved me a swing seat.", "cn": "朋友给我留了秋千位。", "sense": "朋友，友人"},
+      {"en": "Best friend draws comics with me.", "cn": "好朋友和我一起画漫画。", "sense": "朋友，友人"},
+      {"en": "Friend waved from the school bus.", "cn": "朋友在校车上朝我挥手。", "sense": "朋友，友人"}
+    ]
+  },
+  "teacher": {
+    "examples": [
+      {"en": "Teacher claps when we try hard.", "cn": "我们努力时老师会鼓掌。", "sense": "\"教师"},
+      {"en": "Teacher writes neat letters on board.", "cn": "老师在黑板上写工整的字。", "sense": "\"教师"},
+      {"en": "Teacher reads aloud during circle time.", "cn": "围圈活动时老师大声朗读。", "sense": "\"教师"}
+    ]
+  },
+  "child": {
+    "examples": [
+      {"en": "Each child picked a library book.", "cn": "每个孩子选了一本图书馆的书。", "sense": "儿童"},
+      {"en": "Child laughter echoed in the hall.", "cn": "孩子的笑声在走廊回响。", "sense": "儿童"},
+      {"en": "One child forgot a raincoat.", "cn": "有个孩子忘了带雨衣。", "sense": "儿童"}
+    ]
+  },
+  "cat": {
+    "examples": [
+      {"en": "Cat purrs when I scratch chin.", "cn": "我挠下巴时猫咕噜咕噜。", "sense": "猫"},
+      {"en": "Cat chased a sunbeam patch.", "cn": "猫追一块阳光斑。", "sense": "猫"},
+      {"en": "Striped cat naps on warm laundry.", "cn": "条纹猫在暖烘烘的洗衣上打盹。", "sense": "猫"}
+    ]
+  },
+  "dog": {
+    "examples": [
+      {"en": "Dog wags tail at the door.", "cn": "狗在门口摇尾巴。", "sense": "狗"},
+      {"en": "Dog fetched the soggy tennis ball.", "cn": "狗叼回湿漉漉的网球。", "sense": "狗"},
+      {"en": "Neighbor dog barked at the mail.", "cn": "邻居的狗对着邮递员叫。", "sense": "狗"}
+    ]
+  },
+  "bird": {
+    "examples": [
+      {"en": "Bird built nest in our tree.", "cn": "鸟在我们的树上筑巢。", "sense": "鸟"},
+      {"en": "Morning bird song woke me early.", "cn": "晨鸟歌声把我早早叫醒。", "sense": "鸟"},
+      {"en": "Blue bird flashed across the sky.", "cn": "蓝鸟掠过天空。", "sense": "鸟"}
+    ]
+  },
+  "duck": {
+    "examples": [
+      {"en": "Duck paddled across the pond.", "cn": "鸭子划过池塘。", "sense": "鸭子"},
+      {"en": "Yellow duck quacked at bread crumbs.", "cn": "黄鸭对着面包屑嘎嘎叫。", "sense": "鸭子"},
+      {"en": "Ducklings followed mother in a line.", "cn": "小鸭子排队跟在妈妈后面。", "sense": "鸭子"}
+    ]
+  },
+  "rabbit": {
+    "examples": [
+      {"en": "Rabbit twitched nose at carrots.", "cn": "兔子对着胡萝卜抽鼻子。", "sense": "兔"},
+      {"en": "White rabbit hopped through the garden.", "cn": "白兔蹦过花园。", "sense": "兔"},
+      {"en": "Rabbit ears stand up when listening.", "cn": "兔子听东西时耳朵竖起来。", "sense": "兔"}
+    ]
+  },
+  "cow": {
+    "examples": [
+      {"en": "Cow mooed across the green field.", "cn": "牛在绿草地上哞哞叫。", "sense": "牛"},
+      {"en": "Spotted cow chewed grass slowly.", "cn": "花牛慢慢嚼草。", "sense": "牛"},
+      {"en": "Farm cow bell clanged at dusk.", "cn": "黄昏时农场牛铃叮当响。", "sense": "牛"}
+    ]
+  },
+  "pig": {
+    "examples": [
+      {"en": "Pig rolled in muddy puddle.", "cn": "猪在泥坑里打滚。", "sense": "猪"},
+      {"en": "Pink pig snorted at the fence.", "cn": "粉猪在栅栏边哼气。", "sense": "猪"},
+      {"en": "Piglet squealed during feeding time.", "cn": "喂食时小猪尖声叫。", "sense": "猪"}
+    ]
+  },
+  "sheep": {
+    "examples": [
+      {"en": "Sheep wool looks like fluffy clouds.", "cn": "羊毛像蓬松的云。", "sense": "绵羊"},
+      {"en": "Sheep bleated on the hillside.", "cn": "绵羊在山坡上咩咩叫。", "sense": "绵羊"},
+      {"en": "Count sheep when sleep won't come.", "cn": "睡不着时就数绵羊。", "sense": "绵羊"}
+    ]
+  },
+  "horse": {
+    "examples": [
+      {"en": "Horse galloped along the fence line.", "cn": "马沿着栅栏线飞奔。", "sense": "马"},
+      {"en": "Brown horse shook its long mane.", "cn": "棕马甩了甩长鬃毛。", "sense": "马"},
+      {"en": "Pony horse nuzzled my open palm.", "cn": "小马用鼻子蹭我的手掌。", "sense": "马"}
+    ]
+  },
+  "goat": {
+    "examples": [
+      {"en": "Goat climbed onto the wooden crate.", "cn": "山羊爬上木箱。", "sense": "山羊"},
+      {"en": "Stubborn goat refused to move back.", "cn": "倔山羊不肯退回去。", "sense": "山羊"},
+      {"en": "Baby goat bounced on spring grass.", "cn": "小山羊在春草上蹦跳。", "sense": "山羊"}
+    ]
+  },
+  "elephant": {
+    "examples": [
+      {"en": "Elephant sprayed water with its trunk.", "cn": "大象用鼻子喷水。", "sense": "象"},
+      {"en": "Huge elephant steps shook the ground.", "cn": "大象巨大的脚步震得地面动。", "sense": "象"},
+      {"en": "Elephant ears flap like big fans.", "cn": "大象耳朵像大扇子一样扇。", "sense": "象"}
+    ]
+  },
+  "lion": {
+    "examples": [
+      {"en": "Lion roared in the storybook zoo.", "cn": "故事书动物园里狮子吼叫。", "sense": "狮子"},
+      {"en": "Golden lion napped under warm rock.", "cn": "金狮在暖岩石下打盹。", "sense": "狮子"},
+      {"en": "Lion cub pounced on a leaf.", "cn": "小狮子扑向一片叶子。", "sense": "狮子"}
+    ]
+  },
+  "tiger": {
+    "examples": [
+      {"en": "Tiger stripes hide among tall grass.", "cn": "老虎条纹藏在高草里。", "sense": "老虎"},
+      {"en": "Tiger stretched before the afternoon nap.", "cn": "老虎午睡前伸了个懒腰。", "sense": "老虎"},
+      {"en": "Paper tiger mask scared my brother.", "cn": "纸老虎面具吓到了哥哥。", "sense": "老虎"}
+    ]
+  },
+  "monkey": {
+    "examples": [
+      {"en": "Monkey swung on the rope bridge.", "cn": "猴子在绳桥上荡来荡去。", "sense": "猴子"},
+      {"en": "Silly monkey stole my paper hat.", "cn": "淘气的猴子抢走了我的纸帽。", "sense": "猴子"},
+      {"en": "Monkey chatter echoed in the jungle.", "cn": "猴子叫声在丛林里回响。", "sense": "猴子"}
+    ]
+  },
+  "panda": {
+    "examples": [
+      {"en": "Panda munched bamboo all afternoon.", "cn": "熊猫整个下午啃竹子。", "sense": "大熊猫"},
+      {"en": "Fluffy panda rolled down the hill.", "cn": "毛茸茸的熊猫滚下山坡。", "sense": "大熊猫"},
+      {"en": "Panda cub clung to its mother.", "cn": "熊猫宝宝紧贴着妈妈。", "sense": "大熊猫"}
+    ]
+  },
+  "bear": {
+    "examples": [
+      {"en": "Bear sniffed honey near the hive.", "cn": "熊在蜂巢附近嗅蜂蜜。", "sense": "熊"},
+      {"en": "Teddy bear waits on my bed.", "cn": "泰迪熊在床上等我。", "sense": "熊"},
+      {"en": "Brown bears fish in the river.", "cn": "棕熊在河里抓鱼。", "sense": "熊"}
+    ]
+  },
+  "frog": {
+    "examples": [
+      {"en": "Frog croaked after the rainstorm.", "cn": "暴雨过后青蛙呱呱叫。", "sense": "青蛙"},
+      {"en": "Green frog leaped into the pond.", "cn": "绿青蛙跳进池塘。", "sense": "青蛙"},
+      {"en": "Tiny frog sat on a lily.", "cn": "小青蛙坐在睡莲上。", "sense": "青蛙"}
+    ]
+  },
+  "turtle": {
+    "examples": [
+      {"en": "Turtle pulled head inside its shell.", "cn": "乌龟把头缩进壳里。", "sense": "海龟"},
+      {"en": "Slow turtle crossed the garden path.", "cn": "慢乌龟爬过花园小路。", "sense": "海龟"},
+      {"en": "Pet turtle sunbathed on the rock.", "cn": "宠物龟在石头上晒太阳。", "sense": "海龟"}
+    ]
+  },
+  "butterfly": {
+    "examples": [
+      {"en": "Butterfly landed on my purple shirt.", "cn": "蝴蝶停在我紫色衬衫上。", "sense": "蝴蝶"},
+      {"en": "Colorful butterfly danced above flowers.", "cn": "彩蝶在花朵上方飞舞。", "sense": "蝴蝶"},
+      {"en": "Chrysalis turned into a butterfly.", "cn": "蛹变成了蝴蝶。", "sense": "蝴蝶"}
+    ]
+  },
+  "bee": {
+    "examples": [
+      {"en": "Bee buzzed around the clover patch.", "cn": "蜜蜂在三叶草丛旁嗡嗡飞。", "sense": "蜜蜂"},
+      {"en": "Busy bee carried pollen on legs.", "cn": "忙碌的蜜蜂腿上带着花粉。", "sense": "蜜蜂"},
+      {"en": "Stay calm; bee flies away soon.", "cn": "别慌，蜜蜂很快会飞走。", "sense": "蜜蜂"}
+    ]
+  }
+}

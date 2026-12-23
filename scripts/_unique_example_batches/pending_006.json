@@ -1,0 +1,202 @@
+[
+  {
+    "word": "if",
+    "meaningCn": "如果",
+    "kind": "func"
+  },
+  {
+    "word": "right",
+    "meaningCn": "对的；右边",
+    "kind": "noun"
+  },
+  {
+    "word": "out",
+    "meaningCn": "在外面",
+    "kind": "adj"
+  },
+  {
+    "word": "about",
+    "meaningCn": "关于；大约",
+    "kind": "func"
+  },
+  {
+    "word": "up",
+    "meaningCn": "向上",
+    "kind": "adj"
+  },
+  {
+    "word": "at",
+    "meaningCn": "在；向",
+    "kind": "func"
+  },
+  {
+    "word": "him",
+    "meaningCn": "他",
+    "kind": "func"
+  },
+  {
+    "word": "now",
+    "meaningCn": "现在",
+    "kind": "adv"
+  },
+  {
+    "word": "oh",
+    "meaningCn": "哦",
+    "kind": "noun"
+  },
+  {
+    "word": "one",
+    "meaningCn": "一；一个",
+    "kind": "noun"
+  },
+  {
+    "word": "come",
+    "meaningCn": "来",
+    "kind": "verb"
+  },
+  {
+    "word": "well",
+    "meaningCn": "嗯；好吧",
+    "kind": "noun"
+  },
+  {
+    "word": "her",
+    "meaningCn": "她；她的",
+    "kind": "func"
+  },
+  {
+    "word": "how",
+    "meaningCn": "怎样；如何",
+    "kind": "adv"
+  },
+  {
+    "word": "yeah",
+    "meaningCn": "是的",
+    "kind": "adv"
+  },
+  {
+    "word": "will",
+    "meaningCn": "将；会",
+    "kind": "noun"
+  },
+  {
+    "word": "want",
+    "meaningCn": "想要",
+    "kind": "noun"
+  },
+  {
+    "word": "think",
+    "meaningCn": "想；认为",
+    "kind": "verb"
+  },
+  {
+    "word": "as",
+    "meaningCn": "像；作为",
+    "kind": "adv"
+  },
+  {
+    "word": "see",
+    "meaningCn": "看见",
+    "kind": "verb"
+  },
+  {
+    "word": "good",
+    "meaningCn": "好的",
+    "kind": "noun"
+  },
+  {
+    "word": "who",
+    "meaningCn": "谁",
+    "kind": "func"
+  },
+  {
+    "word": "why",
+    "meaningCn": "为什么",
+    "kind": "adv"
+  },
+  {
+    "word": "from",
+    "meaningCn": "从；来自",
+    "kind": "func"
+  },
+  {
+    "word": "let",
+    "meaningCn": "让；允许",
+    "kind": "verb"
+  },
+  {
+    "word": "his",
+    "meaningCn": "他的",
+    "kind": "func"
+  },
+  {
+    "word": "yes",
+    "meaningCn": "是；好的",
+    "kind": "adv"
+  },
+  {
+    "word": "when",
+    "meaningCn": "什么时候",
+    "kind": "func"
+  },
+  {
+    "word": "time",
+    "meaningCn": "时间",
+    "kind": "noun"
+  },
+  {
+    "word": "an",
+    "meaningCn": "一个（元音前）",
+    "kind": "func"
+  },
+  {
+    "word": "back",
+    "meaningCn": "回来；后面",
+    "kind": "adj"
+  },
+  {
+    "word": "us",
+    "meaningCn": "我们",
+    "kind": "func"
+  },
+  {
+    "word": "would",
+    "meaningCn": "会；愿意",
+    "kind": "func"
+  },
+  {
+    "word": "them",
+    "meaningCn": "他们",
+    "kind": "func"
+  },
+  {
+    "word": "where",
+    "meaningCn": "哪里",
+    "kind": "adv"
+  },
+  {
+    "word": "take",
+    "meaningCn": "拿；带",
+    "kind": "verb"
+  },
+  {
+    "word": "then",
+    "meaningCn": "然后",
+    "kind": "adv"
+  },
+  {
+    "word": "or",
+    "meaningCn": "或者",
+    "kind": "func"
+  },
+  {
+    "word": "our",
+    "meaningCn": "我们的",
+    "kind": "func"
+  },
+  {
+    "word": "tell",
+    "meaningCn": "告诉",
+    "kind": "verb"
+  }
+]

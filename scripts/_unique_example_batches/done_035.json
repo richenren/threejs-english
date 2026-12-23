@@ -1,0 +1,282 @@
+{
+  "celebrate": {
+    "examples": [
+      {"en": "We celebrate birthdays with homemade cake.", "cn": "我们用自制蛋糕庆祝生日。", "sense": "庆祝"},
+      {"en": "Town will celebrate the harvest festival.", "cn": "镇上将庆祝丰收节。", "sense": "庆祝"},
+      {"en": "Classmates celebrate goals with high fives.", "cn": "同学用击掌庆祝进球。", "sense": "庆祝"}
+    ]
+  },
+  "map": {
+    "examples": [
+      {"en": "Fold the map along creased lines.", "cn": "沿折痕把地图折好。", "sense": "地图"},
+      {"en": "Treasure map led us to oak tree.", "cn": "藏宝图把我们带到橡树下。", "sense": "地图"},
+      {"en": "Digital map showed traffic in red.", "cn": "电子地图用红色显示堵车。", "sense": "地图"}
+    ]
+  },
+  "eventually": {
+    "examples": [
+      {"en": "Eventually the fog lifted over harbor.", "cn": "雾终于在港口散开了。", "sense": "最后；终于"},
+      {"en": "Practice hard; eventually skills will grow.", "cn": "多练习，技能终会提高。", "sense": "最后；终于"},
+      {"en": "Eventually our bus rolled into station.", "cn": "我们的公交车终于进站。", "sense": "最后；终于"}
+    ]
+  },
+  "pity": {
+    "examples": [
+      {"en": "What pity the picnic got rained out.", "cn": "真遗憾野餐被雨搅了。", "sense": "怜悯；同情"},
+      {"en": "She felt pity for the lost kitten.", "cn": "她对走失的小猫感到同情。", "sense": "怜悯；同情"},
+      {"en": "It is pity we missed the show.", "cn": "可惜我们错过了演出。", "sense": "怜悯；同情"}
+    ]
+  },
+  "ashamed": {
+    "examples": [
+      {"en": "He felt ashamed after breaking the vase.", "cn": "打碎花瓶后他感到惭愧。", "sense": "惭愧的；难为情的"},
+      {"en": "Never be ashamed to ask for help.", "cn": "求助时不要觉得难为情。", "sense": "惭愧的；难为情的"},
+      {"en": "Ashamed tears hid behind her smile.", "cn": "惭愧的泪水藏在笑容后面。", "sense": "惭愧的；难为情的"}
+    ]
+  },
+  "assume": {
+    "examples": [
+      {"en": "Do not assume everyone likes spicy food.", "cn": "别假定人人都爱辣食。", "sense": "假定"},
+      {"en": "Scientists assume nothing without solid proof.", "cn": "科学家没有证据不假定。", "sense": "假定"},
+      {"en": "I assume the train arrives soon.", "cn": "我假定火车很快到站。", "sense": "假定"}
+    ]
+  },
+  "rise": {
+    "examples": [
+      {"en": "Sunrise makes colors rise in sky.", "cn": "日出让色彩在天空升起。", "sense": "升起；上升"},
+      {"en": "Bread will rise near warm oven.", "cn": "面包在暖烤箱旁会发起来。", "sense": "升起；上升"},
+      {"en": "Prices rise when toys sell fast.", "cn": "玩具卖得快时价格会涨。", "sense": "升起；上升"}
+    ]
+  },
+  "request": {
+    "examples": [
+      {"en": "Library request forms sit by desk.", "cn": "图书馆申请表在柜台旁。", "sense": "请求"},
+      {"en": "She sent a request for extra time.", "cn": "她提交了延长时间的请求。", "sense": "请求"},
+      {"en": "Grant each polite request when possible.", "cn": "尽量满足每个礼貌请求。", "sense": "请求"}
+    ]
+  },
+  "data": {
+    "examples": [
+      {"en": "Weather data charts show weekly rainfall.", "cn": "天气数据图显示周降雨量。", "sense": "数据"},
+      {"en": "Scientists collect data from ocean buoys.", "cn": "科学家从海洋浮标收集数据。", "sense": "数据"},
+      {"en": "Lost data slowed our science project.", "cn": "丢失的数据拖慢了科学项目。", "sense": "数据"}
+    ]
+  },
+  "per": {
+    "examples": [
+      {"en": "Tickets cost five dollars per child.", "cn": "每张票每个孩子五美元。", "sense": "每"},
+      {"en": "We read ten pages per night.", "cn": "我们每晚读十页。", "sense": "每"},
+      {"en": "Fuel use drops per mile driven.", "cn": "每英里油耗在下降。", "sense": "每"}
+    ]
+  },
+  "positive": {
+    "examples": [
+      {"en": "Stay positive even when plans change.", "cn": "计划变了也要保持积极。", "sense": "积极的；正面的"},
+      {"en": "Positive test meant no school trip.", "cn": "阳性结果意味着不能春游。", "sense": "积极的；正面的"},
+      {"en": "Her positive attitude cheered the team.", "cn": "她积极的态度鼓舞了队伍。", "sense": "积极的；正面的"}
+    ]
+  },
+  "direction": {
+    "examples": [
+      {"en": "Compass needle points north direction.", "cn": "指南针针指向北方。", "sense": "方向"},
+      {"en": "Coach gave direction during the drill.", "cn": "教练在训练时给出指导。", "sense": "方向"},
+      {"en": "Wind shifted direction before the storm.", "cn": "暴风雨前风向变了。", "sense": "方向"}
+    ]
+  },
+  "useless": {
+    "examples": [
+      {"en": "Broken umbrella proved useless in wind.", "cn": "破伞在大风里完全没用。", "sense": "无用的"},
+      {"en": "Arguing over crumbs feels useless.", "cn": "为碎屑争吵感觉没意义。", "sense": "无用的"},
+      {"en": "That useless key opens nothing here.", "cn": "那把没用的钥匙开不了这里的锁。", "sense": "无用的"}
+    ]
+  },
+  "meal": {
+    "examples": [
+      {"en": "Shared meal tasted better on trail.", "cn": "路上共享的一餐更好吃。", "sense": "一餐；一顿饭"},
+      {"en": "Breakfast meal included eggs and toast.", "cn": "早餐有鸡蛋和吐司。", "sense": "一餐；一顿饭"},
+      {"en": "Camp meal warmed us after swimming.", "cn": "营地的一顿饭在游泳后暖身。", "sense": "一餐；一顿饭"}
+    ]
+  },
+  "deliver": {
+    "examples": [
+      {"en": "Trucks deliver books to our school.", "cn": "卡车把书送到我们学校。", "sense": "交付；递送"},
+      {"en": "Nurses deliver care with gentle hands.", "cn": "护士温柔地提供护理。", "sense": "交付；递送"},
+      {"en": "Robots may deliver snacks someday soon.", "cn": "机器人也许很快送零食。", "sense": "交付；递送"}
+    ]
+  },
+  "temple": {
+    "examples": [
+      {"en": "Quiet temple bells rang at dawn.", "cn": "黎明时安静的庙宇钟响。", "sense": "庙宇"},
+      {"en": "Visitors removed shoes before the temple.", "cn": "进庙前游客脱鞋。", "sense": "庙宇"},
+      {"en": "Temple walls hold ancient painted stories.", "cn": "庙墙绘着古老故事。", "sense": "庙宇"}
+    ]
+  },
+  "scary": {
+    "examples": [
+      {"en": "Scary thunder echoed through the valley.", "cn": "吓人的雷声在山谷回荡。", "sense": "恐怖的；吓人的"},
+      {"en": "That scary mask made toddlers hide.", "cn": "吓人的面具让小孩躲起来。", "sense": "恐怖的；吓人的"},
+      {"en": "Scary stories feel safer with friends.", "cn": "有朋友时鬼故事没那么怕。", "sense": "恐怖的；吓人的"}
+    ]
+  },
+  "regular": {
+    "examples": [
+      {"en": "Regular practice builds steady piano skills.", "cn": "规律练习培养稳定琴技。", "sense": "规则的；定期的"},
+      {"en": "Take regular breaks during long homework.", "cn": "长作业中要定期休息。", "sense": "规则的；定期的"},
+      {"en": "Regular buses stop every fifteen minutes.", "cn": "常规公交每十五分钟停。", "sense": "规则的；定期的"}
+    ]
+  },
+  "official": {
+    "examples": [
+      {"en": "Official stamp sealed the travel form.", "cn": "官方印章盖在旅行表格上。", "sense": "官方的；政府的"},
+      {"en": "Game official blew whistle for foul.", "cn": "比赛裁判为犯规吹哨。", "sense": "官方的；政府的"},
+      {"en": "Official news aired at six o'clock.", "cn": "官方新闻六点播出。", "sense": "官方的；政府的"}
+    ]
+  },
+  "jacket": {
+    "examples": [
+      {"en": "Zip your jacket before riding scooter.", "cn": "骑滑板车前拉上夹克。", "sense": "夹克衫"},
+      {"en": "Reflective strips glow on her jacket.", "cn": "她夹克上的反光条发光。", "sense": "夹克衫"},
+      {"en": "Lost jacket hung on gym hook.", "cn": "丢的夹克挂在体育馆钩上。", "sense": "夹克衫"}
+    ]
+  },
+  "switch": {
+    "examples": [
+      {"en": "Flip the switch to start fans.", "cn": "扳开关启动风扇。", "sense": "转换；开关"},
+      {"en": "Teams switch sides at halftime.", "cn": "中场时两队交换场地。", "sense": "转换；开关"},
+      {"en": "Switch trains at the central station.", "cn": "在中心站换乘火车。", "sense": "转换；开关"}
+    ]
+  },
+  "chase": {
+    "examples": [
+      {"en": "Puppies chase butterflies across the yard.", "cn": "小狗在院子追蝴蝶。", "sense": "追赶"},
+      {"en": "Storm clouds chase us off the beach.", "cn": "暴云把我们赶离海滩。", "sense": "追赶"},
+      {"en": "Do not chase buses in traffic.", "cn": "别在车流里追公交车。", "sense": "追赶"}
+    ]
+  },
+  "role": {
+    "examples": [
+      {"en": "She played role of brave captain.", "cn": "她扮演勇敢船长的角色。", "sense": "角色"},
+      {"en": "Each role in play needs rehearsal.", "cn": "剧中每个角色都要排练。", "sense": "角色"},
+      {"en": "Teachers role model kindness daily.", "cn": "老师每天示范善良。", "sense": "角色"}
+    ]
+  },
+  "badly": {
+    "examples": [
+      {"en": "I wanted badly to join the trip.", "cn": "我非常想参加这次旅行。", "sense": "非常；很"},
+      {"en": "Knee hurt badly after the fall.", "cn": "摔倒后膝盖很疼。", "sense": "非常；很"},
+      {"en": "Team played badly in the first half.", "cn": "球队上半场踢得很差。", "sense": "非常；很"}
+    ]
+  },
+  "tall": {
+    "examples": [
+      {"en": "Tall sunflowers sway above the fence.", "cn": "高向日葵在栅栏上方摇摆。", "sense": "高的"},
+      {"en": "He grew tall over one summer.", "cn": "一个夏天他长高了许多。", "sense": "高的"},
+      {"en": "Tall buildings cast long evening shadows.", "cn": "高楼在傍晚投下长影。", "sense": "高的"}
+    ]
+  },
+  "affair": {
+    "examples": [
+      {"en": "School affair raised money for books.", "cn": "学校活动为书籍筹款。", "sense": "事情；活动"},
+      {"en": "Family affair brought cousins from abroad.", "cn": "家事把国外表亲聚到一起。", "sense": "事情；活动"},
+      {"en": "That messy affair took all morning.", "cn": "那桩乱事占了一上午。", "sense": "事情；活动"}
+    ]
+  },
+  "television": {
+    "examples": [
+      {"en": "Television news showed the rocket launch.", "cn": "电视新闻播了火箭发射。", "sense": "电视；电视机"},
+      {"en": "We muted television during homework hour.", "cn": "作业时间我们把电视静音。", "sense": "电视；电视机"},
+      {"en": "Old television flickered in the attic.", "cn": "旧电视机在阁楼闪烁。", "sense": "电视；电视机"}
+    ]
+  },
+  "shock": {
+    "examples": [
+      {"en": "Earth shock rattled cups on shelves.", "cn": "地震冲击摇动了架上的杯子。", "sense": "震动；冲击"},
+      {"en": "News of snow brought happy shock.", "cn": "下雪消息带来惊喜冲击。", "sense": "震动；冲击"},
+      {"en": "Static shock jumped from the blanket.", "cn": "静电从毯子上啪地一击。", "sense": "震动；冲击"}
+    ]
+  },
+  "golden": {
+    "examples": [
+      {"en": "Golden leaves carpeted the school path.", "cn": "金色落叶铺满校园小路。", "sense": "金色的；黄金般的"},
+      {"en": "Golden retriever fetched the wet stick.", "cn": "金毛寻回犬叼回湿木棍。", "sense": "金色的；黄金般的"},
+      {"en": "Sunset painted golden stripes on clouds.", "cn": "日落给云染上金色条纹。", "sense": "金色的；黄金般的"}
+    ]
+  },
+  "suffer": {
+    "examples": [
+      {"en": "Plants suffer without water or sun.", "cn": "植物缺水缺阳光会受苦。", "sense": "遭受；忍受"},
+      {"en": "Do not suffer noise; close the window.", "cn": "别忍受噪音，关上窗。", "sense": "遭受；忍受"},
+      {"en": "Athletes suffer sore muscles after races.", "cn": "运动员赛后肌肉会酸痛。", "sense": "遭受；忍受"}
+    ]
+  },
+  "wherever": {
+    "examples": [
+      {"en": "Wherever we camp, stars seem brighter.", "cn": "无论在哪露营，星星更亮。", "sense": "无论什么地方"},
+      {"en": "Take notebooks wherever lessons might happen.", "cn": "无论在哪上课都带笔记本。", "sense": "无论什么地方"},
+      {"en": "Wherever he runs, dog follows closely.", "cn": "无论他跑到哪，狗紧跟。", "sense": "无论什么地方"}
+    ]
+  },
+  "appear": {
+    "examples": [
+      {"en": "Fireflies appear when dusk turns deep.", "cn": "暮色深时萤火虫出现。", "sense": "出现"},
+      {"en": "New buds appear on the cherry branch.", "cn": "樱桃树枝上冒出新芽。", "sense": "出现"},
+      {"en": "Stars appear after city lights dim.", "cn": "城市灯光暗后星星出现。", "sense": "出现"}
+    ]
+  },
+  "chocolate": {
+    "examples": [
+      {"en": "Melted chocolate dripped on my fingers.", "cn": "融化的巧克力滴在我手指上。", "sense": "巧克力"},
+      {"en": "Hot chocolate warmed cold ski gloves.", "cn": "热可可暖了冰冷的滑雪手套。", "sense": "巧克力"},
+      {"en": "Chocolate chips dotted the fresh cookies.", "cn": "新鲜曲奇上点缀巧克力豆。", "sense": "巧克力"}
+    ]
+  },
+  "clever": {
+    "examples": [
+      {"en": "Clever fox solved the locked gate puzzle.", "cn": "聪明的狐狸解开了门闩谜题。", "sense": "聪明的"},
+      {"en": "Her clever trick saved rehearsal time.", "cn": "她聪明的办法省了排练时间。", "sense": "聪明的"},
+      {"en": "Clever riddles stumped our whole class.", "cn": "聪明谜语难住了全班。", "sense": "聪明的"}
+    ]
+  },
+  "mercy": {
+    "examples": [
+      {"en": "Show mercy when someone drops lunch trays.", "cn": "别人摔餐盘时要宽容。", "sense": "仁慈；宽容"},
+      {"en": "Storm showed no mercy to tents.", "cn": "暴风雨对帐篷毫不留情。", "sense": "仁慈；宽容"},
+      {"en": "Mercy rules kept the game friendly.", "cn": "宽容规则让比赛保持友好。", "sense": "仁慈；宽容"}
+    ]
+  },
+  "trap": {
+    "examples": [
+      {"en": "Mousetrap snapped shut in the pantry.", "cn": "食品柜里捕鼠夹啪地合上。", "sense": "诱捕；陷阱"},
+      {"en": "Sand trap swallowed my golf ball.", "cn": "沙坑吞了我的高尔夫球。", "sense": "诱捕；陷阱"},
+      {"en": "Clever trap caught the sneaky raccoon.", "cn": "巧妙的陷阱抓住了狡猾浣熊。", "sense": "诱捕；陷阱"}
+    ]
+  },
+  "bang": {
+    "examples": [
+      {"en": "Fireworks bang echoed across the lake.", "cn": "烟花砰声在湖面回荡。", "sense": "巨响；刘海"},
+      {"en": "She cut bang straight across forehead.", "cn": "她剪了齐刘海在额前。", "sense": "巨响；刘海"},
+      {"en": "Sudden bang made the cat leap.", "cn": "突然巨响让猫跳起来。", "sense": "巨响；刘海"}
+    ]
+  },
+  "poison": {
+    "examples": [
+      {"en": "Bright berries may hide poison inside.", "cn": "鲜艳的浆果里可能有毒。", "sense": "毒；污染"},
+      {"en": "Factory smoke can poison clean air.", "cn": "工厂烟会污染洁净空气。", "sense": "毒；污染"},
+      {"en": "Keep poison labels away from toddlers.", "cn": "把毒药标签远离幼儿。", "sense": "毒；污染"}
+    ]
+  },
+  "yourselves": {
+    "examples": [
+      {"en": "Help yourselves to fruit after practice.", "cn": "练完请随便拿水果。", "sense": "你们自己"},
+      {"en": "Behave yourselves during the museum tour.", "cn": "参观博物馆时你们要自己守规矩。", "sense": "你们自己"},
+      {"en": "Make yourselves comfortable on the bus.", "cn": "在公交车上请让自己舒服些。", "sense": "你们自己"}
+    ]
+  },
+  "mystery": {
+    "examples": [
+      {"en": "Mystery box held unlabeled science parts.", "cn": "神秘盒子里是没标签的零件。", "sense": "秘密；神秘事物"},
+      {"en": "Fog added mystery to the old bridge.", "cn": "雾给古桥添了神秘感。", "sense": "秘密；神秘事物"},
+      {"en": "We solved mystery of missing chalk.", "cn": "我们解开了粉笔失踪之谜。", "sense": "秘密；神秘事物"}
+    ]
+  }
+}

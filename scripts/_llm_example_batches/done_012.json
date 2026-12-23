@@ -1,0 +1,422 @@
+{
+  "ship": {
+    "examples": [
+      {"en": "The big ship sailed away slowly.", "cn": "大船慢慢驶走了。", "sense": "船"},
+      {"en": "We waved at the ship in harbor.", "cn": "我们向港口的船挥手。", "sense": "船"},
+      {"en": "Seagulls followed the fishing ship.", "cn": "海鸥跟着渔船。", "sense": "船"}
+    ]
+  },
+  "marry": {
+    "examples": [
+      {"en": "They will marry in the spring.", "cn": "他们春天会结婚。", "sense": "嫁"},
+      {"en": "A princess may marry a kind prince.", "cn": "公主可能嫁给善良的王子。", "sense": "嫁"},
+      {"en": "Uncle Jim will marry Aunt Sue.", "cn": "吉姆叔叔要娶苏阿姨。", "sense": "嫁"}
+    ]
+  },
+  "sell": {
+    "examples": [
+      {"en": "We sell lemonade at the fair.", "cn": "我们在集市卖柠檬水。", "sense": "卖， 出售"},
+      {"en": "They sell fresh bread on Main Street.", "cn": "他们在主街卖新鲜面包。", "sense": "卖， 出售"},
+      {"en": "Do not sell toys without asking Mum.", "cn": "别不问妈妈就把玩具卖掉。", "sense": "卖， 出售"}
+    ]
+  },
+  "dark": {
+    "examples": [
+      {"en": "The room got dark at night.", "cn": "夜里房间变暗了。", "sense": "黑暗的，深色的"},
+      {"en": "She wore a dark blue coat.", "cn": "她穿了一件深蓝色外套。", "sense": "黑暗的，深色的"},
+      {"en": "Use a lamp when it is dark.", "cn": "天黑时开灯。", "sense": "黑暗的，深色的"}
+    ]
+  },
+  "system": {
+    "examples": [
+      {"en": "Our school has a bus system.", "cn": "我们学校有校车制度。", "sense": "制度，体制"},
+      {"en": "The library system shares many books.", "cn": "图书馆体系共享许多书。", "sense": "制度，体制"},
+      {"en": "A fair system helps every student.", "cn": "公平的制度帮助每位学生。", "sense": "制度，体制"}
+    ]
+  },
+  "suppose": {
+    "examples": [
+      {"en": "I suppose it might rain later.", "cn": "我想待会儿可能会下雨。", "sense": "假设"},
+      {"en": "Suppose you found a magic key.", "cn": "假设你找到一把魔法钥匙。", "sense": "假设"},
+      {"en": "Let us suppose the cat is lost.", "cn": "我们假设猫走丢了。", "sense": "假设"}
+    ]
+  },
+  "evidence": {
+    "examples": [
+      {"en": "Footprints were evidence of a dog.", "cn": "脚印是狗来过证据。", "sense": "证据，证明"},
+      {"en": "We found evidence near the tree.", "cn": "我们在树旁找到了证据。", "sense": "证据，证明"},
+      {"en": "Photos can be good evidence.", "cn": "照片可以是很好的证明。", "sense": "证据，证明"}
+    ]
+  },
+  "movie": {
+    "examples": [
+      {"en": "We watched a funny movie tonight.", "cn": "今晚我们看了一部有趣的电影。", "sense": "电影"},
+      {"en": "The movie hero saved the town.", "cn": "电影里的英雄救了小镇。", "sense": "电影"},
+      {"en": "Popcorn makes movie night special.", "cn": "爆米花让电影之夜很特别。", "sense": "电影"}
+    ]
+  },
+  "ride": {
+    "examples": [
+      {"en": "Can I ride my bike today?", "cn": "我今天能骑自行车吗？", "sense": "骑"},
+      {"en": "We ride horses at the farm.", "cn": "我们在农场骑马。", "sense": "骑"},
+      {"en": "Let us ride the bus together.", "cn": "我们一起坐公交吧。", "sense": "骑"}
+    ]
+  },
+  "totally": {
+    "examples": [
+      {"en": "I totally forgot my hat inside.", "cn": "我完全忘了帽子在里面。", "sense": "完全地"},
+      {"en": "The puzzle is totally finished now.", "cn": "拼图现在完全拼好了。", "sense": "完全地"},
+      {"en": "We totally agree on the plan.", "cn": "我们完全同意这个计划。", "sense": "完全地"}
+    ]
+  },
+  "birthday": {
+    "examples": [
+      {"en": "Today is my little sister's birthday.", "cn": "今天是我妹妹的生日。", "sense": "生日，诞辰"},
+      {"en": "We sang at Grandpa's birthday party.", "cn": "我们在爷爷生日派对上唱歌。", "sense": "生日，诞辰"},
+      {"en": "Birthday candles glow on the cake.", "cn": "生日蜡烛在蛋糕上闪亮。", "sense": "生日，诞辰"}
+    ]
+  },
+  "tv": {
+    "examples": [
+      {"en": "We watch TV after homework.", "cn": "做完作业后我们看电视。", "sense": "电视"},
+      {"en": "Turn off the TV at bedtime.", "cn": "睡觉时间关掉电视。", "sense": "电视"},
+      {"en": "The TV show taught us about whales.", "cn": "电视节目教我们认识鲸鱼。", "sense": "电视"}
+    ]
+  },
+  "forgive": {
+    "examples": [
+      {"en": "Please forgive me for spilling juice.", "cn": "请原谅我把果汁洒了。", "sense": "原谅"},
+      {"en": "Friends forgive small mistakes.", "cn": "朋友会原谅小错误。", "sense": "原谅"},
+      {"en": "It is kind to forgive and hug.", "cn": "原谅并拥抱是友善的。", "sense": "原谅"}
+    ]
+  },
+  "born": {
+    "examples": [
+      {"en": "I was born in a snowy month.", "cn": "我出生在一个下雪的月份。", "sense": "出世"},
+      {"en": "Kittens are born with closed eyes.", "cn": "小猫出世时眼睛闭着。", "sense": "出世"},
+      {"en": "Where were you born, Grandpa?", "cn": "爷爷，您在哪里出世？", "sense": "出世"}
+    ]
+  },
+  "imagine": {
+    "examples": [
+      {"en": "Imagine a castle in the clouds.", "cn": "想像云里有一座城堡。", "sense": "想像"},
+      {"en": "Can you imagine flying like birds?", "cn": "你能想像像鸟一样飞吗？", "sense": "想像"},
+      {"en": "Close your eyes and imagine the sea.", "cn": "闭上眼想像大海。", "sense": "想像"}
+    ]
+  },
+  "information": {
+    "examples": [
+      {"en": "The sign gives useful information.", "cn": "标牌提供了有用的信息。", "sense": "信息，资料"},
+      {"en": "We read information about pandas.", "cn": "我们读了关于熊猫的资料。", "sense": "信息，资料"},
+      {"en": "Ask the librarian for more information.", "cn": "向图书管理员要更多资料。", "sense": "信息，资料"}
+    ]
+  },
+  "instead": {
+    "examples": [
+      {"en": "Eat fruit instead of too much candy.", "cn": "吃水果，不要太多糖。", "sense": "代替"},
+      {"en": "Walk instead of running in the hall.", "cn": "在走廊里走路，别跑。", "sense": "代替"},
+      {"en": "Use a fork instead of your fingers.", "cn": "用刀叉，别用手指。", "sense": "代替"}
+    ]
+  },
+  "security": {
+    "examples": [
+      {"en": "Seat belts give us road security.", "cn": "安全带给我们路上安全。", "sense": "安全"},
+      {"en": "The guard helps keep school security.", "cn": "保安帮助维护学校安全。", "sense": "安全"},
+      {"en": "Locks add security to our door.", "cn": "锁给门增加了安全保障。", "sense": "安全"}
+    ]
+  },
+  "certainly": {
+    "examples": [
+      {"en": "You may certainly try again.", "cn": "你当然可以再试一次。", "sense": "当然"},
+      {"en": "I will certainly bring my book.", "cn": "我一定会带上书。", "sense": "当然"},
+      {"en": "We can certainly help you clean.", "cn": "我们当然能帮你打扫。", "sense": "当然"}
+    ]
+  },
+  "film": {
+    "examples": [
+      {"en": "We saw a short film at school.", "cn": "我们在学校看了一部短片。", "sense": "电影"},
+      {"en": "The film showed baby turtles hatching.", "cn": "电影展示了小海龟孵化。", "sense": "电影"},
+      {"en": "Lights go down before the film starts.", "cn": "电影开始前灯光变暗。", "sense": "电影"}
+    ]
+  },
+  "month": {
+    "examples": [
+      {"en": "Next month we visit the museum.", "cn": "下个月我们去博物馆。", "sense": "月，一个月的时间"},
+      {"en": "A month has about four weeks.", "cn": "一个月大约有四个星期。", "sense": "月，一个月的时间"},
+      {"en": "Rain fell all month long.", "cn": "整个月都在下雨。", "sense": "月，一个月的时间"}
+    ]
+  },
+  "unless": {
+    "examples": [
+      {"en": "Do not swim unless a grown-up is near.", "cn": "除非大人在旁，否则别游泳。", "sense": "除非，如果不"},
+      {"en": "We stay inside unless the sun shines.", "cn": "除非出太阳，否则我们待在室内。", "sense": "除非，如果不"},
+      {"en": "You cannot go unless shoes are tied.", "cn": "除非系好鞋带，否则不能走。", "sense": "除非，如果不"}
+    ]
+  },
+  "train": {
+    "examples": [
+      {"en": "The train whistle blew twice.", "cn": "火车汽笛响了两声。", "sense": "火车"},
+      {"en": "We rode a train to the city.", "cn": "我们坐火车去了城市。", "sense": "火车"},
+      {"en": "The toy train circles the track.", "cn": "玩具火车绕着轨道转。", "sense": "火车"}
+    ]
+  },
+  "seven": {
+    "examples": [
+      {"en": "Seven ducks swam in a row.", "cn": "七只鸭子排成一行游。", "sense": "七"},
+      {"en": "I am seven years old today.", "cn": "我今天七岁了。", "sense": "七"},
+      {"en": "Count seven stars in the sky.", "cn": "数天空中的七颗星。", "sense": "七"}
+    ]
+  },
+  "wear": {
+    "examples": [
+      {"en": "Wear a hat in the sun.", "cn": "阳光下要戴帽子。", "sense": "戴"},
+      {"en": "I wear glasses when I read.", "cn": "读书时我戴眼镜。", "sense": "戴"},
+      {"en": "Wear boots on muddy days.", "cn": "泥泞天穿靴子。", "sense": "戴"}
+    ]
+  },
+  "clothes": {
+    "examples": [
+      {"en": "Fold your clean clothes neatly.", "cn": "把干净衣服叠整齐。", "sense": "服装"},
+      {"en": "Warm clothes help on cold days.", "cn": "冷天穿暖服装有帮助。", "sense": "服装"},
+      {"en": "Pack extra clothes for the trip.", "cn": "旅行多带些衣服。", "sense": "服装"}
+    ]
+  },
+  "hotel": {
+    "examples": [
+      {"en": "We slept at a cozy hotel.", "cn": "我们在一家舒适的旅馆过夜。", "sense": "旅馆"},
+      {"en": "The hotel pool closes at nine.", "cn": "旅馆泳池九点关门。", "sense": "旅馆"},
+      {"en": "Breakfast at the hotel was tasty.", "cn": "旅馆的早餐很好吃。", "sense": "旅馆"}
+    ]
+  },
+  "christmas": {
+    "examples": [
+      {"en": "We decorate the tree at Christmas.", "cn": "圣诞节我们装饰圣诞树。", "sense": "圣诞节"},
+      {"en": "Christmas lights shine on our street.", "cn": "圣诞灯在我们街上闪亮。", "sense": "圣诞节"},
+      {"en": "Grandma visits every Christmas morning.", "cn": "奶奶每个圣诞早上都来。", "sense": "圣诞节"}
+    ]
+  },
+  "round": {
+    "examples": [
+      {"en": "The moon looks round tonight.", "cn": "今晚月亮看起来圆圆的。", "sense": "圆"},
+      {"en": "Roll the round ball to me.", "cn": "把圆球滚给我。", "sense": "圆"},
+      {"en": "We sat in a round circle.", "cn": "我们围成一圈坐。", "sense": "圆"}
+    ]
+  },
+  "expect": {
+    "examples": [
+      {"en": "We expect snow this weekend.", "cn": "我们期望这周末下雪。", "sense": "期望"},
+      {"en": "I expect a letter from Grandma.", "cn": "我期待奶奶的来信。", "sense": "期望"},
+      {"en": "Do not expect perfect weather every day.", "cn": "别指望每天都完美天气。", "sense": "期望"}
+    ]
+  },
+  "terrible": {
+    "examples": [
+      {"en": "The storm made a terrible mess.", "cn": "风暴弄得一团糟，真可怕。", "sense": "可怕的"},
+      {"en": "I had a terrible dream last night.", "cn": "昨晚我做了一个可怕的梦。", "sense": "可怕的"},
+      {"en": "That loud crash sounded terrible.", "cn": "那声巨响听起来很吓人。", "sense": "可怕的"}
+    ]
+  },
+  "bag": {
+    "examples": [
+      {"en": "Pack your lunch in this bag.", "cn": "把午餐装进这个包。", "sense": "包"},
+      {"en": "The bag is heavy with books.", "cn": "包里书很多，很重。", "sense": "包"},
+      {"en": "Hang the wet bag to dry.", "cn": "把湿包挂起来晾干。", "sense": "包"}
+    ]
+  },
+  "history": {
+    "examples": [
+      {"en": "We learn history from old photos.", "cn": "我们从老照片学历史。", "sense": "历史，历史学"},
+      {"en": "The museum tells city history.", "cn": "博物馆讲述城市历史。", "sense": "历史，历史学"},
+      {"en": "History class starts after lunch.", "cn": "历史课午饭后开始。", "sense": "历史，历史学"}
+    ]
+  },
+  "near": {
+    "examples": [
+      {"en": "The park is near our house.", "cn": "公园离我们家很近。", "sense": "距离近"},
+      {"en": "Stay near me in the crowd.", "cn": "在人群里离我近一点。", "sense": "距离近"},
+      {"en": "Winter feels near when leaves fall.", "cn": "叶子落下时冬天似乎近了。", "sense": "距离近"}
+    ]
+  },
+  "station": {
+    "examples": [
+      {"en": "We waited at the train station.", "cn": "我们在火车站等候。", "sense": "车站"},
+      {"en": "The bus station is across the street.", "cn": "公交站在街对面。", "sense": "车站"},
+      {"en": "Maps hang inside the station.", "cn": "车站里有地图。", "sense": "车站"}
+    ]
+  },
+  "forever": {
+    "examples": [
+      {"en": "Good friends can last forever.", "cn": "好朋友可以永远在一起。", "sense": "永远"},
+      {"en": "That memory will stay forever.", "cn": "那段记忆会永远留下。", "sense": "永远"},
+      {"en": "Stars seem to shine forever.", "cn": "星星似乎永远闪耀。", "sense": "永远"}
+    ]
+  },
+  "except": {
+    "examples": [
+      {"en": "Everyone came except my cousin.", "cn": "除了我表弟，大家都来了。", "sense": "不计"},
+      {"en": "All days are sunny except Monday.", "cn": "除周一外都是晴天。", "sense": "不计"},
+      {"en": "I like all fruits except olives.", "cn": "除橄榄外我都喜欢。", "sense": "不计"}
+    ]
+  },
+  "message": {
+    "examples": [
+      {"en": "Dad left a message on the fridge.", "cn": "爸爸在冰箱上留了消息。", "sense": "消息"},
+      {"en": "I got a message from my teacher.", "cn": "我收到老师的消息。", "sense": "消息"},
+      {"en": "Write a kind message in the card.", "cn": "在卡片里写句温馨的话。", "sense": "消息"}
+    ]
+  },
+  "entire": {
+    "examples": [
+      {"en": "The entire class clapped loudly.", "cn": "全班大声鼓掌。", "sense": "全部的，整个的"},
+      {"en": "We ate the entire pizza together.", "cn": "我们一起吃完整张披萨。", "sense": "全部的，整个的"},
+      {"en": "Snow covered the entire yard.", "cn": "雪盖满了整个院子。", "sense": "全部的，整个的"}
+    ]
+  },
+  "across": {
+    "examples": [
+      {"en": "Walk across the street with me.", "cn": "和我一起穿过马路。", "sense": "穿过"},
+      {"en": "A bridge goes across the river.", "cn": "一座桥横跨河流。", "sense": "穿过"},
+      {"en": "Roll the ball across the floor.", "cn": "把球滚过地板。", "sense": "穿过"}
+    ]
+  },
+  "rock": {
+    "examples": [
+      {"en": "We skipped stones on the rock shore.", "cn": "我们在岩石岸边打水漂。", "sense": "岩石"},
+      {"en": "A smooth rock fit in my palm.", "cn": "一块光滑的岩石能握在手心。", "sense": "岩石"},
+      {"en": "Paint a smile on the small rock.", "cn": "在小岩石上画个笑脸。", "sense": "岩石"}
+    ]
+  },
+  "lovely": {
+    "examples": [
+      {"en": "What a lovely butterfly!", "cn": "多么可爱的蝴蝶！", "sense": "可爱的"},
+      {"en": "We had a lovely picnic today.", "cn": "我们今天野餐很愉快。", "sense": "可爱的"},
+      {"en": "Grandma sent a lovely card.", "cn": "奶奶寄来一张可爱的卡片。", "sense": "可爱的"}
+    ]
+  },
+  "handle": {
+    "examples": [
+      {"en": "Hold the cup by the handle.", "cn": "握住杯子的把手。", "sense": "把手"},
+      {"en": "The door handle feels cold today.", "cn": "今天门把手摸起来很冷。", "sense": "把手"},
+      {"en": "Fix the loose handle on the drawer.", "cn": "修好抽屉上松动的把手。", "sense": "把手"}
+    ]
+  },
+  "middle": {
+    "examples": [
+      {"en": "Sit in the middle of the row.", "cn": "坐在这一排的中间。", "sense": "中间的，中部的"},
+      {"en": "The middle cookie has extra chips.", "cn": "中间的饼干巧克力更多。", "sense": "中间的，中部的"},
+      {"en": "We paused in the middle of the song.", "cn": "我们在歌的中部停了一下。", "sense": "中间的，中部的"}
+    ]
+  },
+  "protect": {
+    "examples": [
+      {"en": "Helmets protect your head when biking.", "cn": "骑车时头盔保护你的头。", "sense": "保护，防卫"},
+      {"en": "Umbrellas protect us from rain.", "cn": "雨伞保护我们不被雨淋。", "sense": "保护，防卫"},
+      {"en": "Bees protect their hive together.", "cn": "蜜蜂一起防卫蜂巢。", "sense": "保护，防卫"}
+    ]
+  },
+  "floor": {
+    "examples": [
+      {"en": "Toys belong on the floor mat.", "cn": "玩具应放在地板垫上。", "sense": "地板"},
+      {"en": "We danced on the shiny floor.", "cn": "我们在亮地板上跳舞。", "sense": "地板"},
+      {"en": "Sweep crumbs off the kitchen floor.", "cn": "把厨房地板上的碎屑扫掉。", "sense": "地板"}
+    ]
+  },
+  "swear": {
+    "examples": [
+      {"en": "I swear to tell the truth.", "cn": "我发誓要说实话。", "sense": "发誓"},
+      {"en": "Scouts swear to help others.", "cn": "童子军发誓要帮助他人。", "sense": "发誓"},
+      {"en": "Friends swear to keep a secret.", "cn": "朋友发誓保守秘密。", "sense": "发誓"}
+    ]
+  },
+  "spend": {
+    "examples": [
+      {"en": "We spend time reading each night.", "cn": "我们每晚花时间读书。", "sense": "花费， 用"},
+      {"en": "Do not spend all your coins at once.", "cn": "别一次花光所有硬币。", "sense": "花费， 用"},
+      {"en": "Spend sunny hours in the garden.", "cn": "把阳光时光用在花园里。", "sense": "花费， 用"}
+    ]
+  },
+  "situation": {
+    "examples": [
+      {"en": "Stay calm in a tricky situation.", "cn": "在棘手情况下保持冷静。", "sense": "情况"},
+      {"en": "The fire drill was a new situation.", "cn": "消防演习是新情况。", "sense": "情况"},
+      {"en": "Ask for help in any bad situation.", "cn": "任何糟糕情况都要求助。", "sense": "情况"}
+    ]
+  },
+  "ring": {
+    "examples": [
+      {"en": "Grandma wears a gold ring.", "cn": "奶奶戴着金戒指。", "sense": "戒指"},
+      {"en": "The ring sparkled in the light.", "cn": "戒指在光下闪亮。", "sense": "戒指"},
+      {"en": "He found a ring in the sand.", "cn": "他在沙子里发现一枚戒指。", "sense": "戒指"}
+    ]
+  },
+  "anywhere": {
+    "examples": [
+      {"en": "You can read anywhere quiet.", "cn": "安静的地方哪儿都能读书。", "sense": "在任何地方"},
+      {"en": "Do not run anywhere near the road.", "cn": "别在马路附近乱跑。", "sense": "在任何地方"},
+      {"en": "Hide and seek works anywhere outside.", "cn": "捉迷藏在外面哪儿都能玩。", "sense": "在任何地方"}
+    ]
+  },
+  "dangerous": {
+    "examples": [
+      {"en": "Sharp tools are dangerous for kids.", "cn": "尖锐工具对孩子很危险。", "sense": "危险的"},
+      {"en": "Climbing wet rocks is dangerous.", "cn": "爬湿岩石很危险。", "sense": "危险的"},
+      {"en": "Never play near dangerous traffic.", "cn": "别在危险车流旁玩。", "sense": "危险的"}
+    ]
+  },
+  "bill": {
+    "examples": [
+      {"en": "Congress passed a new bill.", "cn": "国会通过了一项新法案。", "sense": "法案"},
+      {"en": "The bill helps keep parks clean.", "cn": "这项法案帮助保持公园清洁。", "sense": "法案"},
+      {"en": "We learned about a recycling bill.", "cn": "我们了解了一项回收法案。", "sense": "法案"}
+    ]
+  },
+  "lead": {
+    "examples": [
+      {"en": "She will lead our team today.", "cn": "她今天将领导我们队。", "sense": "领导"},
+      {"en": "Good leaders lead with kindness.", "cn": "好领导用善意带领。", "sense": "领导"},
+      {"en": "Captains lead ships across the sea.", "cn": "船长领导船只渡海。", "sense": "领导"}
+    ]
+  },
+  "fair": {
+    "examples": [
+      {"en": "Sharing toys is fair for everyone.", "cn": "分享玩具对大家都公平。", "sense": "公平的"},
+      {"en": "The teacher made a fair choice.", "cn": "老师做了公平的选择。", "sense": "公平的"},
+      {"en": "Take fair turns on the swing.", "cn": "荡秋千要公平轮流。", "sense": "公平的"}
+    ]
+  },
+  "letter": {
+    "examples": [
+      {"en": "I wrote a letter to Grandma.", "cn": "我给奶奶写了一封信。", "sense": "信"},
+      {"en": "The letter arrived in a red envelope.", "cn": "信装在红信封里到了。", "sense": "信"},
+      {"en": "Put the letter in the mailbox.", "cn": "把信投进邮箱。", "sense": "信"}
+    ]
+  },
+  "fool": {
+    "examples": [
+      {"en": "Only a fool ignores safety rules.", "cn": "只有蠢人才忽视安全规则。", "sense": "蠢人"},
+      {"en": "The jester played the fool in story.", "cn": "故事里小丑扮演愚人。", "sense": "蠢人"},
+      {"en": "Do not call anyone a fool.", "cn": "别叫别人蠢人。", "sense": "蠢人"}
+    ]
+  },
+  "attention": {
+    "examples": [
+      {"en": "Pay attention when crossing streets.", "cn": "过马路时要注意。", "sense": "注意"},
+      {"en": "The puppy wants our attention.", "cn": "小狗想要我们注意它。", "sense": "注意"},
+      {"en": "Listen with full attention in class.", "cn": "上课要全神贯注地听。", "sense": "注意"}
+    ]
+  },
+  "club": {
+    "examples": [
+      {"en": "I joined the reading club.", "cn": "我加入了阅读俱乐部。", "sense": "俱乐部"},
+      {"en": "Our club meets on Wednesdays.", "cn": "我们俱乐部周三见面。", "sense": "俱乐部"},
+      {"en": "The chess club welcomes new kids.", "cn": "国际象棋俱乐部欢迎新孩子。", "sense": "俱乐部"}
+    ]
+  },
+  "simple": {
+    "examples": [
+      {"en": "The recipe is simple to follow.", "cn": "这个食谱很简单。", "sense": "简单的"},
+      {"en": "Use simple words when you explain.", "cn": "解释时用简单的词。", "sense": "简单的"},
+      {"en": "A simple smile can help someone.", "cn": "一个简单的微笑能帮人。", "sense": "简单的"}
+    ]
+  }
+}

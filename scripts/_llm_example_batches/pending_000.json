@@ -1,0 +1,302 @@
+[
+  {
+    "word": "apple",
+    "meaningCn": "苹果",
+    "kind": "noun"
+  },
+  {
+    "word": "banana",
+    "meaningCn": "香蕉",
+    "kind": "noun"
+  },
+  {
+    "word": "orange",
+    "meaningCn": "橙色",
+    "kind": "noun"
+  },
+  {
+    "word": "pear",
+    "meaningCn": "梨子",
+    "kind": "noun"
+  },
+  {
+    "word": "peach",
+    "meaningCn": "桃子",
+    "kind": "noun"
+  },
+  {
+    "word": "grape",
+    "meaningCn": "葡萄",
+    "kind": "noun"
+  },
+  {
+    "word": "strawberry",
+    "meaningCn": "草莓",
+    "kind": "noun"
+  },
+  {
+    "word": "watermelon",
+    "meaningCn": "西瓜",
+    "kind": "noun"
+  },
+  {
+    "word": "lemon",
+    "meaningCn": "柠檬",
+    "kind": "noun"
+  },
+  {
+    "word": "mango",
+    "meaningCn": "芒果",
+    "kind": "noun"
+  },
+  {
+    "word": "pineapple",
+    "meaningCn": "凤梨",
+    "kind": "noun"
+  },
+  {
+    "word": "cherry",
+    "meaningCn": "樱桃",
+    "kind": "noun"
+  },
+  {
+    "word": "blueberry",
+    "meaningCn": "蓝莓",
+    "kind": "noun"
+  },
+  {
+    "word": "kiwi",
+    "meaningCn": "鹬鸵",
+    "kind": "noun"
+  },
+  {
+    "word": "coconut",
+    "meaningCn": "椰子",
+    "kind": "noun"
+  },
+  {
+    "word": "carrot",
+    "meaningCn": "胡萝卜",
+    "kind": "noun"
+  },
+  {
+    "word": "potato",
+    "meaningCn": "马铃薯",
+    "kind": "noun"
+  },
+  {
+    "word": "tomato",
+    "meaningCn": "番茄",
+    "kind": "noun"
+  },
+  {
+    "word": "onion",
+    "meaningCn": "洋葱",
+    "kind": "noun"
+  },
+  {
+    "word": "corn",
+    "meaningCn": "玉蜀黍",
+    "kind": "noun"
+  },
+  {
+    "word": "cucumber",
+    "meaningCn": "黄瓜",
+    "kind": "noun"
+  },
+  {
+    "word": "pumpkin",
+    "meaningCn": "南瓜",
+    "kind": "noun"
+  },
+  {
+    "word": "cabbage",
+    "meaningCn": "卷心菜",
+    "kind": "noun"
+  },
+  {
+    "word": "broccoli",
+    "meaningCn": "花椰菜",
+    "kind": "noun"
+  },
+  {
+    "word": "pea",
+    "meaningCn": "豌豆",
+    "kind": "noun"
+  },
+  {
+    "word": "pepper",
+    "meaningCn": "胡椒粉",
+    "kind": "noun"
+  },
+  {
+    "word": "mushroom",
+    "meaningCn": "蘑菇形物",
+    "kind": "noun"
+  },
+  {
+    "word": "lettuce",
+    "meaningCn": "莴苣",
+    "kind": "noun"
+  },
+  {
+    "word": "garlic",
+    "meaningCn": "大蒜",
+    "kind": "noun"
+  },
+  {
+    "word": "spinach",
+    "meaningCn": "菠菜",
+    "kind": "noun"
+  },
+  {
+    "word": "bread",
+    "meaningCn": "面包",
+    "kind": "noun"
+  },
+  {
+    "word": "rice",
+    "meaningCn": "米饭",
+    "kind": "noun"
+  },
+  {
+    "word": "noodle",
+    "meaningCn": "面条",
+    "kind": "noun"
+  },
+  {
+    "word": "egg",
+    "meaningCn": "蛋",
+    "kind": "noun"
+  },
+  {
+    "word": "milk",
+    "meaningCn": "牛奶",
+    "kind": "noun"
+  },
+  {
+    "word": "water",
+    "meaningCn": "水",
+    "kind": "noun"
+  },
+  {
+    "word": "juice",
+    "meaningCn": "果汁",
+    "kind": "noun"
+  },
+  {
+    "word": "cheese",
+    "meaningCn": "奶酪",
+    "kind": "noun"
+  },
+  {
+    "word": "cake",
+    "meaningCn": "蛋糕",
+    "kind": "noun"
+  },
+  {
+    "word": "cookie",
+    "meaningCn": "饼干",
+    "kind": "noun"
+  },
+  {
+    "word": "soup",
+    "meaningCn": "汤",
+    "kind": "noun"
+  },
+  {
+    "word": "fish",
+    "meaningCn": "鱼",
+    "kind": "noun"
+  },
+  {
+    "word": "chicken",
+    "meaningCn": "鸡肉",
+    "kind": "noun"
+  },
+  {
+    "word": "meat",
+    "meaningCn": "肉，肉类",
+    "kind": "noun"
+  },
+  {
+    "word": "yogurt",
+    "meaningCn": "酸奶",
+    "kind": "noun"
+  },
+  {
+    "word": "sandwich",
+    "meaningCn": "三明治",
+    "kind": "noun"
+  },
+  {
+    "word": "pizza",
+    "meaningCn": "比萨饼",
+    "kind": "noun"
+  },
+  {
+    "word": "hamburger",
+    "meaningCn": "汉堡包",
+    "kind": "noun"
+  },
+  {
+    "word": "ice cream",
+    "meaningCn": "冰淇淋",
+    "kind": "noun"
+  },
+  {
+    "word": "butter",
+    "meaningCn": "涂黄油于",
+    "kind": "noun"
+  },
+  {
+    "word": "cup",
+    "meaningCn": "杯子",
+    "kind": "noun"
+  },
+  {
+    "word": "plate",
+    "meaningCn": "盘子",
+    "kind": "noun"
+  },
+  {
+    "word": "bowl",
+    "meaningCn": "碗",
+    "kind": "noun"
+  },
+  {
+    "word": "spoon",
+    "meaningCn": "匙",
+    "kind": "noun"
+  },
+  {
+    "word": "fork",
+    "meaningCn": "叉子",
+    "kind": "noun"
+  },
+  {
+    "word": "knife",
+    "meaningCn": "刀",
+    "kind": "noun"
+  },
+  {
+    "word": "chopsticks",
+    "meaningCn": "筷子",
+    "kind": "noun"
+  },
+  {
+    "word": "pan",
+    "meaningCn": "平锅",
+    "kind": "noun"
+  },
+  {
+    "word": "pot",
+    "meaningCn": "壶",
+    "kind": "noun"
+  },
+  {
+    "word": "kettle",
+    "meaningCn": "茶壶",
+    "kind": "noun"
+  }
+]

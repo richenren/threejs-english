@@ -1,0 +1,202 @@
+[
+  {
+    "word": "soup",
+    "meaningCn": "汤",
+    "kind": "noun"
+  },
+  {
+    "word": "fish",
+    "meaningCn": "鱼",
+    "kind": "noun"
+  },
+  {
+    "word": "chicken",
+    "meaningCn": "鸡肉",
+    "kind": "noun"
+  },
+  {
+    "word": "meat",
+    "meaningCn": "肉，肉类",
+    "kind": "noun"
+  },
+  {
+    "word": "yogurt",
+    "meaningCn": "酸奶",
+    "kind": "noun"
+  },
+  {
+    "word": "sandwich",
+    "meaningCn": "三明治",
+    "kind": "noun"
+  },
+  {
+    "word": "pizza",
+    "meaningCn": "比萨饼",
+    "kind": "noun"
+  },
+  {
+    "word": "hamburger",
+    "meaningCn": "汉堡包",
+    "kind": "noun"
+  },
+  {
+    "word": "ice cream",
+    "meaningCn": "冰淇淋",
+    "kind": "noun"
+  },
+  {
+    "word": "butter",
+    "meaningCn": "涂黄油于",
+    "kind": "noun"
+  },
+  {
+    "word": "cup",
+    "meaningCn": "杯子",
+    "kind": "noun"
+  },
+  {
+    "word": "plate",
+    "meaningCn": "盘子",
+    "kind": "noun"
+  },
+  {
+    "word": "bowl",
+    "meaningCn": "碗",
+    "kind": "noun"
+  },
+  {
+    "word": "spoon",
+    "meaningCn": "匙",
+    "kind": "noun"
+  },
+  {
+    "word": "fork",
+    "meaningCn": "叉子",
+    "kind": "noun"
+  },
+  {
+    "word": "knife",
+    "meaningCn": "刀",
+    "kind": "noun"
+  },
+  {
+    "word": "chopsticks",
+    "meaningCn": "筷子",
+    "kind": "noun"
+  },
+  {
+    "word": "pan",
+    "meaningCn": "平锅",
+    "kind": "noun"
+  },
+  {
+    "word": "pot",
+    "meaningCn": "壶",
+    "kind": "noun"
+  },
+  {
+    "word": "kettle",
+    "meaningCn": "茶壶",
+    "kind": "noun"
+  },
+  {
+    "word": "bottle",
+    "meaningCn": "瓶子",
+    "kind": "noun"
+  },
+  {
+    "word": "fridge",
+    "meaningCn": "冰箱",
+    "kind": "noun"
+  },
+  {
+    "word": "stove",
+    "meaningCn": "火炉",
+    "kind": "noun"
+  },
+  {
+    "word": "sink",
+    "meaningCn": "下沉，沉没",
+    "kind": "noun"
+  },
+  {
+    "word": "table",
+    "meaningCn": "桌子",
+    "kind": "noun"
+  },
+  {
+    "word": "chair",
+    "meaningCn": "椅子",
+    "kind": "noun"
+  },
+  {
+    "word": "napkin",
+    "meaningCn": "餐巾",
+    "kind": "noun"
+  },
+  {
+    "word": "apron",
+    "meaningCn": "围裙",
+    "kind": "noun"
+  },
+  {
+    "word": "tray",
+    "meaningCn": "托盘",
+    "kind": "noun"
+  },
+  {
+    "word": "glass",
+    "meaningCn": "玻璃",
+    "kind": "noun"
+  },
+  {
+    "word": "home",
+    "meaningCn": "家，住宅",
+    "kind": "noun"
+  },
+  {
+    "word": "house",
+    "meaningCn": "房子",
+    "kind": "noun"
+  },
+  {
+    "word": "kitchen",
+    "meaningCn": "厨房",
+    "kind": "noun"
+  },
+  {
+    "word": "bedroom",
+    "meaningCn": "卧室",
+    "kind": "noun"
+  },
+  {
+    "word": "bathroom",
+    "meaningCn": "浴室",
+    "kind": "noun"
+  },
+  {
+    "word": "living room",
+    "meaningCn": "客厅",
+    "kind": "noun"
+  },
+  {
+    "word": "door",
+    "meaningCn": "门",
+    "kind": "noun"
+  },
+  {
+    "word": "window",
+    "meaningCn": "窗户",
+    "kind": "noun"
+  },
+  {
+    "word": "bed",
+    "meaningCn": "床",
+    "kind": "noun"
+  },
+  {
+    "word": "pillow",
+    "meaningCn": "枕头",
+    "kind": "noun"
+  }
+]

@@ -1,0 +1,282 @@
+{
+  "red": {
+    "examples": [
+      {"en": "Stop sign red means wait here.", "cn": "红色停车标志表示在此等候。", "sense": "红色"},
+      {"en": "Red kite tugged on windy string.", "cn": "红风筝在风绳上拽着。", "sense": "红色"},
+      {"en": "Paint splashed red on my smock.", "cn": "颜料溅红了我的罩衣。", "sense": "红色"}
+    ]
+  },
+  "blue": {
+    "examples": [
+      {"en": "Blue waves crashed on the beach.", "cn": "蓝浪拍在沙滩上。", "sense": "蓝色"},
+      {"en": "My notebook cover is bright blue.", "cn": "我的笔记本封面是亮蓝色。", "sense": "蓝色"},
+      {"en": "Blue ink smudged on wet paper.", "cn": "蓝墨水在湿纸上晕开。", "sense": "蓝色"}
+    ]
+  },
+  "yellow": {
+    "examples": [
+      {"en": "Yellow bus stopped at our corner.", "cn": "黄色校车停在我们街角。", "sense": "黄色"},
+      {"en": "Daffodils bloom yellow in spring.", "cn": "春天水仙开黄花。", "sense": "黄色"},
+      {"en": "Yellow tape marked the race finish.", "cn": "黄胶带标出赛跑终点。", "sense": "黄色"}
+    ]
+  },
+  "green": {
+    "examples": [
+      {"en": "Green light means go walking.", "cn": "绿灯表示可以走。", "sense": "绿色"},
+      {"en": "Frogs hide in green pond weeds.", "cn": "青蛙躲在绿色池草里。", "sense": "绿色"},
+      {"en": "Green paint mixed into my palette.", "cn": "绿色颜料混进我的调色盘。", "sense": "绿色"}
+    ]
+  },
+  "pink": {
+    "examples": [
+      {"en": "Pink petals drifted from the tree.", "cn": "粉色花瓣从树上飘落。", "sense": "粉色"},
+      {"en": "Sunset turned clouds soft pink.", "cn": "日落把云染成柔粉色。", "sense": "粉色"},
+      {"en": "Pink eraser fixed my pencil line.", "cn": "粉色橡皮改了我的铅笔线。", "sense": "粉色"}
+    ]
+  },
+  "purple": {
+    "examples": [
+      {"en": "Purple grapes stained my fingers.", "cn": "紫葡萄把我的手指染色。", "sense": "紫色"},
+      {"en": "Twilight sky faded deep purple.", "cn": "暮光天空渐变成深紫色。", "sense": "紫色"},
+      {"en": "Purple crayon drew a dragon.", "cn": "紫色蜡笔画了一条龙。", "sense": "紫色"}
+    ]
+  },
+  "black": {
+    "examples": [
+      {"en": "Black cat crossed the moonlit path.", "cn": "黑猫穿过月光下的小路。", "sense": "黑色"},
+      {"en": "Night sky turned velvet black.", "cn": "夜空变成天鹅绒般的黑。", "sense": "黑色"},
+      {"en": "Black shoes scuffed at recess.", "cn": "黑皮鞋在课间被磨花了。", "sense": "黑色"}
+    ]
+  },
+  "white": {
+    "examples": [
+      {"en": "White snow muffled every footstep.", "cn": "白雪盖住了所有脚步声。", "sense": "白色"},
+      {"en": "White clouds shaped like sheep.", "cn": "白云形状像绵羊。", "sense": "白色"},
+      {"en": "Fresh white page waited for drawing.", "cn": "崭新的白纸等着被画。", "sense": "白色"}
+    ]
+  },
+  "brown": {
+    "examples": [
+      {"en": "Brown leaves crunched under boots.", "cn": "棕叶在靴子下咔嚓响。", "sense": "棕色"},
+      {"en": "Chocolate melted into brown puddles.", "cn": "巧克力化成了棕色小洼。", "sense": "棕色"},
+      {"en": "Brown puppy dug near the fence.", "cn": "棕小狗在栅栏边挖土。", "sense": "棕色"}
+    ]
+  },
+  "gray": {
+    "examples": [
+      {"en": "Gray clouds promised rain soon.", "cn": "灰云预示着快下雨了。", "sense": "灰色"},
+      {"en": "Elephant skin looked dusty gray.", "cn": "大象皮肤看起来灰蒙蒙的。", "sense": "灰色"},
+      {"en": "Gray pencil shaded the mountain.", "cn": "灰铅笔给山上了阴影。", "sense": "灰色"}
+    ]
+  },
+  "circle": {
+    "examples": [
+      {"en": "Draw a circle for the sun.", "cn": "画一个圆当太阳。", "sense": "循环，周期"},
+      {"en": "Kids stood in a big circle.", "cn": "孩子们站成一个大圈。", "sense": "循环，周期"},
+      {"en": "Wheels spin in perfect circle paths.", "cn": "轮子沿完美的圆轨迹转。", "sense": "循环，周期"}
+    ]
+  },
+  "square": {
+    "examples": [
+      {"en": "Fold paper into a neat square.", "cn": "把纸折成整齐的方块。", "sense": "平方的"},
+      {"en": "Chess board squares alternate colors.", "cn": "棋盘格子颜色交替。", "sense": "平方的"},
+      {"en": "Window pane forms a glass square.", "cn": "窗格形成一块玻璃方片。", "sense": "平方的"}
+    ]
+  },
+  "triangle": {
+    "examples": [
+      {"en": "Triangle roof peaks above the house.", "cn": "三角屋顶在房子上方尖起。", "sense": "三角形"},
+      {"en": "Slice pizza into triangle pieces.", "cn": "把披萨切成三角块。", "sense": "三角形"},
+      {"en": "Three sticks made a triangle shape.", "cn": "三根棍子拼成三角形。", "sense": "三角形"}
+    ]
+  },
+  "star": {
+    "examples": [
+      {"en": "Bright star blinked above the hill.", "cn": "亮星在山丘上方闪烁。", "sense": "星"},
+      {"en": "Gold star sticker on my chart.", "cn": "我的表上贴了金星贴纸。", "sense": "星"},
+      {"en": "Wish upon the first evening star.", "cn": "对着第一颗晚星许愿。", "sense": "星"}
+    ]
+  },
+  "heart": {
+    "examples": [
+      {"en": "Heart beats faster after running.", "cn": "跑完步心跳更快。", "sense": "心脏"},
+      {"en": "Paper heart hung on the wall.", "cn": "纸心形挂在墙上。", "sense": "心脏"},
+      {"en": "Doctor listened to my heart thump.", "cn": "医生听了听我的心跳。", "sense": "心脏"}
+    ]
+  },
+  "head": {
+    "examples": [
+      {"en": "Nod your head yes or no.", "cn": "点点头表示是或否。", "sense": "头"},
+      {"en": "Helmet protects my head on bikes.", "cn": "头盔在骑车时保护我的头。", "sense": "头"},
+      {"en": "Head felt dizzy after spinning fast.", "cn": "快转后头有点晕。", "sense": "头"}
+    ]
+  },
+  "hair": {
+    "examples": [
+      {"en": "Wind tangled my hair at recess.", "cn": "课间风把我的头发吹乱。", "sense": "头发"},
+      {"en": "Comb wet hair after a bath.", "cn": "洗澡后梳湿头发。", "sense": "头发"},
+      {"en": "Curly hair bounced when I jumped.", "cn": "我跳时卷发一弹一弹。", "sense": "头发"}
+    ]
+  },
+  "eye": {
+    "examples": [
+      {"en": "Close one eye; wink like pirates.", "cn": "闭一只眼，像海盗那样眨眼。", "sense": "眼睛"},
+      {"en": "Dust made my eye water a bit.", "cn": "灰尘让我眼睛有点流泪。", "sense": "眼睛"},
+      {"en": "Eye chart letters shrink each line.", "cn": "视力表每行字母变小。", "sense": "眼睛"}
+    ]
+  },
+  "ear": {
+    "examples": [
+      {"en": "Whisper secrets close to my ear.", "cn": "在我耳边悄悄说秘密。", "sense": "耳朵"},
+      {"en": "Cold wind stung my left ear.", "cn": "冷风刺得我左耳疼。", "sense": "耳朵"},
+      {"en": "Ear muffs keep winter ears warm.", "cn": "耳罩让冬天耳朵暖和。", "sense": "耳朵"}
+    ]
+  },
+  "nose": {
+    "examples": [
+      {"en": "Nose tickled before a big sneeze.", "cn": "大喷嚏前鼻子痒痒的。", "sense": "鼻子"},
+      {"en": "Puppy nose felt cold and wet.", "cn": "小狗鼻子又凉又湿。", "sense": "鼻子"},
+      {"en": "Breathe deep; air fills your nose.", "cn": "深吸气，空气进鼻子。", "sense": "鼻子"}
+    ]
+  },
+  "mouth": {
+    "examples": [
+      {"en": "Cover mouth when you cough, please.", "cn": "咳嗽时请捂住嘴。", "sense": "嘴"},
+      {"en": "Hot soup burned my mouth a little.", "cn": "热汤稍微烫到了嘴。", "sense": "嘴"},
+      {"en": "Smile spread wide across my mouth.", "cn": "笑容在嘴上绽开。", "sense": "嘴"}
+    ]
+  },
+  "tooth": {
+    "examples": [
+      {"en": "Wiggly tooth finally fell out.", "cn": "松动的牙终于掉了。", "sense": "牙齿"},
+      {"en": "Brush each tooth before bedtime.", "cn": "睡前刷每一颗牙。", "sense": "牙齿"},
+      {"en": "Tooth fairy left a tiny coin.", "cn": "牙仙子留下一枚小硬币。", "sense": "牙齿"}
+    ]
+  },
+  "hand": {
+    "examples": [
+      {"en": "Raise hand before speaking in class.", "cn": "上课发言前先举手。", "sense": "手"},
+      {"en": "Sticky hand from melted ice cream.", "cn": "融化的冰淇淋让手黏黏的。", "sense": "手"},
+      {"en": "Hold hands when crossing the street.", "cn": "过马路时要牵手。", "sense": "手"}
+    ]
+  },
+  "arm": {
+    "examples": [
+      {"en": "Raise your arm to catch the ball.", "cn": "举起胳膊去接球。", "sense": "胳膊"},
+      {"en": "Bandage wrapped around my scraped arm.", "cn": "绷带缠在我擦伤的胳膊上。", "sense": "胳膊"},
+      {"en": "Strong arm helped carry heavy books.", "cn": "有力的胳膊帮忙搬重书。", "sense": "胳膊"}
+    ]
+  },
+  "leg": {
+    "examples": [
+      {"en": "Leg muscles ache after long hike.", "cn": "长途徒步后腿肌肉酸痛。", "sense": "腿"},
+      {"en": "Shake leg to wake it up.", "cn": "抖抖腿让它醒过来。", "sense": "腿"},
+      {"en": "Cast covered my broken leg bone.", "cn": "石膏裹住我断的腿骨。", "sense": "腿"}
+    ]
+  },
+  "foot": {
+    "examples": [
+      {"en": "Bare foot stepped on cool grass.", "cn": "光脚踩在凉草上。", "sense": "脚"},
+      {"en": "Left foot forward; now the right.", "cn": "左脚向前，现在换右脚。", "sense": "脚"},
+      {"en": "Foot prints marked the wet sand.", "cn": "脚印留在湿沙上。", "sense": "脚"}
+    ]
+  },
+  "finger": {
+    "examples": [
+      {"en": "Point finger at the map spot.", "cn": "用手指指向地图上的点。", "sense": "手指"},
+      {"en": "Paper cut stung my little finger.", "cn": "纸划破了小指有点疼。", "sense": "手指"},
+      {"en": "Count to ten on your fingers.", "cn": "用手指数到十。", "sense": "手指"}
+    ]
+  },
+  "face": {
+    "examples": [
+      {"en": "Face lit up when surprise came.", "cn": "惊喜来时脸上亮了起来。", "sense": "脸"},
+      {"en": "Wash face with cool morning water.", "cn": "用清凉的晨水洗脸。", "sense": "脸"},
+      {"en": "Paint dots on my clown face.", "cn": "在小丑脸上画点点。", "sense": "脸"}
+    ]
+  },
+  "knee": {
+    "examples": [
+      {"en": "Scraped knee needed a bandage.", "cn": "擦破的膝盖需要创可贴。", "sense": "膝"},
+      {"en": "Knee bounced when I skipped rope.", "cn": "跳绳时膝盖一颠一颠。", "sense": "膝"},
+      {"en": "Drop to one knee to tie shoes.", "cn": "单膝跪地系鞋带。", "sense": "膝"}
+    ]
+  },
+  "shoulder": {
+    "examples": [
+      {"en": "Pat shoulder when friend feels sad.", "cn": "朋友难过时拍拍肩膀。", "sense": "肩，肩膀"},
+      {"en": "Backpack straps dug into my shoulder.", "cn": "书包带勒进我肩膀。", "sense": "肩，肩膀"},
+      {"en": "Shrug shoulder; I am not sure.", "cn": "耸耸肩，我不太确定。", "sense": "肩，肩膀"}
+    ]
+  },
+  "eat": {
+    "examples": [
+      {"en": "We eat lunch in the cafeteria.", "cn": "我们在食堂吃午饭。", "sense": "吃"},
+      {"en": "Do not eat glue, silly!", "cn": "别吃胶水，傻瓜！", "sense": "吃"},
+      {"en": "Birds eat seeds from the feeder.", "cn": "鸟从喂食器里吃种子。", "sense": "吃"}
+    ]
+  },
+  "drink": {
+    "examples": [
+      {"en": "Drink water after soccer practice.", "cn": "足球练习后喝水。", "sense": "喝"},
+      {"en": "Too hot; drink slowly, okay?", "cn": "太烫了，慢慢喝，好吗？", "sense": "喝"},
+      {"en": "Camels drink lots in deserts.", "cn": "骆驼在沙漠里喝很多水。", "sense": "喝"}
+    ]
+  },
+  "sleep": {
+    "examples": [
+      {"en": "Owls sleep while we are awake.", "cn": "我们醒着时猫头鹰睡觉。", "sense": "n&"},
+      {"en": "Deep sleep came after the hike.", "cn": "徒步后睡得很沉。", "sense": "n&"},
+      {"en": "Pillow helps me sleep faster.", "cn": "枕头让我更快入睡。", "sense": "n&"}
+    ]
+  },
+  "wake": {
+    "examples": [
+      {"en": "Alarm will wake me at six.", "cn": "闹钟六点把我叫醒。", "sense": "醒来， 唤醒"},
+      {"en": "Soft tap wake the sleepy puppy.", "cn": "轻敲叫醒困困的小狗。", "sense": "醒来， 唤醒"},
+      {"en": "Birds wake before the sun rises.", "cn": "太阳升起前鸟就醒了。", "sense": "醒来， 唤醒"}
+    ]
+  },
+  "walk": {
+    "examples": [
+      {"en": "Walk quietly in the library hall.", "cn": "在图书馆走廊轻轻走。", "sense": "走路"},
+      {"en": "We walk home when rain stops.", "cn": "雨停后我们走回家。", "sense": "走路"},
+      {"en": "Crutches help me walk after injury.", "cn": "受伤后拐杖帮我走路。", "sense": "走路"}
+    ]
+  },
+  "run": {
+    "examples": [
+      {"en": "Run to catch the rolling ball.", "cn": "跑去追滚动的球。", "sense": "跑"},
+      {"en": "Do not run near the pool.", "cn": "别在泳池边跑。", "sense": "跑"},
+      {"en": "Cheer team run laps at practice.", "cn": "啦啦队在练习时跑圈。", "sense": "跑"}
+    ]
+  },
+  "jump": {
+    "examples": [
+      {"en": "Jump over the tiny puddle.", "cn": "跳过小水坑。", "sense": "跳跃"},
+      {"en": "Kangaroos jump far in stories.", "cn": "故事里的袋鼠跳得很远。", "sense": "跳跃"},
+      {"en": "Jump rope rhythm keeps me moving.", "cn": "跳绳节奏让我不停动。", "sense": "跳跃"}
+    ]
+  },
+  "sit": {
+    "examples": [
+      {"en": "Sit criss-cross during story time.", "cn": "故事时间盘腿坐好。", "sense": "坐"},
+      {"en": "Please sit by the window seat.", "cn": "请坐在靠窗的位置。", "sense": "坐"},
+      {"en": "Ducks sit on eggs in nests.", "cn": "鸭子在巢里孵蛋坐着。", "sense": "坐"}
+    ]
+  },
+  "stand": {
+    "examples": [
+      {"en": "Stand in line for recess snacks.", "cn": "排队领课间零食时站好。", "sense": "站"},
+      {"en": "Stand tall like a strong tree.", "cn": "像大树一样站得笔直。", "sense": "站"},
+      {"en": "Statue stand still until I blink.", "cn": "雕像站着不动直到我眨眼。", "sense": "站"}
+    ]
+  },
+  "read": {
+    "examples": [
+      {"en": "Read aloud to your stuffed bear.", "cn": "大声读给你的毛绒熊听。", "sense": "读"},
+      {"en": "I read signs at the zoo.", "cn": "我在动物园读标牌。", "sense": "读"},
+      {"en": "Read three pages before lights out.", "cn": "关灯前读三页书。", "sense": "读"}
+    ]
+  }
+}

@@ -1,0 +1,762 @@
+{
+  "exchange": {
+    "examples": [
+      {
+        "en": "Students exchange books at the swap fair.",
+        "cn": "学生在交换展览会上交换书籍。",
+        "sense": "调换；交换"
+      },
+      {
+        "en": "We exchange gifts on the last camp night.",
+        "cn": "我们在最后一个营地之夜交换礼物。",
+        "sense": "调换；交换"
+      },
+      {
+        "en": "Banks exchange coins for paper bills.",
+        "cn": "银行将硬币兑换成纸币。",
+        "sense": "调换；交换"
+      }
+    ]
+  },
+  "convince": {
+    "examples": [
+      {
+        "en": "Charts convince the class about recycling.",
+        "cn": "图表可以说服学员回收利用。",
+        "sense": "说服"
+      },
+      {
+        "en": "Can you convince Dad to fix the swing?",
+        "cn": "你能说服爸爸修秋千吗？",
+        "sense": "说服"
+      },
+      {
+        "en": "Facts convinced jurors after long debate.",
+        "cn": "经过长时间的辩论，事实使陪审员信服。",
+        "sense": "说服"
+      }
+    ]
+  },
+  "beast": {
+    "examples": [
+      {
+        "en": "Story beast guarded the mountain cave.",
+        "cn": "故事兽守护着山洞。",
+        "sense": "野兽"
+      },
+      {
+        "en": "Tiny beast tracks crossed the muddy path.",
+        "cn": "泥泞的小路上留下了细小的动物足迹。",
+        "sense": "野兽"
+      },
+      {
+        "en": "Beast roars shook the cartoon castle.",
+        "cn": "野兽的咆哮声震动了卡通城堡。",
+        "sense": "野兽"
+      }
+    ]
+  },
+  "drag": {
+    "examples": [
+      {
+        "en": "Heavy sleds drag slowly uphill.",
+        "cn": "重型雪橇慢慢拖上山坡。",
+        "sense": "拖累；拖拽"
+      },
+      {
+        "en": "Do not drag shoes across the gym floor.",
+        "cn": "请勿拖鞋穿过健身房地板。",
+        "sense": "拖累；拖拽"
+      },
+      {
+        "en": "Slow traffic drag extended our bus ride.",
+        "cn": "缓慢的交通阻力延长了我们的公共汽车行程。",
+        "sense": "拖累；拖拽"
+      }
+    ]
+  },
+  "cab": {
+    "examples": [
+      {
+        "en": "Farm cab protects the driver from rain.",
+        "cn": "农场出租车可保护司机免受雨淋。",
+        "sense": "驾驶室；出租车"
+      },
+      {
+        "en": "Yellow cab waited outside the theater.",
+        "cn": "黄色出租车在剧院外面等着。",
+        "sense": "驾驶室；出租车"
+      },
+      {
+        "en": "Driver adjusted mirrors inside the cab.",
+        "cn": "驾驶室内有驾驶员调整后视镜。",
+        "sense": "驾驶室；出租车"
+      }
+    ]
+  },
+  "ordinary": {
+    "examples": [
+      {
+        "en": "Ordinary days still hold small adventures.",
+        "cn": "平常的日子仍然有小小的冒险。",
+        "sense": "普通的"
+      },
+      {
+        "en": "That ordinary rock hides sparkling crystals.",
+        "cn": "那块普通的岩石隐藏着闪闪发光的水晶。",
+        "sense": "普通的"
+      },
+      {
+        "en": "Heroes sometimes wear ordinary clothes.",
+        "cn": "英雄有时穿着普通的衣服。",
+        "sense": "普通的"
+      }
+    ]
+  },
+  "successful": {
+    "examples": [
+      {
+        "en": "Successful bake sale funded new library books.",
+        "cn": "成功的烘焙销售资助了新的图书馆书籍。",
+        "sense": "成功的"
+      },
+      {
+        "en": "Successful teams celebrate then rest.",
+        "cn": "成功的团队会庆祝，然后休息。",
+        "sense": "成功的"
+      },
+      {
+        "en": "Her successful dive drew loud cheers.",
+        "cn": "成功下潜",
+        "sense": "成功的"
+      }
+    ]
+  },
+  "japan": {
+    "examples": [
+      {
+        "en": "Japan lies east of the Asian mainland.",
+        "cn": "日本位于亚洲大陆以东。",
+        "sense": "日本"
+      },
+      {
+        "en": "Bullet trains speed across parts of Japan.",
+        "cn": "子弹头列车穿越日本部分地区。",
+        "sense": "日本"
+      },
+      {
+        "en": "We studied Japan during geography week.",
+        "cn": "我们在地理周学习了日本。",
+        "sense": "日本"
+      }
+    ]
+  },
+  "creature": {
+    "examples": [
+      {
+        "en": "Night creature eyes glowed in the hedge.",
+        "cn": "黑夜生物的眼睛在篱笆中闪闪发光。",
+        "sense": "生物；动物"
+      },
+      {
+        "en": "Ocean creature cards filled our science binder.",
+        "cn": "海洋生物卡片填满了我们的科学活页夹。",
+        "sense": "生物；动物"
+      },
+      {
+        "en": "Tiny creature hid beneath the flat stone.",
+        "cn": "小生物躲在扁平的石头下面。",
+        "sense": "生物；动物"
+      }
+    ]
+  },
+  "fourth": {
+    "examples": [
+      {
+        "en": "She finished fourth in the relay race.",
+        "cn": "她在接力赛中获得第四名。",
+        "sense": "第四"
+      },
+      {
+        "en": "Fourth graders led the recycling drive.",
+        "cn": "四年级学生主导了回收活动。",
+        "sense": "第四"
+      },
+      {
+        "en": "Cut the pie into fourth equal slices.",
+        "cn": "将馅饼切成第四等分。",
+        "sense": "第四"
+      }
+    ]
+  },
+  "separate": {
+    "examples": [
+      {
+        "en": "Separate colors before washing muddy clothes.",
+        "cn": "在洗涤泥泞的衣服之前，请分开颜色。",
+        "sense": "使分离；单独的"
+      },
+      {
+        "en": "Twins share a room but separate desks.",
+        "cn": "双床房共用一个房间，但有独立的办公桌。",
+        "sense": "使分离；单独的"
+      },
+      {
+        "en": "Separate the yolk from the white gently.",
+        "cn": "将蛋黄与白色轻轻分开。",
+        "sense": "使分离；单独的"
+      }
+    ]
+  },
+  "exact": {
+    "examples": [
+      {
+        "en": "Give the exact time the bell rang.",
+        "cn": "记下来电的确切时间",
+        "sense": "准确的；精密的"
+      },
+      {
+        "en": "Exact measurements matter in science lab.",
+        "cn": "文据上的事实",
+        "sense": "准确的；精密的"
+      },
+      {
+        "en": "Copy the exact shape from the template.",
+        "cn": "从模板复制确切的形状。",
+        "sense": "准确的；精密的"
+      }
+    ]
+  },
+  "goal": {
+    "examples": [
+      {
+        "en": "Our goal is reading fifty books together.",
+        "cn": "我们的目标是一起读50本书。",
+        "sense": "目标；射门"
+      },
+      {
+        "en": "She scored the winning goal at sunset.",
+        "cn": "她在日落时进了制胜球。",
+        "sense": "目标；射门"
+      },
+      {
+        "en": "Write your goal on the locker note.",
+        "cn": "在储物柜纸条上写下您的目标。",
+        "sense": "目标；射门"
+      }
+    ]
+  },
+  "expert": {
+    "examples": [
+      {
+        "en": "Bee expert showed us a safe hive.",
+        "cn": "养蜂专家向我们展示了一个安全的蜂箱。",
+        "sense": "专家；熟练的"
+      },
+      {
+        "en": "Expert skaters glided without a wobble.",
+        "cn": "专业滑冰运动员滑行时没有丝毫摇晃。",
+        "sense": "专家；熟练的"
+      },
+      {
+        "en": "Ask an expert before touching wild mushrooms.",
+        "cn": "在接触野生蘑菇之前，请咨询专家。",
+        "sense": "专家；熟练的"
+      }
+    ]
+  },
+  "direct": {
+    "examples": [
+      {
+        "en": "Take the most direct path to school.",
+        "cn": "走最直接的路去上学。",
+        "sense": "直接的；指导"
+      },
+      {
+        "en": "Coach will direct traffic during the drill.",
+        "cn": "教练将在演习期间引导交通。",
+        "sense": "直接的；指导"
+      },
+      {
+        "en": "Direct sunlight faded the poster colors.",
+        "cn": "阳光直射使海报颜色褪色了。",
+        "sense": "直接的；指导"
+      }
+    ]
+  },
+  "score": {
+    "examples": [
+      {
+        "en": "Final score tied at three goals each.",
+        "cn": "最终得分为每个进球三个进球。",
+        "sense": "分数；得分"
+      },
+      {
+        "en": "Music score pages fluttered off the stand.",
+        "cn": "音乐分数页面从支架上飘落下来。",
+        "sense": "分数；得分"
+      },
+      {
+        "en": "Keep score honestly during the board game.",
+        "cn": "在棋盘游戏中诚实地记分。",
+        "sense": "分数；得分"
+      }
+    ]
+  },
+  "row": {
+    "examples": [
+      {
+        "en": "Plant seeds in a straight garden row.",
+        "cn": "将种子种植在一排笔直的花园中。",
+        "sense": "行；排；划船"
+      },
+      {
+        "en": "We row the boat across the calm lake.",
+        "cn": "我们划船穿过平静的湖泊。",
+        "sense": "行；排；划船"
+      },
+      {
+        "en": "Front row seats offered the best view.",
+        "cn": "前排座椅提供最佳视野。",
+        "sense": "行；排；划船"
+      }
+    ]
+  },
+  "twenty": {
+    "examples": [
+      {
+        "en": "Twenty campers slept under the starry sky.",
+        "cn": "二十个露营者睡在星空下。",
+        "sense": "二十"
+      },
+      {
+        "en": "Count twenty jumps before taking a break.",
+        "cn": "休息前数二十次跳跃。",
+        "sense": "二十"
+      },
+      {
+        "en": "Twenty minutes left on the oven timer.",
+        "cn": "烤箱计时器还剩20分钟。",
+        "sense": "二十"
+      }
+    ]
+  },
+  "receive": {
+    "examples": [
+      {
+        "en": "Packages receive stickers at the post desk.",
+        "cn": "包裹在邮局收到贴纸。",
+        "sense": "收到"
+      },
+      {
+        "en": "Did you receive my postcard from Rome?",
+        "cn": "您收到我从罗马寄来的明信片了吗？",
+        "sense": "收到"
+      },
+      {
+        "en": "Plants receive sunlight through the glass roof.",
+        "cn": "植物通过玻璃屋顶接受阳光。",
+        "sense": "收到"
+      }
+    ]
+  },
+  "section": {
+    "examples": [
+      {
+        "en": "Library section labeled science holds experiments.",
+        "cn": "标记为“科学”的库部分包含实验。",
+        "sense": "部分；截面"
+      },
+      {
+        "en": "Orange section tasted sweeter than grapefruit.",
+        "cn": "橙汁的味道比葡萄柚更甜。",
+        "sense": "部分；截面"
+      },
+      {
+        "en": "Marching band played the brass section loud.",
+        "cn": "游行乐队大声演奏铜管乐段。",
+        "sense": "部分；截面"
+      }
+    ]
+  },
+  "pilot": {
+    "examples": [
+      {
+        "en": "Pilot announced smooth landing over speakers.",
+        "cn": "飞行员宣布顺利降落在扬声器上。",
+        "sense": "飞行员；试点"
+      },
+      {
+        "en": "Paper pilot gliders soared in the gym.",
+        "cn": "纸制飞行员滑翔机在健身房里翱翔。",
+        "sense": "飞行员；试点"
+      },
+      {
+        "en": "Pilot program tested new lunch menus.",
+        "cn": "试点计划测试了新的午餐菜单。",
+        "sense": "飞行员；试点"
+      }
+    ]
+  },
+  "darkness": {
+    "examples": [
+      {
+        "en": "Darkness settled before the moon appeared.",
+        "cn": "月亮出现之前，黑暗已经平息。",
+        "sense": "黑暗"
+      },
+      {
+        "en": "Flashlights cut through cave darkness briefly.",
+        "cn": "手电筒短暂地穿过洞穴的黑暗。",
+        "sense": "黑暗"
+      },
+      {
+        "en": "Fear of darkness fades with a nightlight.",
+        "cn": "对黑暗的恐惧随着夜光而消失。",
+        "sense": "黑暗"
+      }
+    ]
+  },
+  "sale": {
+    "examples": [
+      {
+        "en": "Bake sale tables crowded the hallway.",
+        "cn": "烘焙销售桌挤满了走廊。",
+        "sense": "销售；特价"
+      },
+      {
+        "en": "Winter coat sale drew long cheerful lines.",
+        "cn": "冬季外套促销吸引了长长的欢快线条。",
+        "sense": "销售；特价"
+      },
+      {
+        "en": "Tickets go on sale at noon.",
+        "cn": "门票将于中午开始销售。",
+        "sense": "销售；特价"
+      }
+    ]
+  },
+  "cure": {
+    "examples": [
+      {
+        "en": "Rest and soup help cure mild colds.",
+        "cn": "休息和喝汤有助于治疗轻度感冒。",
+        "sense": "治疗；治愈"
+      },
+      {
+        "en": "Scientists search for cure to rare diseases.",
+        "cn": "科学家们正在寻找治愈罕见疾病的方法。",
+        "sense": "治疗；治愈"
+      },
+      {
+        "en": "Salt cure preserved fish before refrigerators.",
+        "cn": "在冰箱前用盐腌制腌鱼。",
+        "sense": "治疗；治愈"
+      }
+    ]
+  },
+  "spoken": {
+    "examples": [
+      {
+        "en": "Spoken promises matter more than whispered jokes.",
+        "cn": "口头承诺比窃窃私语的笑话更重要。",
+        "sense": "口头的；口语的"
+      },
+      {
+        "en": "Spoken word poets performed at assembly.",
+        "cn": "口语诗人在集会上表演。",
+        "sense": "口头的；口语的"
+      },
+      {
+        "en": "Rules require spoken answers during drills.",
+        "cn": "规则要求在演习期间有口头答案。",
+        "sense": "口头的；口语的"
+      }
+    ]
+  },
+  "rare": {
+    "examples": [
+      {
+        "en": "Rare stamps appeared in grandpa's album.",
+        "cn": "爷爷的相册里出现了稀有邮票。",
+        "sense": "稀有的"
+      },
+      {
+        "en": "Snowfall here is rare but beautiful.",
+        "cn": "这里的降雪很少见，但很漂亮。",
+        "sense": "稀有的"
+      },
+      {
+        "en": "Rare birds nested near the quiet marsh.",
+        "cn": "在安静的沼泽附近筑巢的稀有鸟类。",
+        "sense": "稀有的"
+      }
+    ]
+  },
+  "grade": {
+    "examples": [
+      {
+        "en": "Fifth grade planted tulips by the gate.",
+        "cn": "五年级在门口种植郁金香。",
+        "sense": "年级；等级"
+      },
+      {
+        "en": "Top grade lumber built the sturdy bench.",
+        "cn": "高档木材建造了坚固的长凳。",
+        "sense": "年级；等级"
+      },
+      {
+        "en": "Grade papers carefully after the quiz.",
+        "cn": "测验结束后仔细给试卷评分。",
+        "sense": "年级；等级"
+      }
+    ]
+  },
+  "wide": {
+    "examples": [
+      {
+        "en": "Wide river bends slowed our canoe paddle.",
+        "cn": "宽阔的河流弯道减缓了我们的独木舟划船速度。",
+        "sense": "广泛的；宽的"
+      },
+      {
+        "en": "Open arms wide during the stretch break.",
+        "cn": "在拉伸休息期间张开双臂。",
+        "sense": "广泛的；宽的"
+      },
+      {
+        "en": "News spread wide across the small town.",
+        "cn": "消息传遍了整个小镇。",
+        "sense": "广泛的；宽的"
+      }
+    ]
+  },
+  "tower": {
+    "examples": [
+      {
+        "en": "Clock tower chimed every quarter hour.",
+        "cn": "钟楼每四分之一小时钟鸣一次。",
+        "sense": "塔"
+      },
+      {
+        "en": "Card tower wobbled then crashed laughing.",
+        "cn": "卡塔摇摇晃晃地笑了起来。",
+        "sense": "塔"
+      },
+      {
+        "en": "Tower cranes lifted beams above downtown.",
+        "cn": "塔式起重机在市中心上空吊起横梁。",
+        "sense": "塔"
+      }
+    ]
+  },
+  "solution": {
+    "examples": [
+      {
+        "en": "Team found solution after whiteboard brainstorming.",
+        "cn": "团队在白板头脑风暴后找到了解决方案。",
+        "sense": "解决；解答；溶液"
+      },
+      {
+        "en": "Salt solution cleared the foggy goggles.",
+        "cn": "盐溶液清除了有雾的护目镜。",
+        "sense": "解决；解答；溶液"
+      },
+      {
+        "en": "Peaceful solution ended the playground dispute.",
+        "cn": "和平解决方案结束了游乐场纠纷。",
+        "sense": "解决；解答；溶液"
+      }
+    ]
+  },
+  "schedule": {
+    "examples": [
+      {
+        "en": "Bus schedule changed during road repair.",
+        "cn": "公交车时刻表在道路维修期间发生变",
+        "sense": "工作计划；时刻表"
+      },
+      {
+        "en": "Post the practice schedule on the door.",
+        "cn": "将练习时间表张贴在门上。",
+        "sense": "工作计划；时刻表"
+      },
+      {
+        "en": "Tight schedule left ten minutes for snacks.",
+        "cn": "紧凑的零食时间表只剩十分钟。",
+        "sense": "工作计划；时刻表"
+      }
+    ]
+  },
+  "wheel": {
+    "examples": [
+      {
+        "en": "Loose wheel squeaked on the red wagon.",
+        "cn": "松散的轮子在红色的马车上吱吱作响。",
+        "sense": "车轮；方向盘"
+      },
+      {
+        "en": "Potter shaped clay on a spinning wheel.",
+        "cn": "纺车上的波特形粘土。",
+        "sense": "车轮；方向盘"
+      },
+      {
+        "en": "Steering wheel warmed in the sunny cab.",
+        "cn": "方向盘在阳光明媚的驾驶室里加热。",
+        "sense": "车轮；方向盘"
+      }
+    ]
+  },
+  "fruit": {
+    "examples": [
+      {
+        "en": "Dried fruit packed energy for the hike.",
+        "cn": "干果充满了徒步旅行的能量。",
+        "sense": "水果"
+      },
+      {
+        "en": "Fruit bats flew out at twilight.",
+        "cn": "果蝠在黄昏时分飞了出去。",
+        "sense": "水果"
+      },
+      {
+        "en": "Market fruit smelled sweet after rain.",
+        "cn": "市场上的水果在雨后闻起来很甜。",
+        "sense": "水果"
+      }
+    ]
+  },
+  "sacrifice": {
+    "examples": [
+      {
+        "en": "Soldiers sacrifice comfort to keep peace.",
+        "cn": "士兵牺牲安慰来维持和平。",
+        "sense": "牺牲"
+      },
+      {
+        "en": "She sacrifice sleep to finish the model.",
+        "cn": "她牺牲睡眠来完成模特。",
+        "sense": "牺牲"
+      },
+      {
+        "en": "Teams sacrifice glory for fair play.",
+        "cn": "球队为了公平竞争而牺牲荣耀。",
+        "sense": "牺牲"
+      }
+    ]
+  },
+  "range": {
+    "examples": [
+      {
+        "en": "Mountain range blocked the cold northern wind.",
+        "cn": "山脉阻挡了寒冷的北风。",
+        "sense": "范围；山脉"
+      },
+      {
+        "en": "Voice range grew after choir practice.",
+        "cn": "唱诗班练习后，声音范围扩大了。",
+        "sense": "范围；山脉"
+      },
+      {
+        "en": "Target range stayed closed during thunder.",
+        "cn": "目标范围在雷霆期间保持关闭。",
+        "sense": "范围；山脉"
+      }
+    ]
+  },
+  "button": {
+    "examples": [
+      {
+        "en": "Missing button left a gap on shirt.",
+        "cn": "缺少按钮会在衬衫上留下缝隙。",
+        "sense": "按钮；纽扣"
+      },
+      {
+        "en": "Press the red button to stop machine.",
+        "cn": "按下红色按钮以停止机器。",
+        "sense": "按钮；纽扣"
+      },
+      {
+        "en": "Cute button collection filled a mason jar.",
+        "cn": "可爱的纽扣系列装满了一个石匠罐子。",
+        "sense": "按钮；纽扣"
+      }
+    ]
+  },
+  "pie": {
+    "examples": [
+      {
+        "en": "Apple pie steam fogged my glasses.",
+        "cn": "苹果馅饼蒸汽使我的眼镜雾蒙蒙。",
+        "sense": "馅饼"
+      },
+      {
+        "en": "Pie chart showed favorite sports clearly.",
+        "cn": "饼图清楚地显示了最喜欢的运动。",
+        "sense": "馅饼"
+      },
+      {
+        "en": "Share pie evenly among eight friends.",
+        "cn": "在八个朋友之间平均分享馅饼。",
+        "sense": "馅饼"
+      }
+    ]
+  },
+  "effort": {
+    "examples": [
+      {
+        "en": "Team effort lifted the heavy stage prop.",
+        "cn": "团队的努力抬起了重型舞台道具。",
+        "sense": "努力"
+      },
+      {
+        "en": "Extra effort turned good work into great.",
+        "cn": "额外的努力将出色的工作转化为卓越。",
+        "sense": "努力"
+      },
+      {
+        "en": "Praise effort more than perfect scores.",
+        "cn": "表扬努力胜过完美的分数。",
+        "sense": "努力"
+      }
+    ]
+  },
+  "youth": {
+    "examples": [
+      {
+        "en": "Youth club met every Friday evening.",
+        "cn": "青年俱乐部每周五晚上开会。",
+        "sense": "青年；青春"
+      },
+      {
+        "en": "Stories capture youth adventures abroad.",
+        "cn": "故事捕捉国外青少年的冒险经历。",
+        "sense": "青年；青春"
+      },
+      {
+        "en": "Youth orchestra tuned before the concert.",
+        "cn": "青年管弦乐队在音乐会前调音。",
+        "sense": "青年；青春"
+      }
+    ]
+  },
+  "garage": {
+    "examples": [
+      {
+        "en": "Garage door rattled during the windstorm.",
+        "cn": "暴风雨期间车库门嘎嘎作响。",
+        "sense": "车库"
+      },
+      {
+        "en": "We paint signs inside the cool garage.",
+        "cn": "我们在凉爽的车库内绘制标志。",
+        "sense": "车库"
+      },
+      {
+        "en": "Garage sale raised money for new uniforms.",
+        "cn": "车库销售为新制服筹集了资金。",
+        "sense": "车库"
+      }
+    ]
+  }
+}

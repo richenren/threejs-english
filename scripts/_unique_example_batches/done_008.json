@@ -1,0 +1,762 @@
+{
+  "anything": {
+    "examples": [
+      {
+        "en": "You can pick anything you like.",
+        "cn": "你可以选任何你喜欢的。",
+        "sense": "任何事物"
+      },
+      {
+        "en": "Did you bring anything for lunch?",
+        "cn": "你午饭带什么东西了吗？",
+        "sense": "任何事物"
+      },
+      {
+        "en": "Together we can try anything fun.",
+        "cn": "我们一起可以尝试任何好玩的事。",
+        "sense": "任何事物"
+      }
+    ]
+  },
+  "still": {
+    "examples": [
+      {
+        "en": "Grandpa still reads every night.",
+        "cn": "爷爷仍然每晚读书。",
+        "sense": "仍然"
+      },
+      {
+        "en": "Are you still hungry after soup?",
+        "cn": "喝完汤你还饿吗？",
+        "sense": "仍然"
+      },
+      {
+        "en": "I still remember that old song.",
+        "cn": "我仍然记得那支老歌。",
+        "sense": "仍然"
+      }
+    ]
+  },
+  "find": {
+    "examples": [
+      {
+        "en": "Help me find my blue sock.",
+        "cn": "帮我找我的蓝袜子。",
+        "sense": "找到"
+      },
+      {
+        "en": "We find shells on the wet beach.",
+        "cn": "我们在湿海滩上找贝壳。",
+        "sense": "找到"
+      },
+      {
+        "en": "Did you find your lost keys?",
+        "cn": "你找到丢的钥匙了吗？",
+        "sense": "找到"
+      }
+    ]
+  },
+  "life": {
+    "examples": [
+      {
+        "en": "Trees give life to the forest.",
+        "cn": "树给森林带来生命。",
+        "sense": "生命"
+      },
+      {
+        "en": "Camp life is busy and fun.",
+        "cn": "营地生活又忙又有趣。",
+        "sense": "生活"
+      },
+      {
+        "en": "Fish need clean water for life.",
+        "cn": "鱼需要干净的水才能活。",
+        "sense": "生命"
+      }
+    ]
+  },
+  "nothing": {
+    "examples": [
+      {
+        "en": "The bag has nothing inside.",
+        "cn": "包里什么都没有。",
+        "sense": "没有什么"
+      },
+      {
+        "en": "Nothing can stop our team now.",
+        "cn": "没什么能挡住我们队。",
+        "sense": "没有什么"
+      },
+      {
+        "en": "I wrote nothing on that page.",
+        "cn": "那一页我什么都没写。",
+        "sense": "没有什么"
+      }
+    ]
+  },
+  "sir": {
+    "examples": [
+      {
+        "en": "Excuse me, sir, which way?",
+        "cn": "打扰一下，先生，哪边？",
+        "sense": "先生"
+      },
+      {
+        "en": "Good morning, sir, welcome in.",
+        "cn": "早上好，先生，请进。",
+        "sense": "先生"
+      },
+      {
+        "en": "The boy said thank you, sir.",
+        "cn": "男孩说谢谢你，先生。",
+        "sense": "先生"
+      }
+    ]
+  },
+  "day": {
+    "examples": [
+      {
+        "en": "The day is warm and bright.",
+        "cn": "白天温暖又明亮。",
+        "sense": "白天"
+      },
+      {
+        "en": "What a fun day we had!",
+        "cn": "我们今天玩得多开心！",
+        "sense": "一天"
+      },
+      {
+        "en": "Day slowly turns into night.",
+        "cn": "白天慢慢变成夜晚。",
+        "sense": "白天"
+      }
+    ]
+  },
+  "work": {
+    "examples": [
+      {
+        "en": "Dad has work in the city.",
+        "cn": "爸爸在城里上班。",
+        "sense": "工作"
+      },
+      {
+        "en": "We work well as a team.",
+        "cn": "我们团队合作得很好。",
+        "sense": "工作"
+      },
+      {
+        "en": "Hard work makes us stronger.",
+        "cn": "努力劳动让我们更强。",
+        "sense": "工作"
+      }
+    ]
+  },
+  "their": {
+    "examples": [
+      {
+        "en": "Their dog runs very fast.",
+        "cn": "他们的狗跑得很快。",
+        "sense": "他们的"
+      },
+      {
+        "en": "The kids packed their bags.",
+        "cn": "孩子们收拾好了他们的包。",
+        "sense": "他们的"
+      },
+      {
+        "en": "I like their new song a lot.",
+        "cn": "我很喜欢他们的新歌。",
+        "sense": "他们的"
+      }
+    ]
+  },
+  "again": {
+    "examples": [
+      {
+        "en": "Let us try again tomorrow.",
+        "cn": "我们明天再试一次。",
+        "sense": "再一次"
+      },
+      {
+        "en": "She waved at me again.",
+        "cn": "她又朝我挥了挥手。",
+        "sense": "再一次"
+      },
+      {
+        "en": "Read that story again tonight.",
+        "cn": "今晚再把那个故事读一遍。",
+        "sense": "再一次"
+      }
+    ]
+  },
+  "maybe": {
+    "examples": [
+      {
+        "en": "Maybe we can paint today.",
+        "cn": "也许我们今天能画画。",
+        "sense": "也许"
+      },
+      {
+        "en": "Maybe it will rain later.",
+        "cn": "也许待会儿会下雨。",
+        "sense": "也许"
+      },
+      {
+        "en": "Maybe she knows the answer.",
+        "cn": "也许她知道答案。",
+        "sense": "也许"
+      }
+    ]
+  },
+  "must": {
+    "examples": [
+      {
+        "en": "You must wash your hands.",
+        "cn": "你必须洗手。",
+        "sense": "必须"
+      },
+      {
+        "en": "We must leave before dark.",
+        "cn": "我们必须在天黑前离开。",
+        "sense": "必须"
+      },
+      {
+        "en": "Fish must stay in water.",
+        "cn": "鱼必须待在水里。",
+        "sense": "必须"
+      }
+    ]
+  },
+  "before": {
+    "examples": [
+      {
+        "en": "Brush teeth before bed.",
+        "cn": "睡前要刷牙。",
+        "sense": "在……之前"
+      },
+      {
+        "en": "Finish homework before play.",
+        "cn": "玩之前先完成作业。",
+        "sense": "在……之前"
+      },
+      {
+        "en": "I saw her before lunch time.",
+        "cn": "午饭前我见过她。",
+        "sense": "在……之前"
+      }
+    ]
+  },
+  "other": {
+    "examples": [
+      {
+        "en": "Ask the other kids to join.",
+        "cn": "叫其他孩子一起来。",
+        "sense": "其他"
+      },
+      {
+        "en": "The other book is thicker.",
+        "cn": "另一本书更厚。",
+        "sense": "其他"
+      },
+      {
+        "en": "Help each other on the bus.",
+        "cn": "在公车上互相帮忙。",
+        "sense": "其他"
+      }
+    ]
+  },
+  "wait": {
+    "examples": [
+      {
+        "en": "Wait for the green light.",
+        "cn": "等绿灯亮了再走。",
+        "sense": "等待"
+      },
+      {
+        "en": "I wait near the school gate.",
+        "cn": "我在校门附近等。",
+        "sense": "等待"
+      },
+      {
+        "en": "Wait here while I get water.",
+        "cn": "在这儿等，我去打水。",
+        "sense": "等待"
+      }
+    ]
+  },
+  "stop": {
+    "examples": [
+      {
+        "en": "Stop when you hear the bell.",
+        "cn": "听到铃响就停下。",
+        "sense": "停止"
+      },
+      {
+        "en": "The bus will stop up ahead.",
+        "cn": "公交车会在前面停。",
+        "sense": "停止"
+      },
+      {
+        "en": "Stop and count to ten slowly.",
+        "cn": "停下来慢慢数到十。",
+        "sense": "停止"
+      }
+    ]
+  },
+  "call": {
+    "examples": [
+      {
+        "en": "Call me after school, okay?",
+        "cn": "放学后给我打电话，好吗？",
+        "sense": "打电话"
+      },
+      {
+        "en": "Birds call from the tall trees.",
+        "cn": "鸟在高树上鸣叫。",
+        "sense": "叫"
+      },
+      {
+        "en": "I will call Grandpa tonight.",
+        "cn": "我今晚会给爷爷打电话。",
+        "sense": "打电话"
+      }
+    ]
+  },
+  "after": {
+    "examples": [
+      {
+        "en": "We play after our snack.",
+        "cn": "吃点心后我们去玩。",
+        "sense": "在……之后"
+      },
+      {
+        "en": "After rain, the air smells fresh.",
+        "cn": "雨后空气很清新。",
+        "sense": "在……之后"
+      },
+      {
+        "en": "Meet me after the short show.",
+        "cn": "短演出结束后见我。",
+        "sense": "在……之后"
+      }
+    ]
+  },
+  "talk": {
+    "examples": [
+      {
+        "en": "Let us talk after class ends.",
+        "cn": "下课后我们聊聊。",
+        "sense": "说话"
+      },
+      {
+        "en": "They talk about the school trip.",
+        "cn": "他们在聊学校旅行。",
+        "sense": "说话"
+      },
+      {
+        "en": "Do not talk during the film.",
+        "cn": "看电影时不要说话。",
+        "sense": "说话"
+      }
+    ]
+  },
+  "away": {
+    "examples": [
+      {
+        "en": "The kite flew far away quickly.",
+        "cn": "风筝很快飞远了。",
+        "sense": "离开"
+      },
+      {
+        "en": "Snow will melt away by noon.",
+        "cn": "雪到中午就会化掉。",
+        "sense": "离开"
+      },
+      {
+        "en": "Store toys away when you finish.",
+        "cn": "玩完把玩具收好。",
+        "sense": "离开"
+      }
+    ]
+  },
+  "than": {
+    "examples": [
+      {
+        "en": "She runs faster than I do.",
+        "cn": "她跑得比我快。",
+        "sense": "比"
+      },
+      {
+        "en": "This box is lighter than that.",
+        "cn": "这个盒子比那个轻。",
+        "sense": "比"
+      },
+      {
+        "en": "More than ten birds landed here.",
+        "cn": "十多只鸟落在这儿。",
+        "sense": "比"
+      }
+    ]
+  },
+  "thought": {
+    "examples": [
+      {
+        "en": "I thought you were at home.",
+        "cn": "我以为你在家。",
+        "sense": "想"
+      },
+      {
+        "en": "That is a kind thought.",
+        "cn": "那是个体贴的想法。",
+        "sense": "想法"
+      },
+      {
+        "en": "We thought hard about the plan.",
+        "cn": "我们认真想了计划。",
+        "sense": "想"
+      }
+    ]
+  },
+  "night": {
+    "examples": [
+      {
+        "en": "Stars shine bright at night.",
+        "cn": "夜晚星星很亮。",
+        "sense": "夜晚"
+      },
+      {
+        "en": "Night feels cool and very calm.",
+        "cn": "夜晚又凉又静。",
+        "sense": "夜晚"
+      },
+      {
+        "en": "We camp under the night sky.",
+        "cn": "我们在夜空下露营。",
+        "sense": "夜晚"
+      }
+    ]
+  },
+  "put": {
+    "examples": [
+      {
+        "en": "Put the lid on the jar.",
+        "cn": "把盖子盖在罐子上。",
+        "sense": "放"
+      },
+      {
+        "en": "Where did you put my hat?",
+        "cn": "你把我的帽子放哪儿了？",
+        "sense": "放"
+      },
+      {
+        "en": "Put seeds in the soft soil.",
+        "cn": "把种子放进松软的土里。",
+        "sense": "放"
+      }
+    ]
+  },
+  "great": {
+    "examples": [
+      {
+        "en": "What a great game that was!",
+        "cn": "那场比赛真棒！",
+        "sense": "很棒"
+      },
+      {
+        "en": "You did a great job today.",
+        "cn": "你今天做得很好。",
+        "sense": "很棒"
+      },
+      {
+        "en": "The view from the hill is great.",
+        "cn": "山上的风景很棒。",
+        "sense": "很棒"
+      }
+    ]
+  },
+  "those": {
+    "examples": [
+      {
+        "en": "Those clouds look like sheep.",
+        "cn": "那些云像绵羊。",
+        "sense": "那些"
+      },
+      {
+        "en": "Hand me those crayons, please.",
+        "cn": "请把那些蜡笔递给我。",
+        "sense": "那些"
+      },
+      {
+        "en": "Those birds built a small nest.",
+        "cn": "那些鸟筑了一个小巢。",
+        "sense": "那些"
+      }
+    ]
+  },
+  "last": {
+    "examples": [
+      {
+        "en": "This is the last cookie left.",
+        "cn": "这是最后一块饼干了。",
+        "sense": "最后"
+      },
+      {
+        "en": "Last week we went swimming.",
+        "cn": "上周我们去游泳了。",
+        "sense": "上一个"
+      },
+      {
+        "en": "Save the last seat for her.",
+        "cn": "把最后一个座位留给她。",
+        "sense": "最后"
+      }
+    ]
+  },
+  "better": {
+    "examples": [
+      {
+        "en": "Warm soup feels better now.",
+        "cn": "热汤现在喝着更舒服。",
+        "sense": "更好的"
+      },
+      {
+        "en": "Practice makes your drawing better.",
+        "cn": "练习让你的画更好。",
+        "sense": "更好的"
+      },
+      {
+        "en": "Which plan is better for us?",
+        "cn": "哪个计划对我们更好？",
+        "sense": "更好的"
+      }
+    ]
+  },
+  "everything": {
+    "examples": [
+      {
+        "en": "Pack everything in the big trunk.",
+        "cn": "把所有东西装进大箱子。",
+        "sense": "每件事物"
+      },
+      {
+        "en": "Everything looks ready for school.",
+        "cn": "一切看起来都准备好上学了。",
+        "sense": "每件事物"
+      },
+      {
+        "en": "She checked everything twice today.",
+        "cn": "她今天把所有东西查了两遍。",
+        "sense": "每件事物"
+      }
+    ]
+  },
+  "new": {
+    "examples": [
+      {
+        "en": "My new boots keep me dry.",
+        "cn": "新靴子让我脚保持干爽。",
+        "sense": "新的"
+      },
+      {
+        "en": "We moved into a new flat.",
+        "cn": "我们搬进了新公寓。",
+        "sense": "新的"
+      },
+      {
+        "en": "Try this new puzzle with me.",
+        "cn": "和我一起试这个新拼图。",
+        "sense": "新的"
+      }
+    ]
+  },
+  "always": {
+    "examples": [
+      {
+        "en": "Grandma always bakes on Sundays.",
+        "cn": "奶奶总在周日烘焙。",
+        "sense": "总是"
+      },
+      {
+        "en": "I always wave to the driver.",
+        "cn": "我总向司机挥手。",
+        "sense": "总是"
+      },
+      {
+        "en": "Spring always brings fresh flowers.",
+        "cn": "春天总是带来新花。",
+        "sense": "总是"
+      }
+    ]
+  },
+  "keep": {
+    "examples": [
+      {
+        "en": "Keep your voice down in hall.",
+        "cn": "在走廊里小声说话。",
+        "sense": "保持"
+      },
+      {
+        "en": "Keep the map in the drawer.",
+        "cn": "把地图保存在抽屉里。",
+        "sense": "保存"
+      },
+      {
+        "en": "Keep close when we cross streets.",
+        "cn": "过马路时跟紧一点。",
+        "sense": "保持"
+      }
+    ]
+  },
+  "long": {
+    "examples": [
+      {
+        "en": "That rope is very long.",
+        "cn": "那根绳子很长。",
+        "sense": "长的"
+      },
+      {
+        "en": "We took a long walk home.",
+        "cn": "我们走了很长一段路回家。",
+        "sense": "长的"
+      },
+      {
+        "en": "How long until the bell rings?",
+        "cn": "还要多久铃才响？",
+        "sense": "长的"
+      }
+    ]
+  },
+  "leave": {
+    "examples": [
+      {
+        "en": "We leave at eight tomorrow.",
+        "cn": "我们明天八点出发。",
+        "sense": "离开"
+      },
+      {
+        "en": "Do not leave trash on grass.",
+        "cn": "别把垃圾留在草地上。",
+        "sense": "离开"
+      },
+      {
+        "en": "Please leave room for Grandma.",
+        "cn": "给奶奶留个位置。",
+        "sense": "离开"
+      }
+    ]
+  },
+  "money": {
+    "examples": [
+      {
+        "en": "Save money in your piggy bank.",
+        "cn": "把钱存进你的存钱罐。",
+        "sense": "钱"
+      },
+      {
+        "en": "This book costs too much money.",
+        "cn": "这本书太贵了。",
+        "sense": "钱"
+      },
+      {
+        "en": "He earned money washing bikes.",
+        "cn": "他洗车挣了钱。",
+        "sense": "钱"
+      }
+    ]
+  },
+  "around": {
+    "examples": [
+      {
+        "en": "Kids sat around the warm fire.",
+        "cn": "孩子们围坐在暖火旁。",
+        "sense": "周围"
+      },
+      {
+        "en": "Look around before you cross.",
+        "cn": "过马路前先四周看看。",
+        "sense": "周围"
+      },
+      {
+        "en": "We walked around the whole lake.",
+        "cn": "我们绕整个湖走了一圈。",
+        "sense": "周围"
+      }
+    ]
+  },
+  "name": {
+    "examples": [
+      {
+        "en": "Write your name at the top.",
+        "cn": "在顶部写上你的名字。",
+        "sense": "名字"
+      },
+      {
+        "en": "That name sounds familiar to me.",
+        "cn": "那个名字我听着熟悉。",
+        "sense": "名字"
+      },
+      {
+        "en": "The puppy knows its own name.",
+        "cn": "小狗知道自己的名字。",
+        "sense": "名字"
+      }
+    ]
+  },
+  "place": {
+    "examples": [
+      {
+        "en": "This place feels calm and safe.",
+        "cn": "这地方又静又安全。",
+        "sense": "地方"
+      },
+      {
+        "en": "Find a place to sit down.",
+        "cn": "找个地方坐下。",
+        "sense": "地方"
+      },
+      {
+        "en": "Put the vase back in place.",
+        "cn": "把花瓶放回原位。",
+        "sense": "地方"
+      }
+    ]
+  },
+  "ever": {
+    "examples": [
+      {
+        "en": "Have you ever seen a whale?",
+        "cn": "你见过鲸鱼吗？",
+        "sense": "曾经"
+      },
+      {
+        "en": "Best friends forever and ever.",
+        "cn": "好朋友永远永远在一起。",
+        "sense": "永远"
+      },
+      {
+        "en": "Did you ever try making sushi?",
+        "cn": "你试过做寿司吗？",
+        "sense": "曾经"
+      }
+    ]
+  },
+  "feel": {
+    "examples": [
+      {
+        "en": "I feel happy on the swings.",
+        "cn": "荡秋千时我觉得开心。",
+        "sense": "感觉"
+      },
+      {
+        "en": "The cat feels soft and warm.",
+        "cn": "猫摸起来又软又暖。",
+        "sense": "感觉"
+      },
+      {
+        "en": "How do you feel after running?",
+        "cn": "跑完后你感觉怎么样？",
+        "sense": "感觉"
+      }
+    ]
+  }
+}

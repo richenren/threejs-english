@@ -1,0 +1,1207 @@
+{
+  "red": {
+    "examples": [
+      {
+        "en": "You are so red.",
+        "cn": "你真红色。",
+        "sense": "红色"
+      },
+      {
+        "en": "What a red day!",
+        "cn": "多么红色的一天啊！",
+        "sense": "红色"
+      },
+      {
+        "en": "She feels red today.",
+        "cn": "她今天觉得红。",
+        "sense": "红的"
+      },
+      {
+        "en": "It looks red.",
+        "cn": "它看起来很红。",
+        "sense": "红的"
+      },
+      {
+        "en": "My bag is red.",
+        "cn": "我的包很红色。",
+        "sense": "红色"
+      }
+    ]
+  },
+  "blue": {
+    "examples": [
+      {
+        "en": "I color the sky blue.",
+        "cn": "我把天空涂成蓝色。",
+        "sense": "蓝色"
+      },
+      {
+        "en": "She likes blue.",
+        "cn": "她喜欢蓝色。",
+        "sense": "蓝色"
+      },
+      {
+        "en": "The flower is blue.",
+        "cn": "这朵花是蓝色的。",
+        "sense": "蓝色"
+      }
+    ]
+  },
+  "yellow": {
+    "examples": [
+      {
+        "en": "The flower is yellow.",
+        "cn": "这朵花是黄色的。",
+        "sense": "黄色"
+      },
+      {
+        "en": "My bag is yellow.",
+        "cn": "我的包是黄色的。",
+        "sense": "黄色"
+      },
+      {
+        "en": "I color the sky yellow.",
+        "cn": "我把天空涂成黄色。",
+        "sense": "黄色"
+      }
+    ]
+  },
+  "green": {
+    "examples": [
+      {
+        "en": "The flower is green.",
+        "cn": "这朵花是绿色的。",
+        "sense": "绿色"
+      },
+      {
+        "en": "My bag is green.",
+        "cn": "我的包是绿色的。",
+        "sense": "绿色"
+      },
+      {
+        "en": "I color the sky green.",
+        "cn": "我把天空涂成绿色。",
+        "sense": "绿色"
+      }
+    ]
+  },
+  "pink": {
+    "examples": [
+      {
+        "en": "She likes pink.",
+        "cn": "她喜欢粉色。",
+        "sense": "粉色"
+      },
+      {
+        "en": "The flower is pink.",
+        "cn": "这朵花是粉色的。",
+        "sense": "粉色"
+      },
+      {
+        "en": "My bag is pink.",
+        "cn": "我的包是粉色的。",
+        "sense": "粉色"
+      }
+    ]
+  },
+  "purple": {
+    "examples": [
+      {
+        "en": "She likes purple.",
+        "cn": "她喜欢紫色。",
+        "sense": "紫色"
+      },
+      {
+        "en": "The flower is purple.",
+        "cn": "这朵花是紫色的。",
+        "sense": "紫色"
+      },
+      {
+        "en": "My bag is purple.",
+        "cn": "我的包是紫色的。",
+        "sense": "紫色"
+      }
+    ]
+  },
+  "black": {
+    "examples": [
+      {
+        "en": "I color the sky black.",
+        "cn": "我把天空涂成黑色。",
+        "sense": "黑色"
+      },
+      {
+        "en": "She likes black.",
+        "cn": "她喜欢黑色。",
+        "sense": "黑色"
+      },
+      {
+        "en": "The flower is black.",
+        "cn": "这朵花是黑色的。",
+        "sense": "黑色"
+      }
+    ]
+  },
+  "white": {
+    "examples": [
+      {
+        "en": "I color the sky white.",
+        "cn": "我把天空涂成白色。",
+        "sense": "白色"
+      },
+      {
+        "en": "She likes white.",
+        "cn": "她喜欢白色。",
+        "sense": "白色"
+      },
+      {
+        "en": "The flower is white.",
+        "cn": "这朵花是白色的。",
+        "sense": "白色"
+      }
+    ]
+  },
+  "brown": {
+    "examples": [
+      {
+        "en": "She likes brown.",
+        "cn": "她喜欢棕色。",
+        "sense": "棕色"
+      },
+      {
+        "en": "The flower is brown.",
+        "cn": "这朵花是棕色的。",
+        "sense": "棕色"
+      },
+      {
+        "en": "My bag is brown.",
+        "cn": "我的包是棕色的。",
+        "sense": "棕色"
+      }
+    ]
+  },
+  "gray": {
+    "examples": [
+      {
+        "en": "My bag is gray.",
+        "cn": "我的包是灰色的。",
+        "sense": "灰色"
+      },
+      {
+        "en": "I color the sky gray.",
+        "cn": "我把天空涂成灰色。",
+        "sense": "灰色"
+      },
+      {
+        "en": "She likes gray.",
+        "cn": "她喜欢灰色。",
+        "sense": "灰色"
+      }
+    ]
+  },
+  "circle": {
+    "examples": [
+      {
+        "en": "Draw a red circle.",
+        "cn": "画一个红色的圆。",
+        "sense": "圆形"
+      },
+      {
+        "en": "The plate is a circle.",
+        "cn": "盘子是圆形的。",
+        "sense": "圆形"
+      },
+      {
+        "en": "We sit in a circle.",
+        "cn": "我们围成一圈坐。",
+        "sense": "圆形"
+      }
+    ]
+  },
+  "square": {
+    "examples": [
+      {
+        "en": "This box is a square.",
+        "cn": "这个盒子是正方形的。",
+        "sense": "正方形"
+      },
+      {
+        "en": "Color the square blue.",
+        "cn": "把正方形涂成蓝色。",
+        "sense": "正方形"
+      },
+      {
+        "en": "Cut a paper square.",
+        "cn": "剪一个正方形纸片。",
+        "sense": "正方形"
+      }
+    ]
+  },
+  "triangle": {
+    "examples": [
+      {
+        "en": "I put the triangle away.",
+        "cn": "我把三角形收好了。",
+        "sense": "三角形"
+      },
+      {
+        "en": "We need a triangle.",
+        "cn": "我们需要一个三角形。",
+        "sense": "三角形"
+      },
+      {
+        "en": "Look at the triangle.",
+        "cn": "看看这个三角形。",
+        "sense": "三角形"
+      }
+    ]
+  },
+  "star": {
+    "examples": [
+      {
+        "en": "Can you find the star?",
+        "cn": "你能找到星星吗？",
+        "sense": "星星"
+      },
+      {
+        "en": "I put the star away.",
+        "cn": "我把星星收好了。",
+        "sense": "星星"
+      },
+      {
+        "en": "We need a star.",
+        "cn": "我们需要一个星星。",
+        "sense": "星星"
+      }
+    ]
+  },
+  "heart": {
+    "examples": [
+      {
+        "en": "I draw a pink heart.",
+        "cn": "我画一颗粉色的心。",
+        "sense": "心"
+      },
+      {
+        "en": "My heart beats fast.",
+        "cn": "我的心跳得很快。",
+        "sense": "心脏"
+      },
+      {
+        "en": "She has a kind heart.",
+        "cn": "她有一颗善良的心。",
+        "sense": "心"
+      }
+    ]
+  },
+  "head": {
+    "examples": [
+      {
+        "en": "My head is clean.",
+        "cn": "我的头很干净。",
+        "sense": "头"
+      },
+      {
+        "en": "Touch your head.",
+        "cn": "摸摸你的头。",
+        "sense": "头"
+      },
+      {
+        "en": "I hurt my head.",
+        "cn": "我伤到了头。",
+        "sense": "头"
+      }
+    ]
+  },
+  "hair": {
+    "examples": [
+      {
+        "en": "Wash your hair.",
+        "cn": "洗洗你的头发。",
+        "sense": "头发"
+      },
+      {
+        "en": "My hair is clean.",
+        "cn": "我的头发很干净。",
+        "sense": "头发"
+      },
+      {
+        "en": "Touch your hair.",
+        "cn": "摸摸你的头发。",
+        "sense": "头发"
+      }
+    ]
+  },
+  "eye": {
+    "examples": [
+      {
+        "en": "Wash your eye.",
+        "cn": "洗洗你的眼睛。",
+        "sense": "眼睛"
+      },
+      {
+        "en": "My eye is clean.",
+        "cn": "我的眼睛很干净。",
+        "sense": "眼睛"
+      },
+      {
+        "en": "Touch your eye.",
+        "cn": "摸摸你的眼睛。",
+        "sense": "眼睛"
+      }
+    ]
+  },
+  "ear": {
+    "examples": [
+      {
+        "en": "My ear is clean.",
+        "cn": "我的耳朵很干净。",
+        "sense": "耳朵"
+      },
+      {
+        "en": "Touch your ear.",
+        "cn": "摸摸你的耳朵。",
+        "sense": "耳朵"
+      },
+      {
+        "en": "I hurt my ear.",
+        "cn": "我伤到了耳朵。",
+        "sense": "耳朵"
+      }
+    ]
+  },
+  "nose": {
+    "examples": [
+      {
+        "en": "Wash your nose.",
+        "cn": "洗洗你的鼻子。",
+        "sense": "鼻子"
+      },
+      {
+        "en": "My nose is clean.",
+        "cn": "我的鼻子很干净。",
+        "sense": "鼻子"
+      },
+      {
+        "en": "Touch your nose.",
+        "cn": "摸摸你的鼻子。",
+        "sense": "鼻子"
+      }
+    ]
+  },
+  "mouth": {
+    "examples": [
+      {
+        "en": "My mouth is clean.",
+        "cn": "我的嘴很干净。",
+        "sense": "嘴"
+      },
+      {
+        "en": "Touch your mouth.",
+        "cn": "摸摸你的嘴。",
+        "sense": "嘴"
+      },
+      {
+        "en": "I hurt my mouth.",
+        "cn": "我伤到了嘴。",
+        "sense": "嘴"
+      }
+    ]
+  },
+  "tooth": {
+    "examples": [
+      {
+        "en": "My tooth is clean.",
+        "cn": "我的牙齿很干净。",
+        "sense": "牙齿"
+      },
+      {
+        "en": "Touch your tooth.",
+        "cn": "摸摸你的牙齿。",
+        "sense": "牙齿"
+      },
+      {
+        "en": "I hurt my tooth.",
+        "cn": "我伤到了牙齿。",
+        "sense": "牙齿"
+      }
+    ]
+  },
+  "hand": {
+    "examples": [
+      {
+        "en": "Touch your hand.",
+        "cn": "摸摸你的手。",
+        "sense": "手"
+      },
+      {
+        "en": "I hurt my hand.",
+        "cn": "我伤到了手。",
+        "sense": "手"
+      },
+      {
+        "en": "Wash your hand.",
+        "cn": "洗洗你的手。",
+        "sense": "手"
+      }
+    ]
+  },
+  "arm": {
+    "examples": [
+      {
+        "en": "Please pass the arm.",
+        "cn": "请把胳膊递给我。",
+        "sense": "胳膊"
+      },
+      {
+        "en": "The arm is on the table.",
+        "cn": "胳膊在桌子上。",
+        "sense": "胳膊"
+      },
+      {
+        "en": "Mum bought an arm.",
+        "cn": "妈妈买了一个胳膊。",
+        "sense": "胳膊"
+      }
+    ]
+  },
+  "leg": {
+    "examples": [
+      {
+        "en": "Touch your leg.",
+        "cn": "摸摸你的腿。",
+        "sense": "腿"
+      },
+      {
+        "en": "I hurt my leg.",
+        "cn": "我伤到了腿。",
+        "sense": "腿"
+      },
+      {
+        "en": "Wash your leg.",
+        "cn": "洗洗你的腿。",
+        "sense": "腿"
+      }
+    ]
+  },
+  "foot": {
+    "examples": [
+      {
+        "en": "Wash your foot.",
+        "cn": "洗洗你的脚。",
+        "sense": "脚"
+      },
+      {
+        "en": "My foot is clean.",
+        "cn": "我的脚很干净。",
+        "sense": "脚"
+      },
+      {
+        "en": "Touch your foot.",
+        "cn": "摸摸你的脚。",
+        "sense": "脚"
+      }
+    ]
+  },
+  "finger": {
+    "examples": [
+      {
+        "en": "Wash your finger.",
+        "cn": "洗洗你的手指。",
+        "sense": "手指"
+      },
+      {
+        "en": "My finger is clean.",
+        "cn": "我的手指很干净。",
+        "sense": "手指"
+      },
+      {
+        "en": "Touch your finger.",
+        "cn": "摸摸你的手指。",
+        "sense": "手指"
+      }
+    ]
+  },
+  "face": {
+    "examples": [
+      {
+        "en": "Wash your face.",
+        "cn": "洗洗你的脸。",
+        "sense": "脸"
+      },
+      {
+        "en": "My face is clean.",
+        "cn": "我的脸很干净。",
+        "sense": "脸"
+      },
+      {
+        "en": "Touch your face.",
+        "cn": "摸摸你的脸。",
+        "sense": "脸"
+      }
+    ]
+  },
+  "knee": {
+    "examples": [
+      {
+        "en": "I put the knee away.",
+        "cn": "我把膝收好了。",
+        "sense": "膝"
+      },
+      {
+        "en": "We need a knee.",
+        "cn": "我们需要一个膝。",
+        "sense": "膝"
+      },
+      {
+        "en": "Look at the knee.",
+        "cn": "看看这个膝。",
+        "sense": "膝"
+      }
+    ]
+  },
+  "shoulder": {
+    "examples": [
+      {
+        "en": "The shoulder is on the table.",
+        "cn": "肩，肩膀在桌子上。",
+        "sense": "肩，肩膀"
+      },
+      {
+        "en": "Mum bought a shoulder.",
+        "cn": "妈妈买了一个肩，肩膀。",
+        "sense": "肩，肩膀"
+      },
+      {
+        "en": "Can you find the shoulder?",
+        "cn": "你能找到肩，肩膀吗？",
+        "sense": "肩，肩膀"
+      }
+    ]
+  },
+  "eat": {
+    "examples": [
+      {
+        "en": "She can eat well.",
+        "cn": "她很会吃。",
+        "sense": "吃"
+      },
+      {
+        "en": "We eat at school.",
+        "cn": "我们在学校吃。",
+        "sense": "吃"
+      },
+      {
+        "en": "I eat every day.",
+        "cn": "我每天都吃。",
+        "sense": "吃"
+      }
+    ]
+  },
+  "drink": {
+    "examples": [
+      {
+        "en": "I drink water.",
+        "cn": "我喝水。",
+        "sense": "喝"
+      },
+      {
+        "en": "Please take a drink.",
+        "cn": "请喝一口饮料。",
+        "sense": "饮料"
+      },
+      {
+        "en": "Look at the drink.",
+        "cn": "看看这个喝。",
+        "sense": "喝"
+      },
+      {
+        "en": "There is a drink here.",
+        "cn": "这里有一个喝。",
+        "sense": "喝"
+      }
+    ]
+  },
+  "sleep": {
+    "examples": [
+      {
+        "en": "I sleep at night.",
+        "cn": "我晚上睡觉。",
+        "sense": "睡觉"
+      },
+      {
+        "en": "The baby needs sleep.",
+        "cn": "宝宝需要睡觉。",
+        "sense": "睡觉"
+      },
+      {
+        "en": "We sleep after story time.",
+        "cn": "听完故事我们就睡觉。",
+        "sense": "睡觉"
+      }
+    ]
+  },
+  "wake": {
+    "examples": [
+      {
+        "en": "I wake up early.",
+        "cn": "我很早醒来。",
+        "sense": "醒来"
+      },
+      {
+        "en": "Mum will wake me.",
+        "cn": "妈妈会叫醒我。",
+        "sense": "唤醒"
+      },
+      {
+        "en": "Birds wake me up.",
+        "cn": "鸟把我叫醒了。",
+        "sense": "唤醒"
+      }
+    ]
+  },
+  "walk": {
+    "examples": [
+      {
+        "en": "We walk to school.",
+        "cn": "我们走路去学校。",
+        "sense": "走路"
+      },
+      {
+        "en": "Grandpa walks slowly.",
+        "cn": "爷爷走得很慢。",
+        "sense": "走路"
+      },
+      {
+        "en": "Let's walk in the park.",
+        "cn": "我们去公园走走吧。",
+        "sense": "走路"
+      }
+    ]
+  },
+  "run": {
+    "examples": [
+      {
+        "en": "I run in the park.",
+        "cn": "我在公园跑步。",
+        "sense": "跑"
+      },
+      {
+        "en": "The water runs fast.",
+        "cn": "水流得很快。",
+        "sense": "流动"
+      },
+      {
+        "en": "She can run a shop.",
+        "cn": "她能经营小店。",
+        "sense": "经营"
+      },
+      {
+        "en": "Can you find the run?",
+        "cn": "你能找到跑吗？",
+        "sense": "跑"
+      },
+      {
+        "en": "I put the run away.",
+        "cn": "我把跑收好了。",
+        "sense": "跑"
+      }
+    ]
+  },
+  "jump": {
+    "examples": [
+      {
+        "en": "The frog can jump.",
+        "cn": "青蛙会跳。",
+        "sense": "跳跃"
+      },
+      {
+        "en": "Let's jump together.",
+        "cn": "我们一起跳吧。",
+        "sense": "跳跃"
+      },
+      {
+        "en": "I jump over the rope.",
+        "cn": "我跳过绳子。",
+        "sense": "跳跃"
+      }
+    ]
+  },
+  "sit": {
+    "examples": [
+      {
+        "en": "She can sit well.",
+        "cn": "她很会坐。",
+        "sense": "坐"
+      },
+      {
+        "en": "We sit at school.",
+        "cn": "我们在学校坐。",
+        "sense": "坐"
+      },
+      {
+        "en": "I sit every day.",
+        "cn": "我每天都坐。",
+        "sense": "坐"
+      }
+    ]
+  },
+  "stand": {
+    "examples": [
+      {
+        "en": "Please stand in line.",
+        "cn": "请排队站好。",
+        "sense": "站"
+      },
+      {
+        "en": "I stand by the door.",
+        "cn": "我站在门边。",
+        "sense": "站"
+      },
+      {
+        "en": "We stand and sing.",
+        "cn": "我们站着唱歌。",
+        "sense": "站"
+      }
+    ]
+  },
+  "read": {
+    "examples": [
+      {
+        "en": "Can you read with me?",
+        "cn": "你能和我一起读吗？",
+        "sense": "读"
+      },
+      {
+        "en": "Let's read together.",
+        "cn": "我们一起读吧。",
+        "sense": "读"
+      },
+      {
+        "en": "She can read well.",
+        "cn": "她很会读。",
+        "sense": "读"
+      }
+    ]
+  },
+  "write": {
+    "examples": [
+      {
+        "en": "I write every day.",
+        "cn": "我每天都写。",
+        "sense": "写"
+      },
+      {
+        "en": "Can you write with me?",
+        "cn": "你能和我一起写吗？",
+        "sense": "写"
+      },
+      {
+        "en": "Let's write together.",
+        "cn": "我们一起写吧。",
+        "sense": "写"
+      }
+    ]
+  },
+  "draw": {
+    "examples": [
+      {
+        "en": "She can draw well.",
+        "cn": "她很会画。",
+        "sense": "画"
+      },
+      {
+        "en": "We draw at school.",
+        "cn": "我们在学校画。",
+        "sense": "画"
+      },
+      {
+        "en": "Can you draw with me?",
+        "cn": "你能和我一起描写吗？",
+        "sense": "描写"
+      },
+      {
+        "en": "Let's draw together.",
+        "cn": "我们一起描写吧。",
+        "sense": "描写"
+      },
+      {
+        "en": "I draw every day.",
+        "cn": "我每天都画。",
+        "sense": "画"
+      }
+    ]
+  },
+  "sing": {
+    "examples": [
+      {
+        "en": "We sing at school.",
+        "cn": "我们在学校唱。",
+        "sense": "唱"
+      },
+      {
+        "en": "I sing every day.",
+        "cn": "我每天都唱。",
+        "sense": "唱"
+      },
+      {
+        "en": "Can you sing with me?",
+        "cn": "你能和我一起唱吗？",
+        "sense": "唱"
+      }
+    ]
+  },
+  "dance": {
+    "examples": [
+      {
+        "en": "We dance to music.",
+        "cn": "我们跟着音乐跳舞。",
+        "sense": "跳舞"
+      },
+      {
+        "en": "She can dance well.",
+        "cn": "她跳舞跳得很好。",
+        "sense": "跳舞"
+      },
+      {
+        "en": "Let's dance together.",
+        "cn": "我们一起跳舞吧。",
+        "sense": "跳舞"
+      }
+    ]
+  },
+  "play": {
+    "examples": [
+      {
+        "en": "We play in the yard.",
+        "cn": "我们在院子里玩。",
+        "sense": "玩"
+      },
+      {
+        "en": "I play the piano.",
+        "cn": "我弹钢琴。",
+        "sense": "演奏"
+      },
+      {
+        "en": "Can you find the play?",
+        "cn": "你能找到玩吗？",
+        "sense": "玩"
+      },
+      {
+        "en": "I put the play away.",
+        "cn": "我把玩收好了。",
+        "sense": "玩"
+      }
+    ]
+  },
+  "open": {
+    "examples": [
+      {
+        "en": "Open the window, please.",
+        "cn": "请打开窗户。",
+        "sense": "打开"
+      },
+      {
+        "en": "The shop is open.",
+        "cn": "商店开门了。",
+        "sense": "开放的"
+      },
+      {
+        "en": "I put the open away.",
+        "cn": "我把打开收好了。",
+        "sense": "打开"
+      },
+      {
+        "en": "We need an open.",
+        "cn": "我们需要一个打开。",
+        "sense": "打开"
+      }
+    ]
+  },
+  "close": {
+    "examples": [
+      {
+        "en": "Please close the door.",
+        "cn": "请关门。",
+        "sense": "关闭"
+      },
+      {
+        "en": "Come close to me.",
+        "cn": "靠近我一点。",
+        "sense": "靠近"
+      },
+      {
+        "en": "There is a close here.",
+        "cn": "这里有一个紧密的。",
+        "sense": "紧密的"
+      },
+      {
+        "en": "Please pass the close.",
+        "cn": "请把紧密的递给我。",
+        "sense": "紧密的"
+      },
+      {
+        "en": "The close is on the table.",
+        "cn": "紧密的在桌子上。",
+        "sense": "紧密的"
+      }
+    ]
+  },
+  "wash": {
+    "examples": [
+      {
+        "en": "Wash your hands, please.",
+        "cn": "请洗手。",
+        "sense": "洗"
+      },
+      {
+        "en": "I wash my face.",
+        "cn": "我洗脸。",
+        "sense": "洗"
+      },
+      {
+        "en": "We wash the dishes.",
+        "cn": "我们洗碗。",
+        "sense": "洗"
+      }
+    ]
+  },
+  "cook": {
+    "examples": [
+      {
+        "en": "Mum can cook well.",
+        "cn": "妈妈很会做饭。",
+        "sense": "烹饪"
+      },
+      {
+        "en": "The cook makes soup.",
+        "cn": "厨师做汤。",
+        "sense": "厨师"
+      },
+      {
+        "en": "The cook is on the table.",
+        "cn": "厨师在桌子上。",
+        "sense": "厨师"
+      },
+      {
+        "en": "Mum bought a cook.",
+        "cn": "妈妈买了一个厨师。",
+        "sense": "厨师"
+      }
+    ]
+  },
+  "cut": {
+    "examples": [
+      {
+        "en": "Cut the apple, please.",
+        "cn": "请把苹果切开。",
+        "sense": "切"
+      },
+      {
+        "en": "I cut paper with scissors.",
+        "cn": "我用剪刀剪纸。",
+        "sense": "剪"
+      },
+      {
+        "en": "Dad can cut bread.",
+        "cn": "爸爸会切面包。",
+        "sense": "切"
+      }
+    ]
+  },
+  "mix": {
+    "examples": [
+      {
+        "en": "Mix red and blue.",
+        "cn": "把红色和蓝色混在一起。",
+        "sense": "混合"
+      },
+      {
+        "en": "Let's mix the paint.",
+        "cn": "我们把颜料混合吧。",
+        "sense": "混合"
+      },
+      {
+        "en": "Mum can mix juice.",
+        "cn": "妈妈会调配果汁。",
+        "sense": "混合"
+      }
+    ]
+  },
+  "pour": {
+    "examples": [
+      {
+        "en": "Pour milk in the cup.",
+        "cn": "把牛奶倒进杯子里。",
+        "sense": "倒"
+      },
+      {
+        "en": "I pour water slowly.",
+        "cn": "我慢慢倒水。",
+        "sense": "倒"
+      },
+      {
+        "en": "Please pour some tea.",
+        "cn": "请倒点茶。",
+        "sense": "倒"
+      }
+    ]
+  },
+  "smile": {
+    "examples": [
+      {
+        "en": "She has a big smile.",
+        "cn": "她笑得很开心。",
+        "sense": "微笑"
+      },
+      {
+        "en": "Smile for the photo.",
+        "cn": "拍照时微笑一下。",
+        "sense": "微笑"
+      },
+      {
+        "en": "Your smile is nice.",
+        "cn": "你的微笑很好看。",
+        "sense": "微笑"
+      }
+    ]
+  },
+  "listen": {
+    "examples": [
+      {
+        "en": "Let's listen together.",
+        "cn": "我们一起听吧。",
+        "sense": "听"
+      },
+      {
+        "en": "She can listen well.",
+        "cn": "她很会听。",
+        "sense": "听"
+      },
+      {
+        "en": "We listen at school.",
+        "cn": "我们在学校听。",
+        "sense": "听"
+      }
+    ]
+  },
+  "look": {
+    "examples": [
+      {
+        "en": "Look at the rainbow.",
+        "cn": "看看彩虹。",
+        "sense": "看"
+      },
+      {
+        "en": "I look out the window.",
+        "cn": "我往窗外看。",
+        "sense": "看"
+      },
+      {
+        "en": "Look both ways first.",
+        "cn": "先朝两边看看。",
+        "sense": "看"
+      }
+    ]
+  },
+  "book": {
+    "examples": [
+      {
+        "en": "I read a funny book.",
+        "cn": "我读一本有趣的书。",
+        "sense": "书"
+      },
+      {
+        "en": "Mum books a room.",
+        "cn": "妈妈预订房间。",
+        "sense": "预订"
+      },
+      {
+        "en": "Mum bought a book.",
+        "cn": "妈妈买了一个书。",
+        "sense": "书"
+      },
+      {
+        "en": "Can you find the book?",
+        "cn": "你能找到书吗？",
+        "sense": "书"
+      }
+    ]
+  },
+  "pencil": {
+    "examples": [
+      {
+        "en": "The pencil is on the table.",
+        "cn": "铅笔在桌子上。",
+        "sense": "铅笔"
+      },
+      {
+        "en": "Mum bought a pencil.",
+        "cn": "妈妈买了一个铅笔。",
+        "sense": "铅笔"
+      },
+      {
+        "en": "Can you find the pencil?",
+        "cn": "你能找到铅笔吗？",
+        "sense": "铅笔"
+      }
+    ]
+  },
+  "pen": {
+    "examples": [
+      {
+        "en": "I put the pen away.",
+        "cn": "我把钢笔收好了。",
+        "sense": "钢笔"
+      },
+      {
+        "en": "We need a pen.",
+        "cn": "我们需要一个钢笔。",
+        "sense": "钢笔"
+      },
+      {
+        "en": "Look at the pen.",
+        "cn": "看看这个钢笔。",
+        "sense": "钢笔"
+      }
+    ]
+  },
+  "eraser": {
+    "examples": [
+      {
+        "en": "We need an eraser.",
+        "cn": "我们需要一个擦子。",
+        "sense": "擦子"
+      },
+      {
+        "en": "Look at the eraser.",
+        "cn": "看看这个擦子。",
+        "sense": "擦子"
+      },
+      {
+        "en": "There is an eraser here.",
+        "cn": "这里有一个擦子。",
+        "sense": "擦子"
+      }
+    ]
+  },
+  "ruler": {
+    "examples": [
+      {
+        "en": "I draw with a ruler.",
+        "cn": "我用尺子画画。",
+        "sense": "尺子"
+      },
+      {
+        "en": "The ruler is on the desk.",
+        "cn": "尺子在书桌上。",
+        "sense": "尺子"
+      },
+      {
+        "en": "Please pass the ruler.",
+        "cn": "请把尺子递给我。",
+        "sense": "尺子"
+      }
+    ]
+  }
+}

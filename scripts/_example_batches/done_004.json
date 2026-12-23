@@ -1,0 +1,1987 @@
+{
+  "little": {
+    "examples": [
+      {
+        "en": "My bag is little.",
+        "cn": "我的包很小。",
+        "sense": "小的"
+      },
+      {
+        "en": "She feels little today.",
+        "cn": "她今天觉得小。",
+        "sense": "小的"
+      },
+      {
+        "en": "It looks little.",
+        "cn": "它看起来很小。",
+        "sense": "小的"
+      }
+    ]
+  },
+  "please": {
+    "examples": [
+      {
+        "en": "Walk please, please.",
+        "cn": "请请走。",
+        "sense": "请"
+      },
+      {
+        "en": "Please speak please.",
+        "cn": "请请说。",
+        "sense": "请"
+      },
+      {
+        "en": "She runs please.",
+        "cn": "她跑得请。",
+        "sense": "请"
+      }
+    ]
+  },
+  "love": {
+    "examples": [
+      {
+        "en": "We need a love.",
+        "cn": "我们需要一个爱。",
+        "sense": "爱"
+      },
+      {
+        "en": "Look at the love.",
+        "cn": "看看这个爱。",
+        "sense": "爱"
+      },
+      {
+        "en": "Please pass the love.",
+        "cn": "请把喜欢递给我。",
+        "sense": "喜欢"
+      },
+      {
+        "en": "The love is on the table.",
+        "cn": "喜欢在桌子上。",
+        "sense": "喜欢"
+      }
+    ]
+  },
+  "should": {
+    "examples": [
+      {
+        "en": "You should sleep early.",
+        "cn": "你应该早点睡觉。",
+        "sense": "应该"
+      },
+      {
+        "en": "We should help others.",
+        "cn": "我们应该帮助别人。",
+        "sense": "应该"
+      },
+      {
+        "en": "I should read more.",
+        "cn": "我应该多读书。",
+        "sense": "应该"
+      }
+    ]
+  },
+  "mean": {
+    "examples": [
+      {
+        "en": "What does it mean?",
+        "cn": "这是什么意思？",
+        "sense": "意思"
+      },
+      {
+        "en": "Do not be mean.",
+        "cn": "不要小气刻薄。",
+        "sense": "刻薄"
+      }
+    ]
+  },
+  "sorry": {
+    "examples": [
+      {
+        "en": "What a sorry day!",
+        "cn": "多么对不起的一天啊！",
+        "sense": "对不起"
+      },
+      {
+        "en": "My bag is sorry.",
+        "cn": "我的包很对不起。",
+        "sense": "对不起"
+      },
+      {
+        "en": "She feels sorry today.",
+        "cn": "她今天觉得对不起。",
+        "sense": "对不起"
+      }
+    ]
+  },
+  "give": {
+    "examples": [
+      {
+        "en": "There is a give here.",
+        "cn": "这里有一个给。",
+        "sense": "给"
+      },
+      {
+        "en": "Please pass the give.",
+        "cn": "请把给递给我。",
+        "sense": "给"
+      },
+      {
+        "en": "The give is on the table.",
+        "cn": "给在桌子上。",
+        "sense": "给"
+      }
+    ]
+  },
+  "off": {
+    "examples": [
+      {
+        "en": "You are so off.",
+        "cn": "你真关掉。",
+        "sense": "关掉"
+      },
+      {
+        "en": "What a off day!",
+        "cn": "多么关掉的一天啊！",
+        "sense": "关掉"
+      },
+      {
+        "en": "She feels off today.",
+        "cn": "她今天觉得离开。",
+        "sense": "离开"
+      },
+      {
+        "en": "It looks off.",
+        "cn": "它看起来很离开。",
+        "sense": "离开"
+      }
+    ]
+  },
+  "am": {
+    "examples": [
+      {
+        "en": "I am a student.",
+        "cn": "我是一名学生。",
+        "sense": "是"
+      },
+      {
+        "en": "I am happy today.",
+        "cn": "我今天很高兴。",
+        "sense": "是"
+      },
+      {
+        "en": "I am here.",
+        "cn": "我在这里。",
+        "sense": "是"
+      }
+    ]
+  },
+  "thank": {
+    "examples": [
+      {
+        "en": "Please pass the thank.",
+        "cn": "请把感谢递给我。",
+        "sense": "感谢"
+      },
+      {
+        "en": "The thank is on the table.",
+        "cn": "感谢在桌子上。",
+        "sense": "感谢"
+      },
+      {
+        "en": "Mum bought a thank.",
+        "cn": "妈妈买了一个感谢。",
+        "sense": "感谢"
+      }
+    ]
+  },
+  "any": {
+    "examples": [
+      {
+        "en": "It looks any.",
+        "cn": "它看起来很任何。",
+        "sense": "任何"
+      },
+      {
+        "en": "You are so any.",
+        "cn": "你真任何。",
+        "sense": "任何"
+      },
+      {
+        "en": "My bag is any.",
+        "cn": "我的包很一些。",
+        "sense": "一些"
+      },
+      {
+        "en": "She feels any today.",
+        "cn": "她今天觉得一些。",
+        "sense": "一些"
+      }
+    ]
+  },
+  "two": {
+    "examples": [
+      {
+        "en": "I two swim.",
+        "cn": "我二游泳。",
+        "sense": "二"
+      },
+      {
+        "en": "Two you help me?",
+        "cn": "你二帮我吗？",
+        "sense": "二"
+      },
+      {
+        "en": "She two draw well.",
+        "cn": "她二画得很好。",
+        "sense": "二"
+      }
+    ]
+  },
+  "even": {
+    "examples": [
+      {
+        "en": "My bag is even.",
+        "cn": "我的包很甚至。",
+        "sense": "甚至"
+      },
+      {
+        "en": "She feels even today.",
+        "cn": "她今天觉得甚至。",
+        "sense": "甚至"
+      },
+      {
+        "en": "It looks even.",
+        "cn": "它看起来很甚至。",
+        "sense": "甚至"
+      }
+    ]
+  },
+  "much": {
+    "examples": [
+      {
+        "en": "Look at the much.",
+        "cn": "看看这个很多。",
+        "sense": "很多"
+      },
+      {
+        "en": "There is a much here.",
+        "cn": "这里有一个很多。",
+        "sense": "很多"
+      },
+      {
+        "en": "The much is on the table.",
+        "cn": "非常在桌子上。",
+        "sense": "非常"
+      },
+      {
+        "en": "Mum bought a much.",
+        "cn": "妈妈买了一个非常。",
+        "sense": "非常"
+      }
+    ]
+  },
+  "sure": {
+    "examples": [
+      {
+        "en": "It looks sure.",
+        "cn": "它看起来很当然。",
+        "sense": "当然"
+      },
+      {
+        "en": "You are so sure.",
+        "cn": "你真当然。",
+        "sense": "当然"
+      },
+      {
+        "en": "My bag is sure.",
+        "cn": "我的包很确定。",
+        "sense": "确定"
+      },
+      {
+        "en": "She feels sure today.",
+        "cn": "她今天觉得确定。",
+        "sense": "确定"
+      }
+    ]
+  },
+  "thing": {
+    "examples": [
+      {
+        "en": "The thing is on the table.",
+        "cn": "东西在桌子上。",
+        "sense": "东西"
+      },
+      {
+        "en": "Mum bought a thing.",
+        "cn": "妈妈买了一个东西。",
+        "sense": "东西"
+      },
+      {
+        "en": "I put the thing away.",
+        "cn": "我把事情收好了。",
+        "sense": "事情"
+      },
+      {
+        "en": "We need a thing.",
+        "cn": "我们需要一个事情。",
+        "sense": "事情"
+      }
+    ]
+  },
+  "these": {
+    "examples": [
+      {
+        "en": "These are my toys.",
+        "cn": "这些是我的玩具。",
+        "sense": "这些"
+      },
+      {
+        "en": "I like these shoes.",
+        "cn": "我喜欢这些鞋子。",
+        "sense": "这些"
+      },
+      {
+        "en": "Are these yours?",
+        "cn": "这些是你的吗？",
+        "sense": "这些"
+      }
+    ]
+  },
+  "help": {
+    "examples": [
+      {
+        "en": "Can you find the help?",
+        "cn": "你能找到帮助吗？",
+        "sense": "帮助"
+      },
+      {
+        "en": "I put the help away.",
+        "cn": "我把帮助收好了。",
+        "sense": "帮助"
+      },
+      {
+        "en": "We need a help.",
+        "cn": "我们需要一个帮助。",
+        "sense": "帮助"
+      }
+    ]
+  },
+  "first": {
+    "examples": [
+      {
+        "en": "Walk first, please.",
+        "cn": "请第一走。",
+        "sense": "第一"
+      },
+      {
+        "en": "Please speak first.",
+        "cn": "请第一说。",
+        "sense": "第一"
+      },
+      {
+        "en": "She runs first.",
+        "cn": "她跑得第一。",
+        "sense": "第一"
+      }
+    ]
+  },
+  "into": {
+    "examples": [
+      {
+        "en": "Into you help me?",
+        "cn": "你进入帮我吗？",
+        "sense": "进入"
+      },
+      {
+        "en": "She into draw well.",
+        "cn": "她进入画得很好。",
+        "sense": "进入"
+      },
+      {
+        "en": "I into swim.",
+        "cn": "我进入游泳。",
+        "sense": "进入"
+      }
+    ]
+  },
+  "anything": {
+    "examples": [
+      {
+        "en": "Anything you help me?",
+        "cn": "你任何事物帮我吗？",
+        "sense": "任何事物"
+      },
+      {
+        "en": "She anything draw well.",
+        "cn": "她任何事物画得很好。",
+        "sense": "任何事物"
+      },
+      {
+        "en": "I anything swim.",
+        "cn": "我任何事物游泳。",
+        "sense": "任何事物"
+      }
+    ]
+  },
+  "still": {
+    "examples": [
+      {
+        "en": "We need a still.",
+        "cn": "我们需要一个仍然。",
+        "sense": "仍然"
+      },
+      {
+        "en": "Look at the still.",
+        "cn": "看看这个仍然。",
+        "sense": "仍然"
+      },
+      {
+        "en": "There is a still here.",
+        "cn": "这里有一个仍然。",
+        "sense": "仍然"
+      }
+    ]
+  },
+  "find": {
+    "examples": [
+      {
+        "en": "I find every day.",
+        "cn": "我每天都找到。",
+        "sense": "找到"
+      },
+      {
+        "en": "Can you find with me?",
+        "cn": "你能和我一起找到吗？",
+        "sense": "找到"
+      },
+      {
+        "en": "Let's find together.",
+        "cn": "我们一起找到吧。",
+        "sense": "找到"
+      }
+    ]
+  },
+  "life": {
+    "examples": [
+      {
+        "en": "The life is on the table.",
+        "cn": "生命在桌子上。",
+        "sense": "生命"
+      },
+      {
+        "en": "Mum bought a life.",
+        "cn": "妈妈买了一个生命。",
+        "sense": "生命"
+      },
+      {
+        "en": "I put the life away.",
+        "cn": "我把生活收好了。",
+        "sense": "生活"
+      },
+      {
+        "en": "We need a life.",
+        "cn": "我们需要一个生活。",
+        "sense": "生活"
+      }
+    ]
+  },
+  "nothing": {
+    "examples": [
+      {
+        "en": "Look at the nothing.",
+        "cn": "看看这个没有什么。",
+        "sense": "没有什么"
+      },
+      {
+        "en": "There is a nothing here.",
+        "cn": "这里有一个没有什么。",
+        "sense": "没有什么"
+      },
+      {
+        "en": "Please pass the nothing.",
+        "cn": "请把没有什么递给我。",
+        "sense": "没有什么"
+      }
+    ]
+  },
+  "sir": {
+    "examples": [
+      {
+        "en": "There is a sir here.",
+        "cn": "这里有一个先生。",
+        "sense": "先生"
+      },
+      {
+        "en": "Please pass the sir.",
+        "cn": "请把先生递给我。",
+        "sense": "先生"
+      },
+      {
+        "en": "The sir is on the table.",
+        "cn": "先生在桌子上。",
+        "sense": "先生"
+      }
+    ]
+  },
+  "day": {
+    "examples": [
+      {
+        "en": "My bag is day.",
+        "cn": "我的包是白天的。",
+        "sense": "白天"
+      },
+      {
+        "en": "I color the sky day.",
+        "cn": "我把天空涂成白天。",
+        "sense": "白天"
+      },
+      {
+        "en": "The day is on the table.",
+        "cn": "一天在桌子上。",
+        "sense": "一天"
+      },
+      {
+        "en": "Mum bought a day.",
+        "cn": "妈妈买了一个一天。",
+        "sense": "一天"
+      }
+    ]
+  },
+  "work": {
+    "examples": [
+      {
+        "en": "We need a work.",
+        "cn": "我们需要一个工作。",
+        "sense": "工作"
+      },
+      {
+        "en": "Look at the work.",
+        "cn": "看看这个工作。",
+        "sense": "工作"
+      },
+      {
+        "en": "There is a work here.",
+        "cn": "这里有一个工作。",
+        "sense": "工作"
+      }
+    ]
+  },
+  "their": {
+    "examples": [
+      {
+        "en": "Their house is big.",
+        "cn": "他们的房子很大。",
+        "sense": "他们的"
+      },
+      {
+        "en": "I like their song.",
+        "cn": "我喜欢他们的歌。",
+        "sense": "他们的"
+      },
+      {
+        "en": "Their dog is friendly.",
+        "cn": "他们的狗很友好。",
+        "sense": "他们的"
+      }
+    ]
+  },
+  "again": {
+    "examples": [
+      {
+        "en": "I can do it again.",
+        "cn": "我可以再一次做。",
+        "sense": "再一次"
+      },
+      {
+        "en": "Walk again, please.",
+        "cn": "请再一次走。",
+        "sense": "再一次"
+      },
+      {
+        "en": "Please speak again.",
+        "cn": "请再一次说。",
+        "sense": "再一次"
+      }
+    ]
+  },
+  "maybe": {
+    "examples": [
+      {
+        "en": "Walk maybe, please.",
+        "cn": "请也许走。",
+        "sense": "也许"
+      },
+      {
+        "en": "Please speak maybe.",
+        "cn": "请也许说。",
+        "sense": "也许"
+      },
+      {
+        "en": "I put the maybe away.",
+        "cn": "我把可能性收好了。",
+        "sense": "可能性"
+      },
+      {
+        "en": "We need a maybe.",
+        "cn": "我们需要一个可能性。",
+        "sense": "可能性"
+      }
+    ]
+  },
+  "must": {
+    "examples": [
+      {
+        "en": "You must be kind.",
+        "cn": "你必须善良。",
+        "sense": "必须"
+      },
+      {
+        "en": "We must go home.",
+        "cn": "我们必须回家。",
+        "sense": "必须"
+      },
+      {
+        "en": "I must wash my hands.",
+        "cn": "我必须洗手。",
+        "sense": "必须"
+      }
+    ]
+  },
+  "before": {
+    "examples": [
+      {
+        "en": "I before swim.",
+        "cn": "我在……之前游泳。",
+        "sense": "在……之前"
+      },
+      {
+        "en": "Before you help me?",
+        "cn": "你在……之前帮我吗？",
+        "sense": "在……之前"
+      },
+      {
+        "en": "She before draw well.",
+        "cn": "她在……之前画得很好。",
+        "sense": "在……之前"
+      }
+    ]
+  },
+  "other": {
+    "examples": [
+      {
+        "en": "My bag is other.",
+        "cn": "我的包很其他。",
+        "sense": "其他"
+      },
+      {
+        "en": "She feels other today.",
+        "cn": "她今天觉得其他。",
+        "sense": "其他"
+      },
+      {
+        "en": "It looks other.",
+        "cn": "它看起来很其他。",
+        "sense": "其他"
+      }
+    ]
+  },
+  "wait": {
+    "examples": [
+      {
+        "en": "Look at the wait.",
+        "cn": "看看这个等待。",
+        "sense": "等待"
+      },
+      {
+        "en": "There is a wait here.",
+        "cn": "这里有一个等待。",
+        "sense": "等待"
+      },
+      {
+        "en": "Please pass the wait.",
+        "cn": "请把等待递给我。",
+        "sense": "等待"
+      }
+    ]
+  },
+  "stop": {
+    "examples": [
+      {
+        "en": "Can you find the stop?",
+        "cn": "你能找到停止吗？",
+        "sense": "停止"
+      },
+      {
+        "en": "I put the stop away.",
+        "cn": "我把停止收好了。",
+        "sense": "停止"
+      },
+      {
+        "en": "Look at the stop.",
+        "cn": "看看这个车站。",
+        "sense": "车站"
+      },
+      {
+        "en": "There is a stop here.",
+        "cn": "这里有一个车站。",
+        "sense": "车站"
+      }
+    ]
+  },
+  "call": {
+    "examples": [
+      {
+        "en": "We need a call.",
+        "cn": "我们需要一个打电话。",
+        "sense": "打电话"
+      },
+      {
+        "en": "Look at the call.",
+        "cn": "看看这个打电话。",
+        "sense": "打电话"
+      },
+      {
+        "en": "Please pass the call.",
+        "cn": "请把叫递给我。",
+        "sense": "叫"
+      },
+      {
+        "en": "The call is on the table.",
+        "cn": "叫在桌子上。",
+        "sense": "叫"
+      }
+    ]
+  },
+  "after": {
+    "examples": [
+      {
+        "en": "I after swim.",
+        "cn": "我在……之后游泳。",
+        "sense": "在……之后"
+      },
+      {
+        "en": "After you help me?",
+        "cn": "你在……之后帮我吗？",
+        "sense": "在……之后"
+      },
+      {
+        "en": "She after draw well.",
+        "cn": "她在……之后画得很好。",
+        "sense": "在……之后"
+      }
+    ]
+  },
+  "talk": {
+    "examples": [
+      {
+        "en": "Can you talk with me?",
+        "cn": "你能和我一起说话吗？",
+        "sense": "说话"
+      },
+      {
+        "en": "Let's talk together.",
+        "cn": "我们一起说话吧。",
+        "sense": "说话"
+      },
+      {
+        "en": "She can talk well.",
+        "cn": "她很会说话。",
+        "sense": "说话"
+      }
+    ]
+  },
+  "away": {
+    "examples": [
+      {
+        "en": "She runs away.",
+        "cn": "她跑得离开。",
+        "sense": "离开"
+      },
+      {
+        "en": "I can do it away.",
+        "cn": "我可以离开做。",
+        "sense": "离开"
+      },
+      {
+        "en": "Walk away, please.",
+        "cn": "请离开走。",
+        "sense": "离开"
+      }
+    ]
+  },
+  "than": {
+    "examples": [
+      {
+        "en": "She than draw well.",
+        "cn": "她比画得很好。",
+        "sense": "比"
+      },
+      {
+        "en": "I than swim.",
+        "cn": "我比游泳。",
+        "sense": "比"
+      },
+      {
+        "en": "Than you help me?",
+        "cn": "你比帮我吗？",
+        "sense": "比"
+      }
+    ]
+  },
+  "thought": {
+    "examples": [
+      {
+        "en": "Mum bought a thought.",
+        "cn": "妈妈买了一个想。",
+        "sense": "想"
+      },
+      {
+        "en": "Can you find the thought?",
+        "cn": "你能找到想吗？",
+        "sense": "想"
+      },
+      {
+        "en": "We need a thought.",
+        "cn": "我们需要一个想法。",
+        "sense": "想法"
+      },
+      {
+        "en": "Look at the thought.",
+        "cn": "看看这个想法。",
+        "sense": "想法"
+      }
+    ]
+  },
+  "night": {
+    "examples": [
+      {
+        "en": "I put the night away.",
+        "cn": "我把夜晚收好了。",
+        "sense": "夜晚"
+      },
+      {
+        "en": "We need a night.",
+        "cn": "我们需要一个夜晚。",
+        "sense": "夜晚"
+      },
+      {
+        "en": "Look at the night.",
+        "cn": "看看这个夜晚。",
+        "sense": "夜晚"
+      }
+    ]
+  },
+  "put": {
+    "examples": [
+      {
+        "en": "Let's put together.",
+        "cn": "我们一起放吧。",
+        "sense": "放"
+      },
+      {
+        "en": "She can put well.",
+        "cn": "她很会放。",
+        "sense": "放"
+      },
+      {
+        "en": "I put every day.",
+        "cn": "我每天都写上。",
+        "sense": "写上"
+      },
+      {
+        "en": "Can you put with me?",
+        "cn": "你能和我一起写上吗？",
+        "sense": "写上"
+      }
+    ]
+  },
+  "great": {
+    "examples": [
+      {
+        "en": "My bag is great.",
+        "cn": "我的包很很棒。",
+        "sense": "很棒"
+      },
+      {
+        "en": "She feels great today.",
+        "cn": "她今天觉得很棒。",
+        "sense": "很棒"
+      },
+      {
+        "en": "It looks great.",
+        "cn": "它看起来很很棒。",
+        "sense": "很棒"
+      }
+    ]
+  },
+  "those": {
+    "examples": [
+      {
+        "en": "Those birds are flying.",
+        "cn": "那些鸟在飞。",
+        "sense": "那些"
+      },
+      {
+        "en": "I see those stars.",
+        "cn": "我看见那些星星。",
+        "sense": "那些"
+      },
+      {
+        "en": "Are those your books?",
+        "cn": "那些是你的书吗？",
+        "sense": "那些"
+      }
+    ]
+  },
+  "last": {
+    "examples": [
+      {
+        "en": "I was last in line.",
+        "cn": "我排在最后一个。",
+        "sense": "最后"
+      },
+      {
+        "en": "The battery lasts long.",
+        "cn": "电池耐用很久。",
+        "sense": "持续"
+      }
+    ]
+  },
+  "better": {
+    "examples": [
+      {
+        "en": "She feels better today.",
+        "cn": "她今天觉得更好。",
+        "sense": "更好的"
+      },
+      {
+        "en": "It looks better.",
+        "cn": "它看起来很更好。",
+        "sense": "更好的"
+      },
+      {
+        "en": "You are so better.",
+        "cn": "你真更好。",
+        "sense": "更好的"
+      }
+    ]
+  },
+  "everything": {
+    "examples": [
+      {
+        "en": "I everything swim.",
+        "cn": "我每件事物游泳。",
+        "sense": "每件事物"
+      },
+      {
+        "en": "Everything you help me?",
+        "cn": "你每件事物帮我吗？",
+        "sense": "每件事物"
+      },
+      {
+        "en": "She everything draw well.",
+        "cn": "她每件事物画得很好。",
+        "sense": "每件事物"
+      }
+    ]
+  },
+  "new": {
+    "examples": [
+      {
+        "en": "What a new day!",
+        "cn": "多么新的一天啊！",
+        "sense": "新的"
+      },
+      {
+        "en": "My bag is new.",
+        "cn": "我的包很新。",
+        "sense": "新的"
+      },
+      {
+        "en": "She feels new today.",
+        "cn": "她今天觉得新。",
+        "sense": "新的"
+      }
+    ]
+  },
+  "always": {
+    "examples": [
+      {
+        "en": "I can do it always.",
+        "cn": "我可以总是做。",
+        "sense": "总是"
+      },
+      {
+        "en": "Walk always, please.",
+        "cn": "请总是走。",
+        "sense": "总是"
+      },
+      {
+        "en": "Please speak always.",
+        "cn": "请总是说。",
+        "sense": "总是"
+      }
+    ]
+  },
+  "keep": {
+    "examples": [
+      {
+        "en": "Can you find the keep?",
+        "cn": "你能找到保持吗？",
+        "sense": "保持"
+      },
+      {
+        "en": "Look at the keep.",
+        "cn": "看看这个保存。",
+        "sense": "保存"
+      },
+      {
+        "en": "We keep at school.",
+        "cn": "我们在学校看守。",
+        "sense": "看守"
+      }
+    ]
+  },
+  "long": {
+    "examples": [
+      {
+        "en": "The river is long.",
+        "cn": "这条河很长。",
+        "sense": "长"
+      },
+      {
+        "en": "I long for summer.",
+        "cn": "我盼望夏天。",
+        "sense": "渴望"
+      }
+    ]
+  },
+  "leave": {
+    "examples": [
+      {
+        "en": "Look at the leave.",
+        "cn": "看看这个离开。",
+        "sense": "离开"
+      },
+      {
+        "en": "There is a leave here.",
+        "cn": "这里有一个离开。",
+        "sense": "离开"
+      },
+      {
+        "en": "Please pass the leave.",
+        "cn": "请把离开递给我。",
+        "sense": "离开"
+      }
+    ]
+  },
+  "money": {
+    "examples": [
+      {
+        "en": "I put the money away.",
+        "cn": "我把钱收好了。",
+        "sense": "钱"
+      },
+      {
+        "en": "We need a money.",
+        "cn": "我们需要一个钱。",
+        "sense": "钱"
+      },
+      {
+        "en": "Look at the money.",
+        "cn": "看看这个钱。",
+        "sense": "钱"
+      }
+    ]
+  },
+  "around": {
+    "examples": [
+      {
+        "en": "I around swim.",
+        "cn": "我周围游泳。",
+        "sense": "周围"
+      },
+      {
+        "en": "Around you help me?",
+        "cn": "你周围帮我吗？",
+        "sense": "周围"
+      },
+      {
+        "en": "She around draw well.",
+        "cn": "她周围画得很好。",
+        "sense": "周围"
+      }
+    ]
+  },
+  "name": {
+    "examples": [
+      {
+        "en": "Mum bought a name.",
+        "cn": "妈妈买了一个名字。",
+        "sense": "名字"
+      },
+      {
+        "en": "Can you find the name?",
+        "cn": "你能找到名字吗？",
+        "sense": "名字"
+      },
+      {
+        "en": "I put the name away.",
+        "cn": "我把名字收好了。",
+        "sense": "名字"
+      }
+    ]
+  },
+  "place": {
+    "examples": [
+      {
+        "en": "I put the place away.",
+        "cn": "我把地方收好了。",
+        "sense": "地方"
+      },
+      {
+        "en": "We need a place.",
+        "cn": "我们需要一个地方。",
+        "sense": "地方"
+      },
+      {
+        "en": "Look at the place.",
+        "cn": "看看这个地方。",
+        "sense": "地方"
+      }
+    ]
+  },
+  "ever": {
+    "examples": [
+      {
+        "en": "Please speak ever.",
+        "cn": "请曾经说。",
+        "sense": "曾经"
+      },
+      {
+        "en": "She runs ever.",
+        "cn": "她跑得曾经。",
+        "sense": "曾经"
+      },
+      {
+        "en": "Walk ever, please.",
+        "cn": "请永远走。",
+        "sense": "永远"
+      },
+      {
+        "en": "Please speak ever.",
+        "cn": "请永远说。",
+        "sense": "永远"
+      }
+    ]
+  },
+  "feel": {
+    "examples": [
+      {
+        "en": "Can you feel with me?",
+        "cn": "你能和我一起感觉吗？",
+        "sense": "感觉"
+      },
+      {
+        "en": "Let's feel together.",
+        "cn": "我们一起感觉吧。",
+        "sense": "感觉"
+      },
+      {
+        "en": "She can feel well.",
+        "cn": "她很会感觉。",
+        "sense": "感觉"
+      }
+    ]
+  },
+  "old": {
+    "examples": [
+      {
+        "en": "My bag is old.",
+        "cn": "我的包很老。",
+        "sense": "老的"
+      },
+      {
+        "en": "She feels old today.",
+        "cn": "她今天觉得老。",
+        "sense": "老的"
+      },
+      {
+        "en": "You are so old.",
+        "cn": "你真旧。",
+        "sense": "旧的"
+      },
+      {
+        "en": "What a old day!",
+        "cn": "多么旧的一天啊！",
+        "sense": "旧的"
+      }
+    ]
+  },
+  "which": {
+    "examples": [
+      {
+        "en": "Which bag is yours?",
+        "cn": "哪个包是你的？",
+        "sense": "哪个"
+      },
+      {
+        "en": "Which color do you like?",
+        "cn": "你喜欢哪种颜色？",
+        "sense": "哪个"
+      },
+      {
+        "en": "Which way is home?",
+        "cn": "哪条路回家？",
+        "sense": "哪个"
+      }
+    ]
+  },
+  "big": {
+    "examples": [
+      {
+        "en": "My bag is big.",
+        "cn": "我的包很大。",
+        "sense": "大的"
+      },
+      {
+        "en": "She feels big today.",
+        "cn": "她今天觉得大。",
+        "sense": "大的"
+      },
+      {
+        "en": "It looks big.",
+        "cn": "它看起来很大。",
+        "sense": "大的"
+      }
+    ]
+  },
+  "lot": {
+    "examples": [
+      {
+        "en": "Look at the lot.",
+        "cn": "看看这个很多。",
+        "sense": "很多"
+      },
+      {
+        "en": "There is a lot here.",
+        "cn": "这里有一个很多。",
+        "sense": "很多"
+      },
+      {
+        "en": "Please pass the lot.",
+        "cn": "请把很多递给我。",
+        "sense": "很多"
+      }
+    ]
+  },
+  "hello": {
+    "examples": [
+      {
+        "en": "Please pass the hello.",
+        "cn": "请把你好递给我。",
+        "sense": "你好"
+      },
+      {
+        "en": "The hello is on the table.",
+        "cn": "你好在桌子上。",
+        "sense": "你好"
+      },
+      {
+        "en": "Mum bought a hello.",
+        "cn": "妈妈买了一个你好。",
+        "sense": "你好"
+      }
+    ]
+  },
+  "nice": {
+    "examples": [
+      {
+        "en": "You are so nice.",
+        "cn": "你真好。",
+        "sense": "好的"
+      },
+      {
+        "en": "What a nice day!",
+        "cn": "多么好的一天啊！",
+        "sense": "好的"
+      },
+      {
+        "en": "She feels nice today.",
+        "cn": "她今天觉得友好。",
+        "sense": "友好的"
+      },
+      {
+        "en": "It looks nice.",
+        "cn": "它看起来很友好。",
+        "sense": "友好的"
+      }
+    ]
+  },
+  "believe": {
+    "examples": [
+      {
+        "en": "Can you believe with me?",
+        "cn": "你能和我一起相信吗？",
+        "sense": "相信"
+      },
+      {
+        "en": "Let's believe together.",
+        "cn": "我们一起相信吧。",
+        "sense": "相信"
+      },
+      {
+        "en": "She can believe well.",
+        "cn": "她很会相信。",
+        "sense": "相信"
+      }
+    ]
+  },
+  "girl": {
+    "examples": [
+      {
+        "en": "Please pass the girl.",
+        "cn": "请把女孩递给我。",
+        "sense": "女孩"
+      },
+      {
+        "en": "The girl is on the table.",
+        "cn": "女孩在桌子上。",
+        "sense": "女孩"
+      },
+      {
+        "en": "Mum bought a girl.",
+        "cn": "妈妈买了一个女孩。",
+        "sense": "女孩"
+      }
+    ]
+  },
+  "someone": {
+    "examples": [
+      {
+        "en": "I someone swim.",
+        "cn": "我某人游泳。",
+        "sense": "某人"
+      },
+      {
+        "en": "Someone you help me?",
+        "cn": "你某人帮我吗？",
+        "sense": "某人"
+      },
+      {
+        "en": "She someone draw well.",
+        "cn": "她某人画得很好。",
+        "sense": "某人"
+      }
+    ]
+  },
+  "fine": {
+    "examples": [
+      {
+        "en": "I feel fine today.",
+        "cn": "我今天感觉很好。",
+        "sense": "好的"
+      },
+      {
+        "en": "What a fine day!",
+        "cn": "多好的一天啊！",
+        "sense": "晴朗"
+      }
+    ]
+  },
+  "kind": {
+    "examples": [
+      {
+        "en": "Be kind to friends.",
+        "cn": "对朋友要友善。",
+        "sense": "友善"
+      },
+      {
+        "en": "What kind of fruit?",
+        "cn": "哪种水果？",
+        "sense": "种类"
+      }
+    ]
+  },
+  "every": {
+    "examples": [
+      {
+        "en": "She feels every today.",
+        "cn": "她今天觉得每一个。",
+        "sense": "每一个"
+      },
+      {
+        "en": "It looks every.",
+        "cn": "它看起来很每一个。",
+        "sense": "每一个"
+      },
+      {
+        "en": "You are so every.",
+        "cn": "你真每一个。",
+        "sense": "每一个"
+      }
+    ]
+  },
+  "ok": {
+    "examples": [
+      {
+        "en": "She feels ok today.",
+        "cn": "她今天觉得好。",
+        "sense": "好"
+      },
+      {
+        "en": "It looks ok.",
+        "cn": "它看起来很好。",
+        "sense": "好"
+      },
+      {
+        "en": "What a ok day!",
+        "cn": "多么行的一天啊！",
+        "sense": "行"
+      },
+      {
+        "en": "My bag is ok.",
+        "cn": "我的包很行。",
+        "sense": "行"
+      }
+    ]
+  },
+  "through": {
+    "examples": [
+      {
+        "en": "Please speak through.",
+        "cn": "请穿过说。",
+        "sense": "穿过"
+      },
+      {
+        "en": "She runs through.",
+        "cn": "她跑得穿过。",
+        "sense": "穿过"
+      },
+      {
+        "en": "Walk through, please.",
+        "cn": "请从头至尾走。",
+        "sense": "从头至尾"
+      },
+      {
+        "en": "Please speak through.",
+        "cn": "请从头至尾说。",
+        "sense": "从头至尾"
+      }
+    ]
+  },
+  "being": {
+    "examples": [
+      {
+        "en": "I put the being away.",
+        "cn": "我把存在收好了。",
+        "sense": "存在"
+      },
+      {
+        "en": "We need a being.",
+        "cn": "我们需要一个存在。",
+        "sense": "存在"
+      },
+      {
+        "en": "There is a being here.",
+        "cn": "这里有一个正在。",
+        "sense": "正在"
+      },
+      {
+        "en": "Please pass the being.",
+        "cn": "请把正在递给我。",
+        "sense": "正在"
+      }
+    ]
+  },
+  "course": {
+    "examples": [
+      {
+        "en": "We need a course.",
+        "cn": "我们需要一个当然。",
+        "sense": "当然"
+      },
+      {
+        "en": "Please pass the course.",
+        "cn": "请把课程递给我。",
+        "sense": "课程"
+      },
+      {
+        "en": "She can course well.",
+        "cn": "她很会跑。",
+        "sense": "跑"
+      }
+    ]
+  },
+  "stay": {
+    "examples": [
+      {
+        "en": "I put the stay away.",
+        "cn": "我把留下收好了。",
+        "sense": "留下"
+      },
+      {
+        "en": "We need a stay.",
+        "cn": "我们需要一个留下。",
+        "sense": "留下"
+      },
+      {
+        "en": "There is a stay here.",
+        "cn": "这里有一个保持。",
+        "sense": "保持"
+      },
+      {
+        "en": "Please pass the stay.",
+        "cn": "请把保持递给我。",
+        "sense": "保持"
+      }
+    ]
+  },
+  "left": {
+    "examples": [
+      {
+        "en": "Turn left here.",
+        "cn": "在这里左转。",
+        "sense": "左边"
+      },
+      {
+        "en": "I left my bag at home.",
+        "cn": "我把包落在家里了。",
+        "sense": "留下"
+      }
+    ]
+  },
+  "dad": {
+    "examples": [
+      {
+        "en": "There is a dad here.",
+        "cn": "这里有一个爸爸。",
+        "sense": "爸爸"
+      },
+      {
+        "en": "Please pass the dad.",
+        "cn": "请把爸爸递给我。",
+        "sense": "爸爸"
+      },
+      {
+        "en": "The dad is on the table.",
+        "cn": "爸爸在桌子上。",
+        "sense": "爸爸"
+      }
+    ]
+  },
+  "enough": {
+    "examples": [
+      {
+        "en": "Please pass the enough.",
+        "cn": "请把足够递给我。",
+        "sense": "足够"
+      },
+      {
+        "en": "The enough is on the table.",
+        "cn": "足够在桌子上。",
+        "sense": "足够"
+      },
+      {
+        "en": "Mum bought an enough.",
+        "cn": "妈妈买了一个足够。",
+        "sense": "足够"
+      }
+    ]
+  },
+  "may": {
+    "examples": [
+      {
+        "en": "You may sit here.",
+        "cn": "你可以坐在这里。",
+        "sense": "可以"
+      },
+      {
+        "en": "May I come in?",
+        "cn": "我可以进来吗？",
+        "sense": "可以"
+      },
+      {
+        "en": "It may rain today.",
+        "cn": "今天可能会下雨。",
+        "sense": "可以"
+      }
+    ]
+  },
+  "wrong": {
+    "examples": [
+      {
+        "en": "She feels wrong today.",
+        "cn": "她今天觉得错。",
+        "sense": "错的"
+      },
+      {
+        "en": "It looks wrong.",
+        "cn": "它看起来很错。",
+        "sense": "错的"
+      },
+      {
+        "en": "You are so wrong.",
+        "cn": "你真错。",
+        "sense": "错的"
+      }
+    ]
+  },
+  "world": {
+    "examples": [
+      {
+        "en": "We need a world.",
+        "cn": "我们需要一个世界。",
+        "sense": "世界"
+      },
+      {
+        "en": "Look at the world.",
+        "cn": "看看这个世界。",
+        "sense": "世界"
+      },
+      {
+        "en": "Please pass the world.",
+        "cn": "请把地球递给我。",
+        "sense": "地球"
+      },
+      {
+        "en": "The world is on the table.",
+        "cn": "地球在桌子上。",
+        "sense": "地球"
+      }
+    ]
+  },
+  "bad": {
+    "examples": [
+      {
+        "en": "What a bad day!",
+        "cn": "多么坏的一天啊！",
+        "sense": "坏的"
+      },
+      {
+        "en": "My bag is bad.",
+        "cn": "我的包很坏。",
+        "sense": "坏的"
+      },
+      {
+        "en": "She feels bad today.",
+        "cn": "她今天觉得坏。",
+        "sense": "坏的"
+      }
+    ]
+  },
+  "might": {
+    "examples": [
+      {
+        "en": "It might be cold.",
+        "cn": "天气可能很冷。",
+        "sense": "可能"
+      },
+      {
+        "en": "We might play outside.",
+        "cn": "我们可能在外面玩。",
+        "sense": "可能"
+      },
+      {
+        "en": "He might like it.",
+        "cn": "他可能喜欢它。",
+        "sense": "可能"
+      }
+    ]
+  },
+  "three": {
+    "examples": [
+      {
+        "en": "She three draw well.",
+        "cn": "她三画得很好。",
+        "sense": "三"
+      },
+      {
+        "en": "I three swim.",
+        "cn": "我三游泳。",
+        "sense": "三"
+      },
+      {
+        "en": "Three you help me?",
+        "cn": "你三帮我吗？",
+        "sense": "三"
+      }
+    ]
+  },
+  "today": {
+    "examples": [
+      {
+        "en": "We need a today.",
+        "cn": "我们需要一个今天。",
+        "sense": "今天"
+      },
+      {
+        "en": "Look at the today.",
+        "cn": "看看这个今天。",
+        "sense": "今天"
+      },
+      {
+        "en": "There is a today here.",
+        "cn": "这里有一个今天。",
+        "sense": "今天"
+      }
+    ]
+  },
+  "another": {
+    "examples": [
+      {
+        "en": "My bag is another.",
+        "cn": "我的包很另一个。",
+        "sense": "另一个"
+      },
+      {
+        "en": "She feels another today.",
+        "cn": "她今天觉得另一个。",
+        "sense": "另一个"
+      },
+      {
+        "en": "It looks another.",
+        "cn": "它看起来很另一个。",
+        "sense": "另一个"
+      }
+    ]
+  },
+  "understand": {
+    "examples": [
+      {
+        "en": "Let's understand together.",
+        "cn": "我们一起理解吧。",
+        "sense": "理解"
+      },
+      {
+        "en": "She can understand well.",
+        "cn": "她很会理解。",
+        "sense": "理解"
+      },
+      {
+        "en": "I understand every day.",
+        "cn": "我每天都听说。",
+        "sense": "听说"
+      },
+      {
+        "en": "Can you understand with me?",
+        "cn": "你能和我一起听说吗？",
+        "sense": "听说"
+      }
+    ]
+  },
+  "hear": {
+    "examples": [
+      {
+        "en": "Can you hear with me?",
+        "cn": "你能和我一起听见吗？",
+        "sense": "听见"
+      },
+      {
+        "en": "Let's hear together.",
+        "cn": "我们一起听见吧。",
+        "sense": "听见"
+      },
+      {
+        "en": "We hear at school.",
+        "cn": "我们在学校听到。",
+        "sense": "听到"
+      },
+      {
+        "en": "I hear every day.",
+        "cn": "我每天都听到。",
+        "sense": "听到"
+      }
+    ]
+  },
+  "remember": {
+    "examples": [
+      {
+        "en": "I remember every day.",
+        "cn": "我每天都记得。",
+        "sense": "记得"
+      },
+      {
+        "en": "Can you remember with me?",
+        "cn": "你能和我一起记得吗？",
+        "sense": "记得"
+      },
+      {
+        "en": "Let's remember together.",
+        "cn": "我们一起记得吧。",
+        "sense": "记得"
+      }
+    ]
+  },
+  "ask": {
+    "examples": [
+      {
+        "en": "I ask every day.",
+        "cn": "我每天都问。",
+        "sense": "问"
+      },
+      {
+        "en": "Can you ask with me?",
+        "cn": "你能和我一起问吗？",
+        "sense": "问"
+      },
+      {
+        "en": "Let's ask together.",
+        "cn": "我们一起问吧。",
+        "sense": "问"
+      }
+    ]
+  },
+  "own": {
+    "examples": [
+      {
+        "en": "It looks own.",
+        "cn": "它看起来很自己。",
+        "sense": "自己的"
+      },
+      {
+        "en": "You are so own.",
+        "cn": "你真自己。",
+        "sense": "自己的"
+      },
+      {
+        "en": "What a own day!",
+        "cn": "多么自己的一天啊！",
+        "sense": "自己的"
+      }
+    ]
+  },
+  "same": {
+    "examples": [
+      {
+        "en": "It looks same.",
+        "cn": "它看起来很相同。",
+        "sense": "相同的"
+      },
+      {
+        "en": "You are so same.",
+        "cn": "你真相同。",
+        "sense": "相同的"
+      },
+      {
+        "en": "What a same day!",
+        "cn": "多么相同的一天啊！",
+        "sense": "相同的"
+      }
+    ]
+  },
+  "show": {
+    "examples": [
+      {
+        "en": "Please show me the book.",
+        "cn": "请把书给我看。",
+        "sense": "展示"
+      },
+      {
+        "en": "We watch a puppet show.",
+        "cn": "我们看木偶表演。",
+        "sense": "演出"
+      }
+    ]
+  },
+  "else": {
+    "examples": [
+      {
+        "en": "It looks else.",
+        "cn": "它看起来很另外。",
+        "sense": "另外"
+      },
+      {
+        "en": "You are so else.",
+        "cn": "你真另外。",
+        "sense": "另外"
+      },
+      {
+        "en": "What a else day!",
+        "cn": "多么另外的一天啊！",
+        "sense": "另外"
+      }
+    ]
+  },
+  "found": {
+    "examples": [
+      {
+        "en": "We found at school.",
+        "cn": "我们在学校找到了。",
+        "sense": "找到了"
+      },
+      {
+        "en": "I found every day.",
+        "cn": "我每天都找到了。",
+        "sense": "找到了"
+      },
+      {
+        "en": "Can you found with me?",
+        "cn": "你能和我一起找到了吗？",
+        "sense": "找到了"
+      }
+    ]
+  },
+  "next": {
+    "examples": [
+      {
+        "en": "Can you find the next?",
+        "cn": "你能找到下一个吗？",
+        "sense": "下一个"
+      },
+      {
+        "en": "I put the next away.",
+        "cn": "我把下一个收好了。",
+        "sense": "下一个"
+      },
+      {
+        "en": "We need a next.",
+        "cn": "我们需要一个下一个。",
+        "sense": "下一个"
+      }
+    ]
+  },
+  "care": {
+    "examples": [
+      {
+        "en": "Please pass the care.",
+        "cn": "请把关心递给我。",
+        "sense": "关心"
+      },
+      {
+        "en": "The care is on the table.",
+        "cn": "关心在桌子上。",
+        "sense": "关心"
+      },
+      {
+        "en": "Can you find the care?",
+        "cn": "你能找到照料吗？",
+        "sense": "照料"
+      },
+      {
+        "en": "I put the care away.",
+        "cn": "我把照料收好了。",
+        "sense": "照料"
+      }
+    ]
+  },
+  "car": {
+    "examples": [
+      {
+        "en": "Please pass the car.",
+        "cn": "请把小汽车递给我。",
+        "sense": "小汽车"
+      },
+      {
+        "en": "The car is on the table.",
+        "cn": "小汽车在桌子上。",
+        "sense": "小汽车"
+      },
+      {
+        "en": "Mum bought a car.",
+        "cn": "妈妈买了一个小汽车。",
+        "sense": "小汽车"
+      }
+    ]
+  }
+}

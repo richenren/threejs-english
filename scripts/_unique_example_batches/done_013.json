@@ -1,0 +1,762 @@
+{
+  "set": {
+    "examples": [
+      {
+        "en": "Set the bowl on the mat.",
+        "cn": "把碗放在垫子上。",
+        "sense": "放置"
+      },
+      {
+        "en": "Set the timer for ten minutes.",
+        "cn": "定时器设十分钟。",
+        "sense": "放置"
+      },
+      {
+        "en": "We set goals for the new term.",
+        "cn": "我们为新学期定目标。",
+        "sense": "放置"
+      }
+    ]
+  },
+  "shall": {
+    "examples": [
+      {
+        "en": "Shall we walk to the lake?",
+        "cn": "我们走去湖边好吗？",
+        "sense": "将"
+      },
+      {
+        "en": "I shall bring extra blankets tonight.",
+        "cn": "今晚我会多带毯子。",
+        "sense": "将"
+      },
+      {
+        "en": "Shall I read the next chapter?",
+        "cn": "我来读下一章好吗？",
+        "sense": "将"
+      }
+    ]
+  },
+  "story": {
+    "examples": [
+      {
+        "en": "Grandpa told a funny pirate story.",
+        "cn": "爷爷讲了一个有趣的海盗故事。",
+        "sense": "故事"
+      },
+      {
+        "en": "Her story won the school contest.",
+        "cn": "她的故事赢了校内比赛。",
+        "sense": "故事"
+      },
+      {
+        "en": "Write a short story about robots.",
+        "cn": "写一个关于机器人的短故事。",
+        "sense": "故事"
+      }
+    ]
+  },
+  "number": {
+    "examples": [
+      {
+        "en": "What number comes after nine?",
+        "cn": "九后面是什么数？",
+        "sense": "数"
+      },
+      {
+        "en": "Dial the number on the card.",
+        "cn": "拨打卡片上的号码。",
+        "sense": "数"
+      },
+      {
+        "en": "A large number of ducks landed.",
+        "cn": "大量鸭子降落了。",
+        "sense": "数"
+      }
+    ]
+  },
+  "daughter": {
+    "examples": [
+      {
+        "en": "Their daughter plays violin well.",
+        "cn": "他们的女儿小提琴拉得好。",
+        "sense": "女儿"
+      },
+      {
+        "en": "The daughter helped bake muffins.",
+        "cn": "女儿帮忙烤松饼。",
+        "sense": "女儿"
+      },
+      {
+        "en": "Our daughter draws maps of stars.",
+        "cn": "我们的女儿画星图。",
+        "sense": "女儿"
+      }
+    ]
+  },
+  "least": {
+    "examples": [
+      {
+        "en": "At least bring a rain coat.",
+        "cn": "至少带件雨衣。",
+        "sense": "最小的"
+      },
+      {
+        "en": "Who ate the least soup today?",
+        "cn": "今天谁汤喝得最少？",
+        "sense": "最小的"
+      },
+      {
+        "en": "Try to spill the least water.",
+        "cn": "尽量少洒水。",
+        "sense": "最小的"
+      }
+    ]
+  },
+  "hurt": {
+    "examples": [
+      {
+        "en": "Did you hurt your knee on rocks?",
+        "cn": "你在石头上伤膝盖了吗？",
+        "sense": "受伤"
+      },
+      {
+        "en": "Loud words can hurt feelings too.",
+        "cn": "刻薄话也会伤人感情。",
+        "sense": "受伤"
+      },
+      {
+        "en": "My toe hurt after the long hike.",
+        "cn": "长途徒步后脚趾疼。",
+        "sense": "受伤"
+      }
+    ]
+  },
+  "wish": {
+    "examples": [
+      {
+        "en": "I wish for clear skies tomorrow.",
+        "cn": "我希望明天晴空。",
+        "sense": "希望"
+      },
+      {
+        "en": "Make a wish before blowing candles.",
+        "cn": "吹蜡烛前许个愿。",
+        "sense": "希望"
+      },
+      {
+        "en": "They wish you a safe journey.",
+        "cn": "他们祝你旅途平安。",
+        "sense": "希望"
+      }
+    ]
+  },
+  "moment": {
+    "examples": [
+      {
+        "en": "Wait a moment before crossing.",
+        "cn": "过马路前等一下。",
+        "sense": "片刻"
+      },
+      {
+        "en": "That was a proud moment for us.",
+        "cn": "那是我们骄傲的时刻。",
+        "sense": "时刻"
+      },
+      {
+        "en": "Capture the moment with a photo.",
+        "cn": "用照片留住这一刻。",
+        "sense": "瞬间"
+      }
+    ]
+  },
+  "week": {
+    "examples": [
+      {
+        "en": "Next week we start art class.",
+        "cn": "下周我们开始美术课。",
+        "sense": "周"
+      },
+      {
+        "en": "One week has seven busy days.",
+        "cn": "一周有七个忙碌的日子。",
+        "sense": "周"
+      },
+      {
+        "en": "We camped for a whole week.",
+        "cn": "我们露营整整一周。",
+        "sense": "周"
+      }
+    ]
+  },
+  "husband": {
+    "examples": [
+      {
+        "en": "Her husband fixes bikes after work.",
+        "cn": "她丈夫下班后修自行车。",
+        "sense": "丈夫"
+      },
+      {
+        "en": "The husband cooked soup tonight.",
+        "cn": "丈夫今晚做了汤。",
+        "sense": "丈夫"
+      },
+      {
+        "en": "My aunt and her husband visited.",
+        "cn": "姑姑和姑父来拜访了。",
+        "sense": "丈夫"
+      }
+    ]
+  },
+  "rest": {
+    "examples": [
+      {
+        "en": "Rest your legs after the run.",
+        "cn": "跑完后让腿休息一下。",
+        "sense": "使休息"
+      },
+      {
+        "en": "The cat rests in warm sun.",
+        "cn": "猫在暖阳里休息。",
+        "sense": "使休息"
+      },
+      {
+        "en": "We rest under the oak tree.",
+        "cn": "我们在橡树下休息。",
+        "sense": "使休息"
+      }
+    ]
+  },
+  "married": {
+    "examples": [
+      {
+        "en": "They got married in spring flowers.",
+        "cn": "他们在春花中结婚了。",
+        "sense": "已婚的"
+      },
+      {
+        "en": "My married cousins live nearby.",
+        "cn": "已婚的表兄妹住在附近。",
+        "sense": "已婚的"
+      },
+      {
+        "en": "Married birds build nests together.",
+        "cn": "成对的鸟一起筑巢。",
+        "sense": "已婚的"
+      }
+    ]
+  },
+  "fire": {
+    "examples": [
+      {
+        "en": "We roast corn near the fire.",
+        "cn": "我们在火边烤玉米。",
+        "sense": "火"
+      },
+      {
+        "en": "Fire keeps campers warm at night.",
+        "cn": "火让露营者夜里暖和。",
+        "sense": "火"
+      },
+      {
+        "en": "Never play with fire indoors.",
+        "cn": "别在室内玩火。",
+        "sense": "火"
+      }
+    ]
+  },
+  "game": {
+    "examples": [
+      {
+        "en": "Our game ended in a tie.",
+        "cn": "我们的比赛平局结束。",
+        "sense": "游戏"
+      },
+      {
+        "en": "Board game night is on Wednesdays.",
+        "cn": "桌游之夜在周三。",
+        "sense": "游戏"
+      },
+      {
+        "en": "Learn the game rules before playing.",
+        "cn": "玩前先学游戏规则。",
+        "sense": "游戏"
+      }
+    ]
+  },
+  "nobody": {
+    "examples": [
+      {
+        "en": "Nobody knew the hidden path.",
+        "cn": "没人知道那条隐藏小路。",
+        "sense": "无人"
+      },
+      {
+        "en": "Nobody answered the doorbell twice.",
+        "cn": "门铃响两次都没人应。",
+        "sense": "无人"
+      },
+      {
+        "en": "Nobody likes soggy sandwiches.",
+        "cn": "没人喜欢湿软的三明治。",
+        "sense": "无人"
+      }
+    ]
+  },
+  "side": {
+    "examples": [
+      {
+        "en": "Stand on the safe side of road.",
+        "cn": "站在路的安全一侧。",
+        "sense": "方面"
+      },
+      {
+        "en": "Which side of the river is shallow?",
+        "cn": "河哪边比较浅？",
+        "sense": "方面"
+      },
+      {
+        "en": "Write your name on one side.",
+        "cn": "在一面上写下名字。",
+        "sense": "方面"
+      }
+    ]
+  },
+  "though": {
+    "examples": [
+      {
+        "en": "Cold wind blew; we laughed though.",
+        "cn": "冷风刮着，但我们仍笑。",
+        "sense": "虽然"
+      },
+      {
+        "en": "Though tired, she finished the race.",
+        "cn": "虽然累，她跑完了比赛。",
+        "sense": "虽然"
+      },
+      {
+        "en": "It looks hard, though we can try.",
+        "cn": "看起来难，不过我们可以试。",
+        "sense": "可是"
+      }
+    ]
+  },
+  "between": {
+    "examples": [
+      {
+        "en": "Sit between me and your brother.",
+        "cn": "坐在我和你哥哥中间。",
+        "sense": "在……之间"
+      },
+      {
+        "en": "Choose between soup or salad.",
+        "cn": "在汤和沙拉之间选。",
+        "sense": "在……之间"
+      },
+      {
+        "en": "The shop is between two bakeries.",
+        "cn": "店在两间面包店之间。",
+        "sense": "在……之间"
+      }
+    ]
+  },
+  "speak": {
+    "examples": [
+      {
+        "en": "Please speak slowly in class.",
+        "cn": "上课请慢慢说。",
+        "sense": "会说"
+      },
+      {
+        "en": "Do you speak any other language?",
+        "cn": "你会说别的语言吗？",
+        "sense": "会说"
+      },
+      {
+        "en": "Speak up so everyone can hear.",
+        "cn": "大声说让大家听见。",
+        "sense": "会说"
+      }
+    ]
+  },
+  "behind": {
+    "examples": [
+      {
+        "en": "The cat hides behind the curtain.",
+        "cn": "猫躲在窗帘后面。",
+        "sense": "在⋯⋯后面"
+      },
+      {
+        "en": "Fall leaves piled behind the shed.",
+        "cn": "秋叶堆在棚屋后面。",
+        "sense": "在⋯⋯后面"
+      },
+      {
+        "en": "We lined up behind the leader.",
+        "cn": "我们排在领队后面。",
+        "sense": "在⋯⋯后面"
+      }
+    ]
+  },
+  "almost": {
+    "examples": [
+      {
+        "en": "I almost caught the fast bus.",
+        "cn": "我差点赶上快车。",
+        "sense": "差不多"
+      },
+      {
+        "en": "We are almost at the top hill.",
+        "cn": "我们快到山顶了。",
+        "sense": "差不多"
+      },
+      {
+        "en": "It is almost time for bed.",
+        "cn": "差不多该睡觉了。",
+        "sense": "差不多"
+      }
+    ]
+  },
+  "truth": {
+    "examples": [
+      {
+        "en": "Tell the truth about the vase.",
+        "cn": "把花瓶的事说实话。",
+        "sense": "真理"
+      },
+      {
+        "en": "Science helps us seek truth.",
+        "cn": "科学帮我们寻找真相。",
+        "sense": "真理"
+      },
+      {
+        "en": "Her smile showed honest truth.",
+        "cn": "她的笑容很真诚。",
+        "sense": "真理"
+      }
+    ]
+  },
+  "able": {
+    "examples": [
+      {
+        "en": "I am able to swim now.",
+        "cn": "我现在会游泳了。",
+        "sense": "能"
+      },
+      {
+        "en": "She is able to read chapter books.",
+        "cn": "她能读章节书了。",
+        "sense": "能"
+      },
+      {
+        "en": "We were able to fix the kite.",
+        "cn": "我们修好了风筝。",
+        "sense": "能"
+      }
+    ]
+  },
+  "lady": {
+    "examples": [
+      {
+        "en": "The lady helped us cross safely.",
+        "cn": "那位女士帮我们安全过马路。",
+        "sense": "女士"
+      },
+      {
+        "en": "A friendly lady sold us tulips.",
+        "cn": "一位友善的女士卖给我们郁金香。",
+        "sense": "女士"
+      },
+      {
+        "en": "That lady reads at the library.",
+        "cn": "那位女士在图书馆读书。",
+        "sense": "女士"
+      }
+    ]
+  },
+  "anymore": {
+    "examples": [
+      {
+        "en": "I do not stay up late anymore.",
+        "cn": "我不再熬夜了。",
+        "sense": "再"
+      },
+      {
+        "en": "We do not use that map anymore.",
+        "cn": "我们不再用那张地图了。",
+        "sense": "再"
+      },
+      {
+        "en": "It does not hurt anymore, thanks.",
+        "cn": "已经不疼了，谢谢。",
+        "sense": "再"
+      }
+    ]
+  },
+  "shot": {
+    "examples": [
+      {
+        "en": "He shot the ball into net.",
+        "cn": "他把球投进网里。",
+        "sense": "发射"
+      },
+      {
+        "en": "The photographer shot our class photo.",
+        "cn": "摄影师拍了我们的班照。",
+        "sense": "发射"
+      },
+      {
+        "en": "One lucky shot won the game.",
+        "cn": "一次幸运投篮赢了比赛。",
+        "sense": "发射"
+      }
+    ]
+  },
+  "reason": {
+    "examples": [
+      {
+        "en": "What is the reason for delay?",
+        "cn": "延误的原因是什么？",
+        "sense": "推断"
+      },
+      {
+        "en": "Give one reason you like math.",
+        "cn": "说一个你喜欢数学的理由。",
+        "sense": "推断"
+      },
+      {
+        "en": "There is no reason to panic.",
+        "cn": "没必要慌张。",
+        "sense": "推断"
+      }
+    ]
+  },
+  "trouble": {
+    "examples": [
+      {
+        "en": "We had trouble starting the stove.",
+        "cn": "我们启动炉子遇到了麻烦。",
+        "sense": "麻烦"
+      },
+      {
+        "en": "Tell an adult if trouble comes.",
+        "cn": "有麻烦就告诉大人。",
+        "sense": "麻烦"
+      },
+      {
+        "en": "Sharing helps avoid big trouble.",
+        "cn": "分享能避免大麻烦。",
+        "sense": "麻烦"
+      }
+    ]
+  },
+  "break": {
+    "examples": [
+      {
+        "en": "Do not break the thin glass jar.",
+        "cn": "别打破薄玻璃罐。",
+        "sense": "打破"
+      },
+      {
+        "en": "Let us break for a snack.",
+        "cn": "我们休息吃点心吧。",
+        "sense": "打破"
+      },
+      {
+        "en": "Waves break softly on the shore.",
+        "cn": "浪轻轻拍岸。",
+        "sense": "打破"
+      }
+    ]
+  },
+  "city": {
+    "examples": [
+      {
+        "en": "The city lights glow at dusk.",
+        "cn": "城市灯光在黄昏亮起。",
+        "sense": "城市"
+      },
+      {
+        "en": "We took a train to the city.",
+        "cn": "我们坐火车去城市。",
+        "sense": "城市"
+      },
+      {
+        "en": "Our city has a river festival.",
+        "cn": "我们城市有河流节。",
+        "sense": "城市"
+      }
+    ]
+  },
+  "town": {
+    "examples": [
+      {
+        "en": "Our town has one small cinema.",
+        "cn": "我们镇里有一家小电影院。",
+        "sense": "城镇"
+      },
+      {
+        "en": "Walk around the town square slowly.",
+        "cn": "慢慢绕镇广场走。",
+        "sense": "城镇"
+      },
+      {
+        "en": "The town bell rings at noon.",
+        "cn": "镇上的钟中午响。",
+        "sense": "城镇"
+      }
+    ]
+  },
+  "trust": {
+    "examples": [
+      {
+        "en": "I trust you to lock up.",
+        "cn": "我相信你会锁好门。",
+        "sense": "信任"
+      },
+      {
+        "en": "Build trust by keeping promises.",
+        "cn": "守承诺能建立信任。",
+        "sense": "信任"
+      },
+      {
+        "en": "Pets trust kind gentle hands.",
+        "cn": "宠物信任温柔的手。",
+        "sense": "信任"
+      }
+    ]
+  },
+  "office": {
+    "examples": [
+      {
+        "en": "Dad works in a bright office.",
+        "cn": "爸爸在明亮的办公室工作。",
+        "sense": "办公室"
+      },
+      {
+        "en": "The school office called my mom.",
+        "cn": "学校办公室给妈妈打了电话。",
+        "sense": "办公室"
+      },
+      {
+        "en": "Meet me at the doctor office.",
+        "cn": "在诊所门口见我。",
+        "sense": "办公室"
+      }
+    ]
+  },
+  "question": {
+    "examples": [
+      {
+        "en": "Raise your hand to ask question.",
+        "cn": "举手提问。",
+        "sense": "问题"
+      },
+      {
+        "en": "That question made us think hard.",
+        "cn": "那个问题让我们认真想。",
+        "sense": "问题"
+      },
+      {
+        "en": "Answer each question with full sentences.",
+        "cn": "用完整句子回答每个问题。",
+        "sense": "问题"
+      }
+    ]
+  },
+  "yours": {
+    "examples": [
+      {
+        "en": "Is this blue notebook yours?",
+        "cn": "这本蓝笔记本是你的吗？",
+        "sense": "你的"
+      },
+      {
+        "en": "The window seat is yours today.",
+        "cn": "今天靠窗座位是你的。",
+        "sense": "你的"
+      },
+      {
+        "en": "A friend of yours called earlier.",
+        "cn": "你的一个朋友早先来过电话。",
+        "sense": "你的"
+      }
+    ]
+  },
+  "welcome": {
+    "examples": [
+      {
+        "en": "You are welcome to join us.",
+        "cn": "欢迎你加入我们。",
+        "sense": "受欢迎的"
+      },
+      {
+        "en": "They gave a welcome speech today.",
+        "cn": "他们今天致了欢迎词。",
+        "sense": "受欢迎的"
+      },
+      {
+        "en": "Warm welcome signs hung at gate.",
+        "cn": "门口挂着欢迎标语。",
+        "sense": "受欢迎的"
+      }
+    ]
+  },
+  "high": {
+    "examples": [
+      {
+        "en": "The kite flew very high today.",
+        "cn": "风筝今天飞得很高。",
+        "sense": "高的"
+      },
+      {
+        "en": "Birds nested high in the pine.",
+        "cn": "鸟在高松树上筑巢。",
+        "sense": "高的"
+      },
+      {
+        "en": "Water rose high during the storm.",
+        "cn": "暴风雨时水位涨得很高。",
+        "sense": "高的"
+      }
+    ]
+  },
+  "couple": {
+    "examples": [
+      {
+        "en": "A couple of ducks swam by.",
+        "cn": "一对鸭子游过。",
+        "sense": "对"
+      },
+      {
+        "en": "They saved a couple more cookies.",
+        "cn": "他们又留了几块饼干。",
+        "sense": "对"
+      },
+      {
+        "en": "We waited a couple of minutes.",
+        "cn": "我们等了几分钟。",
+        "sense": "对"
+      }
+    ]
+  },
+  "half": {
+    "examples": [
+      {
+        "en": "Cut the melon in half carefully.",
+        "cn": "小心把瓜切成两半。",
+        "sense": "一半"
+      },
+      {
+        "en": "Half the class chose violin.",
+        "cn": "一半同学选了小提琴。",
+        "sense": "一半"
+      },
+      {
+        "en": "I ate half my sandwich already.",
+        "cn": "我已经吃了一半三明治。",
+        "sense": "一半"
+      }
+    ]
+  }
+}
