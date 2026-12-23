@@ -1,0 +1,1942 @@
+{
+  "success": {
+    "examples": [
+      {
+        "en": "Can you find the success?",
+        "cn": "你能找到成功，成就吗？",
+        "sense": "成功，成就"
+      },
+      {
+        "en": "I put the success away.",
+        "cn": "我把成功，成就收好了。",
+        "sense": "成功，成就"
+      },
+      {
+        "en": "We need a success.",
+        "cn": "我们需要一个成功，成就。",
+        "sense": "成功，成就"
+      }
+    ]
+  },
+  "wet": {
+    "examples": [
+      {
+        "en": "It looks wet.",
+        "cn": "它看起来很潮湿。",
+        "sense": "潮湿的"
+      },
+      {
+        "en": "Please share the wet.",
+        "cn": "请分享这个水分。",
+        "sense": "水分"
+      },
+      {
+        "en": "You are so wet.",
+        "cn": "你真下雨。",
+        "sense": "下雨的"
+      }
+    ]
+  },
+  "amount": {
+    "examples": [
+      {
+        "en": "We need an amount.",
+        "cn": "我们需要一个合计。",
+        "sense": "合计"
+      },
+      {
+        "en": "Look at the amount.",
+        "cn": "看看这个合计。",
+        "sense": "合计"
+      },
+      {
+        "en": "There is an amount here.",
+        "cn": "这里有一个合计。",
+        "sense": "合计"
+      }
+    ]
+  },
+  "manage": {
+    "examples": [
+      {
+        "en": "Can you manage with me?",
+        "cn": "你能和我一起管理吗？",
+        "sense": "管理"
+      },
+      {
+        "en": "Let's manage together.",
+        "cn": "我们一起管理吧。",
+        "sense": "管理"
+      },
+      {
+        "en": "She can manage well.",
+        "cn": "她很会管理。",
+        "sense": "管理"
+      }
+    ]
+  },
+  "safety": {
+    "examples": [
+      {
+        "en": "Mum bought a safety.",
+        "cn": "妈妈买了一个安全。",
+        "sense": "安全"
+      },
+      {
+        "en": "Can you find the safety?",
+        "cn": "你能找到安全吗？",
+        "sense": "安全"
+      },
+      {
+        "en": "I put the safety away.",
+        "cn": "我把安全收好了。",
+        "sense": "安全"
+      }
+    ]
+  },
+  "block": {
+    "examples": [
+      {
+        "en": "We need a block.",
+        "cn": "我们需要一个阻碍。",
+        "sense": "阻碍"
+      },
+      {
+        "en": "Look at the block.",
+        "cn": "看看这个阻碍。",
+        "sense": "阻碍"
+      },
+      {
+        "en": "There is a block here.",
+        "cn": "这里有一个阻碍。",
+        "sense": "阻碍"
+      }
+    ]
+  },
+  "fancy": {
+    "examples": [
+      {
+        "en": "Can you find the fancy?",
+        "cn": "你能找到幻想吗？",
+        "sense": "幻想"
+      },
+      {
+        "en": "I put the fancy away.",
+        "cn": "我把幻想收好了。",
+        "sense": "幻想"
+      },
+      {
+        "en": "We need a fancy.",
+        "cn": "我们需要一个幻想。",
+        "sense": "幻想"
+      }
+    ]
+  },
+  "chef": {
+    "examples": [
+      {
+        "en": "The chef is on the table.",
+        "cn": "厨师，大师傅在桌子上。",
+        "sense": "厨师，大师傅"
+      },
+      {
+        "en": "Mum bought a chef.",
+        "cn": "妈妈买了一个厨师，大师傅。",
+        "sense": "厨师，大师傅"
+      },
+      {
+        "en": "Can you find the chef?",
+        "cn": "你能找到厨师，大师傅吗？",
+        "sense": "厨师，大师傅"
+      }
+    ]
+  },
+  "dig": {
+    "examples": [
+      {
+        "en": "Let's dig together.",
+        "cn": "我们一起挖，掘吧。",
+        "sense": "挖，掘"
+      },
+      {
+        "en": "She can dig well.",
+        "cn": "她很会挖，掘。",
+        "sense": "挖，掘"
+      },
+      {
+        "en": "We dig at school.",
+        "cn": "我们在学校挖，掘。",
+        "sense": "挖，掘"
+      }
+    ]
+  },
+  "chest": {
+    "examples": [
+      {
+        "en": "We need a chest.",
+        "cn": "我们需要一个胸，胸部。",
+        "sense": "胸，胸部"
+      },
+      {
+        "en": "Look at the chest.",
+        "cn": "看看这个胸，胸部。",
+        "sense": "胸，胸部"
+      },
+      {
+        "en": "There is a chest here.",
+        "cn": "这里有一个胸，胸部。",
+        "sense": "胸，胸部"
+      }
+    ]
+  },
+  "trade": {
+    "examples": [
+      {
+        "en": "Please pass the trade.",
+        "cn": "请把贸易，交易递给我。",
+        "sense": "贸易，交易"
+      },
+      {
+        "en": "The trade is on the table.",
+        "cn": "贸易，交易在桌子上。",
+        "sense": "贸易，交易"
+      },
+      {
+        "en": "Can you find the trade?",
+        "cn": "你能找到信风吗？",
+        "sense": "信风"
+      },
+      {
+        "en": "I put the trade away.",
+        "cn": "我把信风收好了。",
+        "sense": "信风"
+      }
+    ]
+  },
+  "journey": {
+    "examples": [
+      {
+        "en": "We need a journey.",
+        "cn": "我们需要一个旅行。",
+        "sense": "旅行"
+      },
+      {
+        "en": "Look at the journey.",
+        "cn": "看看这个旅行。",
+        "sense": "旅行"
+      },
+      {
+        "en": "There is a journey here.",
+        "cn": "这里有一个旅行。",
+        "sense": "旅行"
+      }
+    ]
+  },
+  "stomach": {
+    "examples": [
+      {
+        "en": "We need a stomach.",
+        "cn": "我们需要一个胃。",
+        "sense": "胃"
+      },
+      {
+        "en": "Look at the stomach.",
+        "cn": "看看这个胃。",
+        "sense": "胃"
+      },
+      {
+        "en": "I stomach every day.",
+        "cn": "我每天都吃下。",
+        "sense": "吃下"
+      },
+      {
+        "en": "Can you stomach with me?",
+        "cn": "你能和我一起吃下吗？",
+        "sense": "吃下"
+      }
+    ]
+  },
+  "divorce": {
+    "examples": [
+      {
+        "en": "Mum bought a divorce.",
+        "cn": "妈妈买了一个离婚。",
+        "sense": "离婚"
+      },
+      {
+        "en": "Can you find the divorce?",
+        "cn": "你能找到离婚吗？",
+        "sense": "离婚"
+      },
+      {
+        "en": "I put the divorce away.",
+        "cn": "我把离婚收好了。",
+        "sense": "离婚"
+      }
+    ]
+  },
+  "funeral": {
+    "examples": [
+      {
+        "en": "We need a funeral.",
+        "cn": "我们需要一个葬礼。",
+        "sense": "葬礼"
+      },
+      {
+        "en": "Look at the funeral.",
+        "cn": "看看这个葬礼。",
+        "sense": "葬礼"
+      },
+      {
+        "en": "There is a funeral here.",
+        "cn": "这里有一个葬礼。",
+        "sense": "葬礼"
+      }
+    ]
+  },
+  "football": {
+    "examples": [
+      {
+        "en": "Look at the football.",
+        "cn": "看看这个足球，橄榄球。",
+        "sense": "足球，橄榄球"
+      },
+      {
+        "en": "There is a football here.",
+        "cn": "这里有一个足球，橄榄球。",
+        "sense": "足球，橄榄球"
+      },
+      {
+        "en": "Please pass the football.",
+        "cn": "请把足球，橄榄球递给我。",
+        "sense": "足球，橄榄球"
+      }
+    ]
+  },
+  "reality": {
+    "examples": [
+      {
+        "en": "We need a reality.",
+        "cn": "我们需要一个现实。",
+        "sense": "现实"
+      },
+      {
+        "en": "Look at the reality.",
+        "cn": "看看这个现实。",
+        "sense": "现实"
+      },
+      {
+        "en": "There is a reality here.",
+        "cn": "这里有一个现实。",
+        "sense": "现实"
+      }
+    ]
+  },
+  "theory": {
+    "examples": [
+      {
+        "en": "The theory is on the table.",
+        "cn": "理论在桌子上。",
+        "sense": "理论"
+      },
+      {
+        "en": "Mum bought a theory.",
+        "cn": "妈妈买了一个理论。",
+        "sense": "理论"
+      },
+      {
+        "en": "She can theory well.",
+        "cn": "她很会学说。",
+        "sense": "学说"
+      },
+      {
+        "en": "We theory at school.",
+        "cn": "我们在学校学说。",
+        "sense": "学说"
+      }
+    ]
+  },
+  "gate": {
+    "examples": [
+      {
+        "en": "Please pass the gate.",
+        "cn": "请把大门递给我。",
+        "sense": "大门"
+      },
+      {
+        "en": "I gate every day.",
+        "cn": "我每天都装门于。",
+        "sense": "装门于"
+      },
+      {
+        "en": "Look at the gate.",
+        "cn": "看看这个门; 栅。",
+        "sense": "门; 栅"
+      }
+    ]
+  },
+  "spread": {
+    "examples": [
+      {
+        "en": "The spread is on the table.",
+        "cn": "展开，伸开在桌子上。",
+        "sense": "展开，伸开"
+      },
+      {
+        "en": "Mum bought a spread.",
+        "cn": "妈妈买了一个展开，伸开。",
+        "sense": "展开，伸开"
+      },
+      {
+        "en": "Can you find the spread?",
+        "cn": "你能找到展开，伸开吗？",
+        "sense": "展开，伸开"
+      }
+    ]
+  },
+  "japanese": {
+    "examples": [
+      {
+        "en": "It looks japanese.",
+        "cn": "它看起来很日本。",
+        "sense": "日本的"
+      },
+      {
+        "en": "You are so japanese.",
+        "cn": "你真日本。",
+        "sense": "日本的"
+      },
+      {
+        "en": "What a japanese day!",
+        "cn": "多么日本的一天啊！",
+        "sense": "日本的"
+      }
+    ]
+  },
+  "sudden": {
+    "examples": [
+      {
+        "en": "It looks sudden.",
+        "cn": "它看起来很突然的，意外。",
+        "sense": "突然的，意外的"
+      },
+      {
+        "en": "You are so sudden.",
+        "cn": "你真突然的，意外。",
+        "sense": "突然的，意外的"
+      },
+      {
+        "en": "What a sudden day!",
+        "cn": "多么突然的，意外的一天啊！",
+        "sense": "突然的，意外的"
+      }
+    ]
+  },
+  "coat": {
+    "examples": [
+      {
+        "en": "Mum bought a coat.",
+        "cn": "妈妈买了一个大衣。",
+        "sense": "大衣"
+      },
+      {
+        "en": "Can you find the coat?",
+        "cn": "你能找到大衣吗？",
+        "sense": "大衣"
+      },
+      {
+        "en": "I put the coat away.",
+        "cn": "我把大衣收好了。",
+        "sense": "大衣"
+      }
+    ]
+  },
+  "spring": {
+    "examples": [
+      {
+        "en": "Flowers grow in spring.",
+        "cn": "春天花儿开放。",
+        "sense": "春天"
+      },
+      {
+        "en": "Water comes from a spring.",
+        "cn": "水来自泉眼。",
+        "sense": "泉"
+      }
+    ]
+  },
+  "page": {
+    "examples": [
+      {
+        "en": "We need a page.",
+        "cn": "我们需要一个页。",
+        "sense": "页"
+      },
+      {
+        "en": "Look at the page.",
+        "cn": "看看这个页。",
+        "sense": "页"
+      },
+      {
+        "en": "There is a page here.",
+        "cn": "这里有一个页。",
+        "sense": "页"
+      }
+    ]
+  },
+  "castle": {
+    "examples": [
+      {
+        "en": "There is a castle here.",
+        "cn": "这里有一个城堡。",
+        "sense": "城堡"
+      },
+      {
+        "en": "Please pass the castle.",
+        "cn": "请把城堡递给我。",
+        "sense": "城堡"
+      },
+      {
+        "en": "Mum bought a castle.",
+        "cn": "妈妈买了一个象棋中的车。",
+        "sense": "象棋中的车"
+      },
+      {
+        "en": "Can you find the castle?",
+        "cn": "你能找到象棋中的车吗？",
+        "sense": "象棋中的车"
+      }
+    ]
+  },
+  "storm": {
+    "examples": [
+      {
+        "en": "Can you find the storm?",
+        "cn": "你能找到暴风雨吗？",
+        "sense": "暴风雨"
+      },
+      {
+        "en": "Look at the storm.",
+        "cn": "看看这个风波。",
+        "sense": "风波"
+      },
+      {
+        "en": "Can you storm with me?",
+        "cn": "你能和我一起起风吗？",
+        "sense": "起风"
+      }
+    ]
+  },
+  "personally": {
+    "examples": [
+      {
+        "en": "She runs personally.",
+        "cn": "她跑得亲自地。",
+        "sense": "亲自地"
+      },
+      {
+        "en": "I can do it personally.",
+        "cn": "我可以亲自地做。",
+        "sense": "亲自地"
+      },
+      {
+        "en": "Walk personally, please.",
+        "cn": "请亲自地走。",
+        "sense": "亲自地"
+      }
+    ]
+  },
+  "artist": {
+    "examples": [
+      {
+        "en": "We artist at school.",
+        "cn": "我们在学校艺术家， 画家。",
+        "sense": "艺术家， 画家"
+      },
+      {
+        "en": "I artist every day.",
+        "cn": "我每天都艺术家， 画家。",
+        "sense": "艺术家， 画家"
+      },
+      {
+        "en": "Can you artist with me?",
+        "cn": "你能和我一起艺术家， 画家吗？",
+        "sense": "艺术家， 画家"
+      }
+    ]
+  },
+  "hill": {
+    "examples": [
+      {
+        "en": "Please pass the hill.",
+        "cn": "请把小山递给我。",
+        "sense": "小山"
+      },
+      {
+        "en": "The hill is on the table.",
+        "cn": "小山在桌子上。",
+        "sense": "小山"
+      },
+      {
+        "en": "Mum bought a hill.",
+        "cn": "妈妈买了一个小山。",
+        "sense": "小山"
+      }
+    ]
+  },
+  "permission": {
+    "examples": [
+      {
+        "en": "We need a permission.",
+        "cn": "我们需要一个许可， 允许。",
+        "sense": "许可， 允许"
+      },
+      {
+        "en": "Look at the permission.",
+        "cn": "看看这个许可， 允许。",
+        "sense": "许可， 允许"
+      },
+      {
+        "en": "There is a permission here.",
+        "cn": "这里有一个许可， 允许。",
+        "sense": "许可， 允许"
+      }
+    ]
+  },
+  "expensive": {
+    "examples": [
+      {
+        "en": "She feels expensive today.",
+        "cn": "她今天觉得贵。",
+        "sense": "贵的"
+      },
+      {
+        "en": "It looks expensive.",
+        "cn": "它看起来很贵。",
+        "sense": "贵的"
+      },
+      {
+        "en": "You are so expensive.",
+        "cn": "你真贵。",
+        "sense": "贵的"
+      }
+    ]
+  },
+  "forest": {
+    "examples": [
+      {
+        "en": "We need a forest.",
+        "cn": "我们需要一个森林。",
+        "sense": "森林"
+      },
+      {
+        "en": "Look at the forest.",
+        "cn": "看看这个森林。",
+        "sense": "森林"
+      },
+      {
+        "en": "We forest at school.",
+        "cn": "我们在学校植树于。",
+        "sense": "植树于"
+      },
+      {
+        "en": "I forest every day.",
+        "cn": "我每天都植树于。",
+        "sense": "植树于"
+      }
+    ]
+  },
+  "regret": {
+    "examples": [
+      {
+        "en": "We need a regret.",
+        "cn": "我们需要一个遗憾。",
+        "sense": "遗憾"
+      },
+      {
+        "en": "Look at the regret.",
+        "cn": "看看这个遗憾。",
+        "sense": "遗憾"
+      },
+      {
+        "en": "There is a regret here.",
+        "cn": "这里有一个遗憾。",
+        "sense": "遗憾"
+      }
+    ]
+  },
+  "lesson": {
+    "examples": [
+      {
+        "en": "Look at the lesson.",
+        "cn": "看看这个课。",
+        "sense": "课"
+      },
+      {
+        "en": "There is a lesson here.",
+        "cn": "这里有一个课。",
+        "sense": "课"
+      },
+      {
+        "en": "Please pass the lesson.",
+        "cn": "请把课递给我。",
+        "sense": "课"
+      }
+    ]
+  },
+  "subject": {
+    "examples": [
+      {
+        "en": "I put the subject away.",
+        "cn": "我把主题收好了。",
+        "sense": "主题"
+      },
+      {
+        "en": "We need a subject.",
+        "cn": "我们需要一个主题。",
+        "sense": "主题"
+      },
+      {
+        "en": "Look at the subject.",
+        "cn": "看看这个主题。",
+        "sense": "主题"
+      }
+    ]
+  },
+  "legal": {
+    "examples": [
+      {
+        "en": "You are so legal.",
+        "cn": "你真法律。",
+        "sense": "法律的"
+      },
+      {
+        "en": "What a legal day!",
+        "cn": "多么法律的一天啊！",
+        "sense": "法律的"
+      },
+      {
+        "en": "My bag is legal.",
+        "cn": "我的包很法律。",
+        "sense": "法律的"
+      }
+    ]
+  },
+  "ill": {
+    "examples": [
+      {
+        "en": "Can you find the ill?",
+        "cn": "你能找到有病吗？",
+        "sense": "有病"
+      },
+      {
+        "en": "I put the ill away.",
+        "cn": "我把有病收好了。",
+        "sense": "有病"
+      },
+      {
+        "en": "We need an ill.",
+        "cn": "我们需要一个有病。",
+        "sense": "有病"
+      }
+    ]
+  },
+  "owner": {
+    "examples": [
+      {
+        "en": "There is an owner here.",
+        "cn": "这里有一个所有者。",
+        "sense": "所有者"
+      },
+      {
+        "en": "Please pass the owner.",
+        "cn": "请把所有者递给我。",
+        "sense": "所有者"
+      },
+      {
+        "en": "The owner is on the table.",
+        "cn": "所有者在桌子上。",
+        "sense": "所有者"
+      }
+    ]
+  },
+  "loss": {
+    "examples": [
+      {
+        "en": "We need a loss.",
+        "cn": "我们需要一个减少。",
+        "sense": "减少"
+      },
+      {
+        "en": "Look at the loss.",
+        "cn": "看看这个减少。",
+        "sense": "减少"
+      },
+      {
+        "en": "There is a loss here.",
+        "cn": "这里有一个减少。",
+        "sense": "减少"
+      }
+    ]
+  },
+  "secretary": {
+    "examples": [
+      {
+        "en": "There is a secretary here.",
+        "cn": "这里有一个秘书。",
+        "sense": "秘书"
+      },
+      {
+        "en": "Please pass the secretary.",
+        "cn": "请把秘书递给我。",
+        "sense": "秘书"
+      },
+      {
+        "en": "The secretary is on the table.",
+        "cn": "秘书在桌子上。",
+        "sense": "秘书"
+      }
+    ]
+  },
+  "likely": {
+    "examples": [
+      {
+        "en": "What a likely day!",
+        "cn": "多么很可能的一天啊！",
+        "sense": "很可能的"
+      },
+      {
+        "en": "My bag is likely.",
+        "cn": "我的包很很可能。",
+        "sense": "很可能的"
+      },
+      {
+        "en": "It looks likely.",
+        "cn": "它看起来很有可能。",
+        "sense": "有可能的"
+      },
+      {
+        "en": "You are so likely.",
+        "cn": "你真有可能。",
+        "sense": "有可能的"
+      }
+    ]
+  },
+  "rent": {
+    "examples": [
+      {
+        "en": "Can you find the rent?",
+        "cn": "你能找到租借，租用吗？",
+        "sense": "租借，租用"
+      },
+      {
+        "en": "I put the rent away.",
+        "cn": "我把租借，租用收好了。",
+        "sense": "租借，租用"
+      },
+      {
+        "en": "We need a rent.",
+        "cn": "我们需要一个租借，租用。",
+        "sense": "租借，租用"
+      }
+    ]
+  },
+  "connection": {
+    "examples": [
+      {
+        "en": "I put the connection away.",
+        "cn": "我把连接收好了。",
+        "sense": "连接"
+      },
+      {
+        "en": "We need a connection.",
+        "cn": "我们需要一个连接。",
+        "sense": "连接"
+      },
+      {
+        "en": "Look at the connection.",
+        "cn": "看看这个连接。",
+        "sense": "连接"
+      }
+    ]
+  },
+  "assistant": {
+    "examples": [
+      {
+        "en": "My bag is assistant.",
+        "cn": "我的包很助理的， 辅助。",
+        "sense": "助理的， 辅助的"
+      },
+      {
+        "en": "She feels assistant today.",
+        "cn": "她今天觉得助理的， 辅助。",
+        "sense": "助理的， 辅助的"
+      },
+      {
+        "en": "Touch your assistant.",
+        "cn": "摸摸你的助手。",
+        "sense": "助手"
+      },
+      {
+        "en": "I hurt my assistant.",
+        "cn": "我伤到了助手。",
+        "sense": "助手"
+      }
+    ]
+  },
+  "painting": {
+    "examples": [
+      {
+        "en": "Can you painting with me?",
+        "cn": "你能和我一起绘画吗？",
+        "sense": "绘画"
+      },
+      {
+        "en": "Let's painting together.",
+        "cn": "我们一起绘画吧。",
+        "sense": "绘画"
+      },
+      {
+        "en": "She can painting well.",
+        "cn": "她很会绘画。",
+        "sense": "绘画"
+      }
+    ]
+  },
+  "rush": {
+    "examples": [
+      {
+        "en": "Look at the rush.",
+        "cn": "看看这个冲进。",
+        "sense": "冲进"
+      },
+      {
+        "en": "There is a rush here.",
+        "cn": "这里有一个冲进。",
+        "sense": "冲进"
+      },
+      {
+        "en": "The rush is on the table.",
+        "cn": "灯心草在桌子上。",
+        "sense": "灯心草"
+      },
+      {
+        "en": "Mum bought a rush.",
+        "cn": "妈妈买了一个灯心草。",
+        "sense": "灯心草"
+      }
+    ]
+  },
+  "foreign": {
+    "examples": [
+      {
+        "en": "You are so foreign.",
+        "cn": "你真外国。",
+        "sense": "外国的"
+      },
+      {
+        "en": "What a foreign day!",
+        "cn": "多么外国的一天啊！",
+        "sense": "外国的"
+      },
+      {
+        "en": "My bag is foreign.",
+        "cn": "我的包很外国。",
+        "sense": "外国的"
+      }
+    ]
+  },
+  "rough": {
+    "examples": [
+      {
+        "en": "She feels rough today.",
+        "cn": "她今天觉得粗糙。",
+        "sense": "粗糙的"
+      },
+      {
+        "en": "Can you find the rough?",
+        "cn": "你能找到草图吗？",
+        "sense": "草图"
+      },
+      {
+        "en": "I rough every day.",
+        "cn": "我每天都草拟。",
+        "sense": "草拟"
+      }
+    ]
+  },
+  "century": {
+    "examples": [
+      {
+        "en": "There is a century here.",
+        "cn": "这里有一个世纪，百年。",
+        "sense": "世纪，百年"
+      },
+      {
+        "en": "Please pass the century.",
+        "cn": "请把世纪，百年递给我。",
+        "sense": "世纪，百年"
+      },
+      {
+        "en": "The century is on the table.",
+        "cn": "世纪，百年在桌子上。",
+        "sense": "世纪，百年"
+      }
+    ]
+  },
+  "pair": {
+    "examples": [
+      {
+        "en": "The pair is on the table.",
+        "cn": "一对，一双，一副在桌子上。",
+        "sense": "一对，一双，一副"
+      },
+      {
+        "en": "Mum bought a pair.",
+        "cn": "妈妈买了一个一对，一双，一副。",
+        "sense": "一对，一双，一副"
+      },
+      {
+        "en": "Can you find the pair?",
+        "cn": "你能找到一对，一双，一副吗？",
+        "sense": "一对，一双，一副"
+      }
+    ]
+  },
+  "pocket": {
+    "examples": [
+      {
+        "en": "There is a pocket here.",
+        "cn": "这里有一个口袋。",
+        "sense": "口袋"
+      },
+      {
+        "en": "Please pass the pocket.",
+        "cn": "请把口袋递给我。",
+        "sense": "口袋"
+      },
+      {
+        "en": "The pocket is on the table.",
+        "cn": "口袋在桌子上。",
+        "sense": "口袋"
+      }
+    ]
+  },
+  "farm": {
+    "examples": [
+      {
+        "en": "Let's visit the farm.",
+        "cn": "我们去看看农场吧。",
+        "sense": "农场"
+      },
+      {
+        "en": "We go to the farm.",
+        "cn": "我们去农场。",
+        "sense": "农场"
+      },
+      {
+        "en": "I am at the farm.",
+        "cn": "我在农场。",
+        "sense": "农场"
+      }
+    ]
+  },
+  "bike": {
+    "examples": [
+      {
+        "en": "Can you find the bike?",
+        "cn": "你能找到自行车吗？",
+        "sense": "自行车"
+      },
+      {
+        "en": "I put the bike away.",
+        "cn": "我把自行车收好了。",
+        "sense": "自行车"
+      },
+      {
+        "en": "We need a bike.",
+        "cn": "我们需要一个自行车。",
+        "sense": "自行车"
+      }
+    ]
+  },
+  "obvious": {
+    "examples": [
+      {
+        "en": "It looks obvious.",
+        "cn": "它看起来很明显。",
+        "sense": "明显的"
+      },
+      {
+        "en": "You are so obvious.",
+        "cn": "你真明显。",
+        "sense": "明显的"
+      },
+      {
+        "en": "What a obvious day!",
+        "cn": "多么明显的一天啊！",
+        "sense": "明显的"
+      }
+    ]
+  },
+  "professional": {
+    "examples": [
+      {
+        "en": "She feels professional today.",
+        "cn": "她今天觉得职业。",
+        "sense": "职业的"
+      },
+      {
+        "en": "It looks professional.",
+        "cn": "它看起来很职业。",
+        "sense": "职业的"
+      },
+      {
+        "en": "You are so professional.",
+        "cn": "你真职业。",
+        "sense": "职业的"
+      }
+    ]
+  },
+  "goodness": {
+    "examples": [
+      {
+        "en": "Please pass the goodness.",
+        "cn": "请把int. 天哪递给我。",
+        "sense": "int. 天哪"
+      },
+      {
+        "en": "The goodness is on the table.",
+        "cn": "int. 天哪在桌子上。",
+        "sense": "int. 天哪"
+      },
+      {
+        "en": "Mum bought a goodness.",
+        "cn": "妈妈买了一个int. 天哪。",
+        "sense": "int. 天哪"
+      }
+    ]
+  },
+  "university": {
+    "examples": [
+      {
+        "en": "There is an university here.",
+        "cn": "这里有一个大学。",
+        "sense": "大学"
+      },
+      {
+        "en": "Please pass the university.",
+        "cn": "请把大学递给我。",
+        "sense": "大学"
+      },
+      {
+        "en": "The university is on the table.",
+        "cn": "大学在桌子上。",
+        "sense": "大学"
+      }
+    ]
+  },
+  "europe": {
+    "examples": [
+      {
+        "en": "Look at the europe.",
+        "cn": "看看这个欧洲。",
+        "sense": "欧洲"
+      },
+      {
+        "en": "There is an europe here.",
+        "cn": "这里有一个欧洲。",
+        "sense": "欧洲"
+      },
+      {
+        "en": "Please pass the europe.",
+        "cn": "请把欧洲递给我。",
+        "sense": "欧洲"
+      }
+    ]
+  },
+  "ruin": {
+    "examples": [
+      {
+        "en": "Mum bought a ruin.",
+        "cn": "妈妈买了一个废墟。",
+        "sense": "废墟"
+      },
+      {
+        "en": "Can you find the ruin?",
+        "cn": "你能找到废墟吗？",
+        "sense": "废墟"
+      },
+      {
+        "en": "I put the ruin away.",
+        "cn": "我把废墟收好了。",
+        "sense": "废墟"
+      }
+    ]
+  },
+  "winter": {
+    "examples": [
+      {
+        "en": "Mum bought a winter.",
+        "cn": "妈妈买了一个冬天。",
+        "sense": "冬天"
+      },
+      {
+        "en": "Can you find the winter?",
+        "cn": "你能找到冬天吗？",
+        "sense": "冬天"
+      },
+      {
+        "en": "I put the winter away.",
+        "cn": "我把冬天收好了。",
+        "sense": "冬天"
+      }
+    ]
+  },
+  "tongue": {
+    "examples": [
+      {
+        "en": "I hurt my tongue.",
+        "cn": "我伤到了舌头。",
+        "sense": "舌头"
+      },
+      {
+        "en": "Wash your tongue.",
+        "cn": "洗洗你的舌头。",
+        "sense": "舌头"
+      },
+      {
+        "en": "Please pass the tongue.",
+        "cn": "请把语言能力递给我。",
+        "sense": "语言能力"
+      },
+      {
+        "en": "The tongue is on the table.",
+        "cn": "语言能力在桌子上。",
+        "sense": "语言能力"
+      }
+    ]
+  },
+  "cancer": {
+    "examples": [
+      {
+        "en": "Can you find the cancer?",
+        "cn": "你能找到癌症吗？",
+        "sense": "癌症"
+      },
+      {
+        "en": "I put the cancer away.",
+        "cn": "我把癌症收好了。",
+        "sense": "癌症"
+      },
+      {
+        "en": "We need a cancer.",
+        "cn": "我们需要一个癌症。",
+        "sense": "癌症"
+      }
+    ]
+  },
+  "ocean": {
+    "examples": [
+      {
+        "en": "Can you find the ocean?",
+        "cn": "你能找到洋， 海洋吗？",
+        "sense": "洋， 海洋"
+      },
+      {
+        "en": "I put the ocean away.",
+        "cn": "我把洋， 海洋收好了。",
+        "sense": "洋， 海洋"
+      },
+      {
+        "en": "We need an ocean.",
+        "cn": "我们需要一个洋， 海洋。",
+        "sense": "洋， 海洋"
+      }
+    ]
+  },
+  "tour": {
+    "examples": [
+      {
+        "en": "The tour is on the table.",
+        "cn": "n&在桌子上。",
+        "sense": "n&"
+      },
+      {
+        "en": "Mum bought a tour.",
+        "cn": "妈妈买了一个n&。",
+        "sense": "n&"
+      },
+      {
+        "en": "I tour every day.",
+        "cn": "我每天都观光。",
+        "sense": "观光"
+      },
+      {
+        "en": "Can you tour with me?",
+        "cn": "你能和我一起观光吗？",
+        "sense": "观光"
+      }
+    ]
+  },
+  "competition": {
+    "examples": [
+      {
+        "en": "There is a competition here.",
+        "cn": "这里有一个竞争。",
+        "sense": "竞争"
+      },
+      {
+        "en": "Please pass the competition.",
+        "cn": "请把竞争递给我。",
+        "sense": "竞争"
+      },
+      {
+        "en": "The competition is on the table.",
+        "cn": "竞争在桌子上。",
+        "sense": "竞争"
+      }
+    ]
+  },
+  "boring": {
+    "examples": [
+      {
+        "en": "She feels boring today.",
+        "cn": "她今天觉得无聊。",
+        "sense": "无聊的"
+      },
+      {
+        "en": "It looks boring.",
+        "cn": "它看起来很无聊。",
+        "sense": "无聊的"
+      },
+      {
+        "en": "You are so boring.",
+        "cn": "你真无聊。",
+        "sense": "无聊的"
+      }
+    ]
+  },
+  "plant": {
+    "examples": [
+      {
+        "en": "This plant is green.",
+        "cn": "这株植物是绿色的。",
+        "sense": "植物"
+      },
+      {
+        "en": "We plant seeds in spring.",
+        "cn": "我们春天播种。",
+        "sense": "种植"
+      }
+    ]
+  },
+  "bless": {
+    "examples": [
+      {
+        "en": "She can bless well.",
+        "cn": "她很会祝福。",
+        "sense": "祝福"
+      },
+      {
+        "en": "We bless at school.",
+        "cn": "我们在学校祝福。",
+        "sense": "祝福"
+      },
+      {
+        "en": "I bless every day.",
+        "cn": "我每天都祝福。",
+        "sense": "祝福"
+      }
+    ]
+  },
+  "warning": {
+    "examples": [
+      {
+        "en": "Look at the warning.",
+        "cn": "看看这个警告。",
+        "sense": "警告"
+      },
+      {
+        "en": "There is a warning here.",
+        "cn": "这里有一个警告。",
+        "sense": "警告"
+      },
+      {
+        "en": "Please pass the warning.",
+        "cn": "请把警告递给我。",
+        "sense": "警告"
+      }
+    ]
+  },
+  "crash": {
+    "examples": [
+      {
+        "en": "Mum bought a crash.",
+        "cn": "妈妈买了一个撞碎。",
+        "sense": "撞碎"
+      },
+      {
+        "en": "Can you find the crash?",
+        "cn": "你能找到撞碎吗？",
+        "sense": "撞碎"
+      },
+      {
+        "en": "I put the crash away.",
+        "cn": "我把撞碎收好了。",
+        "sense": "撞碎"
+      }
+    ]
+  },
+  "silver": {
+    "examples": [
+      {
+        "en": "There is a silver here.",
+        "cn": "这里有一个镀银。",
+        "sense": "镀银"
+      },
+      {
+        "en": "Please pass the silver.",
+        "cn": "请把镀银递给我。",
+        "sense": "镀银"
+      },
+      {
+        "en": "The silver is on the table.",
+        "cn": "镀银在桌子上。",
+        "sense": "镀银"
+      }
+    ]
+  },
+  "defense": {
+    "examples": [
+      {
+        "en": "Can you find the defense?",
+        "cn": "你能找到防卫，防护吗？",
+        "sense": "防卫，防护"
+      },
+      {
+        "en": "I put the defense away.",
+        "cn": "我把防卫，防护收好了。",
+        "sense": "防卫，防护"
+      },
+      {
+        "en": "We need a defense.",
+        "cn": "我们需要一个防卫，防护。",
+        "sense": "防卫，防护"
+      }
+    ]
+  },
+  "toilet": {
+    "examples": [
+      {
+        "en": "The toilet is on the table.",
+        "cn": "厕所，盥洗室在桌子上。",
+        "sense": "厕所，盥洗室"
+      },
+      {
+        "en": "Mum bought a toilet.",
+        "cn": "妈妈买了一个厕所，盥洗室。",
+        "sense": "厕所，盥洗室"
+      },
+      {
+        "en": "Can you find the toilet?",
+        "cn": "你能找到厕所，盥洗室吗？",
+        "sense": "厕所，盥洗室"
+      }
+    ]
+  },
+  "event": {
+    "examples": [
+      {
+        "en": "Look at the event.",
+        "cn": "看看这个事件，大事。",
+        "sense": "事件，大事"
+      },
+      {
+        "en": "There is an event here.",
+        "cn": "这里有一个事件，大事。",
+        "sense": "事件，大事"
+      },
+      {
+        "en": "Please pass the event.",
+        "cn": "请把事件，大事递给我。",
+        "sense": "事件，大事"
+      }
+    ]
+  },
+  "shape": {
+    "examples": [
+      {
+        "en": "A ball is a round shape.",
+        "cn": "球是圆形。",
+        "sense": "形状"
+      },
+      {
+        "en": "Shape the clay carefully.",
+        "cn": "小心地塑形黏土。",
+        "sense": "塑造"
+      }
+    ]
+  },
+  "royal": {
+    "examples": [
+      {
+        "en": "She feels royal today.",
+        "cn": "她今天觉得皇家。",
+        "sense": "皇家的"
+      },
+      {
+        "en": "It looks royal.",
+        "cn": "它看起来很皇家。",
+        "sense": "皇家的"
+      },
+      {
+        "en": "You are so royal.",
+        "cn": "你真皇家。",
+        "sense": "皇家的"
+      }
+    ]
+  },
+  "cheap": {
+    "examples": [
+      {
+        "en": "My bag is cheap.",
+        "cn": "我的包很便宜。",
+        "sense": "便宜的"
+      },
+      {
+        "en": "She feels cheap today.",
+        "cn": "她今天觉得便宜。",
+        "sense": "便宜的"
+      },
+      {
+        "en": "It looks cheap.",
+        "cn": "它看起来很便宜。",
+        "sense": "便宜的"
+      }
+    ]
+  },
+  "downstairs": {
+    "examples": [
+      {
+        "en": "Mum bought a downstairs.",
+        "cn": "妈妈买了一个在楼下。",
+        "sense": "在楼下"
+      },
+      {
+        "en": "Can you find the downstairs?",
+        "cn": "你能找到在楼下吗？",
+        "sense": "在楼下"
+      },
+      {
+        "en": "I put the downstairs away.",
+        "cn": "我把在楼下收好了。",
+        "sense": "在楼下"
+      }
+    ]
+  },
+  "invite": {
+    "examples": [
+      {
+        "en": "Let's invite together.",
+        "cn": "我们一起邀请，招待吧。",
+        "sense": "邀请，招待"
+      },
+      {
+        "en": "She can invite well.",
+        "cn": "她很会邀请，招待。",
+        "sense": "邀请，招待"
+      },
+      {
+        "en": "We invite at school.",
+        "cn": "我们在学校邀请，招待。",
+        "sense": "邀请，招待"
+      }
+    ]
+  },
+  "fortune": {
+    "examples": [
+      {
+        "en": "I put the fortune away.",
+        "cn": "我把财富收好了。",
+        "sense": "财富"
+      },
+      {
+        "en": "We need a fortune.",
+        "cn": "我们需要一个财富。",
+        "sense": "财富"
+      },
+      {
+        "en": "Look at the fortune.",
+        "cn": "看看这个财富。",
+        "sense": "财富"
+      }
+    ]
+  },
+  "avoid": {
+    "examples": [
+      {
+        "en": "Can you avoid with me?",
+        "cn": "你能和我一起避免吗？",
+        "sense": "避免"
+      },
+      {
+        "en": "Let's avoid together.",
+        "cn": "我们一起避免吧。",
+        "sense": "避免"
+      },
+      {
+        "en": "She can avoid well.",
+        "cn": "她很会避免。",
+        "sense": "避免"
+      }
+    ]
+  },
+  "familiar": {
+    "examples": [
+      {
+        "en": "My bag is familiar.",
+        "cn": "我的包很熟悉。",
+        "sense": "熟悉的"
+      },
+      {
+        "en": "She feels familiar today.",
+        "cn": "她今天觉得熟悉。",
+        "sense": "熟悉的"
+      },
+      {
+        "en": "It looks familiar.",
+        "cn": "它看起来很熟悉。",
+        "sense": "熟悉的"
+      }
+    ]
+  },
+  "telephone": {
+    "examples": [
+      {
+        "en": "The telephone is on the table.",
+        "cn": "电话在桌子上。",
+        "sense": "电话"
+      },
+      {
+        "en": "Mum bought a telephone.",
+        "cn": "妈妈买了一个电话。",
+        "sense": "电话"
+      },
+      {
+        "en": "Can you find the telephone?",
+        "cn": "你能找到电话吗？",
+        "sense": "电话"
+      }
+    ]
+  },
+  "airport": {
+    "examples": [
+      {
+        "en": "Look at the airport.",
+        "cn": "看看这个机场。",
+        "sense": "机场"
+      },
+      {
+        "en": "There is an airport here.",
+        "cn": "这里有一个机场。",
+        "sense": "机场"
+      },
+      {
+        "en": "Please pass the airport.",
+        "cn": "请把机场递给我。",
+        "sense": "机场"
+      }
+    ]
+  },
+  "insurance": {
+    "examples": [
+      {
+        "en": "Mum bought an insurance.",
+        "cn": "妈妈买了一个保险。",
+        "sense": "保险"
+      },
+      {
+        "en": "Can you find the insurance?",
+        "cn": "你能找到保险吗？",
+        "sense": "保险"
+      },
+      {
+        "en": "I put the insurance away.",
+        "cn": "我把保险收好了。",
+        "sense": "保险"
+      }
+    ]
+  },
+  "scare": {
+    "examples": [
+      {
+        "en": "We need a scare.",
+        "cn": "我们需要一个惊吓。",
+        "sense": "惊吓"
+      },
+      {
+        "en": "Look at the scare.",
+        "cn": "看看这个惊吓。",
+        "sense": "惊吓"
+      },
+      {
+        "en": "There is a scare here.",
+        "cn": "这里有一个惊吓。",
+        "sense": "惊吓"
+      }
+    ]
+  },
+  "pleased": {
+    "examples": [
+      {
+        "en": "She feels pleased today.",
+        "cn": "她今天觉得高兴。",
+        "sense": "高兴的"
+      },
+      {
+        "en": "It looks pleased.",
+        "cn": "它看起来很高兴。",
+        "sense": "高兴的"
+      },
+      {
+        "en": "You are so pleased.",
+        "cn": "你真高兴。",
+        "sense": "高兴的"
+      }
+    ]
+  },
+  "period": {
+    "examples": [
+      {
+        "en": "I put the period away.",
+        "cn": "我把周期，期间收好了。",
+        "sense": "周期，期间"
+      },
+      {
+        "en": "We need a period.",
+        "cn": "我们需要一个周期，期间。",
+        "sense": "周期，期间"
+      },
+      {
+        "en": "Look at the period.",
+        "cn": "看看这个周期，期间。",
+        "sense": "周期，期间"
+      }
+    ]
+  },
+  "political": {
+    "examples": [
+      {
+        "en": "It looks political.",
+        "cn": "它看起来很政治。",
+        "sense": "政治的"
+      },
+      {
+        "en": "You are so political.",
+        "cn": "你真政治。",
+        "sense": "政治的"
+      },
+      {
+        "en": "What a political day!",
+        "cn": "多么政治的一天啊！",
+        "sense": "政治的"
+      }
+    ]
+  },
+  "player": {
+    "examples": [
+      {
+        "en": "I hurt my player.",
+        "cn": "我伤到了选手， 队员。",
+        "sense": "选手， 队员"
+      },
+      {
+        "en": "Wash your player.",
+        "cn": "洗洗你的选手， 队员。",
+        "sense": "选手， 队员"
+      },
+      {
+        "en": "My player is clean.",
+        "cn": "我的选手， 队员很干净。",
+        "sense": "选手， 队员"
+      }
+    ]
+  },
+  "repeat": {
+    "examples": [
+      {
+        "en": "There is a repeat here.",
+        "cn": "这里有一个重复。",
+        "sense": "重复"
+      },
+      {
+        "en": "Please pass the repeat.",
+        "cn": "请把重复递给我。",
+        "sense": "重复"
+      },
+      {
+        "en": "The repeat is on the table.",
+        "cn": "重复在桌子上。",
+        "sense": "重复"
+      }
+    ]
+  },
+  "statement": {
+    "examples": [
+      {
+        "en": "I put the statement away.",
+        "cn": "我把陈述， 声明收好了。",
+        "sense": "陈述， 声明"
+      },
+      {
+        "en": "We need a statement.",
+        "cn": "我们需要一个陈述， 声明。",
+        "sense": "陈述， 声明"
+      },
+      {
+        "en": "Look at the statement.",
+        "cn": "看看这个陈述， 声明。",
+        "sense": "陈述， 声明"
+      }
+    ]
+  },
+  "suck": {
+    "examples": [
+      {
+        "en": "Let's suck together.",
+        "cn": "我们一起吸吮吧。",
+        "sense": "吸吮"
+      },
+      {
+        "en": "She can suck well.",
+        "cn": "她很会吸吮。",
+        "sense": "吸吮"
+      },
+      {
+        "en": "We suck at school.",
+        "cn": "我们在学校吸吮。",
+        "sense": "吸吮"
+      }
+    ]
+  },
+  "china": {
+    "examples": [
+      {
+        "en": "Please pass the china.",
+        "cn": "请把中国递给我。",
+        "sense": "中国"
+      },
+      {
+        "en": "The china is on the table.",
+        "cn": "中国在桌子上。",
+        "sense": "中国"
+      },
+      {
+        "en": "Mum bought a china.",
+        "cn": "妈妈买了一个中国。",
+        "sense": "中国"
+      }
+    ]
+  },
+  "delicious": {
+    "examples": [
+      {
+        "en": "What a delicious day!",
+        "cn": "多么美味的一天啊！",
+        "sense": "美味的"
+      },
+      {
+        "en": "My bag is delicious.",
+        "cn": "我的包很美味。",
+        "sense": "美味的"
+      },
+      {
+        "en": "She feels delicious today.",
+        "cn": "她今天觉得美味。",
+        "sense": "美味的"
+      }
+    ]
+  },
+  "particular": {
+    "examples": [
+      {
+        "en": "What a particular day!",
+        "cn": "多么特定的， 某一的一天啊！",
+        "sense": "特定的， 某一的"
+      },
+      {
+        "en": "My bag is particular.",
+        "cn": "我的包很特定的， 某一。",
+        "sense": "特定的， 某一的"
+      },
+      {
+        "en": "I particular every day.",
+        "cn": "我每天都详细说明。",
+        "sense": "详细说明"
+      },
+      {
+        "en": "Can you particular with me?",
+        "cn": "你能和我一起详细说明吗？",
+        "sense": "详细说明"
+      }
+    ]
+  },
+  "proper": {
+    "examples": [
+      {
+        "en": "What a proper day!",
+        "cn": "多么适当的一天啊！",
+        "sense": "适当的"
+      },
+      {
+        "en": "My bag is proper.",
+        "cn": "我的包很适当。",
+        "sense": "适当的"
+      },
+      {
+        "en": "She feels proper today.",
+        "cn": "她今天觉得适当。",
+        "sense": "适当的"
+      }
+    ]
+  },
+  "bath": {
+    "examples": [
+      {
+        "en": "Look at the bath.",
+        "cn": "看看这个沐浴。",
+        "sense": "沐浴"
+      },
+      {
+        "en": "There is a bath here.",
+        "cn": "这里有一个沐浴。",
+        "sense": "沐浴"
+      },
+      {
+        "en": "Please pass the bath.",
+        "cn": "请把沐浴递给我。",
+        "sense": "沐浴"
+      }
+    ]
+  },
+  "knowledge": {
+    "examples": [
+      {
+        "en": "We need a knowledge.",
+        "cn": "我们需要一个知识，学问。",
+        "sense": "知识，学问"
+      },
+      {
+        "en": "Look at the knowledge.",
+        "cn": "看看这个知识，学问。",
+        "sense": "知识，学问"
+      },
+      {
+        "en": "There is a knowledge here.",
+        "cn": "这里有一个知识，学问。",
+        "sense": "知识，学问"
+      }
+    ]
+  }
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "word": "ship",
+    "meaningCn": "船",
+    "kind": "noun"
+  },
+  {
+    "word": "marry",
+    "meaningCn": "嫁",
+    "kind": "verb"
+  },
+  {
+    "word": "sell",
+    "meaningCn": "卖， 出售",
+    "kind": "verb"
+  },
+  {
+    "word": "dark",
+    "meaningCn": "黑暗的，深色的",
+    "kind": "noun"
+  },
+  {
+    "word": "system",
+    "meaningCn": "制度，体制",
+    "kind": "noun"
+  },
+  {
+    "word": "suppose",
+    "meaningCn": "假设",
+    "kind": "verb"
+  },
+  {
+    "word": "evidence",
+    "meaningCn": "证据，证明",
+    "kind": "noun"
+  },
+  {
+    "word": "movie",
+    "meaningCn": "电影",
+    "kind": "noun"
+  },
+  {
+    "word": "ride",
+    "meaningCn": "骑",
+    "kind": "noun"
+  },
+  {
+    "word": "totally",
+    "meaningCn": "完全地",
+    "kind": "adv"
+  },
+  {
+    "word": "birthday",
+    "meaningCn": "生日，诞辰",
+    "kind": "noun"
+  },
+  {
+    "word": "tv",
+    "meaningCn": "电视",
+    "kind": "noun"
+  },
+  {
+    "word": "forgive",
+    "meaningCn": "原谅",
+    "kind": "verb"
+  },
+  {
+    "word": "born",
+    "meaningCn": "出世",
+    "kind": "adj"
+  },
+  {
+    "word": "imagine",
+    "meaningCn": "想像",
+    "kind": "verb"
+  },
+  {
+    "word": "information",
+    "meaningCn": "信息，资料",
+    "kind": "noun"
+  },
+  {
+    "word": "instead",
+    "meaningCn": "代替",
+    "kind": "adv"
+  },
+  {
+    "word": "security",
+    "meaningCn": "安全",
+    "kind": "noun"
+  },
+  {
+    "word": "certainly",
+    "meaningCn": "当然",
+    "kind": "adv"
+  },
+  {
+    "word": "film",
+    "meaningCn": "电影",
+    "kind": "noun"
+  },
+  {
+    "word": "month",
+    "meaningCn": "月，一个月的时间",
+    "kind": "noun"
+  },
+  {
+    "word": "unless",
+    "meaningCn": "除非，如果不",
+    "kind": "func"
+  },
+  {
+    "word": "train",
+    "meaningCn": "火车",
+    "kind": "noun"
+  },
+  {
+    "word": "seven",
+    "meaningCn": "七",
+    "kind": "func"
+  },
+  {
+    "word": "wear",
+    "meaningCn": "戴",
+    "kind": "noun"
+  },
+  {
+    "word": "clothes",
+    "meaningCn": "服装",
+    "kind": "noun"
+  },
+  {
+    "word": "hotel",
+    "meaningCn": "旅馆",
+    "kind": "noun"
+  },
+  {
+    "word": "christmas",
+    "meaningCn": "圣诞节",
+    "kind": "noun"
+  },
+  {
+    "word": "round",
+    "meaningCn": "圆",
+    "kind": "noun"
+  },
+  {
+    "word": "expect",
+    "meaningCn": "期望",
+    "kind": "verb"
+  },
+  {
+    "word": "terrible",
+    "meaningCn": "可怕的",
+    "kind": "adj"
+  },
+  {
+    "word": "bag",
+    "meaningCn": "包",
+    "kind": "noun"
+  },
+  {
+    "word": "history",
+    "meaningCn": "历史，历史学",
+    "kind": "noun"
+  },
+  {
+    "word": "near",
+    "meaningCn": "距离近",
+    "kind": "adj"
+  },
+  {
+    "word": "station",
+    "meaningCn": "车站",
+    "kind": "noun"
+  },
+  {
+    "word": "forever",
+    "meaningCn": "永远",
+    "kind": "adv"
+  },
+  {
+    "word": "except",
+    "meaningCn": "不计",
+    "kind": "verb"
+  },
+  {
+    "word": "message",
+    "meaningCn": "消息",
+    "kind": "noun"
+  },
+  {
+    "word": "entire",
+    "meaningCn": "全部的，整个的",
+    "kind": "noun"
+  },
+  {
+    "word": "across",
+    "meaningCn": "穿过",
+    "kind": "func"
+  },
+  {
+    "word": "rock",
+    "meaningCn": "岩石",
+    "kind": "noun"
+  },
+  {
+    "word": "lovely",
+    "meaningCn": "可爱的",
+    "kind": "adj"
+  },
+  {
+    "word": "handle",
+    "meaningCn": "把手",
+    "kind": "noun"
+  },
+  {
+    "word": "middle",
+    "meaningCn": "中间的，中部的",
+    "kind": "noun"
+  },
+  {
+    "word": "protect",
+    "meaningCn": "保护，防卫",
+    "kind": "verb"
+  },
+  {
+    "word": "floor",
+    "meaningCn": "地板",
+    "kind": "noun"
+  },
+  {
+    "word": "swear",
+    "meaningCn": "发誓",
+    "kind": "verb"
+  },
+  {
+    "word": "spend",
+    "meaningCn": "花费， 用",
+    "kind": "verb"
+  },
+  {
+    "word": "situation",
+    "meaningCn": "情况",
+    "kind": "noun"
+  },
+  {
+    "word": "ring",
+    "meaningCn": "戒指",
+    "kind": "noun"
+  },
+  {
+    "word": "anywhere",
+    "meaningCn": "在任何地方",
+    "kind": "adv"
+  },
+  {
+    "word": "dangerous",
+    "meaningCn": "危险的",
+    "kind": "adj"
+  },
+  {
+    "word": "bill",
+    "meaningCn": "法案",
+    "kind": "noun"
+  },
+  {
+    "word": "lead",
+    "meaningCn": "领导",
+    "kind": "noun"
+  },
+  {
+    "word": "fair",
+    "meaningCn": "公平的",
+    "kind": "noun"
+  },
+  {
+    "word": "letter",
+    "meaningCn": "信",
+    "kind": "noun"
+  },
+  {
+    "word": "fool",
+    "meaningCn": "蠢人",
+    "kind": "noun"
+  },
+  {
+    "word": "attention",
+    "meaningCn": "注意",
+    "kind": "noun"
+  },
+  {
+    "word": "club",
+    "meaningCn": "俱乐部",
+    "kind": "noun"
+  },
+  {
+    "word": "simple",
+    "meaningCn": "简单的",
+    "kind": "adj"
+  }
+]

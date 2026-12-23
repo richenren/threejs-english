@@ -1,0 +1,302 @@
+[
+  {
+    "word": "old",
+    "meaningCn": "老的；旧的",
+    "kind": "noun"
+  },
+  {
+    "word": "which",
+    "meaningCn": "哪一个",
+    "kind": "func"
+  },
+  {
+    "word": "big",
+    "meaningCn": "大的",
+    "kind": "adj"
+  },
+  {
+    "word": "lot",
+    "meaningCn": "很多",
+    "kind": "noun"
+  },
+  {
+    "word": "hello",
+    "meaningCn": "你好",
+    "kind": "noun"
+  },
+  {
+    "word": "nice",
+    "meaningCn": "好的；友好的",
+    "kind": "adj"
+  },
+  {
+    "word": "believe",
+    "meaningCn": "相信",
+    "kind": "verb"
+  },
+  {
+    "word": "girl",
+    "meaningCn": "女孩",
+    "kind": "noun"
+  },
+  {
+    "word": "someone",
+    "meaningCn": "某人",
+    "kind": "func"
+  },
+  {
+    "word": "fine",
+    "meaningCn": "很好",
+    "kind": "noun"
+  },
+  {
+    "word": "kind",
+    "meaningCn": "体贴的",
+    "kind": "noun"
+  },
+  {
+    "word": "every",
+    "meaningCn": "每一个",
+    "kind": "adj"
+  },
+  {
+    "word": "ok",
+    "meaningCn": "好；行",
+    "kind": "adj"
+  },
+  {
+    "word": "through",
+    "meaningCn": "穿过",
+    "kind": "adv"
+  },
+  {
+    "word": "being",
+    "meaningCn": "存在；正在",
+    "kind": "noun"
+  },
+  {
+    "word": "course",
+    "meaningCn": "当然；课程",
+    "kind": "noun"
+  },
+  {
+    "word": "stay",
+    "meaningCn": "留下；保持",
+    "kind": "noun"
+  },
+  {
+    "word": "left",
+    "meaningCn": "左边",
+    "kind": "adj"
+  },
+  {
+    "word": "dad",
+    "meaningCn": "爸爸",
+    "kind": "noun"
+  },
+  {
+    "word": "enough",
+    "meaningCn": "足够",
+    "kind": "noun"
+  },
+  {
+    "word": "may",
+    "meaningCn": "可以；可能",
+    "kind": "noun"
+  },
+  {
+    "word": "wrong",
+    "meaningCn": "错的",
+    "kind": "adj"
+  },
+  {
+    "word": "world",
+    "meaningCn": "世界",
+    "kind": "noun"
+  },
+  {
+    "word": "bad",
+    "meaningCn": "坏的",
+    "kind": "adj"
+  },
+  {
+    "word": "might",
+    "meaningCn": "可能",
+    "kind": "noun"
+  },
+  {
+    "word": "three",
+    "meaningCn": "三",
+    "kind": "func"
+  },
+  {
+    "word": "today",
+    "meaningCn": "今天",
+    "kind": "noun"
+  },
+  {
+    "word": "another",
+    "meaningCn": "另一个",
+    "kind": "adj"
+  },
+  {
+    "word": "understand",
+    "meaningCn": "理解",
+    "kind": "verb"
+  },
+  {
+    "word": "hear",
+    "meaningCn": "听见",
+    "kind": "verb"
+  },
+  {
+    "word": "remember",
+    "meaningCn": "记得",
+    "kind": "verb"
+  },
+  {
+    "word": "ask",
+    "meaningCn": "问",
+    "kind": "verb"
+  },
+  {
+    "word": "own",
+    "meaningCn": "自己的",
+    "kind": "noun"
+  },
+  {
+    "word": "same",
+    "meaningCn": "相同的",
+    "kind": "adj"
+  },
+  {
+    "word": "show",
+    "meaningCn": "展示",
+    "kind": "noun"
+  },
+  {
+    "word": "else",
+    "meaningCn": "另外",
+    "kind": "adj"
+  },
+  {
+    "word": "found",
+    "meaningCn": "找到了",
+    "kind": "verb"
+  },
+  {
+    "word": "next",
+    "meaningCn": "下一个",
+    "kind": "noun"
+  },
+  {
+    "word": "care",
+    "meaningCn": "关心；照料",
+    "kind": "noun"
+  },
+  {
+    "word": "car",
+    "meaningCn": "小汽车",
+    "kind": "noun"
+  },
+  {
+    "word": "son",
+    "meaningCn": "儿子",
+    "kind": "noun"
+  },
+  {
+    "word": "try",
+    "meaningCn": "尝试",
+    "kind": "noun"
+  },
+  {
+    "word": "woman",
+    "meaningCn": "女人",
+    "kind": "noun"
+  },
+  {
+    "word": "hi",
+    "meaningCn": "嗨；你好",
+    "kind": "noun"
+  },
+  {
+    "word": "many",
+    "meaningCn": "许多",
+    "kind": "noun"
+  },
+  {
+    "word": "mind",
+    "meaningCn": "介意；头脑",
+    "kind": "noun"
+  },
+  {
+    "word": "best",
+    "meaningCn": "最好的",
+    "kind": "adj"
+  },
+  {
+    "word": "mom",
+    "meaningCn": "妈妈",
+    "kind": "noun"
+  },
+  {
+    "word": "morning",
+    "meaningCn": "早晨",
+    "kind": "noun"
+  },
+  {
+    "word": "boy",
+    "meaningCn": "男孩",
+    "kind": "noun"
+  },
+  {
+    "word": "together",
+    "meaningCn": "一起",
+    "kind": "adv"
+  },
+  {
+    "word": "yourself",
+    "meaningCn": "你自己",
+    "kind": "func"
+  },
+  {
+    "word": "job",
+    "meaningCn": "工作",
+    "kind": "noun"
+  },
+  {
+    "word": "family",
+    "meaningCn": "家庭",
+    "kind": "noun"
+  },
+  {
+    "word": "real",
+    "meaningCn": "真正的",
+    "kind": "adj"
+  },
+  {
+    "word": "without",
+    "meaningCn": "没有；不带",
+    "kind": "func"
+  },
+  {
+    "word": "room",
+    "meaningCn": "房间",
+    "kind": "noun"
+  },
+  {
+    "word": "already",
+    "meaningCn": "已经",
+    "kind": "adv"
+  },
+  {
+    "word": "move",
+    "meaningCn": "移动",
+    "kind": "noun"
+  },
+  {
+    "word": "most",
+    "meaningCn": "大多数",
+    "kind": "noun"
+  }
+]

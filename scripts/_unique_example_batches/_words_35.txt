@@ -1,0 +1,40 @@
+celebrate|庆祝|verb
+map|地图|noun
+eventually|最后，终于|adv
+pity|怜悯，同情|noun
+ashamed|惭愧的，感到难为情的|adj
+assume|假定|verb
+rise|升起， 上升|noun
+request|请求|noun
+data|数据|noun
+per|每|func
+positive|积极的， 正面的|adj
+direction|方向|noun
+useless|无用的|adj
+meal|一餐，一顿饭|noun
+deliver|交付|verb
+temple|庙宇|noun
+scary|恐怖的， 吓人的|adj
+regular|规则的|adj
+official|官方的， 政府的|noun
+jacket|夹克衫|noun
+switch|转换|noun
+chase|追赶|noun
+role|角色|noun
+badly|非常，很|adv
+tall|高的|adj
+affair|事情|noun
+television|电视，电视机|noun
+shock|震动， 冲击|noun
+golden|金色的，黄金般的|adj
+suffer|遭受|verb
+wherever|无论什么地方|adv
+appear|出现|verb
+chocolate|巧克力|noun
+clever|聪明的|adj
+mercy|仁慈，宽容|noun
+trap|诱捕|noun
+bang|刘海|noun
+poison|污染|noun
+yourselves|你们自己|func
+mystery|秘密， 神秘的事物|noun

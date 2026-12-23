@@ -1,0 +1,762 @@
+{
+  "rock": {
+    "examples": [
+      {
+        "en": "We sat on a flat rock.",
+        "cn": "我们坐在一块平平的岩石上。",
+        "sense": "岩石"
+      },
+      {
+        "en": "Gray rock lined the creek.",
+        "cn": "小溪边都是灰色岩石。",
+        "sense": "岩石"
+      },
+      {
+        "en": "Climb the low rock carefully.",
+        "cn": "小心爬上那块矮岩石。",
+        "sense": "岩石"
+      }
+    ]
+  },
+  "lovely": {
+    "examples": [
+      {
+        "en": "What a lovely butterfly!",
+        "cn": "多么可爱的蝴蝶！",
+        "sense": "可爱的"
+      },
+      {
+        "en": "We had a lovely picnic today.",
+        "cn": "我们今天野餐很愉快。",
+        "sense": "可爱的"
+      },
+      {
+        "en": "Grandma sent a lovely card.",
+        "cn": "奶奶寄来一张可爱的卡片。",
+        "sense": "可爱的"
+      }
+    ]
+  },
+  "handle": {
+    "examples": [
+      {
+        "en": "Hold the cup by the handle.",
+        "cn": "握住杯子的把手。",
+        "sense": "把手"
+      },
+      {
+        "en": "The door handle feels cold today.",
+        "cn": "今天门把手摸起来很冷。",
+        "sense": "把手"
+      },
+      {
+        "en": "Fix the loose handle on the drawer.",
+        "cn": "修好抽屉上松动的把手。",
+        "sense": "把手"
+      }
+    ]
+  },
+  "middle": {
+    "examples": [
+      {
+        "en": "Sit in the middle of the row.",
+        "cn": "坐在这一排的中间。",
+        "sense": "中间的，中部的"
+      },
+      {
+        "en": "The middle cookie has extra chips.",
+        "cn": "中间的饼干巧克力更多。",
+        "sense": "中间的，中部的"
+      },
+      {
+        "en": "We paused in the middle of the song.",
+        "cn": "我们在歌的中部停了一下。",
+        "sense": "中间的，中部的"
+      }
+    ]
+  },
+  "protect": {
+    "examples": [
+      {
+        "en": "Helmets protect your head when biking.",
+        "cn": "骑车时头盔保护你的头。",
+        "sense": "保护，防卫"
+      },
+      {
+        "en": "Umbrellas protect us from rain.",
+        "cn": "雨伞保护我们不被雨淋。",
+        "sense": "保护，防卫"
+      },
+      {
+        "en": "Bees protect their hive together.",
+        "cn": "蜜蜂一起防卫蜂巢。",
+        "sense": "保护，防卫"
+      }
+    ]
+  },
+  "floor": {
+    "examples": [
+      {
+        "en": "Toys belong on the floor mat.",
+        "cn": "玩具应放在地板垫上。",
+        "sense": "地板"
+      },
+      {
+        "en": "We danced on the shiny floor.",
+        "cn": "我们在亮地板上跳舞。",
+        "sense": "地板"
+      },
+      {
+        "en": "Sweep crumbs off the kitchen floor.",
+        "cn": "把厨房地板上的碎屑扫掉。",
+        "sense": "地板"
+      }
+    ]
+  },
+  "swear": {
+    "examples": [
+      {
+        "en": "I swear to tell the truth.",
+        "cn": "我发誓要说实话。",
+        "sense": "发誓"
+      },
+      {
+        "en": "Scouts swear to help others.",
+        "cn": "童子军发誓要帮助他人。",
+        "sense": "发誓"
+      },
+      {
+        "en": "Friends swear to keep a secret.",
+        "cn": "朋友发誓保守秘密。",
+        "sense": "发誓"
+      }
+    ]
+  },
+  "spend": {
+    "examples": [
+      {
+        "en": "We spend time reading each night.",
+        "cn": "我们每晚花时间读书。",
+        "sense": "花费， 用"
+      },
+      {
+        "en": "Do not spend all your coins at once.",
+        "cn": "别一次花光所有硬币。",
+        "sense": "花费， 用"
+      },
+      {
+        "en": "Spend sunny hours in the garden.",
+        "cn": "把阳光时光用在花园里。",
+        "sense": "花费， 用"
+      }
+    ]
+  },
+  "situation": {
+    "examples": [
+      {
+        "en": "Stay calm in a tricky situation.",
+        "cn": "在棘手情况下保持冷静。",
+        "sense": "情况"
+      },
+      {
+        "en": "The fire drill was a new situation.",
+        "cn": "消防演习是新情况。",
+        "sense": "情况"
+      },
+      {
+        "en": "Ask for help in any bad situation.",
+        "cn": "任何糟糕情况都要求助。",
+        "sense": "情况"
+      }
+    ]
+  },
+  "ring": {
+    "examples": [
+      {
+        "en": "She wears a silver ring.",
+        "cn": "她戴着一枚银戒指。",
+        "sense": "戒指"
+      },
+      {
+        "en": "A loud ring came from the bell.",
+        "cn": "铃响得很大声。",
+        "sense": "戒指"
+      },
+      {
+        "en": "Draw a ring around Mars.",
+        "cn": "在火星周围画一个圈。",
+        "sense": "戒指"
+      }
+    ]
+  },
+  "anywhere": {
+    "examples": [
+      {
+        "en": "You can read anywhere quiet.",
+        "cn": "安静的地方哪儿都能读书。",
+        "sense": "在任何地方"
+      },
+      {
+        "en": "Do not run anywhere near the road.",
+        "cn": "别在马路附近乱跑。",
+        "sense": "在任何地方"
+      },
+      {
+        "en": "Hide and seek works anywhere outside.",
+        "cn": "捉迷藏在外面哪儿都能玩。",
+        "sense": "在任何地方"
+      }
+    ]
+  },
+  "dangerous": {
+    "examples": [
+      {
+        "en": "Sharp tools are dangerous for kids.",
+        "cn": "尖锐工具对孩子很危险。",
+        "sense": "危险的"
+      },
+      {
+        "en": "Climbing wet rocks is dangerous.",
+        "cn": "爬湿岩石很危险。",
+        "sense": "危险的"
+      },
+      {
+        "en": "Never play near dangerous traffic.",
+        "cn": "别在危险车流旁玩。",
+        "sense": "危险的"
+      }
+    ]
+  },
+  "bill": {
+    "examples": [
+      {
+        "en": "Congress passed a new bill.",
+        "cn": "国会通过了一项新法案。",
+        "sense": "法案"
+      },
+      {
+        "en": "The bill helps keep parks clean.",
+        "cn": "这项法案帮助保持公园清洁。",
+        "sense": "法案"
+      },
+      {
+        "en": "We learned about a recycling bill.",
+        "cn": "我们了解了一项回收法案。",
+        "sense": "法案"
+      }
+    ]
+  },
+  "lead": {
+    "examples": [
+      {
+        "en": "She will lead our team today.",
+        "cn": "她今天将领导我们队。",
+        "sense": "领导"
+      },
+      {
+        "en": "Good leaders lead with kindness.",
+        "cn": "好领导用善意带领。",
+        "sense": "领导"
+      },
+      {
+        "en": "Captains lead ships across the sea.",
+        "cn": "船长领导船只渡海。",
+        "sense": "领导"
+      }
+    ]
+  },
+  "fair": {
+    "examples": [
+      {
+        "en": "That split feels fair to me.",
+        "cn": "那样分我觉得公平。",
+        "sense": "公平的"
+      },
+      {
+        "en": "We want a fair game.",
+        "cn": "我们想要一场公平的比赛。",
+        "sense": "公平的"
+      },
+      {
+        "en": "Pick fair teams by counting.",
+        "cn": "数人数来分公平两队。",
+        "sense": "公平的"
+      }
+    ]
+  },
+  "letter": {
+    "examples": [
+      {
+        "en": "I wrote a letter to Grandma.",
+        "cn": "我给奶奶写了一封信。",
+        "sense": "信"
+      },
+      {
+        "en": "Letter B is for ball.",
+        "cn": "字母 B 代表 ball。",
+        "sense": "信"
+      },
+      {
+        "en": "Post the letter in the box.",
+        "cn": "把信投进邮筒。",
+        "sense": "信"
+      }
+    ]
+  },
+  "fool": {
+    "examples": [
+      {
+        "en": "Only a fool ignores safety rules.",
+        "cn": "只有蠢人才忽视安全规则。",
+        "sense": "蠢人"
+      },
+      {
+        "en": "The jester played the fool in story.",
+        "cn": "故事里小丑扮演愚人。",
+        "sense": "蠢人"
+      },
+      {
+        "en": "Do not call anyone a fool.",
+        "cn": "别叫别人蠢人。",
+        "sense": "蠢人"
+      }
+    ]
+  },
+  "attention": {
+    "examples": [
+      {
+        "en": "Pay attention when crossing streets.",
+        "cn": "过马路时要注意。",
+        "sense": "注意"
+      },
+      {
+        "en": "The puppy wants our attention.",
+        "cn": "小狗想要我们注意它。",
+        "sense": "注意"
+      },
+      {
+        "en": "Listen with full attention in class.",
+        "cn": "上课要全神贯注地听。",
+        "sense": "注意"
+      }
+    ]
+  },
+  "club": {
+    "examples": [
+      {
+        "en": "I joined the reading club.",
+        "cn": "我加入了阅读俱乐部。",
+        "sense": "俱乐部"
+      },
+      {
+        "en": "Our club meets on Wednesdays.",
+        "cn": "我们俱乐部周三见面。",
+        "sense": "俱乐部"
+      },
+      {
+        "en": "The chess club welcomes new kids.",
+        "cn": "国际象棋俱乐部欢迎新孩子。",
+        "sense": "俱乐部"
+      }
+    ]
+  },
+  "simple": {
+    "examples": [
+      {
+        "en": "The recipe is simple to follow.",
+        "cn": "这个食谱很简单。",
+        "sense": "简单的"
+      },
+      {
+        "en": "Use simple words when you explain.",
+        "cn": "解释时用简单的词。",
+        "sense": "简单的"
+      },
+      {
+        "en": "A simple smile can help someone.",
+        "cn": "一个简单的微笑能帮人。",
+        "sense": "简单的"
+      }
+    ]
+  },
+  "interesting": {
+    "examples": [
+      {
+        "en": "That book looks very interesting.",
+        "cn": "那本书看起来很有趣。",
+        "sense": "有趣的"
+      },
+      {
+        "en": "We heard an interesting fact about bees.",
+        "cn": "我们听到关于蜜蜂的有趣事实。",
+        "sense": "有趣的"
+      },
+      {
+        "en": "The museum has interesting dinosaur bones.",
+        "cn": "博物馆有有趣的恐龙骨头。",
+        "sense": "有趣的"
+      }
+    ]
+  },
+  "space": {
+    "examples": [
+      {
+        "en": "Stars fill dark space.",
+        "cn": "星星布满黑暗的太空。",
+        "sense": "太空"
+      },
+      {
+        "en": "Make space for the new kid.",
+        "cn": "给新同学腾出空间。",
+        "sense": "太空"
+      },
+      {
+        "en": "Rockets travel through space.",
+        "cn": "火箭在太空中飞行。",
+        "sense": "太空"
+      }
+    ]
+  },
+  "test": {
+    "examples": [
+      {
+        "en": "We have a spelling test Friday.",
+        "cn": "周五我们有拼写测验。",
+        "sense": "试验"
+      },
+      {
+        "en": "The science test used simple questions.",
+        "cn": "科学测验用了简单问题。",
+        "sense": "试验"
+      },
+      {
+        "en": "Study a little before the test.",
+        "cn": "测验前稍微复习一下。",
+        "sense": "试验"
+      }
+    ]
+  },
+  "box": {
+    "examples": [
+      {
+        "en": "Put the toys back in the box.",
+        "cn": "把玩具放回盒里。",
+        "sense": "盒"
+      },
+      {
+        "en": "The box was wrapped with a bow.",
+        "cn": "盒子系着蝴蝶结。",
+        "sense": "盒"
+      },
+      {
+        "en": "Open the box carefully, please.",
+        "cn": "请小心打开盒子。",
+        "sense": "盒"
+      }
+    ]
+  },
+  "group": {
+    "examples": [
+      {
+        "en": "Our group built a tall tower.",
+        "cn": "我们组搭了高塔。",
+        "sense": "组"
+      },
+      {
+        "en": "Work with your group on the map.",
+        "cn": "和小组一起完成地图。",
+        "sense": "组"
+      },
+      {
+        "en": "Each group picked a team name.",
+        "cn": "每组选了一个队名。",
+        "sense": "组"
+      }
+    ]
+  },
+  "single": {
+    "examples": [
+      {
+        "en": "A single star shone above us.",
+        "cn": "一颗星星在我们上方闪耀。",
+        "sense": "单一的"
+      },
+      {
+        "en": "Use a single sheet of paper.",
+        "cn": "用一张纸就好。",
+        "sense": "单一的"
+      },
+      {
+        "en": "Not a single cookie was left.",
+        "cn": "一块饼干也没剩下。",
+        "sense": "单一的"
+      }
+    ]
+  },
+  "marriage": {
+    "examples": [
+      {
+        "en": "Their marriage was a happy party.",
+        "cn": "他们的婚礼是一场快乐的聚会。",
+        "sense": "结婚"
+      },
+      {
+        "en": "We danced at the marriage celebration.",
+        "cn": "我们在结婚庆典上跳舞。",
+        "sense": "结婚"
+      },
+      {
+        "en": "Photos showed their marriage day smiles.",
+        "cn": "照片记录了结婚日的笑容。",
+        "sense": "结婚"
+      }
+    ]
+  },
+  "join": {
+    "examples": [
+      {
+        "en": "Would you join our game?",
+        "cn": "你愿意加入我们的游戏吗？",
+        "sense": "加入"
+      },
+      {
+        "en": "Join hands and make a circle.",
+        "cn": "手拉手围成圈。",
+        "sense": "加入"
+      },
+      {
+        "en": "I will join the art club.",
+        "cn": "我要加入美术俱乐部。",
+        "sense": "加入"
+      }
+    ]
+  },
+  "fear": {
+    "examples": [
+      {
+        "en": "Do not fear the friendly dog.",
+        "cn": "别害怕那只友善的狗。",
+        "sense": "害怕"
+      },
+      {
+        "en": "Night fear fades with a night-light.",
+        "cn": "有小夜灯，夜里的害怕会消失。",
+        "sense": "害怕"
+      },
+      {
+        "en": "Talk about your fear with Mum.",
+        "cn": "把你的害怕告诉妈妈。",
+        "sense": "害怕"
+      }
+    ]
+  },
+  "peace": {
+    "examples": [
+      {
+        "en": "We wish for peace on earth.",
+        "cn": "我们祝愿世界和平。",
+        "sense": "和平"
+      },
+      {
+        "en": "Quiet rooms bring a feeling of peace.",
+        "cn": "安静的房间带来和平感。",
+        "sense": "和平"
+      },
+      {
+        "en": "Friends made peace after the argument.",
+        "cn": "争吵后朋友们和解了。",
+        "sense": "和平"
+      }
+    ]
+  },
+  "force": {
+    "examples": [
+      {
+        "en": "Wind has the force to move kites.",
+        "cn": "风有力量推动风筝。",
+        "sense": "力量"
+      },
+      {
+        "en": "Use gentle force when you hug.",
+        "cn": "拥抱时用温柔的力量。",
+        "sense": "力量"
+      },
+      {
+        "en": "Teamwork adds force to our pull.",
+        "cn": "团队合作给我们的拉力加力量。",
+        "sense": "力量"
+      }
+    ]
+  },
+  "short": {
+    "examples": [
+      {
+        "en": "The grass is short after mowing.",
+        "cn": "割草后草很矮。",
+        "sense": "矮的"
+      },
+      {
+        "en": "He is short but runs very fast.",
+        "cn": "他个子矮但跑得很快。",
+        "sense": "矮的"
+      },
+      {
+        "en": "Write a short note to Grandma.",
+        "cn": "给奶奶写张短便条。",
+        "sense": "矮的"
+      }
+    ]
+  },
+  "normal": {
+    "examples": [
+      {
+        "en": "Rainy days are normal in spring.",
+        "cn": "春天雨天很正常。",
+        "sense": "正常的"
+      },
+      {
+        "en": "It is normal to feel nervous sometimes.",
+        "cn": "有时紧张是正常的。",
+        "sense": "正常的"
+      },
+      {
+        "en": "Our normal lunch is soup and bread.",
+        "cn": "我们平常的午餐是汤和面包。",
+        "sense": "正常的"
+      }
+    ]
+  },
+  "present": {
+    "examples": [
+      {
+        "en": "I got a birthday present.",
+        "cn": "我收到一份生日礼物。",
+        "sense": "礼物"
+      },
+      {
+        "en": "She is present today.",
+        "cn": "她今天出席了。",
+        "sense": "出席"
+      },
+      {
+        "en": "We live in the present.",
+        "cn": "我们活在现在。",
+        "sense": "现在"
+      }
+    ]
+  },
+  "enjoy": {
+    "examples": [
+      {
+        "en": "We enjoy picnics in the park.",
+        "cn": "我们喜欢在公园野餐。",
+        "sense": "享受⋯⋯的乐趣"
+      },
+      {
+        "en": "I enjoy drawing animals after school.",
+        "cn": "放学后我喜欢画动物。",
+        "sense": "享受⋯⋯的乐趣"
+      },
+      {
+        "en": "Did you enjoy the magic show?",
+        "cn": "你喜欢那场魔术表演吗？",
+        "sense": "享受⋯⋯的乐趣"
+      }
+    ]
+  },
+  "ground": {
+    "examples": [
+      {
+        "en": "Leaves cover the ground in autumn.",
+        "cn": "秋天叶子盖满地面。",
+        "sense": "地面"
+      },
+      {
+        "en": "Sit on the ground and rest.",
+        "cn": "坐在地上休息吧。",
+        "sense": "地面"
+      },
+      {
+        "en": "The ball rolled along the ground.",
+        "cn": "球沿着地面滚。",
+        "sense": "地面"
+      }
+    ]
+  },
+  "american": {
+    "examples": [
+      {
+        "en": "She read an American folk tale.",
+        "cn": "她读了一个美国民间故事。",
+        "sense": "美国的"
+      },
+      {
+        "en": "American eagles live in big nests.",
+        "cn": "美国鹰住在巨大的巢里。",
+        "sense": "美国的"
+      },
+      {
+        "en": "We tried American pancakes for breakfast.",
+        "cn": "早餐我们试了美式薄饼。",
+        "sense": "美国的"
+      }
+    ]
+  },
+  "count": {
+    "examples": [
+      {
+        "en": "Let us count the red apples.",
+        "cn": "我们来数红苹果。",
+        "sense": "数数"
+      },
+      {
+        "en": "Can you count to twenty?",
+        "cn": "你能数到二十吗？",
+        "sense": "数数"
+      },
+      {
+        "en": "Help me count the blue marbles.",
+        "cn": "帮我数蓝色弹珠。",
+        "sense": "数数"
+      }
+    ]
+  },
+  "area": {
+    "examples": [
+      {
+        "en": "Play in the grassy area only.",
+        "cn": "只在草地区域玩。",
+        "sense": "区域，地区"
+      },
+      {
+        "en": "This area of the map is lakes.",
+        "cn": "地图这一区域是湖泊。",
+        "sense": "区域，地区"
+      },
+      {
+        "en": "Keep the picnic area clean, please.",
+        "cn": "请保持野餐区清洁。",
+        "sense": "区域，地区"
+      }
+    ]
+  },
+  "charge": {
+    "examples": [
+      {
+        "en": "There is no charge for kids today.",
+        "cn": "今天儿童免费用。",
+        "sense": "费用"
+      },
+      {
+        "en": "The ticket charge is five dollars.",
+        "cn": "票的费用是五美元。",
+        "sense": "费用"
+      },
+      {
+        "en": "Ask about the lunch charge first.",
+        "cn": "先问午餐费用。",
+        "sense": "费用"
+      }
+    ]
+  }
+}

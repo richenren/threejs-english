@@ -1,0 +1,762 @@
+{
+  "punishment": {
+    "examples": [
+      {
+        "en": "Fair punishment follows clear class rules.",
+        "cn": "公平惩罚依清楚班规。",
+        "sense": "惩罚"
+      },
+      {
+        "en": "Extra chores were his small punishment.",
+        "cn": "额外家务是他的小惩罚。",
+        "sense": "惩罚"
+      },
+      {
+        "en": "Punishment should teach, not just scare.",
+        "cn": "惩罚应教育而非只吓人。",
+        "sense": "惩罚"
+      }
+    ]
+  },
+  "fever": {
+    "examples": [
+      {
+        "en": "Rest in bed when fever runs high.",
+        "cn": "发高烧时要卧床休息。",
+        "sense": "发烧"
+      },
+      {
+        "en": "Fever made his cheeks feel hot.",
+        "cn": "发烧让他脸颊发烫。",
+        "sense": "发热"
+      },
+      {
+        "en": "Drink water if fever lasts all day.",
+        "cn": "若整天发烧要多喝水。",
+        "sense": "发烧"
+      }
+    ]
+  },
+  "flash": {
+    "examples": [
+      {
+        "en": "Lightning flash lit the whole valley.",
+        "cn": "闪电照亮整个山谷。",
+        "sense": "闪光"
+      },
+      {
+        "en": "Cameras flash during the team photo.",
+        "cn": "合影时相机闪光。",
+        "sense": "闪光"
+      },
+      {
+        "en": "A flash of red darted through grass.",
+        "cn": "一道红光闪过草丛。",
+        "sense": "闪现"
+      }
+    ]
+  },
+  "supply": {
+    "examples": [
+      {
+        "en": "Shops supply milk to our school.",
+        "cn": "商店给学校供牛奶。",
+        "sense": "供给"
+      },
+      {
+        "en": "Pack supply kits before camping trips.",
+        "cn": "露营前装好补给包。",
+        "sense": "补给"
+      },
+      {
+        "en": "Rain supply filled the empty barrels.",
+        "cn": "雨水补给灌满空桶。",
+        "sense": "供应"
+      }
+    ]
+  },
+  "sensitive": {
+    "examples": [
+      {
+        "en": "Sensitive skin needs gentle soap.",
+        "cn": "敏感皮肤要用温和皂。",
+        "sense": "敏感的"
+      },
+      {
+        "en": "Be sensitive when friends feel sad.",
+        "cn": "朋友难过时要体贴。",
+        "sense": "敏感的"
+      },
+      {
+        "en": "Microphones are sensitive to loud claps.",
+        "cn": "麦克风对掌声很敏感。",
+        "sense": "敏感的"
+      }
+    ]
+  },
+  "dollar": {
+    "examples": [
+      {
+        "en": "This toy costs five dollars only.",
+        "cn": "这玩具只要五美元。",
+        "sense": "元"
+      },
+      {
+        "en": "Save every dollar in the piggy bank.",
+        "cn": "每块钱存进储蓄罐。",
+        "sense": "元"
+      },
+      {
+        "en": "Dollar coins jingle in his pocket.",
+        "cn": "一元硬币在兜里叮当响。",
+        "sense": "元"
+      }
+    ]
+  },
+  "demand": {
+    "examples": [
+      {
+        "en": "Plants demand sunlight and clean water.",
+        "cn": "植物需要阳光和清水。",
+        "sense": "需要"
+      },
+      {
+        "en": "Fans demand an encore after songs.",
+        "cn": "歌迷要求加演。",
+        "sense": "要求"
+      },
+      {
+        "en": "High demand emptied the cookie tray.",
+        "cn": "需求高导致饼干盘空了。",
+        "sense": "需求"
+      }
+    ]
+  },
+  "museum": {
+    "examples": [
+      {
+        "en": "The dinosaur museum opens at ten.",
+        "cn": "恐龙博物馆十点开门。",
+        "sense": "博物馆"
+      },
+      {
+        "en": "Quiet voices rule inside the museum.",
+        "cn": "博物馆内要保持轻声。",
+        "sense": "博物馆"
+      },
+      {
+        "en": "Our class toured the art museum.",
+        "cn": "我们班参观了艺术博物馆。",
+        "sense": "博物馆"
+      }
+    ]
+  },
+  "unknown": {
+    "examples": [
+      {
+        "en": "Unknown footprints crossed the wet sand.",
+        "cn": "未知脚印穿过湿沙。",
+        "sense": "未知的"
+      },
+      {
+        "en": "The unknown singer surprised the crowd.",
+        "cn": "陌生歌手让观众惊喜。",
+        "sense": "未知的"
+      },
+      {
+        "en": "Explore unknown trails with a buddy.",
+        "cn": "和伙伴探索未知小路。",
+        "sense": "未知的"
+      }
+    ]
+  },
+  "adult": {
+    "examples": [
+      {
+        "en": "An adult must sign the field form.",
+        "cn": "大人要签郊游表格。",
+        "sense": "成年人"
+      },
+      {
+        "en": "Adult eagles teach chicks to fly.",
+        "cn": "成年鹰教雏鹰飞翔。",
+        "sense": "成年的"
+      },
+      {
+        "en": "Ask an adult before using scissors.",
+        "cn": "用剪刀前问大人。",
+        "sense": "成年人"
+      }
+    ]
+  },
+  "steady": {
+    "examples": [
+      {
+        "en": "Keep a steady beat on the drum.",
+        "cn": "鼓上保持稳定节拍。",
+        "sense": "稳定的"
+      },
+      {
+        "en": "Steady rain fell all afternoon long.",
+        "cn": "稳定雨下了一下午。",
+        "sense": "稳定的"
+      },
+      {
+        "en": "Her steady hands built a tall tower.",
+        "cn": "稳当的手搭了高塔。",
+        "sense": "稳定的"
+      }
+    ]
+  },
+  "package": {
+    "examples": [
+      {
+        "en": "A package arrived with my name.",
+        "cn": "包裹上写着我的名字。",
+        "sense": "包裹"
+      },
+      {
+        "en": "Wrap the package with brown paper.",
+        "cn": "用牛皮纸包包裹。",
+        "sense": "包"
+      },
+      {
+        "en": "The package rattled with loose parts.",
+        "cn": "包裹里零件哗啦响。",
+        "sense": "包裹"
+      }
+    ]
+  },
+  "thursday": {
+    "examples": [
+      {
+        "en": "Library club meets every Thursday noon.",
+        "cn": "图书馆社每周四中午活动。",
+        "sense": "星期四"
+      },
+      {
+        "en": "Thursday rain cancelled our picnic.",
+        "cn": "周四下雨取消了野餐。",
+        "sense": "星期四"
+      },
+      {
+        "en": "We vote for games on Thursday.",
+        "cn": "我们周四投票选游戏。",
+        "sense": "星期四"
+      }
+    ]
+  },
+  "possibility": {
+    "examples": [
+      {
+        "en": "Snow is a possibility this weekend.",
+        "cn": "本周末可能下雪。",
+        "sense": "可能性"
+      },
+      {
+        "en": "Every mistake holds learning possibility.",
+        "cn": "每个错误都有学习可能。",
+        "sense": "可能性"
+      },
+      {
+        "en": "Open the door to new possibility.",
+        "cn": "为新可能打开门。",
+        "sense": "可能性"
+      }
+    ]
+  },
+  "civil": {
+    "examples": [
+      {
+        "en": "Civil talks solved the playground dispute.",
+        "cn": "文明谈话解决了操场争执。",
+        "sense": "文明的"
+      },
+      {
+        "en": "Civil engineers design safe bridges.",
+        "cn": "土木工程师设计安全桥。",
+        "sense": "公民的"
+      },
+      {
+        "en": "Stay civil even when you disagree.",
+        "cn": "即使不同意也要礼貌。",
+        "sense": "文明的"
+      }
+    ]
+  },
+  "june": {
+    "examples": [
+      {
+        "en": "School ends in late June here.",
+        "cn": "这里六月末放学。",
+        "sense": "六月"
+      },
+      {
+        "en": "June roses bloom in the garden.",
+        "cn": "六月玫瑰在花园开放。",
+        "sense": "六月"
+      },
+      {
+        "en": "We camp every June by the lake.",
+        "cn": "我们每年六月湖边露营。",
+        "sense": "六月"
+      }
+    ]
+  },
+  "baseball": {
+    "examples": [
+      {
+        "en": "Baseball practice starts after homework.",
+        "cn": "做完作业开始棒球练习。",
+        "sense": "棒球"
+      },
+      {
+        "en": "He caught a baseball with one glove.",
+        "cn": "他用手套接住棒球。",
+        "sense": "棒球"
+      },
+      {
+        "en": "Baseball cards filled his shoe box.",
+        "cn": "鞋盒里装满棒球卡。",
+        "sense": "棒球"
+      }
+    ]
+  },
+  "express": {
+    "examples": [
+      {
+        "en": "Trains express mail across the country.",
+        "cn": "快车运送全国邮件。",
+        "sense": "快递"
+      },
+      {
+        "en": "Art helps kids express big feelings.",
+        "cn": "艺术帮孩子表达情感。",
+        "sense": "表达"
+      },
+      {
+        "en": "Express buses skip many small stops.",
+        "cn": "快车跳过许多小站。",
+        "sense": "快速"
+      }
+    ]
+  },
+  "tuesday": {
+    "examples": [
+      {
+        "en": "Chess club meets on Tuesday nights.",
+        "cn": "象棋社周二晚上活动。",
+        "sense": "星期二"
+      },
+      {
+        "en": "Tuesday homework includes math pages.",
+        "cn": "周二作业有数学页。",
+        "sense": "星期二"
+      },
+      {
+        "en": "Rain on Tuesday soaked our tents.",
+        "cn": "周二雨浸透了帐篷。",
+        "sense": "星期二"
+      }
+    ]
+  },
+  "shine": {
+    "examples": [
+      {
+        "en": "Polish shoes until they shine brightly.",
+        "cn": "擦鞋直到发亮。",
+        "sense": "照耀"
+      },
+      {
+        "en": "Stars shine clearer away from cities.",
+        "cn": "远离城市星星更亮。",
+        "sense": "发光"
+      },
+      {
+        "en": "Let your kindness shine every day.",
+        "cn": "让善意每天闪耀。",
+        "sense": "照耀"
+      }
+    ]
+  },
+  "argue": {
+    "examples": [
+      {
+        "en": "Friends should not argue over toys.",
+        "cn": "朋友别为玩具争吵。",
+        "sense": "争论"
+      },
+      {
+        "en": "Lawyers argue cases in court dramas.",
+        "cn": "律师在法庭剧里辩论。",
+        "sense": "争辩"
+      },
+      {
+        "en": "Do not argue; take turns instead.",
+        "cn": "别吵，轮流来。",
+        "sense": "争吵"
+      }
+    ]
+  },
+  "collection": {
+    "examples": [
+      {
+        "en": "Her stamp collection fills three albums.",
+        "cn": "她的邮票集装满三本册。",
+        "sense": "收藏"
+      },
+      {
+        "en": "The leaf collection dried between books.",
+        "cn": "叶子标本夹在书里晾干。",
+        "sense": "采集"
+      },
+      {
+        "en": "Museum collection includes old pottery.",
+        "cn": "博物馆藏品有古陶器。",
+        "sense": "聚集"
+      }
+    ]
+  },
+  "accent": {
+    "examples": [
+      {
+        "en": "Grandma's accent sounds warm and musical.",
+        "cn": "奶奶口音温暖悦耳。",
+        "sense": "口音"
+      },
+      {
+        "en": "Practice the French accent in drama.",
+        "cn": "戏剧课练法语口音。",
+        "sense": "口音"
+      },
+      {
+        "en": "Accent marks change word stress in Spanish.",
+        "cn": "西语重音符号改变重读。",
+        "sense": "重音"
+      }
+    ]
+  },
+  "embarrassed": {
+    "examples": [
+      {
+        "en": "I felt embarrassed after tripping publicly.",
+        "cn": "当众绊倒我觉得尴尬。",
+        "sense": "尴尬的"
+      },
+      {
+        "en": "Embarrassed cheeks turned pink quickly.",
+        "cn": "尴尬的脸颊很快变粉。",
+        "sense": "为难的"
+      },
+      {
+        "en": "Laugh together when embarrassed moments pass.",
+        "cn": "尴尬过去一起笑。",
+        "sense": "尴尬的"
+      }
+    ]
+  },
+  "mobile": {
+    "examples": [
+      {
+        "en": "Mobile phones stay off during class.",
+        "cn": "上课手机要关机。",
+        "sense": "可移动的"
+      },
+      {
+        "en": "Mobile library trucks visit small towns.",
+        "cn": "流动图书馆车访小镇。",
+        "sense": "移动的"
+      },
+      {
+        "en": "Hang mobile stars above the crib.",
+        "cn": "婴儿床挂活动星饰。",
+        "sense": "活动的"
+      }
+    ]
+  },
+  "customer": {
+    "examples": [
+      {
+        "en": "Each customer chooses one free sticker.",
+        "cn": "每位顾客选一张免费贴纸。",
+        "sense": "顾客"
+      },
+      {
+        "en": "The baker thanked every morning customer.",
+        "cn": "面包师感谢每位早客。",
+        "sense": "顾客"
+      },
+      {
+        "en": "Customer lines moved fast at noon.",
+        "cn": "中午顾客队伍走得快。",
+        "sense": "顾客"
+      }
+    ]
+  },
+  "charity": {
+    "examples": [
+      {
+        "en": "Our charity drive collected warm coats.",
+        "cn": "慈善活动收集了厚外套。",
+        "sense": "慈善"
+      },
+      {
+        "en": "Charity bake sales help local shelters.",
+        "cn": "慈善烘焙义卖帮助当地收容所。",
+        "sense": "施舍"
+      },
+      {
+        "en": "Give charity with a cheerful heart.",
+        "cn": "乐意地行善施舍。",
+        "sense": "慈善"
+      }
+    ]
+  },
+  "flag": {
+    "examples": [
+      {
+        "en": "Raise the flag at morning assembly.",
+        "cn": "晨会上升旗。",
+        "sense": "旗"
+      },
+      {
+        "en": "Red flag means strong beach currents.",
+        "cn": "红旗表示海滩急流。",
+        "sense": "标记"
+      },
+      {
+        "en": "Each country flag has special colors.",
+        "cn": "各国国旗有特别颜色。",
+        "sense": "旗帜"
+      }
+    ]
+  },
+  "italy": {
+    "examples": [
+      {
+        "en": "Italy shaped like a boot on maps.",
+        "cn": "地图上意大利像靴子。",
+        "sense": "意大利"
+      },
+      {
+        "en": "Pizza traditions come from Italy.",
+        "cn": "披萨传统来自意大利。",
+        "sense": "意大利"
+      },
+      {
+        "en": "They dreamed of visiting Italy someday.",
+        "cn": "他们梦想有一天去意大利。",
+        "sense": "意大利"
+      }
+    ]
+  },
+  "balance": {
+    "examples": [
+      {
+        "en": "Balance the spoon on your finger.",
+        "cn": "把勺子在手指上平衡。",
+        "sense": "平衡"
+      },
+      {
+        "en": "Yoga teaches calm body balance.",
+        "cn": "瑜伽教平静的身体平衡。",
+        "sense": "均衡"
+      },
+      {
+        "en": "Save balance between work and play.",
+        "cn": "保存学与玩的平衡。",
+        "sense": "平衡"
+      }
+    ]
+  },
+  "nuclear": {
+    "examples": [
+      {
+        "en": "Nuclear plants make power for cities.",
+        "cn": "核电站为城市发电。",
+        "sense": "原子能的"
+      },
+      {
+        "en": "Scientists study nuclear energy safely.",
+        "cn": "科学家安全研究核能。",
+        "sense": "原子能的"
+      },
+      {
+        "en": "Nuclear science appears in our textbook.",
+        "cn": "课本里有核科学内容。",
+        "sense": "原子能的"
+      }
+    ]
+  },
+  "wallet": {
+    "examples": [
+      {
+        "en": "His wallet holds bus cards and cash.",
+        "cn": "钱包里有公交卡和现金。",
+        "sense": "皮夹子"
+      },
+      {
+        "en": "A leather wallet slid from the coat.",
+        "cn": "皮夹从外套滑出。",
+        "sense": "钱包"
+      },
+      {
+        "en": "Check your wallet before leaving seats.",
+        "cn": "离开座位前检查钱包。",
+        "sense": "皮夹子"
+      }
+    ]
+  },
+  "shout": {
+    "examples": [
+      {
+        "en": "Do not shout inside the echoing hall.",
+        "cn": "别在回音大厅里喊。",
+        "sense": "呼喊"
+      },
+      {
+        "en": "Fans shout team names at games.",
+        "cn": "比赛时球迷喊队名。",
+        "sense": "呼喊"
+      },
+      {
+        "en": "A shout of joy burst from campers.",
+        "cn": "露营者突然欢呼。",
+        "sense": "呼喊"
+      }
+    ]
+  },
+  "impression": {
+    "examples": [
+      {
+        "en": "First impression matters when meeting teachers.",
+        "cn": "见老师时第一印象很重要。",
+        "sense": "印象"
+      },
+      {
+        "en": "Wet sand kept the footprint impression.",
+        "cn": "湿沙留下脚印印痕。",
+        "sense": "印象"
+      },
+      {
+        "en": "Her speech left a strong impression.",
+        "cn": "她的演讲留下深刻印象。",
+        "sense": "印象"
+      }
+    ]
+  },
+  "favour": {
+    "examples": [
+      {
+        "en": "Could you do me a small favour?",
+        "cn": "能帮我个小忙吗？",
+        "sense": "帮助"
+      },
+      {
+        "en": "Rain favoured the thirsty garden plants.",
+        "cn": "雨水偏帮了干渴的花园。",
+        "sense": "偏爱"
+      },
+      {
+        "en": "Return the favour with a thank-you note.",
+        "cn": "写感谢信回报帮忙。",
+        "sense": "恩惠"
+      }
+    ]
+  },
+  "network": {
+    "examples": [
+      {
+        "en": "Bee networks spread pollen between flowers.",
+        "cn": "蜜蜂网络在花间传粉。",
+        "sense": "网络"
+      },
+      {
+        "en": "School network blocks games at noon.",
+        "cn": "校园网中午屏蔽游戏。",
+        "sense": "网络"
+      },
+      {
+        "en": "Build a network of kind classmates.",
+        "cn": "建立友善同学网络。",
+        "sense": "网络"
+      }
+    ]
+  },
+  "version": {
+    "examples": [
+      {
+        "en": "Try the newer version of the app.",
+        "cn": "试试应用的新版本。",
+        "sense": "版本"
+      },
+      {
+        "en": "Her version of the story differs slightly.",
+        "cn": "她讲的故事版本略有不同。",
+        "sense": "版本"
+      },
+      {
+        "en": "Print version costs less than hardcover.",
+        "cn": "平装版比精装便宜。",
+        "sense": "版本"
+      }
+    ]
+  },
+  "concert": {
+    "examples": [
+      {
+        "en": "The school concert starts at six.",
+        "cn": "学校音乐会六点开始。",
+        "sense": "音乐会"
+      },
+      {
+        "en": "Concert tickets sold out in minutes.",
+        "cn": "音乐会票几分钟卖光。",
+        "sense": "音乐会"
+      },
+      {
+        "en": "Rain drummed during the outdoor concert.",
+        "cn": "户外音乐会时雨敲鼓般下。",
+        "sense": "音乐会"
+      }
+    ]
+  },
+  "singer": {
+    "examples": [
+      {
+        "en": "The singer hit a high clear note.",
+        "cn": "歌手唱出高亢清亮音。",
+        "sense": "歌手"
+      },
+      {
+        "en": "A young singer practiced by the piano.",
+        "cn": "年轻歌手在钢琴旁练声。",
+        "sense": "歌手"
+      },
+      {
+        "en": "Crowds clapped for the guest singer.",
+        "cn": "人群为客座歌手鼓掌。",
+        "sense": "歌手"
+      }
+    ]
+  },
+  "diamond": {
+    "examples": [
+      {
+        "en": "Diamond dust sparkled on the ice.",
+        "cn": "冰上有钻石般闪光尘。",
+        "sense": "钻石"
+      },
+      {
+        "en": "She drew a diamond shape in math.",
+        "cn": "数学课她画了菱形。",
+        "sense": "菱形"
+      },
+      {
+        "en": "A diamond ring gleamed in the case.",
+        "cn": "钻戒在盒里闪亮。",
+        "sense": "钻石"
+      }
+    ]
+  }
+}

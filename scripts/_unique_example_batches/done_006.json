@@ -1,0 +1,282 @@
+{
+  "if": {
+    "examples": [
+      {"en": "If it snows, school may close.", "cn": "如果下雪，学校可能停课。", "sense": "如果"},
+      {"en": "If you finish early, read quietly.", "cn": "如果早做完，就安静看书。", "sense": "如果"},
+      {"en": "Ask if the museum opens today.", "cn": "问问博物馆今天开不开。", "sense": "如果"}
+    ]
+  },
+  "right": {
+    "examples": [
+      {"en": "Your answer is right; good job!", "cn": "你的答案对了，做得好！", "sense": "对的"},
+      {"en": "Turn right at the red mailbox.", "cn": "在红色邮箱处向右转。", "sense": "右边"},
+      {"en": "Right side door sticks in winter.", "cn": "右边的门冬天会卡住。", "sense": "右边"}
+    ]
+  },
+  "out": {
+    "examples": [
+      {"en": "Let's play out after homework.", "cn": "作业后我们去外面玩。", "sense": "在外面"},
+      {"en": "Lights out means bedtime now.", "cn": "熄灯表示该睡觉了。", "sense": "在外面"},
+      {"en": "Campfire went out in the rain.", "cn": "营火在雨中熄灭了。", "sense": "在外面"}
+    ]
+  },
+  "about": {
+    "examples": [
+      {"en": "Book about dinosaurs has huge pictures.", "cn": "关于恐龙的书有大图画。", "sense": "关于"},
+      {"en": "Talk about your weekend in circle.", "cn": "围圈时说说你的周末。", "sense": "关于"},
+      {"en": "About ten minutes until the bell.", "cn": "大约还有十分钟打铃。", "sense": "大约"}
+    ]
+  },
+  "up": {
+    "examples": [
+      {"en": "Kite string tangled up in tree.", "cn": "风筝线缠在树上了。", "sense": "向上"},
+      {"en": "Stand up when the anthem plays.", "cn": "奏国歌时请起立。", "sense": "向上"},
+      {"en": "Wake up early for the field trip.", "cn": "郊游要早起。", "sense": "向上"}
+    ]
+  },
+  "at": {
+    "examples": [
+      {"en": "Meet me at the front gate.", "cn": "在前门等我。", "sense": "在；向"},
+      {"en": "Meet at the gate at eight.", "cn": "八点在大门集合。", "sense": "在；向"},
+      {"en": "We laughed at the silly puppet.", "cn": "我们对着滑稽木偶笑。", "sense": "在；向"}
+    ]
+  },
+  "him": {
+    "examples": [
+      {"en": "I waved to him on bus.", "cn": "我在校车上朝他挥手。", "sense": "他"},
+      {"en": "Give him the extra cookie, please.", "cn": "请把多出来的饼干给他。", "sense": "他"},
+      {"en": "Coach praised him for good teamwork.", "cn": "教练表扬他团队合作好。", "sense": "他"}
+    ]
+  },
+  "now": {
+    "examples": [
+      {"en": "Line up now for fire drill.", "cn": "现在排队准备消防演练。", "sense": "现在"},
+      {"en": "Now I understand the math trick.", "cn": "现在我懂这个数学窍门了。", "sense": "现在"},
+      {"en": "Right now clouds cover the sun.", "cn": "此刻云遮住了太阳。", "sense": "现在"}
+    ]
+  },
+  "oh": {
+    "examples": [
+      {"en": "Oh no, the ice cream tipped!", "cn": "哎呀，冰淇淋倒了！", "sense": "哦"},
+      {"en": "Oh, that magic trick surprised me!", "cn": "哦，那个魔术吓我一跳！", "sense": "哦"},
+      {"en": "Oh wow, double rainbow after rain!", "cn": "哇哦，雨后双彩虹！", "sense": "哦"}
+    ]
+  },
+  "one": {
+    "examples": [
+      {"en": "One more lap around the track.", "cn": "操场再跑一圈。", "sense": "一"},
+      {"en": "Count to one hundred by tens.", "cn": "按十数到一百。", "sense": "一"},
+      {"en": "May I have one more cracker?", "cn": "我能再来一块饼干吗？", "sense": "一个"}
+    ]
+  },
+  "come": {
+    "examples": [
+      {"en": "Come quickly; bus is leaving!", "cn": "快来，校车要走了！", "sense": "来"},
+      {"en": "Spring come after long cold winter.", "cn": "漫长寒冬后春天来了。", "sense": "来"},
+      {"en": "Dreams come when eyes grow heavy.", "cn": "眼皮沉时梦就来了。", "sense": "来"}
+    ]
+  },
+  "well": {
+    "examples": [
+      {"en": "Well, maybe we try again tomorrow.", "cn": "嗯，也许我们明天再试。", "sense": "嗯；好吧"},
+      {"en": "Hope you feel well soon.", "cn": "希望你快点好起来。", "sense": "嗯；好吧"},
+      {"en": "Well done on the spelling bee!", "cn": "拼字比赛做得好！", "sense": "嗯；好吧"}
+    ]
+  },
+  "her": {
+    "examples": [
+      {"en": "I sat beside her at lunch.", "cn": "午餐时我坐在她旁边。", "sense": "她"},
+      {"en": "Her backpack has shiny star pins.", "cn": "她的书包有闪星徽章。", "sense": "她的"},
+      {"en": "Coach handed her the relay baton.", "cn": "教练把接力棒递给她。", "sense": "她"}
+    ]
+  },
+  "how": {
+    "examples": [
+      {"en": "How did you build that bridge?", "cn": "你怎么搭那座桥的？", "sense": "怎样；如何"},
+      {"en": "Show me how to fold cranes.", "cn": "教我怎么折纸鹤。", "sense": "怎样；如何"},
+      {"en": "How loud the parade drums were!", "cn": "游行鼓声好响啊！", "sense": "怎样；如何"}
+    ]
+  },
+  "yeah": {
+    "examples": [
+      {"en": "Yeah, I remembered my library book.", "cn": "是啊，我带了图书馆的书。", "sense": "是的"},
+      {"en": "Yeah, that cloud looks like dragon.", "cn": "对，那朵云像龙。", "sense": "是的"},
+      {"en": "Yeah, let's race to the slide.", "cn": "好，我们赛跑到滑梯。", "sense": "是的"}
+    ]
+  },
+  "will": {
+    "examples": [
+      {"en": "I will bring snacks for picnic.", "cn": "野餐我会带零食。", "sense": "将；会"},
+      {"en": "Will the frog jump again?", "cn": "青蛙还会再跳吗？", "sense": "将；会"},
+      {"en": "Strong will helped her finish race.", "cn": "坚强意志帮她跑完比赛。", "sense": "将；会"}
+    ]
+  },
+  "want": {
+    "examples": [
+      {"en": "I want to learn guitar chords.", "cn": "我想学和弦。", "sense": "想要"},
+      {"en": "Do you want the window seat?", "cn": "你想要靠窗座位吗？", "sense": "想要"},
+      {"en": "Plants want sunlight and gentle water.", "cn": "植物需要阳光和温柔的水。", "sense": "想要"}
+    ]
+  },
+  "think": {
+    "examples": [
+      {"en": "I think it will clear up.", "cn": "我觉得天会放晴。", "sense": "想；认为"},
+      {"en": "Think before you blurt an answer.", "cn": "回答前想一想。", "sense": "想；认为"},
+      {"en": "Quiet time helps me think clearly.", "cn": "安静时间让我想清楚。", "sense": "想；认为"}
+    ]
+  },
+  "as": {
+    "examples": [
+      {"en": "Run as fast as you can.", "cn": "尽可能快地跑。", "sense": "像；作为"},
+      {"en": "Serve soup as soon as ready.", "cn": "汤好了就立刻端上。", "sense": "像；作为"},
+      {"en": "Use blanket as cape for play.", "cn": "把毯子当披风玩。", "sense": "像；作为"}
+    ]
+  },
+  "see": {
+    "examples": [
+      {"en": "I see lightning flash far away.", "cn": "我看见远处闪电。", "sense": "看见"},
+      {"en": "Can you see the bird nest?", "cn": "你能看到鸟巢吗？", "sense": "看见"},
+      {"en": "See you after the holiday break.", "cn": "假期后见。", "sense": "看见"}
+    ]
+  },
+  "good": {
+    "examples": [
+      {"en": "Good try; almost got the answer.", "cn": "试得好，差点答对。", "sense": "好的"},
+      {"en": "That was a good teamwork moment.", "cn": "那是很好的团队合作时刻。", "sense": "好的"},
+      {"en": "Good night; sweet dreams to you.", "cn": "晚安，祝你好梦。", "sense": "好的"}
+    ]
+  },
+  "who": {
+    "examples": [
+      {"en": "Who left these muddy boots here?", "cn": "谁把这些泥靴子留在这儿？", "sense": "谁"},
+      {"en": "Guess who knocked on the door?", "cn": "猜猜谁敲了门？", "sense": "谁"},
+      {"en": "Who wants to read aloud first?", "cn": "谁想第一个朗读？", "sense": "谁"}
+    ]
+  },
+  "why": {
+    "examples": [
+      {"en": "Why do leaves change color?", "cn": "叶子为什么变色？", "sense": "为什么"},
+      {"en": "Why is the hallway so quiet?", "cn": "走廊为什么这么安静？", "sense": "为什么"},
+      {"en": "Tell me why you giggled, please.", "cn": "请告诉我你为什么偷笑。", "sense": "为什么"}
+    ]
+  },
+  "from": {
+    "examples": [
+      {"en": "Letter from Grandma arrived today.", "cn": "奶奶的信今天到了。", "sense": "从；来自"},
+      {"en": "We walked home from the park.", "cn": "我们从公园走回家。", "sense": "从；来自"},
+      {"en": "Rain dripped from the awning edge.", "cn": "雨水从遮阳棚边滴下。", "sense": "从；来自"}
+    ]
+  },
+  "let": {
+    "examples": [
+      {"en": "Let the butterfly rest on finger.", "cn": "让蝴蝶停在手指上休息。", "sense": "让；允许"},
+      {"en": "Let us try the experiment again.", "cn": "让我们再试一次实验。", "sense": "让；允许"},
+      {"en": "Mom let me stay up late.", "cn": "妈妈让我晚睡了一会儿。", "sense": "让；允许"}
+    ]
+  },
+  "his": {
+    "examples": [
+      {"en": "His kite string snapped in wind.", "cn": "他的风筝线被风吹断了。", "sense": "他的"},
+      {"en": "I borrowed his compass for hiking.", "cn": "我借了他的指南针去徒步。", "sense": "他的"},
+      {"en": "His laugh echoed in the gym.", "cn": "他的笑声在体育馆回响。", "sense": "他的"}
+    ]
+  },
+  "yes": {
+    "examples": [
+      {"en": "Yes, I finished the puzzle.", "cn": "是的，我拼完拼图了。", "sense": "是；好的"},
+      {"en": "Yes please, a little more juice.", "cn": "好的，请再加点果汁。", "sense": "是；好的"},
+      {"en": "Nod yes if you agree.", "cn": "同意就点点头。", "sense": "是；好的"}
+    ]
+  },
+  "when": {
+    "examples": [
+      {"en": "When the bell rings, freeze.", "cn": "铃响时定住别动。", "sense": "什么时候"},
+      {"en": "When I yawn, bedtime is near.", "cn": "我打哈欠时就该睡了。", "sense": "什么时候"},
+      {"en": "When did the caterpillar become butterfly?", "cn": "毛毛虫什么时候变成蝴蝶？", "sense": "什么时候"}
+    ]
+  },
+  "time": {
+    "examples": [
+      {"en": "Time to clean up the blocks.", "cn": "该收积木了。", "sense": "时间"},
+      {"en": "What time does story hour start?", "cn": "故事时间几点开始？", "sense": "时间"},
+      {"en": "Take your time tying shoelaces.", "cn": "系鞋带慢慢来。", "sense": "时间"}
+    ]
+  },
+  "an": {
+    "examples": [
+      {"en": "An owl hooted in the night.", "cn": "夜里猫头鹰叫了一声。", "sense": "一个（元音前）"},
+      {"en": "She ate an apple after recess.", "cn": "课间后她吃了一个苹果。", "sense": "一个（元音前）"},
+      {"en": "An idea popped into my head.", "cn": "一个主意蹦进我脑海。", "sense": "一个（元音前）"}
+    ]
+  },
+  "back": {
+    "examples": [
+      {"en": "Come back before the streetlights glow.", "cn": "路灯亮前回来。", "sense": "回来"},
+      {"en": "Push chairs back under the table.", "cn": "把椅子推回桌下。", "sense": "后面"},
+      {"en": "Scratch on my back feels ticklish.", "cn": "背上一挠就痒痒。", "sense": "后面"}
+    ]
+  },
+  "us": {
+    "examples": [
+      {"en": "Join us for board game night.", "cn": "来参加我们的桌游之夜吧。", "sense": "我们"},
+      {"en": "Rain kept us inside at recess.", "cn": "雨让我们课间待在室内。", "sense": "我们"},
+      {"en": "Grandpa told us a pirate tale.", "cn": "爷爷给我们讲海盗故事。", "sense": "我们"}
+    ]
+  },
+  "would": {
+    "examples": [
+      {"en": "I would choose the science museum.", "cn": "我会选科学博物馆。", "sense": "会；愿意"},
+      {"en": "Would you trade stickers with me?", "cn": "你愿意和我换贴纸吗？", "sense": "会；愿意"},
+      {"en": "That would be an awesome field trip.", "cn": "那会是一次很棒的郊游。", "sense": "会；愿意"}
+    ]
+  },
+  "them": {
+    "examples": [
+      {"en": "Sort them by color and size.", "cn": "按颜色和大小把它们分类。", "sense": "他们"},
+      {"en": "I mailed them a thank-you card.", "cn": "我给他们寄了感谢卡。", "sense": "他们"},
+      {"en": "Hide them behind your back, sneakily.", "cn": "偷偷把它们藏到背后。", "sense": "他们"}
+    ]
+  },
+  "where": {
+    "examples": [
+      {"en": "Where did you put the keys?", "cn": "你把钥匙放哪儿了？", "sense": "哪里"},
+      {"en": "Where we camp, stars shine brighter.", "cn": "我们露营的地方星星更亮。", "sense": "哪里"},
+      {"en": "Show me where the trail splits.", "cn": "指给我看小路在哪儿分叉。", "sense": "哪里"}
+    ]
+  },
+  "take": {
+    "examples": [
+      {"en": "Take slow breaths before speaking.", "cn": "说话前慢慢呼吸。", "sense": "拿；带"},
+      {"en": "May I take this book home?", "cn": "我能把这本书带回家吗？", "sense": "拿；带"},
+      {"en": "Photos take light from the sun.", "cn": "照片靠阳光里的光成像。", "sense": "拿；带"}
+    ]
+  },
+  "then": {
+    "examples": [
+      {"en": "Mix flour, then add the eggs.", "cn": "先和面，再加鸡蛋。", "sense": "然后"},
+      {"en": "First stretch, then run the lap.", "cn": "先拉伸，再跑一圈。", "sense": "然后"},
+      {"en": "We ate, then played board games.", "cn": "我们吃完然后玩桌游。", "sense": "然后"}
+    ]
+  },
+  "or": {
+    "examples": [
+      {"en": "Soup or salad with your meal?", "cn": "配餐要汤还是沙拉？", "sense": "或者"},
+      {"en": "Wear boots or stay off puddles.", "cn": "穿靴子或者别踩水坑。", "sense": "或者"},
+      {"en": "Quiet voice or no movie tonight.", "cn": "小声说话否则今晚没电影。", "sense": "或者"}
+    ]
+  },
+  "our": {
+    "examples": [
+      {"en": "Our class won the spirit banner.", "cn": "我们班赢了精神横幅。", "sense": "我们的"},
+      {"en": "Our hamster escaped once last year.", "cn": "我们的仓鼠去年逃过一次。", "sense": "我们的"},
+      {"en": "Our tent leaked during the storm.", "cn": "我们的帐篷在暴风雨里漏水。", "sense": "我们的"}
+    ]
+  },
+  "tell": {
+    "examples": [
+      {"en": "Tell the truth about the spill.", "cn": "把洒了的事说实话。", "sense": "告诉"},
+      {"en": "Stars tell stories in old myths.", "cn": "星星在古老神话里讲故事。", "sense": "告诉"},
+      {"en": "Clock hands tell the time quietly.", "cn": "时针分针静静指示时间。", "sense": "告诉"}
+    ]
+  }
+}

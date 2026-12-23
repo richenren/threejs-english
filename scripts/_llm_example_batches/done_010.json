@@ -1,0 +1,422 @@
+{
+  "plan": {
+    "examples": [
+      {"en": "We made a fun plan.", "cn": "我们做了一个有趣的计划。", "sense": "计划"},
+      {"en": "Our plan is to picnic.", "cn": "我们的计划是去野餐。", "sense": "计划"},
+      {"en": "Dad wrote the plan down.", "cn": "爸爸把计划写下来了。", "sense": "计划"}
+    ]
+  },
+  "dinner": {
+    "examples": [
+      {"en": "Dinner smells good tonight.", "cn": "今晚的正餐闻起来很香。", "sense": "正餐"},
+      {"en": "We eat dinner together.", "cn": "我们一起吃正餐。", "sense": "正餐"},
+      {"en": "Mum cooked dinner early.", "cn": "妈妈很早就做了正餐。", "sense": "正餐"}
+    ]
+  },
+  "sort": {
+    "examples": [
+      {"en": "What sort of bird is it?", "cn": "那是哪一种鸟？", "sense": "种类"},
+      {"en": "We saw every sort of flower.", "cn": "我们看到了各种花。", "sense": "种类"},
+      {"en": "This sort of toy breaks easily.", "cn": "这种玩具容易坏。", "sense": "种类"}
+    ]
+  },
+  "running": {
+    "examples": [
+      {"en": "The clock keeps running.", "cn": "时钟一直在运转。", "sense": "运转"},
+      {"en": "Is the tap still running?", "cn": "水龙头还在流水吗？", "sense": "运转"},
+      {"en": "The fan is running softly.", "cn": "风扇在轻轻运转。", "sense": "运转"}
+    ]
+  },
+  "boss": {
+    "examples": [
+      {"en": "The shop boss smiled at us.", "cn": "商店老板对我们笑了。", "sense": "老板"},
+      {"en": "My uncle is a kind boss.", "cn": "我叔叔是位和善的老板。", "sense": "老板"},
+      {"en": "The boss closed the store late.", "cn": "老板很晚才关店。", "sense": "老板"}
+    ]
+  },
+  "alright": {
+    "examples": [
+      {"en": "You did alright on the test.", "cn": "你测验考得不错。", "sense": "好"},
+      {"en": "The soup tastes alright now.", "cn": "汤现在味道还可以。", "sense": "好"},
+      {"en": "Alright, let us start the game.", "cn": "好吧，我们开始游戏吧。", "sense": "好吧"}
+    ]
+  },
+  "promise": {
+    "examples": [
+      {"en": "I made a promise to help.", "cn": "我许诺会帮忙。", "sense": "许诺，允诺"},
+      {"en": "Keep your promise, please.", "cn": "请遵守你的许诺。", "sense": "许诺，允诺"},
+      {"en": "She gave me a quiet promise.", "cn": "她悄悄向我允诺。", "sense": "许诺，允诺"}
+    ]
+  },
+  "safe": {
+    "examples": [
+      {"en": "Stay in a safe place.", "cn": "待在安全的地方。", "sense": "安全的"},
+      {"en": "The bridge looks safe now.", "cn": "这座桥现在看起来安全。", "sense": "安全的"},
+      {"en": "Hold my hand to stay safe.", "cn": "牵着我的手才安全。", "sense": "安全的"}
+    ]
+  },
+  "hour": {
+    "examples": [
+      {"en": "We waited one long hour.", "cn": "我们等了一个小时。", "sense": "小时"},
+      {"en": "An hour passed very quickly.", "cn": "一个小时过得很快。", "sense": "小时"},
+      {"en": "Class lasts about an hour.", "cn": "课大约持续一小时。", "sense": "小时"}
+    ]
+  },
+  "anybody": {
+    "examples": [
+      {"en": "Did anybody see my hat?", "cn": "有人看见我的帽子吗？", "sense": "任何人"},
+      {"en": "Anybody can join our club.", "cn": "任何人都能加入我们的俱乐部。", "sense": "任何人"},
+      {"en": "Is anybody home right now?", "cn": "现在有人在家吗？", "sense": "任何人"}
+    ]
+  },
+  "small": {
+    "examples": [
+      {"en": "The puppy is very small.", "cn": "这只小狗很小。", "sense": "小的"},
+      {"en": "We live in a small house.", "cn": "我们住在一所小房子里。", "sense": "小的"},
+      {"en": "Small steps can help you learn.", "cn": "小步前进能帮你学习。", "sense": "小的"}
+    ]
+  },
+  "perfect": {
+    "examples": [
+      {"en": "Your drawing looks perfect today.", "cn": "你今天的画看起来很完美。", "sense": "完美的"},
+      {"en": "The weather is perfect for kites.", "cn": "这天气很适合放风筝。", "sense": "完美的"},
+      {"en": "That was a perfect catch!", "cn": "那真是完美的一接！", "sense": "完美的"}
+    ]
+  },
+  "special": {
+    "examples": [
+      {"en": "Today is a special day.", "cn": "今天是特别的一天。", "sense": "特殊的"},
+      {"en": "Grandma gave me a special gift.", "cn": "奶奶给了我一份特别的礼物。", "sense": "特殊的"},
+      {"en": "You are special to our team.", "cn": "对我们队来说你很特别。", "sense": "特殊的"}
+    ]
+  },
+  "himself": {
+    "examples": [
+      {"en": "Tom dressed himself this morning.", "cn": "汤姆早上自己穿好衣服。", "sense": "他自己"},
+      {"en": "He built the tower himself.", "cn": "那座塔是他自己搭的。", "sense": "他自己"},
+      {"en": "Dad poured juice for himself.", "cn": "爸爸给自己倒了果汁。", "sense": "他自己"}
+    ]
+  },
+  "perhaps": {
+    "examples": [
+      {"en": "Perhaps we can walk home.", "cn": "或许我们可以走回家。", "sense": "或许"},
+      {"en": "Perhaps it will rain later.", "cn": "或许待会儿会下雨。", "sense": "或许"},
+      {"en": "Perhaps she forgot her book.", "cn": "或许她忘了带书。", "sense": "或许"}
+    ]
+  },
+  "serious": {
+    "examples": [
+      {"en": "The teacher looks serious now.", "cn": "老师现在看起来很严肃。", "sense": "严肃的"},
+      {"en": "This is a serious problem.", "cn": "这是个严重的问题。", "sense": "严重的"},
+      {"en": "Do not joke about serious things.", "cn": "严肃的事别开玩笑。", "sense": "严肃的"}
+    ]
+  },
+  "sick": {
+    "examples": [
+      {"en": "I am sick of rainy days.", "cn": "我厌恶下雨天。", "sense": "厌恶的"},
+      {"en": "She felt sick of waiting.", "cn": "她等得厌烦了。", "sense": "厌恶的"},
+      {"en": "He is sick of cold soup.", "cn": "他讨厌喝冷汤。", "sense": "厌恶的"}
+    ]
+  },
+  "company": {
+    "examples": [
+      {"en": "Dad works at a big company.", "cn": "爸爸在一家大公司工作。", "sense": "公司"},
+      {"en": "The company makes toy cars.", "cn": "这家公司做玩具汽车。", "sense": "公司"},
+      {"en": "Our company moved downtown.", "cn": "我们公司搬到了市中心。", "sense": "公司"}
+    ]
+  },
+  "scared": {
+    "examples": [
+      {"en": "The loud bark scared me.", "cn": "那声大叫把我吓到了。", "sense": "惊恐的， 恐惧的"},
+      {"en": "She felt scared in the dark.", "cn": "她在黑暗里感到害怕。", "sense": "惊恐的， 恐惧的"},
+      {"en": "Do not be scared of thunder.", "cn": "别害怕打雷。", "sense": "惊恐的， 恐惧的"}
+    ]
+  },
+  "uncle": {
+    "examples": [
+      {"en": "My uncle tells funny stories.", "cn": "我叔叔讲有趣的故事。", "sense": "叔叔"},
+      {"en": "Uncle Ben visited us today.", "cn": "本叔叔今天来看我们。", "sense": "叔叔"},
+      {"en": "We walked with my uncle.", "cn": "我们和叔叔一起散步。", "sense": "叔叔"}
+    ]
+  },
+  "poor": {
+    "examples": [
+      {"en": "The poor bird lost a feather.", "cn": "那只可怜的小鸟掉了一根羽毛。", "sense": "贫穷的"},
+      {"en": "We helped a poor family.", "cn": "我们帮助了一个贫穷的家庭。", "sense": "贫穷的"},
+      {"en": "Share food with poor kids.", "cn": "和贫穷的孩子分享食物。", "sense": "贫穷的"}
+    ]
+  },
+  "past": {
+    "examples": [
+      {"en": "We learn about the past.", "cn": "我们学习过去的事情。", "sense": "过去"},
+      {"en": "Grandpa told stories of the past.", "cn": "爷爷讲了过去的故事。", "sense": "过去"},
+      {"en": "The past can teach us kindness.", "cn": "过去能教会我们善良。", "sense": "过去"}
+    ]
+  },
+  "earth": {
+    "examples": [
+      {"en": "The earth looks blue from space.", "cn": "从太空看地球是蓝色的。", "sense": "地球"},
+      {"en": "We must care for the earth.", "cn": "我们必须爱护地球。", "sense": "地球"},
+      {"en": "Plants grow in soft earth.", "cn": "植物在松软的泥土里生长。", "sense": "地球"}
+    ]
+  },
+  "possible": {
+    "examples": [
+      {"en": "It is possible to learn fast.", "cn": "快速学习是可能的。", "sense": "可能的"},
+      {"en": "Anything is possible with practice.", "cn": "练习后什么都可能。", "sense": "可能的"},
+      {"en": "Is it possible to visit tomorrow?", "cn": "明天来访有可能吗？", "sense": "可能的"}
+    ]
+  },
+  "shoot": {
+    "examples": [
+      {"en": "Stars shoot across the sky.", "cn": "星星划过天空。", "sense": "发射"},
+      {"en": "We shoot baskets after school.", "cn": "放学后我们练习投篮。", "sense": "射击"},
+      {"en": "The hose can shoot water far.", "cn": "水管能把水喷得很远。", "sense": "发射"}
+    ]
+  },
+  "touch": {
+    "examples": [
+      {"en": "Please do not touch the oven.", "cn": "请不要碰烤箱。", "sense": "接触"},
+      {"en": "Soft fur is nice to touch.", "cn": "软毛摸起来很舒服。", "sense": "接触"},
+      {"en": "We touch hands and say hi.", "cn": "我们碰一碰手打招呼。", "sense": "接触"}
+    ]
+  },
+  "sound": {
+    "examples": [
+      {"en": "That plan sounds like fun.", "cn": "那个计划听起来很好玩。", "sense": "听起来好像"},
+      {"en": "Your voice sounds happy today.", "cn": "你今天听起来很高兴。", "sense": "听起来好像"},
+      {"en": "Does the song sound too loud?", "cn": "这首歌听起来太大声吗？", "sense": "听起来好像"}
+    ]
+  },
+  "top": {
+    "examples": [
+      {"en": "The flag is on top.", "cn": "旗子在顶部。", "sense": "顶部，顶端"},
+      {"en": "Climb to the top slowly.", "cn": "慢慢爬到顶端。", "sense": "顶部，顶端"},
+      {"en": "Put the lid on top.", "cn": "把盖子放在上面。", "sense": "顶部，顶端"}
+    ]
+  },
+  "win": {
+    "examples": [
+      {"en": "Our team may win today.", "cn": "我们队今天可能会赢。", "sense": "获胜"},
+      {"en": "Try hard and you can win.", "cn": "努力就能获胜。", "sense": "获胜"},
+      {"en": "Who will win the race?", "cn": "谁会赢得比赛？", "sense": "获胜"}
+    ]
+  },
+  "glad": {
+    "examples": [
+      {"en": "I am glad you came.", "cn": "我很高兴你来了。", "sense": "高兴的"},
+      {"en": "She felt glad after helping.", "cn": "帮忙后她很高兴。", "sense": "高兴的"},
+      {"en": "We are glad it stopped raining.", "cn": "雨停了，我们真高兴。", "sense": "高兴的"}
+    ]
+  },
+  "control": {
+    "examples": [
+      {"en": "Use the remote to control it.", "cn": "用遥控器来控制它。", "sense": "控制"},
+      {"en": "Take control of your bike.", "cn": "控制好你的自行车。", "sense": "控制"},
+      {"en": "Deep breaths help you control anger.", "cn": "深呼吸帮你控制怒气。", "sense": "控制"}
+    ]
+  },
+  "human": {
+    "examples": [
+      {"en": "Every human needs kind friends.", "cn": "每个人都需要友善的朋友。", "sense": "人的"},
+      {"en": "Human hands can build many things.", "cn": "人的双手能造很多东西。", "sense": "人的"},
+      {"en": "A human heart beats fast when running.", "cn": "人跑步时心跳会加快。", "sense": "人的"}
+    ]
+  },
+  "drive": {
+    "examples": [
+      {"en": "Rain can drive us indoors.", "cn": "雨会把我们赶进屋里。", "sense": "驱赶，驱使，迫使…去〔某处〕"},
+      {"en": "Cold wind can drive birds away.", "cn": "冷风能把鸟赶走。", "sense": "驱赶，驱使，迫使…去〔某处〕"},
+      {"en": "Mom will drive us to school.", "cn": "妈妈会开车送我们去学校。", "sense": "驱赶，驱使，迫使…去〔某处〕"}
+    ]
+  },
+  "luck": {
+    "examples": [
+      {"en": "Good luck on your test!", "cn": "祝你测验好运！", "sense": "运气"},
+      {"en": "We had bad luck with rain.", "cn": "我们运气不好，碰上了雨。", "sense": "运气"},
+      {"en": "A little luck helped us win.", "cn": "一点运气帮我们赢了。", "sense": "运气"}
+    ]
+  },
+  "air": {
+    "examples": [
+      {"en": "Fresh air feels cool today.", "cn": "今天的空气很清新凉爽。", "sense": "空气，大气"},
+      {"en": "Birds fly through the air.", "cn": "鸟儿在空中飞翔。", "sense": "空气，大气"},
+      {"en": "Open the window for clean air.", "cn": "开窗换换新鲜空气。", "sense": "空气，大气"}
+    ]
+  },
+  "ten": {
+    "examples": [
+      {"en": "I can count to ten.", "cn": "我能数到十。", "sense": "十"},
+      {"en": "Ten ducks swam in the pond.", "cn": "十只鸭子在池塘里游。", "sense": "十"},
+      {"en": "We need ten chairs inside.", "cn": "我们需要十把椅子。", "sense": "十"}
+    ]
+  },
+  "fast": {
+    "examples": [
+      {"en": "The rabbit runs very fast.", "cn": "兔子跑得很快。", "sense": "快的"},
+      {"en": "Do not run too fast inside.", "cn": "别在屋里跑太快。", "sense": "快的"},
+      {"en": "Fast trains go to the city.", "cn": "快车开往城市。", "sense": "快的"}
+    ]
+  },
+  "cold": {
+    "examples": [
+      {"en": "The water feels cold today.", "cn": "今天的水感觉很冷。", "sense": "冷的"},
+      {"en": "Wear a coat in cold weather.", "cn": "冷天要穿外套。", "sense": "冷的"},
+      {"en": "My hands got cold outside.", "cn": "在外面我的手变冷了。", "sense": "冷的"}
+    ]
+  },
+  "seem": {
+    "examples": [
+      {"en": "You seem tired after play.", "cn": "玩完后你似乎累了。", "sense": "似乎"},
+      {"en": "The cat does not seem hungry.", "cn": "这只猫似乎不饿。", "sense": "似乎"},
+      {"en": "Things seem brighter after rain.", "cn": "雨后一切似乎更明亮。", "sense": "似乎"}
+    ]
+  },
+  "hospital": {
+    "examples": [
+      {"en": "The doctor works at the hospital.", "cn": "医生在医院工作。", "sense": "医院"},
+      {"en": "We visited Grandpa at the hospital.", "cn": "我们去医院看望爷爷。", "sense": "医院"},
+      {"en": "The hospital helps sick people.", "cn": "医院帮助生病的人。", "sense": "医院"}
+    ]
+  },
+  "street": {
+    "examples": [
+      {"en": "Our house is on Maple Street.", "cn": "我们的家在枫树大街。", "sense": "大街"},
+      {"en": "Look both ways on the street.", "cn": "过马路要看两边。", "sense": "大街"},
+      {"en": "Kids drew chalk art on the street.", "cn": "孩子们在大街上用粉笔画。", "sense": "大街"}
+    ]
+  },
+  "hang": {
+    "examples": [
+      {"en": "Hang your coat on the hook.", "cn": "把外套挂在钩子上。", "sense": "悬挂， 吊"},
+      {"en": "We hang pictures in the hall.", "cn": "我们在门厅挂画。", "sense": "悬挂， 吊"},
+      {"en": "Lanterns hang above the table.", "cn": "灯笼吊在桌子上方。", "sense": "悬挂， 吊"}
+    ]
+  },
+  "meeting": {
+    "examples": [
+      {"en": "The class meeting starts soon.", "cn": "班会很快就要开始。", "sense": "会议"},
+      {"en": "Dad has a meeting at work.", "cn": "爸爸工作上有个会议。", "sense": "会议"},
+      {"en": "We planned games at the meeting.", "cn": "我们在会上安排了游戏。", "sense": "会议"}
+    ]
+  },
+  "till": {
+    "examples": [
+      {"en": "Wait till the light turns green.", "cn": "等到绿灯亮了再走。", "sense": "直到"},
+      {"en": "We played till the sun set.", "cn": "我们一直玩到太阳落山。", "sense": "直到"},
+      {"en": "Stay here till I come back.", "cn": "待在这里直到我回来。", "sense": "直到"}
+    ]
+  },
+  "catch": {
+    "examples": [
+      {"en": "Try to catch the soft ball.", "cn": "试着接住软球。", "sense": "抓住， 接住"},
+      {"en": "The dog can catch a stick.", "cn": "这只狗能接住木棍。", "sense": "抓住， 接住"},
+      {"en": "Catch the butterfly gently, please.", "cn": "请轻轻抓住蝴蝶。", "sense": "抓住， 接住"}
+    ]
+  },
+  "follow": {
+    "examples": [
+      {"en": "Follow the leader on the path.", "cn": "在小路上跟着领头的人。", "sense": "跟随"},
+      {"en": "Puppies follow their mom home.", "cn": "小狗跟着妈妈回家。", "sense": "跟随"},
+      {"en": "Follow the signs to the park.", "cn": "跟着路牌去公园。", "sense": "跟随"}
+    ]
+  },
+  "sense": {
+    "examples": [
+      {"en": "I sense rain in the air.", "cn": "我感觉到要下雨了。", "sense": "感觉"},
+      {"en": "Dogs have a strong sense of smell.", "cn": "狗嗅觉功能很灵敏。", "sense": "功能"},
+      {"en": "Use your sense of touch gently.", "cn": "轻轻用触觉去感受。", "sense": "功能"}
+    ]
+  },
+  "lie": {
+    "examples": [
+      {"en": "Lie down and rest a bit.", "cn": "躺下来休息一会儿。", "sense": "躺"},
+      {"en": "The cat likes to lie in sun.", "cn": "猫喜欢躺在阳光里。", "sense": "躺"},
+      {"en": "Lie on the rug and read.", "cn": "躺在地毯上读书吧。", "sense": "躺"}
+    ]
+  },
+  "evening": {
+    "examples": [
+      {"en": "We walk after evening dinner.", "cn": "晚饭后我们去散步。", "sense": "晚上"},
+      {"en": "Stars shine in the evening sky.", "cn": "星星在夜晚的天空闪烁。", "sense": "晚上"},
+      {"en": "Story time is every evening.", "cn": "每天晚上都有故事时间。", "sense": "晚上"}
+    ]
+  },
+  "master": {
+    "examples": [
+      {"en": "Practice helps you master spelling.", "cn": "练习帮你掌握拼写。", "sense": "控制"},
+      {"en": "She wants to master the piano.", "cn": "她想掌握钢琴。", "sense": "控制"},
+      {"en": "Slow steps master a hard song.", "cn": "慢慢来才能掌握难歌。", "sense": "控制"}
+    ]
+  },
+  "dream": {
+    "examples": [
+      {"en": "I had a funny dream last night.", "cn": "昨晚我做了一个有趣的梦。", "sense": "梦"},
+      {"en": "Her dream was about flying kites.", "cn": "她的梦是关于放风筝。", "sense": "梦"},
+      {"en": "Tell me your dream at breakfast.", "cn": "早餐时告诉我你的梦。", "sense": "梦"}
+    ]
+  },
+  "million": {
+    "examples": [
+      {"en": "A million stars filled the sky.", "cn": "天空中有百万颗星星。", "sense": "num. 百万"},
+      {"en": "That joke made a million laughs.", "cn": "那个笑话引来无数笑声。", "sense": "num. 百万"},
+      {"en": "Not a million people live here.", "cn": "这里没有百万人居住。", "sense": "num. 百万"}
+    ]
+  },
+  "voice": {
+    "examples": [
+      {"en": "Use a quiet voice in class.", "cn": "上课要用轻轻的声音。", "sense": "声音"},
+      {"en": "Her voice sounds warm and kind.", "cn": "她的声音温暖又亲切。", "sense": "声音"},
+      {"en": "I heard a voice from the hall.", "cn": "我听见门厅传来声音。", "sense": "声音"}
+    ]
+  },
+  "sweet": {
+    "examples": [
+      {"en": "This peach tastes very sweet.", "cn": "这个桃子很甜。", "sense": "甜的"},
+      {"en": "Honey is sweet on toast.", "cn": "吐司上的蜂蜜很甜。", "sense": "甜的"},
+      {"en": "The sweet smell came from cookies.", "cn": "甜香来自饼干。", "sense": "甜的"}
+    ]
+  },
+  "rather": {
+    "examples": [
+      {"en": "I would rather read than watch TV.", "cn": "我宁可读书也不看电视。", "sense": "宁可，宁愿"},
+      {"en": "She would rather walk home slowly.", "cn": "她宁愿慢慢走回家。", "sense": "宁可，宁愿"},
+      {"en": "We would rather play outside today.", "cn": "我们今天宁愿在外面玩。", "sense": "宁可，宁愿"}
+    ]
+  },
+  "sign": {
+    "examples": [
+      {"en": "Please sign your name here.", "cn": "请在这里签上名字。", "sense": "签"},
+      {"en": "Dad will sign the school form.", "cn": "爸爸会签学校的表格。", "sense": "签"},
+      {"en": "Sign the card for Grandma.", "cn": "给奶奶的卡片签个名。", "sense": "签"}
+    ]
+  },
+  "lucky": {
+    "examples": [
+      {"en": "We felt lucky to see a rainbow.", "cn": "看到彩虹我们觉得很幸运。", "sense": "幸运的"},
+      {"en": "You are lucky to have good friends.", "cn": "有好朋友你很幸运。", "sense": "幸运的"},
+      {"en": "A lucky penny was in my pocket.", "cn": "我口袋里有枚幸运硬币。", "sense": "幸运的"}
+    ]
+  },
+  "somewhere": {
+    "examples": [
+      {"en": "My toy is somewhere under the bed.", "cn": "我的玩具在床底下某处。", "sense": "在某处"},
+      {"en": "Birds hide somewhere in the trees.", "cn": "鸟儿藏在树里的某处。", "sense": "在某处"},
+      {"en": "We will picnic somewhere near the lake.", "cn": "我们会在湖边某处野餐。", "sense": "在某处"}
+    ]
+  },
+  "quiet": {
+    "examples": [
+      {"en": "The library stays quiet all day.", "cn": "图书馆整天都很安静。", "sense": "安静的"},
+      {"en": "Please be quiet during the story.", "cn": "讲故事时请保持安静。", "sense": "安静的"},
+      {"en": "A quiet room helps me sleep.", "cn": "安静的房间助我入睡。", "sense": "安静的"}
+    ]
+  },
+  "less": {
+    "examples": [
+      {"en": "Eat less candy before bed.", "cn": "睡前少吃糖果。", "sense": "更少地， 更小地"},
+      {"en": "Talk less and listen more, please.", "cn": "请少说多听。", "sense": "更少地， 更小地"},
+      {"en": "Use less paint on the paper.", "cn": "纸上少用一些颜料。", "sense": "更少地， 更小地"}
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "word": "weather",
+    "meaningCn": "天气",
+    "kind": "noun"
+  },
+  {
+    "word": "path",
+    "meaningCn": "道路",
+    "kind": "noun"
+  },
+  {
+    "word": "soft",
+    "meaningCn": "软的，柔软的",
+    "kind": "adj"
+  },
+  {
+    "word": "harm",
+    "meaningCn": "伤害",
+    "kind": "noun"
+  },
+  {
+    "word": "style",
+    "meaningCn": "风格， 文体",
+    "kind": "noun"
+  },
+  {
+    "word": "signal",
+    "meaningCn": "信号",
+    "kind": "noun"
+  },
+  {
+    "word": "spare",
+    "meaningCn": "备用的",
+    "kind": "noun"
+  },
+  {
+    "word": "speech",
+    "meaningCn": "演讲",
+    "kind": "noun"
+  },
+  {
+    "word": "shake",
+    "meaningCn": "n&",
+    "kind": "noun"
+  },
+  {
+    "word": "loose",
+    "meaningCn": "宽松的",
+    "kind": "noun"
+  },
+  {
+    "word": "russian",
+    "meaningCn": "俄国的",
+    "kind": "noun"
+  },
+  {
+    "word": "lake",
+    "meaningCn": "湖",
+    "kind": "noun"
+  },
+  {
+    "word": "bright",
+    "meaningCn": "明亮的，鲜明的",
+    "kind": "adj"
+  },
+  {
+    "word": "roof",
+    "meaningCn": "屋顶",
+    "kind": "noun"
+  },
+  {
+    "word": "paint",
+    "meaningCn": "绘画",
+    "kind": "noun"
+  },
+  {
+    "word": "remind",
+    "meaningCn": "提醒",
+    "kind": "verb"
+  },
+  {
+    "word": "post",
+    "meaningCn": "岗位",
+    "kind": "noun"
+  },
+  {
+    "word": "sugar",
+    "meaningCn": "糖",
+    "kind": "noun"
+  },
+  {
+    "word": "damage",
+    "meaningCn": "损害",
+    "kind": "noun"
+  },
+  {
+    "word": "silence",
+    "meaningCn": "沉默",
+    "kind": "noun"
+  },
+  {
+    "word": "success",
+    "meaningCn": "成功，成就",
+    "kind": "noun"
+  },
+  {
+    "word": "wet",
+    "meaningCn": "潮湿的",
+    "kind": "noun"
+  },
+  {
+    "word": "amount",
+    "meaningCn": "合计",
+    "kind": "noun"
+  },
+  {
+    "word": "manage",
+    "meaningCn": "管理",
+    "kind": "verb"
+  },
+  {
+    "word": "safety",
+    "meaningCn": "安全",
+    "kind": "noun"
+  },
+  {
+    "word": "block",
+    "meaningCn": "阻碍",
+    "kind": "noun"
+  },
+  {
+    "word": "fancy",
+    "meaningCn": "幻想",
+    "kind": "noun"
+  },
+  {
+    "word": "chef",
+    "meaningCn": "厨师，大师傅",
+    "kind": "noun"
+  },
+  {
+    "word": "dig",
+    "meaningCn": "挖，掘",
+    "kind": "verb"
+  },
+  {
+    "word": "chest",
+    "meaningCn": "胸，胸部",
+    "kind": "noun"
+  },
+  {
+    "word": "trade",
+    "meaningCn": "贸易，交易",
+    "kind": "noun"
+  },
+  {
+    "word": "journey",
+    "meaningCn": "旅行",
+    "kind": "noun"
+  },
+  {
+    "word": "stomach",
+    "meaningCn": "胃",
+    "kind": "noun"
+  },
+  {
+    "word": "divorce",
+    "meaningCn": "离婚",
+    "kind": "noun"
+  },
+  {
+    "word": "funeral",
+    "meaningCn": "葬礼",
+    "kind": "noun"
+  },
+  {
+    "word": "football",
+    "meaningCn": "足球，橄榄球",
+    "kind": "noun"
+  },
+  {
+    "word": "reality",
+    "meaningCn": "现实",
+    "kind": "noun"
+  },
+  {
+    "word": "theory",
+    "meaningCn": "理论",
+    "kind": "noun"
+  },
+  {
+    "word": "gate",
+    "meaningCn": "大门",
+    "kind": "noun"
+  },
+  {
+    "word": "spread",
+    "meaningCn": "展开，伸开",
+    "kind": "noun"
+  }
+]

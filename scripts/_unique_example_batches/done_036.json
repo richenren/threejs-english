@@ -1,0 +1,282 @@
+{
+  "wound": {
+    "examples": [
+      {"en": "Clean the wound before adding bandage.", "cn": "包扎前先清理伤口。", "sense": "创伤；伤口"},
+      {"en": "Time can wound feelings with harsh words.", "cn": "刻薄话会伤害感情。", "sense": "创伤；伤口"},
+      {"en": "Nurse checked wound after soccer fall.", "cn": "足球摔倒后护士检查伤口。", "sense": "创伤；伤口"}
+    ]
+  },
+  "traffic": {
+    "examples": [
+      {"en": "Morning traffic crawled across the bridge.", "cn": "早高峰车流在桥上蠕动。", "sense": "交通"},
+      {"en": "Traffic lights blinked yellow during repair.", "cn": "维修时红绿灯闪黄灯。", "sense": "交通"},
+      {"en": "Heavy traffic delayed our field trip bus.", "cn": "拥堵交通耽误了校车。", "sense": "交通"}
+    ]
+  },
+  "courage": {
+    "examples": [
+      {"en": "It takes courage to speak on stage.", "cn": "上台讲话需要勇气。", "sense": "勇气"},
+      {"en": "Firefighters showed courage in smoky building.", "cn": "消防员在冒烟楼里展现勇气。", "sense": "勇气"},
+      {"en": "Small courage grows with each try.", "cn": "小小的勇气每次尝试都会增长。", "sense": "勇气"}
+    ]
+  },
+  "hunt": {
+    "examples": [
+      {"en": "Owls hunt mice under moonlight.", "cn": "猫头鹰在月光下捕鼠。", "sense": "打猎；搜寻"},
+      {"en": "Kids hunt Easter eggs in grass.", "cn": "孩子们在草里找复活节彩蛋。", "sense": "打猎；搜寻"},
+      {"en": "Detectives hunt clues in dusty attic.", "cn": "侦探在积灰的阁楼找线索。", "sense": "打猎；搜寻"}
+    ]
+  },
+  "indian": {
+    "examples": [
+      {"en": "Indian spices scented the whole kitchen.", "cn": "印度香料香满厨房。", "sense": "印度的"},
+      {"en": "We watched Indian dance at festival.", "cn": "节日上我们看了印度舞。", "sense": "印度的"},
+      {"en": "Indian elephants appear on the stamp.", "cn": "印度大象印在邮票上。", "sense": "印度的"}
+    ]
+  },
+  "rat": {
+    "examples": [
+      {"en": "A rat scurried behind the bakery crates.", "cn": "一只老鼠蹿过面包店板条箱后。", "sense": "鼠"},
+      {"en": "Lab rat ran the maze for cheese.", "cn": "实验鼠为奶酪跑迷宫。", "sense": "鼠"},
+      {"en": "Owls catch rats near old barns.", "cn": "猫头鹰在旧谷仓附近抓鼠。", "sense": "鼠"}
+    ]
+  },
+  "italian": {
+    "examples": [
+      {"en": "Italian pasta sauce simmered all afternoon.", "cn": "意大利面酱炖了一下午。", "sense": "意大利的"},
+      {"en": "We heard Italian songs in the plaza.", "cn": "我们在广场听到意大利歌曲。", "sense": "意大利的"},
+      {"en": "Italian scooters buzzed through narrow streets.", "cn": "意大利小摩托穿过窄街。", "sense": "意大利的"}
+    ]
+  },
+  "disease": {
+    "examples": [
+      {"en": "Vaccines help prevent many serious disease.", "cn": "疫苗帮助预防许多重病。", "sense": "病；疾病"},
+      {"en": "Plant disease spread through wet leaves.", "cn": "植物病害通过湿叶传播。", "sense": "病；疾病"},
+      {"en": "Doctors track disease with careful charts.", "cn": "医生用图表追踪疾病。", "sense": "病；疾病"}
+    ]
+  },
+  "winner": {
+    "examples": [
+      {"en": "Race winner raised both tired arms.", "cn": "赛跑冠军举起疲惫的双臂。", "sense": "胜利者"},
+      {"en": "Quiz winner chose the first prize book.", "cn": "问答胜者选了头奖书。", "sense": "胜利者"},
+      {"en": "Every winner shook hands with rivals.", "cn": "每位胜者都与对手握手。", "sense": "胜利者"}
+    ]
+  },
+  "appointment": {
+    "examples": [
+      {"en": "Dentist appointment starts at ten sharp.", "cn": "牙医预约十点整开始。", "sense": "约会；预约"},
+      {"en": "We wrote the appointment on the calendar.", "cn": "我们把预约写在日历上。", "sense": "约会；预约"},
+      {"en": "Missed appointment meant waiting another week.", "cn": "错过预约意味着再等一周。", "sense": "约会；预约"}
+    ]
+  },
+  "monday": {
+    "examples": [
+      {"en": "Monday mornings feel slow after weekends.", "cn": "周末后的周一早晨感觉慢。", "sense": "星期一"},
+      {"en": "Library club meets every Monday noon.", "cn": "图书馆俱乐部每周一中午见。", "sense": "星期一"},
+      {"en": "Rain on Monday canceled outdoor drills.", "cn": "周一下雨取消了户外训练。", "sense": "星期一"}
+    ]
+  },
+  "physical": {
+    "examples": [
+      {"en": "Physical exercise keeps hearts strong.", "cn": "体育锻炼让心脏强壮。", "sense": "物理的；身体的"},
+      {"en": "Physical map shows mountains and rivers.", "cn": "地形图显示山川河流。", "sense": "物理的；身体的"},
+      {"en": "Nurse gave annual physical check today.", "cn": "护士今天做了年度体检。", "sense": "物理的；身体的"}
+    ]
+  },
+  "nation": {
+    "examples": [
+      {"en": "Each nation sang its anthem proudly.", "cn": "每个国家自豪地唱国歌。", "sense": "国家"},
+      {"en": "Nation flags waved at the parade.", "cn": "国旗在游行中飘扬。", "sense": "国家"},
+      {"en": "Small nation teams joined the games.", "cn": "小国队伍加入了运动会。", "sense": "国家"}
+    ]
+  },
+  "healthy": {
+    "examples": [
+      {"en": "Healthy snacks include apples and nuts.", "cn": "健康零食包括苹果和坚果。", "sense": "健康的"},
+      {"en": "Sleep helps you stay healthy at school.", "cn": "睡眠帮你在学校保持健康。", "sense": "健康的"},
+      {"en": "Healthy soil grows strong green plants.", "cn": "健康土壤长出茁壮绿植。", "sense": "健康的"}
+    ]
+  },
+  "victory": {
+    "examples": [
+      {"en": "Team victory sparked loud locker cheers.", "cn": "球队胜利引发更衣室欢呼。", "sense": "胜利"},
+      {"en": "Small victory still deserves a dance.", "cn": "小胜利也值得跳个舞。", "sense": "胜利"},
+      {"en": "Victory banners hung above the gym.", "cn": "胜利横幅挂在体育馆上方。", "sense": "胜利"}
+    ]
+  },
+  "disgusting": {
+    "examples": [
+      {"en": "Rotten lunch smelled absolutely disgusting.", "cn": "变质的午餐闻起来极其恶心。", "sense": "令人厌恶的"},
+      {"en": "Disgusting slime oozed from the log.", "cn": "恶心的黏液从木头渗出。", "sense": "令人厌恶的"},
+      {"en": "That disgusting mess needed three mops.", "cn": "那恶心的烂摊子用了三把拖把。", "sense": "令人厌恶的"}
+    ]
+  },
+  "palace": {
+    "examples": [
+      {"en": "Golden palace gates opened for tourists.", "cn": "金色宫门为游客打开。", "sense": "宫殿"},
+      {"en": "Story palace floated on painted clouds.", "cn": "故事里的宫殿漂在绘制的云上。", "sense": "宫殿"},
+      {"en": "Ice palace melted in spring sun.", "cn": "冰宫在春日阳光下融化。", "sense": "宫殿"}
+    ]
+  },
+  "below": {
+    "examples": [
+      {"en": "Fish swim below the wooden dock.", "cn": "鱼在木码头下方游。", "sense": "在下面；在较低处"},
+      {"en": "Temperatures dropped below freezing last night.", "cn": "昨夜气温降到零度以下。", "sense": "在下面；在较低处"},
+      {"en": "Sign below warns about slippery steps.", "cn": "下方牌子警告台阶滑。", "sense": "在下面；在较低处"}
+    ]
+  },
+  "shopping": {
+    "examples": [
+      {"en": "Saturday shopping filled our cart quickly.", "cn": "周六购物很快装满推车。", "sense": "购物；买东西"},
+      {"en": "Online shopping delivered puzzles next day.", "cn": "网购次日送来拼图。", "sense": "购物；买东西"},
+      {"en": "Shopping list stuck to the fridge.", "cn": "购物单贴在冰箱上。", "sense": "购物；买东西"}
+    ]
+  },
+  "march": {
+    "examples": [
+      {"en": "Band march echoed down Main Street.", "cn": "游行队伍行进声响彻主街。", "sense": "三月；行进"},
+      {"en": "March winds blew kites very high.", "cn": "三月的风把风筝吹很高。", "sense": "三月；行进"},
+      {"en": "Soldiers march in neat straight lines.", "cn": "士兵整齐列队行进。", "sense": "三月；行进"}
+    ]
+  },
+  "midnight": {
+    "examples": [
+      {"en": "Fireworks burst exactly at midnight.", "cn": "烟花恰在午夜绽放。", "sense": "午夜；半夜12点"},
+      {"en": "Midnight train whistle woke the town.", "cn": "午夜火车汽笛吵醒小镇。", "sense": "午夜；半夜12点"},
+      {"en": "Owls hoot loudest near midnight.", "cn": "猫头鹰接近午夜叫得最响。", "sense": "午夜；半夜12点"}
+    ]
+  },
+  "advantage": {
+    "examples": [
+      {"en": "Tall players have advantage at hoops.", "cn": "高个球员在篮筐处有优势。", "sense": "优点；好处；优势"},
+      {"en": "Early start gave us time advantage.", "cn": "早出发给了我们时间优势。", "sense": "优点；好处；优势"},
+      {"en": "Practice turns weakness into advantage.", "cn": "练习把弱点变成优势。", "sense": "优点；好处；优势"}
+    ]
+  },
+  "pure": {
+    "examples": [
+      {"en": "Pure snow crunching under our boots.", "cn": "纯雪在我们靴下咯吱响。", "sense": "纯的"},
+      {"en": "Filter keeps water pure for camping.", "cn": "过滤器让露营用水纯净。", "sense": "纯的"},
+      {"en": "Her pure voice filled the chapel.", "cn": "她纯净的声音充满小教堂。", "sense": "纯的"}
+    ]
+  },
+  "india": {
+    "examples": [
+      {"en": "India stretches from snowy peaks to beaches.", "cn": "印度从雪山延伸到海滩。", "sense": "印度"},
+      {"en": "We colored India on the worksheet.", "cn": "我们在练习册上涂色印度。", "sense": "印度"},
+      {"en": "Monsoon rains soak parts of India.", "cn": "季风雨浸透印度部分地区。", "sense": "印度"}
+    ]
+  },
+  "aside": {
+    "examples": [
+      {"en": "Step aside so the ambulance passes.", "cn": "让到一边好让救护车过。", "sense": "离开；撇开"},
+      {"en": "She put doubts aside and tried again.", "cn": "她把疑虑搁一边再试一次。", "sense": "离开；撇开"},
+      {"en": "Coins aside, we saved for the trip.", "cn": "撇开零钱，我们为旅行存钱。", "sense": "离开；撇开"}
+    ]
+  },
+  "mail": {
+    "examples": [
+      {"en": "Holiday mail piled on the counter.", "cn": "节日邮件堆在柜台上。", "sense": "邮件"},
+      {"en": "We mail postcards from every city.", "cn": "我们在每个城市寄明信片。", "sense": "邮件"},
+      {"en": "Lost mail finally arrived on Tuesday.", "cn": "丢失的邮件周二终于到了。", "sense": "邮件"}
+    ]
+  },
+  "dawn": {
+    "examples": [
+      {"en": "Pink dawn light touched the lake.", "cn": "粉红的晨光触及湖面。", "sense": "黎明"},
+      {"en": "Birds sing loudest at dawn.", "cn": "鸟儿在黎明唱得最响。", "sense": "黎明"},
+      {"en": "Campers packed tents before dawn.", "cn": "露营者在黎明前收帐篷。", "sense": "黎明"}
+    ]
+  },
+  "effect": {
+    "examples": [
+      {"en": "Echo effect made our voices bounce.", "cn": "回声效果让我们的声音反弹。", "sense": "影响；效果"},
+      {"en": "Rain had effect on the muddy field.", "cn": "雨对泥泞场地产生了影响。", "sense": "影响；效果"},
+      {"en": "Special effect dragons flew on screen.", "cn": "特效龙在屏幕上飞。", "sense": "影响；效果"}
+    ]
+  },
+  "spell": {
+    "examples": [
+      {"en": "Wizard spell turned pumpkins into coaches.", "cn": "巫师咒语把南瓜变马车。", "sense": "咒语；拼写"},
+      {"en": "Can you spell your name aloud?", "cn": "你能大声拼写你的名字吗？", "sense": "咒语；拼写"},
+      {"en": "Rain spell ended our picnic plans.", "cn": "下雨魔咒结束了野餐计划。", "sense": "咒语；拼写"}
+    ]
+  },
+  "wood": {
+    "examples": [
+      {"en": "Carve wood carefully with sharp tools.", "cn": "用锋利工具小心刻木头。", "sense": "木材；树林"},
+      {"en": "Deer hid inside the dark wood.", "cn": "鹿躲在幽暗的树林里。", "sense": "木材；树林"},
+      {"en": "Wood floor creaked in the old house.", "cn": "老房子的木地板吱呀响。", "sense": "木材；树林"}
+    ]
+  },
+  "awake": {
+    "examples": [
+      {"en": "I stayed awake to watch meteors.", "cn": "我醒着看流星。", "sense": "醒着的"},
+      {"en": "Awake mice scuttled in the pantry.", "cn": "醒着的老鼠在食品柜乱窜。", "sense": "醒着的"},
+      {"en": "Coffee keeps Dad awake on drives.", "cn": "咖啡让爸爸开车时保持清醒。", "sense": "醒着的"}
+    ]
+  },
+  "vacation": {
+    "examples": [
+      {"en": "Summer vacation meant beach and books.", "cn": "暑假意味着海滩和书。", "sense": "假期"},
+      {"en": "We planned vacation routes on maps.", "cn": "我们在地图上规划假期路线。", "sense": "假期"},
+      {"en": "Vacation photos filled three whole albums.", "cn": "假期照片装满三本相册。", "sense": "假期"}
+    ]
+  },
+  "modern": {
+    "examples": [
+      {"en": "Modern trains glide without much noise.", "cn": "现代列车安静滑行。", "sense": "现代的；近代的"},
+      {"en": "Modern art surprised visitors at museum.", "cn": "现代艺术在博物馆让访客惊讶。", "sense": "现代的；近代的"},
+      {"en": "Modern phones fit inside small pockets.", "cn": "现代手机能放进小口袋。", "sense": "现代的；近代的"}
+    ]
+  },
+  "firm": {
+    "examples": [
+      {"en": "Press firm on the stamp pad.", "cn": "在印泥上用力按。", "sense": "坚实的；结实的；公司"},
+      {"en": "Firm handshake showed honest greeting.", "cn": "有力的握手表示真诚问候。", "sense": "坚实的；结实的；公司"},
+      {"en": "Law firm office smelled like old books.", "cn": "律师事务所闻起来像旧书。", "sense": "坚实的；结实的；公司"}
+    ]
+  },
+  "talent": {
+    "examples": [
+      {"en": "Her talent for drawing amazed teachers.", "cn": "她绘画天赋让老师惊叹。", "sense": "天资；才能"},
+      {"en": "Talent show featured juggling and song.", "cn": "才艺表演有杂耍和歌唱。", "sense": "天资；才能"},
+      {"en": "Practice reveals talent you never noticed.", "cn": "练习显露你没注意到的才能。", "sense": "天资；才能"}
+    ]
+  },
+  "piano": {
+    "examples": [
+      {"en": "Piano keys clicked during morning practice.", "cn": "晨练时钢琴键咔哒响。", "sense": "钢琴"},
+      {"en": "Grand piano filled the concert hall.", "cn": "三角钢琴占满音乐厅。", "sense": "钢琴"},
+      {"en": "Dusty piano waited in the attic.", "cn": "落灰的钢琴在阁楼等着。", "sense": "钢琴"}
+    ]
+  },
+  "license": {
+    "examples": [
+      {"en": "Driver license photo made me laugh.", "cn": "驾照照片把我逗笑了。", "sense": "执照；许可证"},
+      {"en": "Fishing license tucked in Dad's wallet.", "cn": "钓鱼许可证塞在爸爸钱包里。", "sense": "执照；许可证"},
+      {"en": "Software license code hid on the card.", "cn": "软件许可证码藏在卡片上。", "sense": "执照；许可证"}
+    ]
+  },
+  "honour": {
+    "examples": [
+      {"en": "It is honour to carry the flag.", "cn": "扛旗是一种荣誉。", "sense": "荣誉"},
+      {"en": "Guests rose to honour the veterans.", "cn": "宾客起立向老兵致敬。", "sense": "荣誉"},
+      {"en": "School honour roll lists top readers.", "cn": "学校荣誉榜列出优秀读者。", "sense": "荣誉"}
+    ]
+  },
+  "concern": {
+    "examples": [
+      {"en": "Weather concern delayed the rocket launch.", "cn": "天气担忧推迟了火箭发射。", "sense": "涉及；关系到；担心"},
+      {"en": "Teacher's concern helped me speak up.", "cn": "老师的关心帮我说出来。", "sense": "涉及；关系到；担心"},
+      {"en": "Pollution concern grows near the factory.", "cn": "工厂附近污染担忧在增加。", "sense": "涉及；关系到；担心"}
+    ]
+  },
+  "available": {
+    "examples": [
+      {"en": "Extra seats available after the intermission.", "cn": "中场休息后还有空座。", "sense": "可获得的"},
+      {"en": "Help is available at the front desk.", "cn": "前台可以获得帮助。", "sense": "可获得的"},
+      {"en": "No bikes available until afternoon returns.", "cn": "下午归还前没有可用自行车。", "sense": "可获得的"}
+    ]
+  }
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "word": "salt",
+    "meaningCn": "盐",
+    "kind": "noun"
+  },
+  {
+    "word": "flesh",
+    "meaningCn": "肉",
+    "kind": "noun"
+  },
+  {
+    "word": "secure",
+    "meaningCn": "安全的",
+    "kind": "adj"
+  },
+  {
+    "word": "federal",
+    "meaningCn": "联邦的",
+    "kind": "adj"
+  },
+  {
+    "word": "sand",
+    "meaningCn": "沙",
+    "kind": "noun"
+  },
+  {
+    "word": "reward",
+    "meaningCn": "报酬",
+    "kind": "noun"
+  },
+  {
+    "word": "theater",
+    "meaningCn": "戏院， 剧场",
+    "kind": "noun"
+  },
+  {
+    "word": "commit",
+    "meaningCn": "犯罪，做错事",
+    "kind": "verb"
+  },
+  {
+    "word": "extraordinary",
+    "meaningCn": "非凡的",
+    "kind": "adj"
+  },
+  {
+    "word": "opposite",
+    "meaningCn": "对面的，对立的，相反的",
+    "kind": "adj"
+  },
+  {
+    "word": "chat",
+    "meaningCn": "n&",
+    "kind": "noun"
+  },
+  {
+    "word": "bay",
+    "meaningCn": "海湾",
+    "kind": "noun"
+  },
+  {
+    "word": "slip",
+    "meaningCn": "滑动",
+    "kind": "noun"
+  },
+  {
+    "word": "disappointed",
+    "meaningCn": "失望的",
+    "kind": "adj"
+  },
+  {
+    "word": "background",
+    "meaningCn": "背景",
+    "kind": "noun"
+  },
+  {
+    "word": "garbage",
+    "meaningCn": "垃圾",
+    "kind": "noun"
+  },
+  {
+    "word": "panic",
+    "meaningCn": "恐慌，惊慌",
+    "kind": "noun"
+  },
+  {
+    "word": "belt",
+    "meaningCn": "地带， 地区",
+    "kind": "noun"
+  },
+  {
+    "word": "agreement",
+    "meaningCn": "协议",
+    "kind": "noun"
+  },
+  {
+    "word": "ability",
+    "meaningCn": "能力，能耐",
+    "kind": "noun"
+  },
+  {
+    "word": "culture",
+    "meaningCn": "文化，文明",
+    "kind": "noun"
+  },
+  {
+    "word": "task",
+    "meaningCn": "分派任务",
+    "kind": "noun"
+  },
+  {
+    "word": "solid",
+    "meaningCn": "固体的",
+    "kind": "noun"
+  },
+  {
+    "word": "doll",
+    "meaningCn": "洋娃娃",
+    "kind": "noun"
+  },
+  {
+    "word": "intend",
+    "meaningCn": "想要， 打算",
+    "kind": "verb"
+  },
+  {
+    "word": "district",
+    "meaningCn": "地区， 区域",
+    "kind": "noun"
+  },
+  {
+    "word": "ignore",
+    "meaningCn": "驳回诉讼",
+    "kind": "verb"
+  },
+  {
+    "word": "useful",
+    "meaningCn": "有用的，有益的",
+    "kind": "adj"
+  },
+  {
+    "word": "attempt",
+    "meaningCn": "n&",
+    "kind": "noun"
+  },
+  {
+    "word": "guarantee",
+    "meaningCn": "vt&",
+    "kind": "noun"
+  },
+  {
+    "word": "gather",
+    "meaningCn": "收集",
+    "kind": "noun"
+  },
+  {
+    "word": "policy",
+    "meaningCn": "政策，方针",
+    "kind": "noun"
+  },
+  {
+    "word": "maid",
+    "meaningCn": "女仆",
+    "kind": "noun"
+  },
+  {
+    "word": "childhood",
+    "meaningCn": "童年时期",
+    "kind": "noun"
+  },
+  {
+    "word": "bow",
+    "meaningCn": "n&",
+    "kind": "noun"
+  },
+  {
+    "word": "chick",
+    "meaningCn": "小鸡",
+    "kind": "noun"
+  },
+  {
+    "word": "disaster",
+    "meaningCn": "灾难，灾祸",
+    "kind": "noun"
+  },
+  {
+    "word": "revolution",
+    "meaningCn": "革命",
+    "kind": "noun"
+  },
+  {
+    "word": "online",
+    "meaningCn": "在线的",
+    "kind": "noun"
+  },
+  {
+    "word": "heavily",
+    "meaningCn": "沉重地",
+    "kind": "adv"
+  },
+  {
+    "word": "coincidence",
+    "meaningCn": "巧合",
+    "kind": "noun"
+  },
+  {
+    "word": "perform",
+    "meaningCn": "做， 履行， 完成",
+    "kind": "verb"
+  },
+  {
+    "word": "thin",
+    "meaningCn": "瘦的",
+    "kind": "adj"
+  },
+  {
+    "word": "identity",
+    "meaningCn": "身份",
+    "kind": "noun"
+  },
+  {
+    "word": "potential",
+    "meaningCn": "潜能",
+    "kind": "noun"
+  },
+  {
+    "word": "committee",
+    "meaningCn": "委员会",
+    "kind": "noun"
+  },
+  {
+    "word": "dozen",
+    "meaningCn": "十二个，一打",
+    "kind": "noun"
+  },
+  {
+    "word": "advance",
+    "meaningCn": "发展",
+    "kind": "noun"
+  },
+  {
+    "word": "hunter",
+    "meaningCn": "猎人",
+    "kind": "noun"
+  },
+  {
+    "word": "latest",
+    "meaningCn": "最近的",
+    "kind": "adj"
+  },
+  {
+    "word": "swing",
+    "meaningCn": "摇摆",
+    "kind": "noun"
+  },
+  {
+    "word": "capital",
+    "meaningCn": "首都，省会",
+    "kind": "noun"
+  },
+  {
+    "word": "dirt",
+    "meaningCn": "污垢，泥土",
+    "kind": "noun"
+  },
+  {
+    "word": "whistle",
+    "meaningCn": "口哨",
+    "kind": "noun"
+  },
+  {
+    "word": "urgent",
+    "meaningCn": "紧急的",
+    "kind": "adj"
+  },
+  {
+    "word": "explanation",
+    "meaningCn": "说明，解释",
+    "kind": "noun"
+  },
+  {
+    "word": "unique",
+    "meaningCn": "独特的，稀罕的",
+    "kind": "adj"
+  },
+  {
+    "word": "billion",
+    "meaningCn": "十亿",
+    "kind": "func"
+  },
+  {
+    "word": "production",
+    "meaningCn": "成果",
+    "kind": "noun"
+  },
+  {
+    "word": "slave",
+    "meaningCn": "奴隶",
+    "kind": "noun"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "word": "exchange",
+    "meaningCn": "调换，",
+    "kind": "noun"
+  },
+  {
+    "word": "convince",
+    "meaningCn": "说服",
+    "kind": "verb"
+  },
+  {
+    "word": "beast",
+    "meaningCn": "野兽",
+    "kind": "noun"
+  },
+  {
+    "word": "drag",
+    "meaningCn": "拖累",
+    "kind": "noun"
+  },
+  {
+    "word": "cab",
+    "meaningCn": "驾驶室",
+    "kind": "noun"
+  },
+  {
+    "word": "ordinary",
+    "meaningCn": "普通的",
+    "kind": "adj"
+  },
+  {
+    "word": "successful",
+    "meaningCn": "成功的",
+    "kind": "adj"
+  },
+  {
+    "word": "japan",
+    "meaningCn": "日本",
+    "kind": "noun"
+  },
+  {
+    "word": "creature",
+    "meaningCn": "生物， 动物， 人",
+    "kind": "noun"
+  },
+  {
+    "word": "fourth",
+    "meaningCn": "第四",
+    "kind": "func"
+  },
+  {
+    "word": "separate",
+    "meaningCn": "使分离",
+    "kind": "noun"
+  },
+  {
+    "word": "exact",
+    "meaningCn": "准确的，精密的",
+    "kind": "adj"
+  },
+  {
+    "word": "goal",
+    "meaningCn": "射门",
+    "kind": "noun"
+  },
+  {
+    "word": "expert",
+    "meaningCn": "熟练的",
+    "kind": "noun"
+  },
+  {
+    "word": "direct",
+    "meaningCn": "直接的",
+    "kind": "adj"
+  },
+  {
+    "word": "score",
+    "meaningCn": "分数",
+    "kind": "noun"
+  },
+  {
+    "word": "row",
+    "meaningCn": "行，排",
+    "kind": "noun"
+  },
+  {
+    "word": "twenty",
+    "meaningCn": "二十",
+    "kind": "func"
+  },
+  {
+    "word": "receive",
+    "meaningCn": "收到",
+    "kind": "verb"
+  },
+  {
+    "word": "section",
+    "meaningCn": "截面",
+    "kind": "noun"
+  },
+  {
+    "word": "pilot",
+    "meaningCn": "飞行员",
+    "kind": "noun"
+  },
+  {
+    "word": "darkness",
+    "meaningCn": "黑暗",
+    "kind": "noun"
+  },
+  {
+    "word": "sale",
+    "meaningCn": "特价销售",
+    "kind": "noun"
+  },
+  {
+    "word": "cure",
+    "meaningCn": "治疗",
+    "kind": "noun"
+  },
+  {
+    "word": "spoken",
+    "meaningCn": "口头的， 口语的",
+    "kind": "adj"
+  },
+  {
+    "word": "rare",
+    "meaningCn": "稀有的",
+    "kind": "adj"
+  },
+  {
+    "word": "grade",
+    "meaningCn": "年级",
+    "kind": "noun"
+  },
+  {
+    "word": "wide",
+    "meaningCn": "广泛的",
+    "kind": "adj"
+  },
+  {
+    "word": "tower",
+    "meaningCn": "塔",
+    "kind": "noun"
+  },
+  {
+    "word": "solution",
+    "meaningCn": "解决， 解答， 解决办法",
+    "kind": "noun"
+  },
+  {
+    "word": "schedule",
+    "meaningCn": "工作计划",
+    "kind": "noun"
+  },
+  {
+    "word": "wheel",
+    "meaningCn": "车轮",
+    "kind": "noun"
+  },
+  {
+    "word": "fruit",
+    "meaningCn": "水果",
+    "kind": "noun"
+  },
+  {
+    "word": "sacrifice",
+    "meaningCn": "牺牲",
+    "kind": "noun"
+  },
+  {
+    "word": "range",
+    "meaningCn": "范围",
+    "kind": "noun"
+  },
+  {
+    "word": "button",
+    "meaningCn": "按钮",
+    "kind": "noun"
+  },
+  {
+    "word": "pie",
+    "meaningCn": "馅饼",
+    "kind": "noun"
+  },
+  {
+    "word": "effort",
+    "meaningCn": "努力",
+    "kind": "noun"
+  },
+  {
+    "word": "youth",
+    "meaningCn": "青年",
+    "kind": "noun"
+  },
+  {
+    "word": "garage",
+    "meaningCn": "车库",
+    "kind": "noun"
+  },
+  {
+    "word": "parking",
+    "meaningCn": "停车",
+    "kind": "noun"
+  },
+  {
+    "word": "ambulance",
+    "meaningCn": "救护车",
+    "kind": "noun"
+  },
+  {
+    "word": "progress",
+    "meaningCn": "进步，发展",
+    "kind": "noun"
+  },
+  {
+    "word": "unusual",
+    "meaningCn": "不平常的， 少有的",
+    "kind": "adj"
+  },
+  {
+    "word": "stairs",
+    "meaningCn": "楼梯",
+    "kind": "noun"
+  },
+  {
+    "word": "campaign",
+    "meaningCn": "作战",
+    "kind": "noun"
+  },
+  {
+    "word": "reporter",
+    "meaningCn": "记者",
+    "kind": "noun"
+  },
+  {
+    "word": "equipment",
+    "meaningCn": "装备， 配备",
+    "kind": "noun"
+  },
+  {
+    "word": "mass",
+    "meaningCn": "块，团",
+    "kind": "noun"
+  },
+  {
+    "word": "alien",
+    "meaningCn": "外国的",
+    "kind": "noun"
+  },
+  {
+    "word": "route",
+    "meaningCn": "路线， 路程",
+    "kind": "noun"
+  },
+  {
+    "word": "defend",
+    "meaningCn": "辩护",
+    "kind": "verb"
+  },
+  {
+    "word": "magazine",
+    "meaningCn": "杂志",
+    "kind": "noun"
+  },
+  {
+    "word": "rude",
+    "meaningCn": "粗鲁的， 无礼的",
+    "kind": "adj"
+  },
+  {
+    "word": "merry",
+    "meaningCn": "愉快的",
+    "kind": "adj"
+  },
+  {
+    "word": "zone",
+    "meaningCn": "地带",
+    "kind": "noun"
+  },
+  {
+    "word": "senior",
+    "meaningCn": "高级的",
+    "kind": "noun"
+  },
+  {
+    "word": "freeze",
+    "meaningCn": "结冰，冻结",
+    "kind": "verb"
+  },
+  {
+    "word": "emperor",
+    "meaningCn": "皇帝，君主",
+    "kind": "noun"
+  },
+  {
+    "word": "incident",
+    "meaningCn": "事件，事变",
+    "kind": "noun"
+  }
+]

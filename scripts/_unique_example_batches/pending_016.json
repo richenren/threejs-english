@@ -1,0 +1,202 @@
+[
+  {
+    "word": "street",
+    "meaningCn": "大街",
+    "kind": "noun"
+  },
+  {
+    "word": "hang",
+    "meaningCn": "悬挂， 吊",
+    "kind": "noun"
+  },
+  {
+    "word": "meeting",
+    "meaningCn": "会议",
+    "kind": "noun"
+  },
+  {
+    "word": "till",
+    "meaningCn": "直到",
+    "kind": "func"
+  },
+  {
+    "word": "catch",
+    "meaningCn": "抓住， 接住",
+    "kind": "noun"
+  },
+  {
+    "word": "follow",
+    "meaningCn": "跟随",
+    "kind": "verb"
+  },
+  {
+    "word": "sense",
+    "meaningCn": "感觉，功能",
+    "kind": "noun"
+  },
+  {
+    "word": "lie",
+    "meaningCn": "躺",
+    "kind": "noun"
+  },
+  {
+    "word": "evening",
+    "meaningCn": "晚上",
+    "kind": "noun"
+  },
+  {
+    "word": "master",
+    "meaningCn": "控制",
+    "kind": "noun"
+  },
+  {
+    "word": "dream",
+    "meaningCn": "梦",
+    "kind": "noun"
+  },
+  {
+    "word": "million",
+    "meaningCn": "num. 百万",
+    "kind": "noun"
+  },
+  {
+    "word": "voice",
+    "meaningCn": "声音",
+    "kind": "noun"
+  },
+  {
+    "word": "sweet",
+    "meaningCn": "甜的",
+    "kind": "noun"
+  },
+  {
+    "word": "rather",
+    "meaningCn": "宁可，宁愿",
+    "kind": "adv"
+  },
+  {
+    "word": "sign",
+    "meaningCn": "签",
+    "kind": "noun"
+  },
+  {
+    "word": "lucky",
+    "meaningCn": "幸运的",
+    "kind": "adj"
+  },
+  {
+    "word": "somewhere",
+    "meaningCn": "在某处",
+    "kind": "adv"
+  },
+  {
+    "word": "quiet",
+    "meaningCn": "安静的",
+    "kind": "noun"
+  },
+  {
+    "word": "less",
+    "meaningCn": "更少地， 更小地",
+    "kind": "noun"
+  },
+  {
+    "word": "pull",
+    "meaningCn": "拉",
+    "kind": "verb"
+  },
+  {
+    "word": "beat",
+    "meaningCn": "打， 击， 敲",
+    "kind": "noun"
+  },
+  {
+    "word": "careful",
+    "meaningCn": "仔细的，小心的",
+    "kind": "adj"
+  },
+  {
+    "word": "coffee",
+    "meaningCn": "咖啡",
+    "kind": "noun"
+  },
+  {
+    "word": "return",
+    "meaningCn": "返回",
+    "kind": "noun"
+  },
+  {
+    "word": "secret",
+    "meaningCn": "秘密",
+    "kind": "noun"
+  },
+  {
+    "word": "date",
+    "meaningCn": "日期",
+    "kind": "noun"
+  },
+  {
+    "word": "fall",
+    "meaningCn": "落下",
+    "kind": "noun"
+  },
+  {
+    "word": "fault",
+    "meaningCn": "故障",
+    "kind": "noun"
+  },
+  {
+    "word": "straight",
+    "meaningCn": "笔直的",
+    "kind": "noun"
+  },
+  {
+    "word": "song",
+    "meaningCn": "歌曲",
+    "kind": "noun"
+  },
+  {
+    "word": "future",
+    "meaningCn": "未来",
+    "kind": "noun"
+  },
+  {
+    "word": "road",
+    "meaningCn": "公路，马路",
+    "kind": "noun"
+  },
+  {
+    "word": "calm",
+    "meaningCn": "镇静的，镇定的",
+    "kind": "noun"
+  },
+  {
+    "word": "wonderful",
+    "meaningCn": "极好的",
+    "kind": "adj"
+  },
+  {
+    "word": "mad",
+    "meaningCn": "疯狂的",
+    "kind": "adj"
+  },
+  {
+    "word": "drop",
+    "meaningCn": "滴",
+    "kind": "noun"
+  },
+  {
+    "word": "learn",
+    "meaningCn": "学习",
+    "kind": "verb"
+  },
+  {
+    "word": "step",
+    "meaningCn": "步，脚步",
+    "kind": "noun"
+  },
+  {
+    "word": "early",
+    "meaningCn": "早到的",
+    "kind": "adj"
+  }
+]

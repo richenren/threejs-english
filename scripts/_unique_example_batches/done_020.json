@@ -1,0 +1,762 @@
+{
+  "honor": {
+    "examples": [
+      {
+        "en": "We honor brave helpers in town.",
+        "cn": "我们尊敬镇上的勇敢帮手。",
+        "sense": "尊敬"
+      },
+      {
+        "en": "It is an honor to help others.",
+        "cn": "帮助他人是一种荣誉。",
+        "sense": "尊敬"
+      },
+      {
+        "en": "Flags honor soldiers on special days.",
+        "cn": "特殊日子旗帜向士兵致敬。",
+        "sense": "尊敬"
+      }
+    ]
+  },
+  "lunch": {
+    "examples": [
+      {
+        "en": "Pack fruit in your lunch box.",
+        "cn": "午餐盒里装些水果。",
+        "sense": "午饭"
+      },
+      {
+        "en": "We eat lunch at twelve o'clock.",
+        "cn": "我们十二点吃午饭。",
+        "sense": "午饭"
+      },
+      {
+        "en": "School lunch had warm soup today.",
+        "cn": "今天学校午餐有热汤。",
+        "sense": "午饭"
+      }
+    ]
+  },
+  "radio": {
+    "examples": [
+      {
+        "en": "Grandpa listens to the radio news.",
+        "cn": "爷爷听收音机新闻。",
+        "sense": "收音机"
+      },
+      {
+        "en": "The radio played our favorite song.",
+        "cn": "收音机放了最爱的歌。",
+        "sense": "收音机"
+      },
+      {
+        "en": "Turn the radio down at bedtime.",
+        "cn": "睡觉时把收音机调小声。",
+        "sense": "收音机"
+      }
+    ]
+  },
+  "ball": {
+    "examples": [
+      {
+        "en": "Kick the ball to your friend.",
+        "cn": "把球踢给朋友。",
+        "sense": "球"
+      },
+      {
+        "en": "The red ball bounced high.",
+        "cn": "红球弹得很高。",
+        "sense": "球"
+      },
+      {
+        "en": "Catch the soft ball with both hands.",
+        "cn": "用双手接住软球。",
+        "sense": "球"
+      }
+    ]
+  },
+  "surprise": {
+    "examples": [
+      {
+        "en": "The surprise party made her gasp.",
+        "cn": "惊喜派对让她惊叹。",
+        "sense": "惊奇，诧异"
+      },
+      {
+        "en": "What a happy surprise in the box!",
+        "cn": "盒子里真是惊喜！",
+        "sense": "惊奇，诧异"
+      },
+      {
+        "en": "Grandma's visit was a sweet surprise.",
+        "cn": "奶奶来访是个甜蜜惊喜。",
+        "sense": "惊奇，诧异"
+      }
+    ]
+  },
+  "key": {
+    "examples": [
+      {
+        "en": "The key opens our front door.",
+        "cn": "钥匙开前门。",
+        "sense": "钥匙"
+      },
+      {
+        "en": "Do not lose the small silver key.",
+        "cn": "别弄丢小银钥匙。",
+        "sense": "钥匙"
+      },
+      {
+        "en": "Hang the key on the hook.",
+        "cn": "把钥匙挂在钩子上。",
+        "sense": "钥匙"
+      }
+    ]
+  },
+  "boat": {
+    "examples": [
+      {
+        "en": "We rowed a boat on the lake.",
+        "cn": "我们在湖上划船。",
+        "sense": "小船"
+      },
+      {
+        "en": "The little boat bobbed on waves.",
+        "cn": "小船在波浪上晃动。",
+        "sense": "小船"
+      },
+      {
+        "en": "Paint your toy boat bright blue.",
+        "cn": "把玩具小船涂成亮蓝色。",
+        "sense": "小船"
+      }
+    ]
+  },
+  "gold": {
+    "examples": [
+      {
+        "en": "The ring is made of gold.",
+        "cn": "戒指是黄金做的。",
+        "sense": "金，黄金"
+      },
+      {
+        "en": "Leaves turned gold in autumn.",
+        "cn": "秋天叶子变成金色。",
+        "sense": "金，黄金"
+      },
+      {
+        "en": "Treasure chests shine with fake gold.",
+        "cn": "宝箱里假金子闪闪发亮。",
+        "sense": "金，黄金"
+      }
+    ]
+  },
+  "bar": {
+    "examples": [
+      {
+        "en": "He ate a chocolate bar slowly.",
+        "cn": "他慢慢吃了一根巧克力棒。",
+        "sense": "条，棒"
+      },
+      {
+        "en": "Slide on the monkey bar carefully.",
+        "cn": "小心在单杠上玩。",
+        "sense": "条，棒"
+      },
+      {
+        "en": "A metal bar holds the gate shut.",
+        "cn": "一根金属条把门闩住。",
+        "sense": "条，棒"
+      }
+    ]
+  },
+  "mark": {
+    "examples": [
+      {
+        "en": "Put a mark where you stopped.",
+        "cn": "在你停下的地方做标记。",
+        "sense": "标志"
+      },
+      {
+        "en": "The trail mark is a red ribbon.",
+        "cn": "小路标志是红丝带。",
+        "sense": "标志"
+      },
+      {
+        "en": "Teachers mark answers with a star.",
+        "cn": "老师用星星标记答案。",
+        "sense": "标志"
+      }
+    ]
+  },
+  "accident": {
+    "examples": [
+      {
+        "en": "He fell, but it was an accident.",
+        "cn": "他摔倒了，但那是意外。",
+        "sense": "事故"
+      },
+      {
+        "en": "Call for help after any accident.",
+        "cn": "任何事故后都要求助。",
+        "sense": "事故"
+      },
+      {
+        "en": "Slow down to avoid an accident.",
+        "cn": "慢下来避免发生事故。",
+        "sense": "事故"
+      }
+    ]
+  },
+  "government": {
+    "examples": [
+      {
+        "en": "The government keeps our parks open.",
+        "cn": "政府让我们的公园开放。",
+        "sense": "政府"
+      },
+      {
+        "en": "We learned how government helps cities.",
+        "cn": "我们学习了政府如何帮助城市。",
+        "sense": "政府"
+      },
+      {
+        "en": "Leaders in government make big plans.",
+        "cn": "政府里的领导制定大计划。",
+        "sense": "政府"
+      }
+    ]
+  },
+  "eight": {
+    "examples": [
+      {
+        "en": "There are eight crayons in the box.",
+        "cn": "盒里有八支蜡笔。",
+        "sense": "八"
+      },
+      {
+        "en": "I will be eight next month.",
+        "cn": "下个月我就八岁了。",
+        "sense": "八"
+      },
+      {
+        "en": "Count eight ducks on the pond.",
+        "cn": "数池塘里的八只鸭。",
+        "sense": "八"
+      }
+    ]
+  },
+  "cover": {
+    "examples": [
+      {
+        "en": "Our trip plans cover three parks.",
+        "cn": "我们的旅行计划包括三个公园。",
+        "sense": "包括"
+      },
+      {
+        "en": "The book cover shows a dragon.",
+        "cn": "书的封面包括一条龙图。",
+        "sense": "包括"
+      },
+      {
+        "en": "Books cover many fun topics.",
+        "cn": "书籍包括许多有趣主题。",
+        "sense": "包括"
+      }
+    ]
+  },
+  "certain": {
+    "examples": [
+      {
+        "en": "A certain bird sings every morning.",
+        "cn": "某一只鸟每天清晨歌唱。",
+        "sense": "某一"
+      },
+      {
+        "en": "Meet me at a certain tree.",
+        "cn": "在某棵树下见我。",
+        "sense": "某一"
+      },
+      {
+        "en": "Only a certain key fits this lock.",
+        "cn": "只有某一把钥匙能开这把锁。",
+        "sense": "某一"
+      }
+    ]
+  },
+  "deep": {
+    "examples": [
+      {
+        "en": "The pool has a deep end.",
+        "cn": "泳池有一端很深。",
+        "sense": "深的"
+      },
+      {
+        "en": "We heard a deep frog croak.",
+        "cn": "我们听到深沉的蛙鸣。",
+        "sense": "深的"
+      },
+      {
+        "en": "Dig a deep hole for the tree.",
+        "cn": "为树挖一个深坑。",
+        "sense": "深的"
+      }
+    ]
+  },
+  "agree": {
+    "examples": [
+      {
+        "en": "We all agree to share toys.",
+        "cn": "我们都同意分享玩具。",
+        "sense": "同意，赞成"
+      },
+      {
+        "en": "Do you agree with this plan?",
+        "cn": "你赞成这个计划吗？",
+        "sense": "同意，赞成"
+      },
+      {
+        "en": "Friends agree to take turns.",
+        "cn": "朋友们赞成轮流玩。",
+        "sense": "同意，赞成"
+      }
+    ]
+  },
+  "detective": {
+    "examples": [
+      {
+        "en": "The detective looked for tiny clues.",
+        "cn": "侦探寻找小线索。",
+        "sense": "侦探的"
+      },
+      {
+        "en": "We played detective in the library.",
+        "cn": "我们在图书馆扮演侦探。",
+        "sense": "侦探的"
+      },
+      {
+        "en": "A detective notebook holds our notes.",
+        "cn": "侦探笔记本记下我们的发现。",
+        "sense": "侦探的"
+      }
+    ]
+  },
+  "major": {
+    "examples": [
+      {
+        "en": "A major storm stayed far away.",
+        "cn": "一场大风暴留在远处。",
+        "sense": "较大的"
+      },
+      {
+        "en": "That was a major win for us.",
+        "cn": "那是我们较大的胜利。",
+        "sense": "较大的"
+      },
+      {
+        "en": "Major roads lead to the city.",
+        "cn": "较大的道路通向城市。",
+        "sense": "较大的"
+      }
+    ]
+  },
+  "stick": {
+    "examples": [
+      {
+        "en": "Stick the label on straight.",
+        "cn": "把标签贴正。",
+        "sense": "粘，贴"
+      },
+      {
+        "en": "Use a stick to draw lines.",
+        "cn": "用木棍画线。",
+        "sense": "粘，贴"
+      },
+      {
+        "en": "Glue will stick paper fast.",
+        "cn": "胶水会把纸粘牢。",
+        "sense": "粘，贴"
+      }
+    ]
+  },
+  "offer": {
+    "examples": [
+      {
+        "en": "May I offer you some water?",
+        "cn": "我可以给你提供些水吗？",
+        "sense": "提供"
+      },
+      {
+        "en": "Shops offer free stickers today.",
+        "cn": "商店今天提供免费贴纸。",
+        "sense": "提供"
+      },
+      {
+        "en": "Teachers offer help after class.",
+        "cn": "老师课后提供帮助。",
+        "sense": "提供"
+      }
+    ]
+  },
+  "difficult": {
+    "examples": [
+      {
+        "en": "This puzzle is difficult but fun.",
+        "cn": "这个拼图难但好玩。",
+        "sense": "困难的"
+      },
+      {
+        "en": "Climbing the hill felt difficult today.",
+        "cn": "今天爬山感觉很困难。",
+        "sense": "困难的"
+      },
+      {
+        "en": "Ask for help with difficult words.",
+        "cn": "难词可以求助。",
+        "sense": "困难的"
+      }
+    ]
+  },
+  "smart": {
+    "examples": [
+      {
+        "en": "Owls look smart and wise.",
+        "cn": "猫头鹰看起来聪明又智慧。",
+        "sense": "聪明的"
+      },
+      {
+        "en": "She made a smart plan for games.",
+        "cn": "她为游戏做了聪明计划。",
+        "sense": "聪明的"
+      },
+      {
+        "en": "Reading makes you smart over time.",
+        "cn": "读书让你渐渐变聪明。",
+        "sense": "聪明的"
+      }
+    ]
+  },
+  "personal": {
+    "examples": [
+      {
+        "en": "Keep personal notes private.",
+        "cn": "私人笔记要保密。",
+        "sense": "个人的"
+      },
+      {
+        "en": "I keep a personal diary.",
+        "cn": "我写私人日记。",
+        "sense": "个人的"
+      },
+      {
+        "en": "Ask before reading personal mail.",
+        "cn": "看私人邮件前先问。",
+        "sense": "个人的"
+      }
+    ]
+  },
+  "record": {
+    "examples": [
+      {
+        "en": "We record the weather each morning.",
+        "cn": "我们每天早晨记录天气。",
+        "sense": "记录，记载"
+      },
+      {
+        "en": "Dad will record our school play.",
+        "cn": "爸爸会录下我们的校园剧。",
+        "sense": "记录，记载"
+      },
+      {
+        "en": "Keep a record of books you read.",
+        "cn": "记载你读过的书。",
+        "sense": "记录，记载"
+      }
+    ]
+  },
+  "hide": {
+    "examples": [
+      {
+        "en": "Hide the gift behind the couch.",
+        "cn": "把礼物藏在沙发后面。",
+        "sense": "把…藏起来，隐藏"
+      },
+      {
+        "en": "Cats hide when they feel shy.",
+        "cn": "猫害羞时会藏起来。",
+        "sense": "把…藏起来，隐藏"
+      },
+      {
+        "en": "Do not hide important school papers.",
+        "cn": "别把重要的学校文件藏起来。",
+        "sense": "把…藏起来，隐藏"
+      }
+    ]
+  },
+  "whether": {
+    "examples": [
+      {
+        "en": "I wonder whether it will snow.",
+        "cn": "我想知道是否会下雪。",
+        "sense": "是否"
+      },
+      {
+        "en": "Ask whether the park is open.",
+        "cn": "问问公园是否开放。",
+        "sense": "是否"
+      },
+      {
+        "en": "We must decide whether to go.",
+        "cn": "我们必须决定是否要去。",
+        "sense": "是否"
+      }
+    ]
+  },
+  "bank": {
+    "examples": [
+      {
+        "en": "We picnic on the river bank.",
+        "cn": "我们在河岸野餐。",
+        "sense": "银行"
+      },
+      {
+        "en": "Dad went to the bank today.",
+        "cn": "爸爸今天去了银行。",
+        "sense": "银行"
+      },
+      {
+        "en": "Coins roll down the bank.",
+        "cn": "硬币滚下坡岸。",
+        "sense": "银行"
+      }
+    ]
+  },
+  "trip": {
+    "examples": [
+      {
+        "en": "Our school trip was fun.",
+        "cn": "我们的郊游很好玩。",
+        "sense": "旅行"
+      },
+      {
+        "en": "Pack snacks for the trip.",
+        "cn": "为旅行装好零食。",
+        "sense": "旅行"
+      },
+      {
+        "en": "I tripped on the rug.",
+        "cn": "我在地毯上绊了一下。",
+        "sense": "旅行"
+      }
+    ]
+  },
+  "relax": {
+    "examples": [
+      {
+        "en": "Relax on the rug after play.",
+        "cn": "玩后在地毯上放松。",
+        "sense": "放松，休息"
+      },
+      {
+        "en": "Deep breaths help you relax.",
+        "cn": "深呼吸帮你放松。",
+        "sense": "放松，休息"
+      },
+      {
+        "en": "We relax with quiet music sometimes.",
+        "cn": "有时我们用轻音乐休息。",
+        "sense": "放松，休息"
+      }
+    ]
+  },
+  "america": {
+    "examples": [
+      {
+        "en": "America has many big national parks.",
+        "cn": "美洲有许多大型国家公园。",
+        "sense": "美洲"
+      },
+      {
+        "en": "We studied maps of North America.",
+        "cn": "我们学习了北美洲地图。",
+        "sense": "美洲"
+      },
+      {
+        "en": "Birds fly across America each spring.",
+        "cn": "每年春天鸟儿飞越美洲。",
+        "sense": "美洲"
+      }
+    ]
+  },
+  "public": {
+    "examples": [
+      {
+        "en": "The public library welcomes everyone.",
+        "cn": "公共图书馆欢迎所有人。",
+        "sense": "公众的"
+      },
+      {
+        "en": "Use quiet voices in public places.",
+        "cn": "在公共场所要轻声。",
+        "sense": "公众的"
+      },
+      {
+        "en": "Public buses stop near our school.",
+        "cn": "公交停在离我们学校近的地方。",
+        "sense": "公众的"
+      }
+    ]
+  },
+  "list": {
+    "examples": [
+      {
+        "en": "Make a list of things to pack.",
+        "cn": "列一张要带的物品清单。",
+        "sense": "列表"
+      },
+      {
+        "en": "Check each name on the class list.",
+        "cn": "核对班级名单上的每个名字。",
+        "sense": "列表"
+      },
+      {
+        "en": "Our list includes milk and eggs.",
+        "cn": "我们的列表包括牛奶和鸡蛋。",
+        "sense": "列表"
+      }
+    ]
+  },
+  "afternoon": {
+    "examples": [
+      {
+        "en": "We swim on hot afternoons.",
+        "cn": "炎热的下午我们去游泳。",
+        "sense": "午后，下午"
+      },
+      {
+        "en": "Afternoon sun feels warm and gold.",
+        "cn": "下午的阳光温暖金黄。",
+        "sense": "午后，下午"
+      },
+      {
+        "en": "Story time is every afternoon.",
+        "cn": "每天下午都有故事时间。",
+        "sense": "午后，下午"
+      }
+    ]
+  },
+  "brain": {
+    "examples": [
+      {
+        "en": "Your brain helps you learn new things.",
+        "cn": "你的头脑帮你学习新事物。",
+        "sense": "头脑，智力"
+      },
+      {
+        "en": "Sleep gives your brain a rest.",
+        "cn": "睡眠让大脑休息。",
+        "sense": "头脑，智力"
+      },
+      {
+        "en": "Puzzles exercise your brain a little.",
+        "cn": "拼图稍微锻炼智力。",
+        "sense": "头脑，智力"
+      }
+    ]
+  },
+  "fix": {
+    "examples": [
+      {
+        "en": "Dad can fix the broken chair.",
+        "cn": "爸爸能修好破椅子。",
+        "sense": "使固定"
+      },
+      {
+        "en": "Use tape to fix the poster.",
+        "cn": "用胶带把海报固定好。",
+        "sense": "使固定"
+      },
+      {
+        "en": "We fix the sign on the wall.",
+        "cn": "我们把标牌固定在墙上。",
+        "sense": "使固定"
+      }
+    ]
+  },
+  "proud": {
+    "examples": [
+      {
+        "en": "Mum felt proud of your kindness.",
+        "cn": "妈妈为你的善良感到自豪。",
+        "sense": "自豪的"
+      },
+      {
+        "en": "Be proud when you try hard.",
+        "cn": "努力时要为自己骄傲。",
+        "sense": "自豪的"
+      },
+      {
+        "en": "We are proud of our clean room.",
+        "cn": "我们为整洁的房间自豪。",
+        "sense": "自豪的"
+      }
+    ]
+  },
+  "tea": {
+    "examples": [
+      {
+        "en": "Grandma poured warm tea for us.",
+        "cn": "奶奶给我们倒了温茶。",
+        "sense": "茶"
+      },
+      {
+        "en": "Honey makes the tea taste sweet.",
+        "cn": "蜂蜜让茶变甜。",
+        "sense": "茶"
+      },
+      {
+        "en": "We had tea and cookies together.",
+        "cn": "我们一起喝茶吃饼干。",
+        "sense": "茶"
+      }
+    ]
+  },
+  "service": {
+    "examples": [
+      {
+        "en": "The bus service runs every hour.",
+        "cn": "公交服务每小时一班。",
+        "sense": "服务，服侍"
+      },
+      {
+        "en": "Thank you for your kind service.",
+        "cn": "谢谢你的周到服务。",
+        "sense": "服务，服侍"
+      },
+      {
+        "en": "Library service is free for kids.",
+        "cn": "图书馆服务对儿童免费。",
+        "sense": "服务，服侍"
+      }
+    ]
+  },
+  "forward": {
+    "examples": [
+      {
+        "en": "Step forward when your name is called.",
+        "cn": "叫到你名字时向前一步。",
+        "sense": "向前的"
+      },
+      {
+        "en": "Look forward to the field trip.",
+        "cn": "期待这次实地考察。",
+        "sense": "向前的"
+      },
+      {
+        "en": "Move forward slowly in the line.",
+        "cn": "在队伍里慢慢向前走。",
+        "sense": "向前的"
+      }
+    ]
+  }
+}

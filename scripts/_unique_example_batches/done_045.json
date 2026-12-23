@@ -1,0 +1,762 @@
+{
+  "defeat": {
+    "examples": [
+      {
+        "en": "Our team avoided defeat with one goal.",
+        "cn": "我们队一球避免失败。",
+        "sense": "击败"
+      },
+      {
+        "en": "Learn from defeat and train again.",
+        "cn": "从失败中学习再训练。",
+        "sense": "失败"
+      },
+      {
+        "en": "The hero helped defeat the dragon.",
+        "cn": "英雄帮忙打败恶龙。",
+        "sense": "战胜"
+      }
+    ]
+  },
+  "wounded": {
+    "examples": [
+      {
+        "en": "The wounded bird rested in a box.",
+        "cn": "受伤的鸟在盒里休息。",
+        "sense": "受伤的"
+      },
+      {
+        "en": "Nurses cared for wounded soldiers in tales.",
+        "cn": "故事里护士照顾伤兵。",
+        "sense": "受伤的"
+      },
+      {
+        "en": "A wounded knee needed ice and rest.",
+        "cn": "伤膝需要冰敷和休息。",
+        "sense": "受伤的"
+      }
+    ]
+  },
+  "ceremony": {
+    "examples": [
+      {
+        "en": "Graduation ceremony filled the big gym.",
+        "cn": "毕业典礼占满大体育馆。",
+        "sense": "典礼"
+      },
+      {
+        "en": "A short ceremony honored the volunteers.",
+        "cn": "简短仪式表彰志愿者。",
+        "sense": "仪式"
+      },
+      {
+        "en": "Flags waved during the opening ceremony.",
+        "cn": "开幕式上旗帜飘扬。",
+        "sense": "典礼"
+      }
+    ]
+  },
+  "league": {
+    "examples": [
+      {
+        "en": "Our soccer league plays on Saturdays.",
+        "cn": "足球联赛周六比赛。",
+        "sense": "联盟"
+      },
+      {
+        "en": "Bird leagues migrate south each autumn.",
+        "cn": "鸟群每年秋天南迁。",
+        "sense": "联盟"
+      },
+      {
+        "en": "Join a reading league at the library.",
+        "cn": "在图书馆加入阅读联盟。",
+        "sense": "联盟"
+      }
+    ]
+  },
+  "specific": {
+    "examples": [
+      {
+        "en": "Give specific directions to the nurse.",
+        "cn": "给护士具体指引。",
+        "sense": "特定的"
+      },
+      {
+        "en": "This specific puzzle has twelve pieces.",
+        "cn": "这个特定拼图有十二块。",
+        "sense": "特有的"
+      },
+      {
+        "en": "Ask specific questions during science lab.",
+        "cn": "实验课上问具体问题。",
+        "sense": "具体的"
+      }
+    ]
+  },
+  "plastic": {
+    "examples": [
+      {
+        "en": "Plastic bottles go in the blue bin.",
+        "cn": "塑料瓶进蓝桶。",
+        "sense": "塑料的"
+      },
+      {
+        "en": "A plastic sled slides on snow.",
+        "cn": "塑料雪橇在雪上滑。",
+        "sense": "塑料的"
+      },
+      {
+        "en": "Reduce plastic waste by reusing cups.",
+        "cn": "重用杯子减少塑料垃圾。",
+        "sense": "塑料的"
+      }
+    ]
+  },
+  "fifth": {
+    "examples": [
+      {
+        "en": "She lives on the fifth floor upstairs.",
+        "cn": "她住在楼上第五层。",
+        "sense": "第五"
+      },
+      {
+        "en": "Take the fifth cookie from the left.",
+        "cn": "从左数拿第五块饼干。",
+        "sense": "第五"
+      },
+      {
+        "en": "May fifth is a spring holiday here.",
+        "cn": "五月五日是这里的春假。",
+        "sense": "第五"
+      }
+    ]
+  },
+  "term": {
+    "examples": [
+      {
+        "en": "Learn the term photosynthesis in biology.",
+        "cn": "生物课学光合作用这个术语。",
+        "sense": "术语"
+      },
+      {
+        "en": "School term ends with a fun fair.",
+        "cn": "学期以趣味义卖结束。",
+        "sense": "学期"
+      },
+      {
+        "en": "Use the term gently with new friends.",
+        "cn": "和新朋友说话要温和。",
+        "sense": "措辞"
+      }
+    ]
+  },
+  "self": {
+    "examples": [
+      {
+        "en": "Believe in your self during hard tests.",
+        "cn": "难考试时相信自己。",
+        "sense": "自己"
+      },
+      {
+        "en": "Self portraits hung in the art hall.",
+        "cn": "自画像挂在艺术走廊。",
+        "sense": "自我"
+      },
+      {
+        "en": "Build self confidence with daily practice.",
+        "cn": "每天练习建立自信。",
+        "sense": "自身"
+      }
+    ]
+  },
+  "mysterious": {
+    "examples": [
+      {
+        "en": "A mysterious package sat on the porch.",
+        "cn": "门廊上有神秘包裹。",
+        "sense": "神秘的"
+      },
+      {
+        "en": "Mysterious lights blinked beyond the hill.",
+        "cn": "山后神秘灯光闪烁。",
+        "sense": "难以理解的"
+      },
+      {
+        "en": "The mysterious riddle stumped our club.",
+        "cn": "神秘谜语难住我们俱乐部。",
+        "sense": "神秘的"
+      }
+    ]
+  },
+  "entrance": {
+    "examples": [
+      {
+        "en": "Flowers framed the school entrance gate.",
+        "cn": "鲜花镶在学校入口。",
+        "sense": "入口"
+      },
+      {
+        "en": "Tickets check happens at the entrance.",
+        "cn": "入口检票。",
+        "sense": "入口"
+      },
+      {
+        "en": "Keep the entrance clear for wheelchairs.",
+        "cn": "入口要为轮椅留空。",
+        "sense": "入口"
+      }
+    ]
+  },
+  "neighbor": {
+    "examples": [
+      {
+        "en": "Our neighbor watered plants while traveling.",
+        "cn": "邻居旅行时帮我们浇花。",
+        "sense": "邻居"
+      },
+      {
+        "en": "Wave hello to every friendly neighbor.",
+        "cn": "向每个友善邻居问好。",
+        "sense": "邻居"
+      },
+      {
+        "en": "The neighbor dog barks at mail trucks.",
+        "cn": "邻居的狗对邮车叫。",
+        "sense": "邻居"
+      }
+    ]
+  },
+  "aboard": {
+    "examples": [
+      {
+        "en": "All passengers climbed aboard the ferry.",
+        "cn": "乘客都上了渡轮。",
+        "sense": "在船上"
+      },
+      {
+        "en": "Welcome aboard our class space trip!",
+        "cn": "欢迎登上我们班太空之旅！",
+        "sense": "在飞机上"
+      },
+      {
+        "en": "Stow bags safely aboard the train.",
+        "cn": "把包安全放上火车。",
+        "sense": "在车上"
+      }
+    ]
+  },
+  "sweat": {
+    "examples": [
+      {
+        "en": "Hard games make athletes sweat freely.",
+        "cn": "激烈比赛让运动员出汗。",
+        "sense": "出汗"
+      },
+      {
+        "en": "Sweat dripped after the long hike.",
+        "cn": "长途徒步后汗滴下来。",
+        "sense": "汗水"
+      },
+      {
+        "en": "Wipe sweat before adjusting your glasses.",
+        "cn": "擦汗再戴眼镜。",
+        "sense": "出汗"
+      }
+    ]
+  },
+  "afterwards": {
+    "examples": [
+      {
+        "en": "We ate ice cream afterwards at home.",
+        "cn": "之后在家吃了冰淇淋。",
+        "sense": "后来"
+      },
+      {
+        "en": "Afterwards the sky turned soft pink.",
+        "cn": "后来天空变成柔粉色。",
+        "sense": "随后"
+      },
+      {
+        "en": "Clean brushes afterwards in warm water.",
+        "cn": "之后用温水洗画笔。",
+        "sense": "后来"
+      }
+    ]
+  },
+  "comfort": {
+    "examples": [
+      {
+        "en": "Soft blankets bring comfort on cold nights.",
+        "cn": "冷夜软毯带来安慰。",
+        "sense": "安慰"
+      },
+      {
+        "en": "Kind words comfort sad friends quickly.",
+        "cn": "暖心话很快安慰难过朋友。",
+        "sense": "安慰"
+      },
+      {
+        "en": "Hot soup comforted him after the game.",
+        "cn": "赛后热汤让他舒服。",
+        "sense": "安慰"
+      }
+    ]
+  },
+  "gym": {
+    "examples": [
+      {
+        "en": "Gym class starts with jumping jacks.",
+        "cn": "体育课以开合跳开始。",
+        "sense": "体育馆"
+      },
+      {
+        "en": "We shoot baskets in the school gym.",
+        "cn": "在学校体育馆投篮。",
+        "sense": "体育馆"
+      },
+      {
+        "en": "The gym echoes during dodgeball games.",
+        "cn": "躲避球时体育馆回声很大。",
+        "sense": "体育馆"
+      }
+    ]
+  },
+  "stress": {
+    "examples": [
+      {
+        "en": "Deep breaths lower stress before tests.",
+        "cn": "考试前深呼吸减压。",
+        "sense": "压力"
+      },
+      {
+        "en": "Too much stress hurts sleep at night.",
+        "cn": "压力太大影响睡眠。",
+        "sense": "压力"
+      },
+      {
+        "en": "Teachers stress safety on field trips.",
+        "cn": "老师强调郊游安全。",
+        "sense": "强调"
+      }
+    ]
+  },
+  "cave": {
+    "examples": [
+      {
+        "en": "Bats sleep inside the dark cave.",
+        "cn": "蝙蝠在黑暗洞穴里睡觉。",
+        "sense": "山洞"
+      },
+      {
+        "en": "Explore the cave with helmets and lights.",
+        "cn": "戴头盔带灯探洞。",
+        "sense": "山洞"
+      },
+      {
+        "en": "Drawings covered walls in the ancient cave.",
+        "cn": "古洞壁画满墙。",
+        "sense": "洞穴"
+      }
+    ]
+  },
+  "wing": {
+    "examples": [
+      {
+        "en": "The left wing of the plane rattled.",
+        "cn": "飞机左翼轻微震动。",
+        "sense": "翼"
+      },
+      {
+        "en": "Chicken wing sizzled on the grill.",
+        "cn": "鸡翅在烤架上滋滋响。",
+        "sense": "翅膀"
+      },
+      {
+        "en": "Butterfly wing colors glow under sun.",
+        "cn": "蝶翅颜色在阳光下闪亮。",
+        "sense": "翼"
+      }
+    ]
+  },
+  "arrange": {
+    "examples": [
+      {
+        "en": "Arrange books from tall to short.",
+        "cn": "把书从高到低排好。",
+        "sense": "安排"
+      },
+      {
+        "en": "Flowers arrange nicely in glass vases.",
+        "cn": "花在玻璃花瓶里很好看。",
+        "sense": "排列"
+      },
+      {
+        "en": "We arrange chairs before the concert.",
+        "cn": "音乐会前我们摆椅子。",
+        "sense": "安排"
+      }
+    ]
+  },
+  "comrade": {
+    "examples": [
+      {
+        "en": "Old comrade stories filled the campfire.",
+        "cn": "营火旁讲老战友故事。",
+        "sense": "同志"
+      },
+      {
+        "en": "She called her teammate a true comrade.",
+        "cn": "她把队友称为真同志。",
+        "sense": "战友"
+      },
+      {
+        "en": "Comrade ants carried crumbs together.",
+        "cn": "蚂蚁同伴一起搬碎屑。",
+        "sense": "同伴"
+      }
+    ]
+  },
+  "noble": {
+    "examples": [
+      {
+        "en": "Noble knights protect villages in tales.",
+        "cn": "故事里高尚骑士守护村庄。",
+        "sense": "高尚的"
+      },
+      {
+        "en": "A noble deed earns quiet respect.",
+        "cn": "高尚行为赢得默默尊敬。",
+        "sense": "高尚的"
+      },
+      {
+        "en": "The noble eagle soared above clouds.",
+        "cn": "高贵的鹰在云上方翱翔。",
+        "sense": "高贵的"
+      }
+    ]
+  },
+  "legend": {
+    "examples": [
+      {
+        "en": "Campfire legend scared us just enough.",
+        "cn": "营火传说把我们吓够。",
+        "sense": "传说"
+      },
+      {
+        "en": "He became a legend on our team.",
+        "cn": "他在队里成了传奇。",
+        "sense": "传奇"
+      },
+      {
+        "en": "Map legends explain symbols and paths.",
+        "cn": "图例解释符号和路径。",
+        "sense": "图例"
+      }
+    ]
+  },
+  "golf": {
+    "examples": [
+      {
+        "en": "Mini golf windmills spin beside holes.",
+        "cn": "迷你高尔夫风车洞旁转。",
+        "sense": "高尔夫球"
+      },
+      {
+        "en": "He practiced golf swings in the yard.",
+        "cn": "他在院子练高尔夫挥杆。",
+        "sense": "高尔夫球"
+      },
+      {
+        "en": "Golf balls sank in the pond once.",
+        "cn": "高尔夫球曾掉进池塘。",
+        "sense": "高尔夫球"
+      }
+    ]
+  },
+  "fox": {
+    "examples": [
+      {
+        "en": "A red fox crossed the snowy field.",
+        "cn": "红狐穿过雪地。",
+        "sense": "狐狸"
+      },
+      {
+        "en": "Fox tracks dotted the morning mud.",
+        "cn": "晨泥上布满狐狸脚印。",
+        "sense": "狐狸"
+      },
+      {
+        "en": "Clever fox stories warn about tricks.",
+        "cn": "狡猾狐狸故事提醒别上当。",
+        "sense": "欺骗"
+      }
+    ]
+  },
+  "tax": {
+    "examples": [
+      {
+        "en": "Shops add sales tax at checkout.",
+        "cn": "结账时商店加销售税。",
+        "sense": "税"
+      },
+      {
+        "en": "Tax money builds roads and schools.",
+        "cn": "税款用于修路建学校。",
+        "sense": "税收"
+      },
+      {
+        "en": "Learn how tax helps the community.",
+        "cn": "了解税如何帮社区。",
+        "sense": "课税"
+      }
+    ]
+  },
+  "insist": {
+    "examples": [
+      {
+        "en": "Doctors insist on rest after fevers.",
+        "cn": "医生坚持发烧后要休息。",
+        "sense": "坚持"
+      },
+      {
+        "en": "I insist you take the bigger slice.",
+        "cn": "我坚持你拿大块。",
+        "sense": "强调"
+      },
+      {
+        "en": "Parents insist on helmets while biking.",
+        "cn": "父母坚持骑车戴头盔。",
+        "sense": "强调"
+      }
+    ]
+  },
+  "classic": {
+    "examples": [
+      {
+        "en": "Classic tales never grow old.",
+        "cn": "经典故事永不过时。",
+        "sense": "经典的"
+      },
+      {
+        "en": "She wore a classic blue dress.",
+        "cn": "她穿经典蓝裙子。",
+        "sense": "经典的"
+      },
+      {
+        "en": "Classic cars rolled in the parade.",
+        "cn": "经典老爷车参加游行。",
+        "sense": "经典的"
+      }
+    ]
+  },
+  "selfish": {
+    "examples": [
+      {
+        "en": "Selfish hoarding leaves none for friends.",
+        "cn": "自私囤积朋友没份。",
+        "sense": "自私的"
+      },
+      {
+        "en": "Do not be selfish with shared crayons.",
+        "cn": "别自私地独占蜡笔。",
+        "sense": "自私的"
+      },
+      {
+        "en": "Selfish acts break trust in teams.",
+        "cn": "自私行为破坏团队信任。",
+        "sense": "自私的"
+      }
+    ]
+  },
+  "bat": {
+    "examples": [
+      {
+        "en": "A bat fluttered out at dusk.",
+        "cn": "黄昏时蝙蝠飞出。",
+        "sense": "蝙蝠"
+      },
+      {
+        "en": "Swing the bat after the pitch.",
+        "cn": "投球后挥棒。",
+        "sense": "球棒"
+      },
+      {
+        "en": "Bat caves stay dark all day.",
+        "cn": "蝙蝠洞整天黑暗。",
+        "sense": "蝙蝠"
+      }
+    ]
+  },
+  "print": {
+    "examples": [
+      {
+        "en": "Print your name at the top.",
+        "cn": "在顶部印上姓名。",
+        "sense": "印刷"
+      },
+      {
+        "en": "Fresh print smell comes from books.",
+        "cn": "新书有印刷墨香。",
+        "sense": "印刷业"
+      },
+      {
+        "en": "Footprints print patterns in wet sand.",
+        "cn": "脚印在湿沙印出图案。",
+        "sense": "印"
+      }
+    ]
+  },
+  "champion": {
+    "examples": [
+      {
+        "en": "She became chess champion last spring.",
+        "cn": "去年春天她成象棋冠军。",
+        "sense": "冠军"
+      },
+      {
+        "en": "Champion swimmers train before sunrise.",
+        "cn": "冠军泳将日出前训练。",
+        "sense": "冠军"
+      },
+      {
+        "en": "We champion kindness in our class.",
+        "cn": "我们班倡导友善。",
+        "sense": "拥护"
+      }
+    ]
+  },
+  "lifetime": {
+    "examples": [
+      {
+        "en": "Some turtles live a long lifetime.",
+        "cn": "有些龟寿命很长。",
+        "sense": "一生"
+      },
+      {
+        "en": "That view stays in my lifetime memory.",
+        "cn": "那景色一生难忘。",
+        "sense": "终身"
+      },
+      {
+        "en": "Lifetime passes faster when having fun.",
+        "cn": "玩得开心一生过得快。",
+        "sense": "一生"
+      }
+    ]
+  },
+  "throughout": {
+    "examples": [
+      {
+        "en": "Rain fell throughout the long afternoon.",
+        "cn": "整个下午都在下雨。",
+        "sense": "自始至终"
+      },
+      {
+        "en": "Smiles spread throughout the crowded hall.",
+        "cn": "笑容传遍拥挤大厅。",
+        "sense": "到处"
+      },
+      {
+        "en": "Birdsong echoed throughout the green valley.",
+        "cn": "鸟鸣响彻绿色山谷。",
+        "sense": "到处"
+      }
+    ]
+  },
+  "toward": {
+    "examples": [
+      {
+        "en": "Walk toward the bright lighthouse beam.",
+        "cn": "朝明亮灯塔光走。",
+        "sense": "向"
+      },
+      {
+        "en": "Attitude shifted toward hope after talks.",
+        "cn": "谈话后态度转向希望。",
+        "sense": "朝"
+      },
+      {
+        "en": "Sail toward calm water near shore.",
+        "cn": "朝近岸平静水面航行。",
+        "sense": "面对"
+      }
+    ]
+  },
+  "sauce": {
+    "examples": [
+      {
+        "en": "Tomato sauce bubbled on the stove.",
+        "cn": "番茄酱在炉上冒泡。",
+        "sense": "沙司"
+      },
+      {
+        "en": "Dip fries in spicy sauce carefully.",
+        "cn": "小心把薯条蘸辣酱。",
+        "sense": "沙司"
+      },
+      {
+        "en": "Grandma's sauce recipe stays a secret.",
+        "cn": "奶奶的酱汁配方是秘密。",
+        "sense": "调味汁"
+      }
+    ]
+  },
+  "experiment": {
+    "examples": [
+      {
+        "en": "Our experiment turned water bright blue.",
+        "cn": "实验把水变成亮蓝。",
+        "sense": "实验"
+      },
+      {
+        "en": "Safety goggles guard every lab experiment.",
+        "cn": "护目镜保护每次实验。",
+        "sense": "尝试"
+      },
+      {
+        "en": "Experiment with colors in art class.",
+        "cn": "美术课试各种颜色。",
+        "sense": "尝试"
+      }
+    ]
+  },
+  "describe": {
+    "examples": [
+      {
+        "en": "Describe the storm using five adjectives.",
+        "cn": "用五个形容词描述这场暴风雨。",
+        "sense": "描述"
+      },
+      {
+        "en": "Can you describe your dream house?",
+        "cn": "你能描述梦想中的房子吗？",
+        "sense": "形容"
+      },
+      {
+        "en": "Witnesses describe the lost cat clearly.",
+        "cn": "目击者清楚描述走失猫。",
+        "sense": "描述"
+      }
+    ]
+  },
+  "cheat": {
+    "examples": [
+      {
+        "en": "Do not cheat on math quizzes.",
+        "cn": "数学小测别作弊。",
+        "sense": "欺骗"
+      },
+      {
+        "en": "Hidden cards cheat fair card games.",
+        "cn": "藏牌在牌戏里作弊。",
+        "sense": "作弊"
+      },
+      {
+        "en": "Honest teams never cheat for wins.",
+        "cn": "诚实队伍不为赢作弊。",
+        "sense": "欺骗"
+      }
+    ]
+  }
+}

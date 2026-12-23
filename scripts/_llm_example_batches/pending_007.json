@@ -1,0 +1,302 @@
+[
+  {
+    "word": "live",
+    "meaningCn": "居住；生活",
+    "kind": "adj"
+  },
+  {
+    "word": "miss",
+    "meaningCn": "想念；错过",
+    "kind": "noun"
+  },
+  {
+    "word": "both",
+    "meaningCn": "两者都",
+    "kind": "adj"
+  },
+  {
+    "word": "once",
+    "meaningCn": "一次；曾经",
+    "kind": "adv"
+  },
+  {
+    "word": "ready",
+    "meaningCn": "准备好",
+    "kind": "noun"
+  },
+  {
+    "word": "used",
+    "meaningCn": "习惯；用过的",
+    "kind": "adj"
+  },
+  {
+    "word": "idea",
+    "meaningCn": "主意",
+    "kind": "noun"
+  },
+  {
+    "word": "hold",
+    "meaningCn": "握住",
+    "kind": "noun"
+  },
+  {
+    "word": "happy",
+    "meaningCn": "高兴的",
+    "kind": "adj"
+  },
+  {
+    "word": "such",
+    "meaningCn": "这样的",
+    "kind": "adj"
+  },
+  {
+    "word": "also",
+    "meaningCn": "也",
+    "kind": "adv"
+  },
+  {
+    "word": "pretty",
+    "meaningCn": "漂亮的",
+    "kind": "adj"
+  },
+  {
+    "word": "bit",
+    "meaningCn": "一点",
+    "kind": "noun"
+  },
+  {
+    "word": "yet",
+    "meaningCn": "还；尚未",
+    "kind": "adv"
+  },
+  {
+    "word": "whole",
+    "meaningCn": "整个",
+    "kind": "noun"
+  },
+  {
+    "word": "start",
+    "meaningCn": "开始",
+    "kind": "noun"
+  },
+  {
+    "word": "use",
+    "meaningCn": "使用",
+    "kind": "noun"
+  },
+  {
+    "word": "while",
+    "meaningCn": "当……时；一会儿",
+    "kind": "noun"
+  },
+  {
+    "word": "since",
+    "meaningCn": "自从；因为",
+    "kind": "func"
+  },
+  {
+    "word": "wife",
+    "meaningCn": "妻子",
+    "kind": "noun"
+  },
+  {
+    "word": "guess",
+    "meaningCn": "猜",
+    "kind": "noun"
+  },
+  {
+    "word": "tomorrow",
+    "meaningCn": "明天",
+    "kind": "noun"
+  },
+  {
+    "word": "matter",
+    "meaningCn": "事情；要紧",
+    "kind": "noun"
+  },
+  {
+    "word": "meet",
+    "meaningCn": "见面",
+    "kind": "noun"
+  },
+  {
+    "word": "bring",
+    "meaningCn": "带来",
+    "kind": "verb"
+  },
+  {
+    "word": "tonight",
+    "meaningCn": "今晚",
+    "kind": "noun"
+  },
+  {
+    "word": "everyone",
+    "meaningCn": "每个人",
+    "kind": "func"
+  },
+  {
+    "word": "hard",
+    "meaningCn": "困难的；硬的",
+    "kind": "adj"
+  },
+  {
+    "word": "alone",
+    "meaningCn": "独自",
+    "kind": "adj"
+  },
+  {
+    "word": "myself",
+    "meaningCn": "我自己",
+    "kind": "func"
+  },
+  {
+    "word": "school",
+    "meaningCn": "学校",
+    "kind": "noun"
+  },
+  {
+    "word": "end",
+    "meaningCn": "结束；尽头",
+    "kind": "noun"
+  },
+  {
+    "word": "saying",
+    "meaningCn": "说；谚语",
+    "kind": "noun"
+  },
+  {
+    "word": "phone",
+    "meaningCn": "电话",
+    "kind": "noun"
+  },
+  {
+    "word": "problem",
+    "meaningCn": "问题",
+    "kind": "noun"
+  },
+  {
+    "word": "few",
+    "meaningCn": "很少；几个",
+    "kind": "adj"
+  },
+  {
+    "word": "ago",
+    "meaningCn": "以前",
+    "kind": "adv"
+  },
+  {
+    "word": "anyone",
+    "meaningCn": "任何人",
+    "kind": "func"
+  },
+  {
+    "word": "hope",
+    "meaningCn": "希望",
+    "kind": "noun"
+  },
+  {
+    "word": "until",
+    "meaningCn": "直到",
+    "kind": "func"
+  },
+  {
+    "word": "lost",
+    "meaningCn": "迷路的；丢失的",
+    "kind": "adj"
+  },
+  {
+    "word": "police",
+    "meaningCn": "警察",
+    "kind": "noun"
+  },
+  {
+    "word": "excuse",
+    "meaningCn": "原谅；借口",
+    "kind": "verb"
+  },
+  {
+    "word": "turn",
+    "meaningCn": "转；轮到",
+    "kind": "noun"
+  },
+  {
+    "word": "business",
+    "meaningCn": "生意；事务",
+    "kind": "noun"
+  },
+  {
+    "word": "case",
+    "meaningCn": "情况；箱子",
+    "kind": "noun"
+  },
+  {
+    "word": "true",
+    "meaningCn": "真的",
+    "kind": "adj"
+  },
+  {
+    "word": "soon",
+    "meaningCn": "很快",
+    "kind": "adv"
+  },
+  {
+    "word": "each",
+    "meaningCn": "每个",
+    "kind": "adj"
+  },
+  {
+    "word": "worry",
+    "meaningCn": "担心",
+    "kind": "noun"
+  },
+  {
+    "word": "later",
+    "meaningCn": "稍后；后来",
+    "kind": "adv"
+  },
+  {
+    "word": "year",
+    "meaningCn": "年",
+    "kind": "noun"
+  },
+  {
+    "word": "watch",
+    "meaningCn": "手表；观看",
+    "kind": "noun"
+  },
+  {
+    "word": "music",
+    "meaningCn": "音乐",
+    "kind": "noun"
+  },
+  {
+    "word": "probably",
+    "meaningCn": "大概",
+    "kind": "adv"
+  },
+  {
+    "word": "beautiful",
+    "meaningCn": "美丽的",
+    "kind": "adj"
+  },
+  {
+    "word": "doctor",
+    "meaningCn": "医生",
+    "kind": "noun"
+  },
+  {
+    "word": "thinking",
+    "meaningCn": "思考",
+    "kind": "noun"
+  },
+  {
+    "word": "young",
+    "meaningCn": "年轻的",
+    "kind": "adj"
+  },
+  {
+    "word": "second",
+    "meaningCn": "第二；秒",
+    "kind": "noun"
+  }
+]

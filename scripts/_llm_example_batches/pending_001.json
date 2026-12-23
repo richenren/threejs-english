@@ -1,0 +1,302 @@
+[
+  {
+    "word": "bottle",
+    "meaningCn": "瓶子",
+    "kind": "noun"
+  },
+  {
+    "word": "fridge",
+    "meaningCn": "冰箱",
+    "kind": "noun"
+  },
+  {
+    "word": "stove",
+    "meaningCn": "火炉",
+    "kind": "noun"
+  },
+  {
+    "word": "sink",
+    "meaningCn": "下沉，沉没",
+    "kind": "noun"
+  },
+  {
+    "word": "table",
+    "meaningCn": "桌子",
+    "kind": "noun"
+  },
+  {
+    "word": "chair",
+    "meaningCn": "椅子",
+    "kind": "noun"
+  },
+  {
+    "word": "napkin",
+    "meaningCn": "餐巾",
+    "kind": "noun"
+  },
+  {
+    "word": "apron",
+    "meaningCn": "围裙",
+    "kind": "noun"
+  },
+  {
+    "word": "tray",
+    "meaningCn": "托盘",
+    "kind": "noun"
+  },
+  {
+    "word": "glass",
+    "meaningCn": "玻璃",
+    "kind": "noun"
+  },
+  {
+    "word": "home",
+    "meaningCn": "家，住宅",
+    "kind": "noun"
+  },
+  {
+    "word": "house",
+    "meaningCn": "房子",
+    "kind": "noun"
+  },
+  {
+    "word": "kitchen",
+    "meaningCn": "厨房",
+    "kind": "noun"
+  },
+  {
+    "word": "bedroom",
+    "meaningCn": "卧室",
+    "kind": "noun"
+  },
+  {
+    "word": "bathroom",
+    "meaningCn": "浴室",
+    "kind": "noun"
+  },
+  {
+    "word": "living room",
+    "meaningCn": "客厅",
+    "kind": "noun"
+  },
+  {
+    "word": "door",
+    "meaningCn": "门",
+    "kind": "noun"
+  },
+  {
+    "word": "window",
+    "meaningCn": "窗户",
+    "kind": "noun"
+  },
+  {
+    "word": "bed",
+    "meaningCn": "床",
+    "kind": "noun"
+  },
+  {
+    "word": "pillow",
+    "meaningCn": "枕头",
+    "kind": "noun"
+  },
+  {
+    "word": "blanket",
+    "meaningCn": "毛毯",
+    "kind": "noun"
+  },
+  {
+    "word": "sofa",
+    "meaningCn": "沙发",
+    "kind": "noun"
+  },
+  {
+    "word": "lamp",
+    "meaningCn": "灯",
+    "kind": "noun"
+  },
+  {
+    "word": "clock",
+    "meaningCn": "时钟",
+    "kind": "noun"
+  },
+  {
+    "word": "mirror",
+    "meaningCn": "镜子",
+    "kind": "noun"
+  },
+  {
+    "word": "desk",
+    "meaningCn": "书桌",
+    "kind": "noun"
+  },
+  {
+    "word": "shelf",
+    "meaningCn": "架子",
+    "kind": "noun"
+  },
+  {
+    "word": "carpet",
+    "meaningCn": "地毯",
+    "kind": "noun"
+  },
+  {
+    "word": "towel",
+    "meaningCn": "手巾",
+    "kind": "noun"
+  },
+  {
+    "word": "soap",
+    "meaningCn": "肥皂",
+    "kind": "noun"
+  },
+  {
+    "word": "mother",
+    "meaningCn": "母亲",
+    "kind": "noun"
+  },
+  {
+    "word": "father",
+    "meaningCn": "父亲",
+    "kind": "noun"
+  },
+  {
+    "word": "sister",
+    "meaningCn": "姐",
+    "kind": "noun"
+  },
+  {
+    "word": "brother",
+    "meaningCn": "兄",
+    "kind": "noun"
+  },
+  {
+    "word": "grandma",
+    "meaningCn": "祖母",
+    "kind": "noun"
+  },
+  {
+    "word": "grandpa",
+    "meaningCn": "祖父",
+    "kind": "noun"
+  },
+  {
+    "word": "baby",
+    "meaningCn": "婴儿，婴孩",
+    "kind": "noun"
+  },
+  {
+    "word": "friend",
+    "meaningCn": "朋友，友人",
+    "kind": "noun"
+  },
+  {
+    "word": "teacher",
+    "meaningCn": "\"教师",
+    "kind": "noun"
+  },
+  {
+    "word": "child",
+    "meaningCn": "儿童",
+    "kind": "noun"
+  },
+  {
+    "word": "cat",
+    "meaningCn": "猫",
+    "kind": "noun"
+  },
+  {
+    "word": "dog",
+    "meaningCn": "狗",
+    "kind": "noun"
+  },
+  {
+    "word": "bird",
+    "meaningCn": "鸟",
+    "kind": "noun"
+  },
+  {
+    "word": "duck",
+    "meaningCn": "鸭子",
+    "kind": "noun"
+  },
+  {
+    "word": "rabbit",
+    "meaningCn": "兔",
+    "kind": "noun"
+  },
+  {
+    "word": "cow",
+    "meaningCn": "牛",
+    "kind": "noun"
+  },
+  {
+    "word": "pig",
+    "meaningCn": "猪",
+    "kind": "noun"
+  },
+  {
+    "word": "sheep",
+    "meaningCn": "绵羊",
+    "kind": "noun"
+  },
+  {
+    "word": "horse",
+    "meaningCn": "马",
+    "kind": "noun"
+  },
+  {
+    "word": "goat",
+    "meaningCn": "山羊",
+    "kind": "noun"
+  },
+  {
+    "word": "elephant",
+    "meaningCn": "象",
+    "kind": "noun"
+  },
+  {
+    "word": "lion",
+    "meaningCn": "狮子",
+    "kind": "noun"
+  },
+  {
+    "word": "tiger",
+    "meaningCn": "老虎",
+    "kind": "noun"
+  },
+  {
+    "word": "monkey",
+    "meaningCn": "猴子",
+    "kind": "noun"
+  },
+  {
+    "word": "panda",
+    "meaningCn": "大熊猫",
+    "kind": "noun"
+  },
+  {
+    "word": "bear",
+    "meaningCn": "熊",
+    "kind": "noun"
+  },
+  {
+    "word": "frog",
+    "meaningCn": "青蛙",
+    "kind": "noun"
+  },
+  {
+    "word": "turtle",
+    "meaningCn": "海龟",
+    "kind": "noun"
+  },
+  {
+    "word": "butterfly",
+    "meaningCn": "蝴蝶",
+    "kind": "noun"
+  },
+  {
+    "word": "bee",
+    "meaningCn": "蜜蜂",
+    "kind": "noun"
+  }
+]

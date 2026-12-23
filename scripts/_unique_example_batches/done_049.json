@@ -1,0 +1,762 @@
+{
+  "cock": {
+    "examples": [
+      {
+        "en": "The farm cock crowed at dawn.",
+        "cn": "农场的公鸡黎明啼叫。",
+        "sense": "公鸡"
+      },
+      {
+        "en": "A cock strutted near the hen house.",
+        "cn": "公鸡在鸡舍边昂首走。",
+        "sense": "公鸡"
+      },
+      {
+        "en": "We heard the cock from our tent.",
+        "cn": "我们在帐篷里听见公鸡叫。",
+        "sense": "公鸡"
+      }
+    ]
+  },
+  "comment": {
+    "examples": [
+      {
+        "en": "Leave a kind comment on her drawing.",
+        "cn": "在她的画下留友善评论。",
+        "sense": "评论"
+      },
+      {
+        "en": "His comment made the team laugh.",
+        "cn": "他的评论让队伍笑了。",
+        "sense": "评论"
+      },
+      {
+        "en": "Write one comment about the play.",
+        "cn": "写一句关于演出的评论。",
+        "sense": "评论"
+      }
+    ]
+  },
+  "activity": {
+    "examples": [
+      {
+        "en": "Painting is Friday's last activity.",
+        "cn": "画画是周五最后一项活动。",
+        "sense": "活动"
+      },
+      {
+        "en": "Outdoor activity starts when bells ring.",
+        "cn": "铃响后开始户外活动。",
+        "sense": "活动"
+      },
+      {
+        "en": "Board games are a rainy-day activity.",
+        "cn": "桌游是雨天活动。",
+        "sense": "活动"
+      }
+    ]
+  },
+  "habit": {
+    "examples": [
+      {
+        "en": "Reading before bed is a good habit.",
+        "cn": "睡前阅读是好习惯。",
+        "sense": "习惯，习性"
+      },
+      {
+        "en": "Breaking a bad habit takes time.",
+        "cn": "改掉坏习惯需要时间。",
+        "sense": "习惯，习性"
+      },
+      {
+        "en": "Her habit is humming while drawing.",
+        "cn": "她画画时习惯哼歌。",
+        "sense": "习惯，习性"
+      }
+    ]
+  },
+  "shelter": {
+    "examples": [
+      {
+        "en": "The bus shelter kept us dry in rain.",
+        "cn": "公交亭让我们在雨里不被淋湿。",
+        "sense": "庇护"
+      },
+      {
+        "en": "Trees shelter birds from harsh wind.",
+        "cn": "树为鸟遮挡烈风。",
+        "sense": "庇护"
+      },
+      {
+        "en": "We built a leaf shelter in the woods.",
+        "cn": "我们在树林用树叶搭遮蔽处。",
+        "sense": "庇护"
+      }
+    ]
+  },
+  "flow": {
+    "examples": [
+      {
+        "en": "River water flow speeds after storms.",
+        "cn": "暴雨后河水流速加快。",
+        "sense": "流动，涌流"
+      },
+      {
+        "en": "Let ideas flow during brain-storm time.",
+        "cn": "头脑风暴时让想法流动。",
+        "sense": "流动，涌流"
+      },
+      {
+        "en": "Traffic flow slowed near the school gate.",
+        "cn": "校门口车流变慢。",
+        "sense": "流动，涌流"
+      }
+    ]
+  },
+  "prevent": {
+    "examples": [
+      {
+        "en": "Hats prevent sunburn on field trips.",
+        "cn": "帽子防止郊游晒伤。",
+        "sense": "预防，防止"
+      },
+      {
+        "en": "Locks prevent strangers from entering.",
+        "cn": "锁防止陌生人进入。",
+        "sense": "预防，防止"
+      },
+      {
+        "en": "Soap can prevent germs from spreading.",
+        "cn": "肥皂能防止病菌传播。",
+        "sense": "预防，防止"
+      }
+    ]
+  },
+  "lend": {
+    "examples": [
+      {
+        "en": "Can you lend me your eraser?",
+        "cn": "能借我橡皮吗？",
+        "sense": "把…借给， 出借"
+      },
+      {
+        "en": "Banks lend money for big purchases.",
+        "cn": "银行借钱用于大额购买。",
+        "sense": "把…借给， 出借"
+      },
+      {
+        "en": "I will lend you my spare umbrella.",
+        "cn": "我把备用伞借给你。",
+        "sense": "把…借给， 出借"
+      }
+    ]
+  },
+  "produce": {
+    "examples": [
+      {
+        "en": "Farms produce wheat and sweet corn.",
+        "cn": "农场生产小麦和甜玉米。",
+        "sense": "生产"
+      },
+      {
+        "en": "Bees produce honey in the hive.",
+        "cn": "蜜蜂在 hive 里生产蜂蜜。",
+        "sense": "生产"
+      },
+      {
+        "en": "This factory can produce toy cars.",
+        "cn": "这家工厂能生产玩具车。",
+        "sense": "生产"
+      }
+    ]
+  },
+  "laundry": {
+    "examples": [
+      {
+        "en": "Sort laundry into lights and darks.",
+        "cn": "把要洗的衣物分成浅色和深色。",
+        "sense": "洗衣店，洗衣房"
+      },
+      {
+        "en": "The laundry basket overflowed on Monday.",
+        "cn": "周一洗衣篮满出来了。",
+        "sense": "洗衣店，洗衣房"
+      },
+      {
+        "en": "We hung laundry on the sunny clothesline.",
+        "cn": "我们把洗好的衣物晾在阳光绳上。",
+        "sense": "洗衣店，洗衣房"
+      }
+    ]
+  },
+  "existence": {
+    "examples": [
+      {
+        "en": "We learned about the existence of planets.",
+        "cn": "我们学习了行星的存在。",
+        "sense": "存在，实在"
+      },
+      {
+        "en": "Proof showed the existence of old ruins.",
+        "cn": "证据表明古遗址的存在。",
+        "sense": "存在，实在"
+      },
+      {
+        "en": "Stories question the existence of dragons.",
+        "cn": "故事质疑龙是否存在。",
+        "sense": "存在，实在"
+      }
+    ]
+  },
+  "belly": {
+    "examples": [
+      {
+        "en": "The puppy's belly rumbled before dinner.",
+        "cn": "小狗晚饭前肚子咕咕叫。",
+        "sense": "腹部"
+      },
+      {
+        "en": "Rub the cat's belly gently, not hard.",
+        "cn": "轻轻摸猫肚子，别太用力。",
+        "sense": "腹部"
+      },
+      {
+        "en": "His belly hurt after too much candy.",
+        "cn": "糖果吃太多后他肚子痛。",
+        "sense": "腹部"
+      }
+    ]
+  },
+  "ward": {
+    "examples": [
+      {
+        "en": "Nurse Mia works in the children's ward.",
+        "cn": "护士米娅在儿童病房工作。",
+        "sense": "病房"
+      },
+      {
+        "en": "Flowers brightened the hospital ward hallway.",
+        "cn": "鲜花点亮了病房走廊。",
+        "sense": "病房"
+      },
+      {
+        "en": "Quiet rules keep the ward calm at night.",
+        "cn": "安静规定让病房夜里保持安静。",
+        "sense": "病房"
+      }
+    ]
+  },
+  "actress": {
+    "examples": [
+      {
+        "en": "The actress bowed after the funny play.",
+        "cn": "女演员在 funny 戏后鞠躬。",
+        "sense": "女演员"
+      },
+      {
+        "en": "An actress practiced lines in the hall.",
+        "cn": "一位女演员在大厅练台词。",
+        "sense": "女演员"
+      },
+      {
+        "en": "The young actress wore a bright crown.",
+        "cn": "年轻女演员戴亮王冠。",
+        "sense": "女演员"
+      }
+    ]
+  },
+  "chairman": {
+    "examples": [
+      {
+        "en": "The chairman opened the school meeting.",
+        "cn": "主席宣布校会开始。",
+        "sense": "主席，会长"
+      },
+      {
+        "en": "Our chairman thanked every volunteer helper.",
+        "cn": "会长感谢每位志愿者。",
+        "sense": "主席，会长"
+      },
+      {
+        "en": "The chairman tapped the gavel twice.",
+        "cn": "主席敲了两下木槌。",
+        "sense": "主席，会长"
+      }
+    ]
+  },
+  "fence": {
+    "examples": [
+      {
+        "en": "Paint the fence white before summer.",
+        "cn": "夏天前把围栏漆成白色。",
+        "sense": "围住， 隔开"
+      },
+      {
+        "en": "A tall fence blocks the busy road.",
+        "cn": "高围栏挡住繁忙的路。",
+        "sense": "围住， 隔开"
+      },
+      {
+        "en": "We climbed over the fence by mistake.",
+        "cn": "我们误翻过了围栏。",
+        "sense": "围住， 隔开"
+      }
+    ]
+  },
+  "confident": {
+    "examples": [
+      {
+        "en": "She felt confident before the recital.",
+        "cn": "独奏前她很有信心。",
+        "sense": "确信的， 肯定的"
+      },
+      {
+        "en": "Confident steps carried him on stage.",
+        "cn": "自信的步伐带他上台。",
+        "sense": "确信的， 肯定的"
+      },
+      {
+        "en": "Practice makes you confident with numbers.",
+        "cn": "练习让你在数字上更自信。",
+        "sense": "确信的， 肯定的"
+      }
+    ]
+  },
+  "mistaken": {
+    "examples": [
+      {
+        "en": "I was mistaken about the bus time.",
+        "cn": "我把公交时间搞错了。",
+        "sense": "错误的"
+      },
+      {
+        "en": "A mistaken turn led us to the lake.",
+        "cn": "拐错弯把我们带到了湖边。",
+        "sense": "错误的"
+      },
+      {
+        "en": "Sorry, I was mistaken about your name.",
+        "cn": "抱歉，我把你的名字记错了。",
+        "sense": "错误的"
+      }
+    ]
+  },
+  "limit": {
+    "examples": [
+      {
+        "en": "Set a time limit for the quiz.",
+        "cn": "给小测设时间限制。",
+        "sense": "限制"
+      },
+      {
+        "en": "Speed limit signs guard the school road.",
+        "cn": "限速牌守护校门口的路。",
+        "sense": "限制"
+      },
+      {
+        "en": "Do not limit your reading to comics.",
+        "cn": "别把阅读限制在漫画上。",
+        "sense": "限制"
+      }
+    ]
+  },
+  "uncomfortable": {
+    "examples": [
+      {
+        "en": "Tight shoes feel uncomfortable on hikes.",
+        "cn": "紧鞋徒步会不舒服。",
+        "sense": "不舒服的"
+      },
+      {
+        "en": "The hard bench was uncomfortable to sit.",
+        "cn": "硬板凳坐着不舒服。",
+        "sense": "不舒服的"
+      },
+      {
+        "en": "He grew uncomfortable in the hot room.",
+        "cn": "他在热房间里越来越不自在。",
+        "sense": "不舒服的"
+      }
+    ]
+  },
+  "wednesday": {
+    "examples": [
+      {
+        "en": "Wednesday is our library day.",
+        "cn": "周三是我们的图书馆日。",
+        "sense": "星期三"
+      },
+      {
+        "en": "We swim every Wednesday after school.",
+        "cn": "我们每周三放学后游泳。",
+        "sense": "星期三"
+      },
+      {
+        "en": "Wednesday rain cancelled soccer practice.",
+        "cn": "周三的雨取消了足球训练。",
+        "sense": "星期三"
+      }
+    ]
+  },
+  "policeman": {
+    "examples": [
+      {
+        "en": "A policeman helped us cross safely.",
+        "cn": "警察帮我们安全过马路。",
+        "sense": "警察，警员"
+      },
+      {
+        "en": "The policeman waved traffic around the crash.",
+        "cn": "警察指挥车辆绕过事故现场。",
+        "sense": "警察，警员"
+      },
+      {
+        "en": "Ask a policeman if you feel lost.",
+        "cn": "迷路了可以向警察求助。",
+        "sense": "警察，警员"
+      }
+    ]
+  },
+  "greek": {
+    "examples": [
+      {
+        "en": "We spelled a greek letter in class.",
+        "cn": "我们在课上拼了一个希腊字母。",
+        "sense": "希腊语"
+      },
+      {
+        "en": "Greek myths tell stories about heroes.",
+        "cn": "希腊神话讲英雄故事。",
+        "sense": "希腊语"
+      },
+      {
+        "en": "She learns greek words from her grandma.",
+        "cn": "她从奶奶那里学希腊词。",
+        "sense": "希腊语"
+      }
+    ]
+  },
+  "merely": {
+    "examples": [
+      {
+        "en": "It was merely a joke, not mean.",
+        "cn": "那只是玩笑，并不恶意。",
+        "sense": "仅仅，只不过"
+      },
+      {
+        "en": "We merely wanted to finish the puzzle.",
+        "cn": "我们只不过想完成拼图。",
+        "sense": "仅仅，只不过"
+      },
+      {
+        "en": "Merely ten minutes left before lunch.",
+        "cn": "离午餐只剩十分钟。",
+        "sense": "仅仅，只不过"
+      }
+    ]
+  },
+  "underwear": {
+    "examples": [
+      {
+        "en": "Pack clean underwear for camp week.",
+        "cn": "露营周带上干净内衣。",
+        "sense": "内衣物"
+      },
+      {
+        "en": "Dry underwear hung on the radiator.",
+        "cn": "湿内衣晾在暖气片上。",
+        "sense": "内衣物"
+      },
+      {
+        "en": "Label your underwear bag with initials.",
+        "cn": "在内衣袋上标姓名缩写。",
+        "sense": "内衣物"
+      }
+    ]
+  },
+  "reveal": {
+    "examples": [
+      {
+        "en": "Open the box to reveal the surprise.",
+        "cn": "打开盒子露出惊喜。",
+        "sense": "揭露， 揭示"
+      },
+      {
+        "en": "Rain may reveal worms on the sidewalk.",
+        "cn": "雨可能露出人行道上的蠕虫。",
+        "sense": "揭露， 揭示"
+      },
+      {
+        "en": "Tests reveal what you still need practice.",
+        "cn": "测验显示你还需练什么。",
+        "sense": "揭露， 揭示"
+      }
+    ]
+  },
+  "colour": {
+    "examples": [
+      {
+        "en": "Colour the map with blue for lakes.",
+        "cn": "用蓝色给地图上的湖上色。",
+        "sense": "把…涂颜色，粉饰"
+      },
+      {
+        "en": "Which colour crayon matches the sky?",
+        "cn": "哪支蜡笔色配天空？",
+        "sense": "把…涂颜色，粉饰"
+      },
+      {
+        "en": "Colour inside the lines, not outside.",
+        "cn": "在线条里面涂色，别涂出去。",
+        "sense": "把…涂颜色，粉饰"
+      }
+    ]
+  },
+  "worker": {
+    "examples": [
+      {
+        "en": "A worker fixed the broken swing.",
+        "cn": "工人修好了坏秋千。",
+        "sense": "工人"
+      },
+      {
+        "en": "Road workers wore bright orange vests.",
+        "cn": "修路工人穿亮橙背心。",
+        "sense": "工人"
+      },
+      {
+        "en": "Each worker ate lunch under the tree.",
+        "cn": "工人们在树下吃午饭。",
+        "sense": "工人"
+      }
+    ]
+  },
+  "relief": {
+    "examples": [
+      {
+        "en": "Cool shade brought relief from the heat.",
+        "cn": "凉影带来暑热的缓解。",
+        "sense": "救济"
+      },
+      {
+        "en": "Rain was relief after weeks of drought.",
+        "cn": "干旱数周后下雨令人松口气。",
+        "sense": "救济"
+      },
+      {
+        "en": "The nurse gave pain relief medicine.",
+        "cn": "护士给了止痛药。",
+        "sense": "救济"
+      }
+    ]
+  },
+  "host": {
+    "examples": [
+      {
+        "en": "Our host greeted guests at the door.",
+        "cn": "主人在门口迎接客人。",
+        "sense": "主人"
+      },
+      {
+        "en": "The talk-show host asked funny questions.",
+        "cn": "脱口秀主持人问有趣的问题。",
+        "sense": "主人"
+      },
+      {
+        "en": "Be a kind host at your birthday party.",
+        "cn": "生日派对上当好客的主人。",
+        "sense": "主人"
+      }
+    ]
+  },
+  "circus": {
+    "examples": [
+      {
+        "en": "The circus parade rolled through town.",
+        "cn": "马戏游行穿过小镇。",
+        "sense": "马戏"
+      },
+      {
+        "en": "Circus clowns juggled bright rubber balls.",
+        "cn": "马戏小丑抛亮橡胶球。",
+        "sense": "马戏"
+      },
+      {
+        "en": "We saved tickets for the circus tent.",
+        "cn": "我们留着马戏帐篷的票。",
+        "sense": "马戏"
+      }
+    ]
+  },
+  "mud": {
+    "examples": [
+      {
+        "en": "Mud splashed on my rain boots.",
+        "cn": "泥溅在我的雨靴上。",
+        "sense": "泥"
+      },
+      {
+        "en": "Pigs rolled in cool wet mud.",
+        "cn": "猪在凉湿的泥里打滚。",
+        "sense": "泥"
+      },
+      {
+        "en": "Scrape mud off the bike wheels.",
+        "cn": "刮掉自行车轮上的泥。",
+        "sense": "泥"
+      }
+    ]
+  },
+  "pulse": {
+    "examples": [
+      {
+        "en": "Feel your pulse after running fast.",
+        "cn": "快跑后摸摸脉搏。",
+        "sense": "脉冲"
+      },
+      {
+        "en": "The nurse checked his pulse calmly.",
+        "cn": "护士平静地查他的脉搏。",
+        "sense": "脉冲"
+      },
+      {
+        "en": "Music with a strong pulse made us clap.",
+        "cn": "强节奏的音乐让我们拍手。",
+        "sense": "脉冲"
+      }
+    ]
+  },
+  "ad": {
+    "examples": [
+      {
+        "en": "We saw an ad for the zoo.",
+        "cn": "我们看了动物园的广告。",
+        "sense": "公元"
+      },
+      {
+        "en": "Skip the loud ad on the video.",
+        "cn": "跳过视频里吵闹的广告。",
+        "sense": "公元"
+      },
+      {
+        "en": "The ad showed kids reading together.",
+        "cn": "广告里孩子在一起读书。",
+        "sense": "公元"
+      }
+    ]
+  },
+  "hers": {
+    "examples": [
+      {
+        "en": "That blue bike is hers, not mine.",
+        "cn": "那辆蓝车是她的，不是我的。",
+        "sense": "她的"
+      },
+      {
+        "en": "The red scarf is hers from Grandma.",
+        "cn": "红围巾是奶奶给她的。",
+        "sense": "她的"
+      },
+      {
+        "en": "Hers is the desk by the window.",
+        "cn": "靠窗的桌子是她的。",
+        "sense": "她的"
+      }
+    ]
+  },
+  "signature": {
+    "examples": [
+      {
+        "en": "Sign your signature at the bottom line.",
+        "cn": "在底行签上你的名字。",
+        "sense": "署名"
+      },
+      {
+        "en": "Her signature looks like looping waves.",
+        "cn": "她的签名像一圈圈波浪。",
+        "sense": "署名"
+      },
+      {
+        "en": "Copying someone's signature is not allowed.",
+        "cn": "不许模仿别人的签名。",
+        "sense": "署名"
+      }
+    ]
+  },
+  "complain": {
+    "examples": [
+      {
+        "en": "Do not complain about broccoli every night.",
+        "cn": "别每晚抱怨西兰花。",
+        "sense": "抱怨， 诉苦"
+      },
+      {
+        "en": "He complained about the noisy drill.",
+        "cn": "他抱怨吵闹的钻机。",
+        "sense": "抱怨， 诉苦"
+      },
+      {
+        "en": "Complain less and help fix the mess.",
+        "cn": "少抱怨，多帮忙收拾。",
+        "sense": "抱怨， 诉苦"
+      }
+    ]
+  },
+  "monitor": {
+    "examples": [
+      {
+        "en": "The hall monitor walked the quiet corridor.",
+        "cn": "走廊值日生走过安静走廊。",
+        "sense": "监视器"
+      },
+      {
+        "en": "Adjust the monitor brightness for your eyes.",
+        "cn": "调显示器亮度护眼。",
+        "sense": "监视器"
+      },
+      {
+        "en": "A monitor lizard sunned on the rock.",
+        "cn": "巨蜥在岩石上晒太阳。",
+        "sense": "监视器"
+      }
+    ]
+  },
+  "britain": {
+    "examples": [
+      {
+        "en": "Britain is an island north of France.",
+        "cn": "英国是法国以北的岛屿。",
+        "sense": "英国"
+      },
+      {
+        "en": "We traced Britain on the classroom map.",
+        "cn": "我们在教室地图上描英国。",
+        "sense": "英国"
+      },
+      {
+        "en": "Rain is common in Britain's green hills.",
+        "cn": "英国绿山常下雨。",
+        "sense": "英国"
+      }
+    ]
+  },
+  "yell": {
+    "examples": [
+      {
+        "en": "Do not yell inside the library.",
+        "cn": "图书馆里别大喊。",
+        "sense": "大叫，叫喊"
+      },
+      {
+        "en": "Fans yell cheers at the soccer goal.",
+        "cn": "球迷在球门前大声欢呼。",
+        "sense": "大叫，叫喊"
+      },
+      {
+        "en": "Yell for help if you get lost.",
+        "cn": "迷路了就大声呼救。",
+        "sense": "大叫，叫喊"
+      }
+    ]
+  }
+}

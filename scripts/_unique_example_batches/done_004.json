@@ -1,0 +1,282 @@
+{
+  "write": {
+    "examples": [
+      {"en": "Write your name on the tag.", "cn": "在标签上写你的名字。", "sense": "写"},
+      {"en": "I write letters to my cousin.", "cn": "我给表亲写信。", "sense": "写"},
+      {"en": "Chalk writes words on the sidewalk.", "cn": "粉笔在人行道上写字。", "sense": "写"}
+    ]
+  },
+  "draw": {
+    "examples": [
+      {"en": "Draw dragons with purple crayons.", "cn": "用紫色蜡笔画龙。", "sense": "画"},
+      {"en": "Rain made us draw indoors today.", "cn": "下雨让我们今天在室内画画。", "sense": "画"},
+      {"en": "Draw a map to the treasure.", "cn": "画一张去宝藏的地图。", "sense": "画"}
+    ]
+  },
+  "sing": {
+    "examples": [
+      {"en": "Birds sing before sunrise each day.", "cn": "鸟每天日出前歌唱。", "sense": "唱"},
+      {"en": "We sing happy birthday together.", "cn": "我们一起唱生日快乐歌。", "sense": "唱"},
+      {"en": "Sing softly so baby keeps napping.", "cn": "轻轻唱好让宝宝继续睡。", "sense": "唱"}
+    ]
+  },
+  "dance": {
+    "examples": [
+      {"en": "Dance moves sparkled under disco lights.", "cn": "迪斯科灯下舞步闪闪。", "sense": "跳舞"},
+      {"en": "Rain dance made puddles splash louder.", "cn": "雨中的舞让水花溅更响。", "sense": "跳舞"},
+      {"en": "Learn a folk dance at school.", "cn": "在学校学一支民间舞。", "sense": "跳舞"}
+    ]
+  },
+  "play": {
+    "examples": [
+      {"en": "Kids play tag on the playground.", "cn": "孩子在操场玩抓人。", "sense": "玩"},
+      {"en": "Piano keys play a silly tune.", "cn": "琴键弹出滑稽小调。", "sense": "玩"},
+      {"en": "Play fair when sharing the ball.", "cn": "传球时要公平玩耍。", "sense": "玩"}
+    ]
+  },
+  "open": {
+    "examples": [
+      {"en": "Open the window for fresh air.", "cn": "开窗换新鲜空气。", "sense": "打开"},
+      {"en": "Can you open this tight jar?", "cn": "你能打开这个紧瓶盖吗？", "sense": "打开"},
+      {"en": "Flowers open after morning dew dries.", "cn": "晨露干后花朵绽放。", "sense": "打开"}
+    ]
+  },
+  "close": {
+    "examples": [
+      {"en": "Close the book when story ends.", "cn": "故事结束就合上书。", "sense": "紧密的"},
+      {"en": "Close eyes and count to ten.", "cn": "闭眼数到十。", "sense": "紧密的"},
+      {"en": "Gate close with a rusty squeak.", "cn": "门闩吱呀一声关上了。", "sense": "紧密的"}
+    ]
+  },
+  "wash": {
+    "examples": [
+      {"en": "Wash paint off your hands soon.", "cn": "快把颜料从手上洗掉。", "sense": "洗"},
+      {"en": "Wash dog paws after muddy walks.", "cn": "泥路散步后洗狗爪子。", "sense": "洗"},
+      {"en": "Rain will wash chalk from pavement.", "cn": "雨会把人行道粉笔冲掉。", "sense": "洗"}
+    ]
+  },
+  "cook": {
+    "examples": [
+      {"en": "Dad will cook pasta tonight.", "cn": "爸爸今晚做意面。", "sense": "厨师"},
+      {"en": "Campfire cook marshmallows on sticks.", "cn": "营火用棍子烤棉花糖。", "sense": "厨师"},
+      {"en": "Learn to cook eggs with Mum.", "cn": "跟妈妈学煮鸡蛋。", "sense": "厨师"}
+    ]
+  },
+  "cut": {
+    "examples": [
+      {"en": "Scissors cut paper into strips.", "cn": "剪刀把纸剪成条。", "sense": "切， 剪"},
+      {"en": "Cut along the dotted line.", "cn": "沿虚线剪开。", "sense": "切， 剪"},
+      {"en": "Wind cut through my thin jacket.", "cn": "风穿透我薄外套。", "sense": "切， 剪"}
+    ]
+  },
+  "mix": {
+    "examples": [
+      {"en": "Mix red and blue for purple.", "cn": "红蓝混在一起变紫色。", "sense": "使混合，配制"},
+      {"en": "Mix batter until it looks smooth.", "cn": "搅面糊直到看起来顺滑。", "sense": "使混合，配制"},
+      {"en": "Do not mix socks with towels.", "cn": "别把袜子和毛巾混洗。", "sense": "使混合，配制"}
+    ]
+  },
+  "pour": {
+    "examples": [
+      {"en": "Pour milk slowly into the bowl.", "cn": "慢慢把牛奶倒进碗里。", "sense": "灌， 倒"},
+      {"en": "Rain began to pour after lunch.", "cn": "午饭后雨倾盆而下。", "sense": "灌， 倒"},
+      {"en": "Pour sand through the funnel tube.", "cn": "把沙子从漏斗管倒下去。", "sense": "灌， 倒"}
+    ]
+  },
+  "smile": {
+    "examples": [
+      {"en": "Grandma smile warmed the whole room.", "cn": "奶奶的笑容温暖了整个房间。", "sense": "微笑"},
+      {"en": "Smile for the class photo, please.", "cn": "班级拍照请微笑。", "sense": "微笑"},
+      {"en": "A shy smile hid missing tooth.", "cn": "害羞的笑藏住缺了的牙。", "sense": "微笑"}
+    ]
+  },
+  "listen": {
+    "examples": [
+      {"en": "Listen for thunder after lightning.", "cn": "闪电后听听有没有雷声。", "sense": "听，倾听"},
+      {"en": "Listen closely to the bird call.", "cn": "仔细听鸟叫声。", "sense": "听，倾听"},
+      {"en": "Good friends listen without interrupting.", "cn": "好朋友倾听时不打断。", "sense": "听，倾听"}
+    ]
+  },
+  "look": {
+    "examples": [
+      {"en": "Look both ways before crossing.", "cn": "过马路前左右看看。", "sense": "看"},
+      {"en": "Look up; kites dot the sky.", "cn": "抬头看，天空点缀着风筝。", "sense": "看"},
+      {"en": "Telescope helps us look at stars.", "cn": "望远镜帮我们看到星星。", "sense": "看"}
+    ]
+  },
+  "book": {
+    "examples": [
+      {"en": "Library book due back on Friday.", "cn": "图书馆的书周五要还。", "sense": "书"},
+      {"en": "Pop-up book surprised my little cousin.", "cn": "立体书吓了表弟一跳。", "sense": "书"},
+      {"en": "Bookmark saves my page for tomorrow.", "cn": "书签帮我留住明天的页码。", "sense": "书"}
+    ]
+  },
+  "pencil": {
+    "examples": [
+      {"en": "Pencil lead broke during the test.", "cn": "考试时铅笔芯断了。", "sense": "铅笔"},
+      {"en": "Sharpen pencil before math class.", "cn": "数学课前削铅笔。", "sense": "铅笔"},
+      {"en": "Chewed pencil cap tastes like rubber.", "cn": "咬过的笔帽有橡胶味。", "sense": "铅笔"}
+    ]
+  },
+  "pen": {
+    "examples": [
+      {"en": "Blue pen ink leaked in pocket.", "cn": "蓝钢笔墨水漏在口袋里。", "sense": "钢笔"},
+      {"en": "Sign card with a fancy pen.", "cn": "用漂亮的笔签卡片。", "sense": "钢笔"},
+      {"en": "Pen cap clicks when I fidget.", "cn": "我摆弄时笔帽咔哒响。", "sense": "钢笔"}
+    ]
+  },
+  "eraser": {
+    "examples": [
+      {"en": "Eraser crumbs dusted my notebook page.", "cn": "橡皮屑洒满笔记本页。", "sense": "擦子"},
+      {"en": "Pink eraser fixed the wobbly line.", "cn": "粉色橡皮改掉了歪线。", "sense": "擦子"},
+      {"en": "Lost eraser turned up in desk.", "cn": "丢了的橡皮在书桌里找到了。", "sense": "擦子"}
+    ]
+  },
+  "ruler": {
+    "examples": [
+      {"en": "Ruler measures how long the desk.", "cn": "尺子量书桌有多长。", "sense": "统治者"},
+      {"en": "Straight edge ruler guides my pencil.", "cn": "直尺引导我的铅笔。", "sense": "统治者"},
+      {"en": "Plastic ruler snapped in my bag.", "cn": "塑料尺在包里折断了。", "sense": "统治者"}
+    ]
+  },
+  "schoolbag": {
+    "examples": [
+      {"en": "Schoolbag zipper stuck before school.", "cn": "上学前书包拉链卡住了。", "sense": "书包"},
+      {"en": "Heavy schoolbag thumped on the floor.", "cn": "沉书包砰地落在地上。", "sense": "书包"},
+      {"en": "Patch on schoolbag shows my initial.", "cn": "书包补丁上有我名字首字母。", "sense": "书包"}
+    ]
+  },
+  "paper": {
+    "examples": [
+      {"en": "Origami paper folded into a crane.", "cn": "折纸折成一只鹤。", "sense": "纸"},
+      {"en": "Wrapping paper crinkled under ribbons.", "cn": "包装纸在丝带下沙沙响。", "sense": "纸"},
+      {"en": "Recycle paper after art class.", "cn": "美术课后回收纸张。", "sense": "纸"}
+    ]
+  },
+  "notebook": {
+    "examples": [
+      {"en": "Notebook pages filled with doodles.", "cn": "笔记本页画满涂鸦。", "sense": "笔记本"},
+      {"en": "Spiral notebook coil caught my sleeve.", "cn": "螺旋本线圈勾住我袖子。", "sense": "笔记本"},
+      {"en": "Label notebook cover with your name.", "cn": "在笔记本封面贴名字。", "sense": "笔记本"}
+    ]
+  },
+  "crayon": {
+    "examples": [
+      {"en": "Crayon wax melted in hot sun.", "cn": "蜡笔在烈日下化了。", "sense": "蜡笔"},
+      {"en": "Broken crayon still colors fine.", "cn": "断蜡笔照样能涂色。", "sense": "蜡笔"},
+      {"en": "Share crayon box during group art.", "cn": "小组美术时共用蜡笔盒。", "sense": "蜡笔"}
+    ]
+  },
+  "scissors": {
+    "examples": [
+      {"en": "Safety scissors cut only paper.", "cn": "安全剪刀只能剪纸。", "sense": "pl. 剪刀"},
+      {"en": "Scissors snip yarn for the craft.", "cn": "剪刀为手工剪毛线。", "sense": "pl. 剪刀"},
+      {"en": "Left-handed scissors feel easier today.", "cn": "左手剪刀今天更好用。", "sense": "pl. 剪刀"}
+    ]
+  },
+  "sun": {
+    "examples": [
+      {"en": "Sun peeked through morning clouds.", "cn": "太阳从晨云后探出头。", "sense": "太阳"},
+      {"en": "Wear hat; sun feels strong noon.", "cn": "戴帽子，中午太阳很烈。", "sense": "太阳"},
+      {"en": "Sun set painted sky orange pink.", "cn": "日落把天空染成橙粉色。", "sense": "太阳"}
+    ]
+  },
+  "moon": {
+    "examples": [
+      {"en": "Thin moon hung like silver nail.", "cn": "细月像银钉挂在天上。", "sense": "月亮"},
+      {"en": "Moon light silvered the quiet pond.", "cn": "月光给安静的池塘镀上银光。", "sense": "月亮"},
+      {"en": "Full moon guided our night walk.", "cn": "满月照亮我们的夜行。", "sense": "月亮"}
+    ]
+  },
+  "sky": {
+    "examples": [
+      {"en": "Sky cleared after the storm passed.", "cn": "暴风雨过后天空放晴。", "sense": "天空"},
+      {"en": "Kites tug strings toward open sky.", "cn": "风筝把线拉向开阔天空。", "sense": "天空"},
+      {"en": "Sky turned purple at twilight hour.", "cn": "黄昏时天空变成紫色。", "sense": "天空"}
+    ]
+  },
+  "cloud": {
+    "examples": [
+      {"en": "Cloud shaped like a running rabbit.", "cn": "云形状像奔跑的兔子。", "sense": "云"},
+      {"en": "Dark cloud brought sudden cool breeze.", "cn": "乌云带来一阵突然的凉风。", "sense": "云"},
+      {"en": "Cloud shadow raced across the field.", "cn": "云影掠过田野。", "sense": "云"}
+    ]
+  },
+  "rain": {
+    "examples": [
+      {"en": "Rain drummed on our tin roof.", "cn": "雨点敲在我们的铁皮屋顶。", "sense": "雨"},
+      {"en": "Rain boots splashed through puddles.", "cn": "雨靴踩过水坑溅水。", "sense": "雨"},
+      {"en": "After rain, worms wriggle on sidewalk.", "cn": "雨后蚯蚓在人行道上扭。", "sense": "雨"}
+    ]
+  },
+  "snow": {
+    "examples": [
+      {"en": "Snowflakes stuck to my wool mittens.", "cn": "雪花粘在羊毛手套上。", "sense": "雪"},
+      {"en": "First snow cancelled outdoor recess.", "cn": "第一场雪取消了户外课间。", "sense": "雪"},
+      {"en": "Snow crunch sounded under each step.", "cn": "每一步下雪发出咔嚓声。", "sense": "雪"}
+    ]
+  },
+  "wind": {
+    "examples": [
+      {"en": "Wind flipped my paper hat away.", "cn": "风把我的纸帽吹跑了。", "sense": "风"},
+      {"en": "Strong wind bent the sapling tree.", "cn": "大风把幼树吹弯了。", "sense": "风"},
+      {"en": "Wind chimes sang on the porch.", "cn": "风铃在门廊上叮叮响。", "sense": "风"}
+    ]
+  },
+  "tree": {
+    "examples": [
+      {"en": "Tree shade cooled our picnic spot.", "cn": "树阴让我们的野餐点变凉。", "sense": "树"},
+      {"en": "Squirrel raced up the oak tree.", "cn": "松鼠蹿上橡树。", "sense": "树"},
+      {"en": "Tree roots cracked the old sidewalk.", "cn": "树根顶裂了旧人行道。", "sense": "树"}
+    ]
+  },
+  "flower": {
+    "examples": [
+      {"en": "Bee visited each flower in garden.", "cn": "蜜蜂拜访花园里每朵花。", "sense": "花"},
+      {"en": "Flower petals fell on my shoes.", "cn": "花瓣落在我的鞋上。", "sense": "花"},
+      {"en": "Press flower inside a heavy book.", "cn": "把花压进重书里。", "sense": "花"}
+    ]
+  },
+  "grass": {
+    "examples": [
+      {"en": "Morning dew beaded on grass blades.", "cn": "晨露挂在草叶上。", "sense": "草坪"},
+      {"en": "Grass tickled bare feet at park.", "cn": "公园的草扎得光脚痒痒。", "sense": "草坪"},
+      {"en": "Mowed grass smell filled the yard.", "cn": "割过的草味飘满院子。", "sense": "草坪"}
+    ]
+  },
+  "river": {
+    "examples": [
+      {"en": "River rushed over smooth gray stones.", "cn": "河水冲过光滑的灰石。", "sense": "河"},
+      {"en": "Bridge spans the wide slow river.", "cn": "桥跨在宽而缓的河上。", "sense": "河"},
+      {"en": "River mist rose at early dawn.", "cn": "黎明时河面升起薄雾。", "sense": "河"}
+    ]
+  },
+  "mountain": {
+    "examples": [
+      {"en": "Mountain peak stayed hidden in fog.", "cn": "山峰藏在雾里看不见。", "sense": "山"},
+      {"en": "Echo bounced off the rocky mountain.", "cn": "回声从岩石山壁弹回。", "sense": "山"},
+      {"en": "Mountain trail zigzagged up steeply.", "cn": "山路弯弯曲曲向高处延伸。", "sense": "山"}
+    ]
+  },
+  "sea": {
+    "examples": [
+      {"en": "Sea waves foamed against the pier.", "cn": "海浪在码头边起泡沫。", "sense": "大海"},
+      {"en": "Salt sea air tingled my nose.", "cn": "咸咸的海风刺鼻子。", "sense": "大海"},
+      {"en": "Sea gulls cried above the harbor.", "cn": "海鸥在港口上方鸣叫。", "sense": "大海"}
+    ]
+  },
+  "beach": {
+    "examples": [
+      {"en": "Beach sand stuck between my toes.", "cn": "沙滩沙卡在脚趾间。", "sense": "沙滩"},
+      {"en": "Shells glittered along the wet beach.", "cn": "湿沙滩上贝壳闪闪。", "sense": "沙滩"},
+      {"en": "Beach umbrella flapped in sea wind.", "cn": "沙滩伞在海风中啪啪响。", "sense": "沙滩"}
+    ]
+  },
+  "leaf": {
+    "examples": [
+      {"en": "Red leaf sailed down the stream.", "cn": "红叶顺流漂下去。", "sense": "叶"},
+      {"en": "Leaf rubbings show vein patterns.", "cn": "叶拓印出叶脉纹路。", "sense": "叶"},
+      {"en": "Crunchy leaf pile invited a jump.", "cn": "脆叶堆让人想跳进去。", "sense": "叶"}
+    ]
+  }
+}

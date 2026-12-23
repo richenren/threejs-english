@@ -1,0 +1,202 @@
+[
+  {
+    "word": "son",
+    "meaningCn": "儿子",
+    "kind": "noun"
+  },
+  {
+    "word": "try",
+    "meaningCn": "尝试",
+    "kind": "noun"
+  },
+  {
+    "word": "woman",
+    "meaningCn": "女人",
+    "kind": "noun"
+  },
+  {
+    "word": "hi",
+    "meaningCn": "嗨；你好",
+    "kind": "noun"
+  },
+  {
+    "word": "many",
+    "meaningCn": "许多",
+    "kind": "noun"
+  },
+  {
+    "word": "mind",
+    "meaningCn": "介意；头脑",
+    "kind": "noun"
+  },
+  {
+    "word": "best",
+    "meaningCn": "最好的",
+    "kind": "adj"
+  },
+  {
+    "word": "mom",
+    "meaningCn": "妈妈",
+    "kind": "noun"
+  },
+  {
+    "word": "morning",
+    "meaningCn": "早晨",
+    "kind": "noun"
+  },
+  {
+    "word": "boy",
+    "meaningCn": "男孩",
+    "kind": "noun"
+  },
+  {
+    "word": "together",
+    "meaningCn": "一起",
+    "kind": "adv"
+  },
+  {
+    "word": "yourself",
+    "meaningCn": "你自己",
+    "kind": "func"
+  },
+  {
+    "word": "job",
+    "meaningCn": "工作",
+    "kind": "noun"
+  },
+  {
+    "word": "family",
+    "meaningCn": "家庭",
+    "kind": "noun"
+  },
+  {
+    "word": "real",
+    "meaningCn": "真正的",
+    "kind": "adj"
+  },
+  {
+    "word": "without",
+    "meaningCn": "没有；不带",
+    "kind": "func"
+  },
+  {
+    "word": "room",
+    "meaningCn": "房间",
+    "kind": "noun"
+  },
+  {
+    "word": "already",
+    "meaningCn": "已经",
+    "kind": "adv"
+  },
+  {
+    "word": "move",
+    "meaningCn": "移动",
+    "kind": "noun"
+  },
+  {
+    "word": "most",
+    "meaningCn": "大多数",
+    "kind": "noun"
+  },
+  {
+    "word": "live",
+    "meaningCn": "居住；生活",
+    "kind": "adj"
+  },
+  {
+    "word": "miss",
+    "meaningCn": "想念；错过",
+    "kind": "noun"
+  },
+  {
+    "word": "both",
+    "meaningCn": "两者都",
+    "kind": "adj"
+  },
+  {
+    "word": "once",
+    "meaningCn": "一次；曾经",
+    "kind": "adv"
+  },
+  {
+    "word": "ready",
+    "meaningCn": "准备好",
+    "kind": "noun"
+  },
+  {
+    "word": "used",
+    "meaningCn": "习惯；用过的",
+    "kind": "adj"
+  },
+  {
+    "word": "idea",
+    "meaningCn": "主意",
+    "kind": "noun"
+  },
+  {
+    "word": "hold",
+    "meaningCn": "握住",
+    "kind": "noun"
+  },
+  {
+    "word": "happy",
+    "meaningCn": "高兴的",
+    "kind": "adj"
+  },
+  {
+    "word": "such",
+    "meaningCn": "这样的",
+    "kind": "adj"
+  },
+  {
+    "word": "also",
+    "meaningCn": "也",
+    "kind": "adv"
+  },
+  {
+    "word": "pretty",
+    "meaningCn": "漂亮的",
+    "kind": "adj"
+  },
+  {
+    "word": "bit",
+    "meaningCn": "一点",
+    "kind": "noun"
+  },
+  {
+    "word": "yet",
+    "meaningCn": "还；尚未",
+    "kind": "adv"
+  },
+  {
+    "word": "whole",
+    "meaningCn": "整个",
+    "kind": "noun"
+  },
+  {
+    "word": "start",
+    "meaningCn": "开始",
+    "kind": "noun"
+  },
+  {
+    "word": "use",
+    "meaningCn": "使用",
+    "kind": "noun"
+  },
+  {
+    "word": "while",
+    "meaningCn": "当……时；一会儿",
+    "kind": "noun"
+  },
+  {
+    "word": "since",
+    "meaningCn": "自从；因为",
+    "kind": "func"
+  },
+  {
+    "word": "wife",
+    "meaningCn": "妻子",
+    "kind": "noun"
+  }
+]

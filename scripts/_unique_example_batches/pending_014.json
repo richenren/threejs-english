@@ -1,0 +1,202 @@
+[
+  {
+    "word": "cool",
+    "meaningCn": "凉的",
+    "kind": "noun"
+  },
+  {
+    "word": "free",
+    "meaningCn": "免费的",
+    "kind": "adj"
+  },
+  {
+    "word": "either",
+    "meaningCn": "两者之中任一的",
+    "kind": "adj"
+  },
+  {
+    "word": "power",
+    "meaningCn": "力量，能力",
+    "kind": "noun"
+  },
+  {
+    "word": "bye",
+    "meaningCn": "int. 再见",
+    "kind": "noun"
+  },
+  {
+    "word": "buy",
+    "meaningCn": "买",
+    "kind": "verb"
+  },
+  {
+    "word": "honey",
+    "meaningCn": "蜜， 蜂蜜",
+    "kind": "noun"
+  },
+  {
+    "word": "front",
+    "meaningCn": "正面",
+    "kind": "noun"
+  },
+  {
+    "word": "team",
+    "meaningCn": "队",
+    "kind": "noun"
+  },
+  {
+    "word": "answer",
+    "meaningCn": "回答",
+    "kind": "noun"
+  },
+  {
+    "word": "line",
+    "meaningCn": "路线，航线",
+    "kind": "noun"
+  },
+  {
+    "word": "send",
+    "meaningCn": "邮寄",
+    "kind": "verb"
+  },
+  {
+    "word": "news",
+    "meaningCn": "新闻，消息",
+    "kind": "noun"
+  },
+  {
+    "word": "stupid",
+    "meaningCn": "愚蠢的",
+    "kind": "adj"
+  },
+  {
+    "word": "hurry",
+    "meaningCn": "匆忙，急忙",
+    "kind": "noun"
+  },
+  {
+    "word": "full",
+    "meaningCn": "完全的，完整的",
+    "kind": "noun"
+  },
+  {
+    "word": "save",
+    "meaningCn": "节省",
+    "kind": "noun"
+  },
+  {
+    "word": "sometimes",
+    "meaningCn": "有时",
+    "kind": "adv"
+  },
+  {
+    "word": "become",
+    "meaningCn": "变成",
+    "kind": "verb"
+  },
+  {
+    "word": "along",
+    "meaningCn": "一起",
+    "kind": "adv"
+  },
+  {
+    "word": "hate",
+    "meaningCn": "憎恨",
+    "kind": "noun"
+  },
+  {
+    "word": "food",
+    "meaningCn": "食物",
+    "kind": "noun"
+  },
+  {
+    "word": "outside",
+    "meaningCn": "在户外",
+    "kind": "noun"
+  },
+  {
+    "word": "light",
+    "meaningCn": "电灯",
+    "kind": "noun"
+  },
+  {
+    "word": "country",
+    "meaningCn": "国家",
+    "kind": "noun"
+  },
+  {
+    "word": "clear",
+    "meaningCn": "清楚的",
+    "kind": "adj"
+  },
+  {
+    "word": "order",
+    "meaningCn": "命令",
+    "kind": "noun"
+  },
+  {
+    "word": "fact",
+    "meaningCn": "事实",
+    "kind": "noun"
+  },
+  {
+    "word": "captain",
+    "meaningCn": "队长，首领",
+    "kind": "noun"
+  },
+  {
+    "word": "six",
+    "meaningCn": "六",
+    "kind": "func"
+  },
+  {
+    "word": "hot",
+    "meaningCn": "热的",
+    "kind": "adj"
+  },
+  {
+    "word": "funny",
+    "meaningCn": "滑稽的",
+    "kind": "adj"
+  },
+  {
+    "word": "alive",
+    "meaningCn": "活着的",
+    "kind": "adj"
+  },
+  {
+    "word": "pick",
+    "meaningCn": "摘",
+    "kind": "noun"
+  },
+  {
+    "word": "feeling",
+    "meaningCn": "感觉，触觉",
+    "kind": "noun"
+  },
+  {
+    "word": "living",
+    "meaningCn": "活的",
+    "kind": "noun"
+  },
+  {
+    "word": "cause",
+    "meaningCn": "原因",
+    "kind": "noun"
+  },
+  {
+    "word": "ahead",
+    "meaningCn": "向前",
+    "kind": "adj"
+  },
+  {
+    "word": "lose",
+    "meaningCn": "失去， 损失",
+    "kind": "verb"
+  },
+  {
+    "word": "king",
+    "meaningCn": "国王",
+    "kind": "noun"
+  }
+]

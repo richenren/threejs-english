@@ -1,0 +1,282 @@
+{
+  "weather": {
+    "examples": [
+      {"en": "Stormy weather kept us indoors today.", "cn": "暴风雨天气让我们待在室内。", "sense": "天气"},
+      {"en": "The weather map shows rain tomorrow.", "cn": "天气图说明天有雨。", "sense": "天气"},
+      {"en": "Cool weather makes leaves turn red.", "cn": "凉快的天气让叶子变红。", "sense": "天气"}
+    ]
+  },
+  "path": {
+    "examples": [
+      {"en": "We followed a narrow path through trees.", "cn": "我们沿着林间窄路走。", "sense": "道路；小路"},
+      {"en": "A stone path leads to the pond.", "cn": "石路通向池塘。", "sense": "道路；小路"},
+      {"en": "Bikes must stay on the park path.", "cn": "自行车得留在公园小道上。", "sense": "道路；小路"}
+    ]
+  },
+  "soft": {
+    "examples": [
+      {"en": "The soft pillow helped me sleep.", "cn": "软枕头帮我入睡。", "sense": "软的；柔软的"},
+      {"en": "Soft snowflakes landed on my glove.", "cn": "柔软的雪花落在手套上。", "sense": "软的；柔软的"},
+      {"en": "Her voice sounds soft and calm.", "cn": "她的声音又轻又平静。", "sense": "软的；柔软的"}
+    ]
+  },
+  "harm": {
+    "examples": [
+      {"en": "Sharp tools can harm your fingers.", "cn": "锋利的工具会伤到你的手指。", "sense": "伤害"},
+      {"en": "Loud noise may harm tiny ears.", "cn": "太吵的声音可能伤害小耳朵。", "sense": "伤害"},
+      {"en": "We must not harm wild animals.", "cn": "我们绝不能伤害野生动物。", "sense": "伤害"}
+    ]
+  },
+  "style": {
+    "examples": [
+      {"en": "Her hat has a fun style.", "cn": "她的帽子风格很有趣。", "sense": "风格；文体"},
+      {"en": "Each dancer shows a different style.", "cn": "每位舞者风格不同。", "sense": "风格；文体"},
+      {"en": "Our classroom art has many styles.", "cn": "我们班的艺术作品风格多样。", "sense": "风格；文体"}
+    ]
+  },
+  "signal": {
+    "examples": [
+      {"en": "The green signal means go now.", "cn": "绿色信号表示现在可以走。", "sense": "信号"},
+      {"en": "Flashlights send a signal at night.", "cn": "夜里手电筒可以发信号。", "sense": "信号"},
+      {"en": "A whistle gave the start signal.", "cn": "一声哨响是开始的信号。", "sense": "信号"}
+    ]
+  },
+  "spare": {
+    "examples": [
+      {"en": "Dad kept a spare tire in trunk.", "cn": "爸爸在后备箱放了备用轮胎。", "sense": "备用的"},
+      {"en": "Do we have a spare pencil here?", "cn": "我们这儿有备用铅笔吗？", "sense": "备用的"},
+      {"en": "Use spare buttons to fix shirts.", "cn": "用备用纽扣来修衬衫。", "sense": "备用的"}
+    ]
+  },
+  "speech": {
+    "examples": [
+      {"en": "The mayor gave a short speech.", "cn": "市长作了简短的演讲。", "sense": "演讲"},
+      {"en": "I practiced my speech twice.", "cn": "我把演讲练了两遍。", "sense": "演讲"},
+      {"en": "Her speech thanked the teachers.", "cn": "她的演讲感谢了老师们。", "sense": "演讲"}
+    ]
+  },
+  "shake": {
+    "examples": [
+      {"en": "Shake the bottle before you pour.", "cn": "倒之前先摇摇瓶子。", "sense": "摇动；颤抖"},
+      {"en": "Cold hands shake in winter air.", "cn": "冬天冷空气里手会发抖。", "sense": "摇动；颤抖"},
+      {"en": "An earthquake can shake the ground.", "cn": "地震会让地面震动。", "sense": "摇动；颤抖"}
+    ]
+  },
+  "loose": {
+    "examples": [
+      {"en": "These shoes feel too loose today.", "cn": "今天这双鞋感觉太松了。", "sense": "宽松的"},
+      {"en": "A loose thread hangs from my sock.", "cn": "袜子上垂着一根松线头。", "sense": "宽松的"},
+      {"en": "The gate latch is still loose.", "cn": "大门门闩还是松的。", "sense": "宽松的"}
+    ]
+  },
+  "russian": {
+    "examples": [
+      {"en": "Russian dolls fit inside each other.", "cn": "俄罗斯套娃一个套一个。", "sense": "俄国的"},
+      {"en": "We tried Russian bread at the fair.", "cn": "我们在集市上尝了俄国面包。", "sense": "俄国的"},
+      {"en": "Russian music played in music class.", "cn": "音乐课上放了俄国音乐。", "sense": "俄国的"}
+    ]
+  },
+  "lake": {
+    "examples": [
+      {"en": "Ducks swim across the quiet lake.", "cn": "鸭子游过安静的湖面。", "sense": "湖"},
+      {"en": "Our cabin sits beside a lake.", "cn": "我们的小木屋在湖边。", "sense": "湖"},
+      {"en": "Ice covered the lake in January.", "cn": "一月里湖面结了冰。", "sense": "湖"}
+    ]
+  },
+  "bright": {
+    "examples": [
+      {"en": "Bright stars filled the night sky.", "cn": "明亮的星星布满夜空。", "sense": "明亮的；鲜明的"},
+      {"en": "She wore a bright yellow raincoat.", "cn": "她穿了件亮黄色雨衣。", "sense": "明亮的；鲜明的"},
+      {"en": "Bright lights glow in the stadium.", "cn": "体育场里灯光明亮。", "sense": "明亮的；鲜明的"}
+    ]
+  },
+  "roof": {
+    "examples": [
+      {"en": "Rain tapped on the classroom roof.", "cn": "雨点敲打着教室屋顶。", "sense": "屋顶"},
+      {"en": "Birds nested under the barn roof.", "cn": "鸟在谷仓屋顶下筑巢。", "sense": "屋顶"},
+      {"en": "Snow piled heavy on our roof.", "cn": "雪厚厚地堆在我们屋顶上。", "sense": "屋顶"}
+    ]
+  },
+  "paint": {
+    "examples": [
+      {"en": "She used paint to draw flowers.", "cn": "她用颜料画花。", "sense": "绘画；油漆"},
+      {"en": "We paint the fence bright blue.", "cn": "我们把栅栏刷成亮蓝色。", "sense": "绘画；油漆"},
+      {"en": "Wet paint signs block the bench.", "cn": "油漆未干的牌子拦住了长椅。", "sense": "绘画；油漆"}
+    ]
+  },
+  "remind": {
+    "examples": [
+      {"en": "Please remind me after lunch.", "cn": "午饭后请提醒我一下。", "sense": "提醒"},
+      {"en": "This song reminds me of summer.", "cn": "这首歌让我想起夏天。", "sense": "提醒"},
+      {"en": "Alarms remind us to wake up.", "cn": "闹钟提醒我们要起床。", "sense": "提醒"}
+    ]
+  },
+  "post": {
+    "examples": [
+      {"en": "The post arrived before breakfast.", "cn": "邮件在早饭前送到了。", "sense": "岗位；邮件"},
+      {"en": "Dad works at a post office.", "cn": "爸爸在邮局工作。", "sense": "岗位；邮件"},
+      {"en": "She filled a new job post.", "cn": "她担任了一个新的岗位。", "sense": "岗位；邮件"}
+    ]
+  },
+  "sugar": {
+    "examples": [
+      {"en": "Too much sugar rots teeth.", "cn": "糖太多会蛀坏牙齿。", "sense": "糖"},
+      {"en": "Stir sugar into warm tea.", "cn": "把糖搅进温茶里。", "sense": "糖"},
+      {"en": "Sugar crystals sparkle like sand.", "cn": "糖粒像沙子一样闪亮。", "sense": "糖"}
+    ]
+  },
+  "damage": {
+    "examples": [
+      {"en": "Hail can damage car windows.", "cn": "冰雹会砸坏车窗。", "sense": "损害"},
+      {"en": "Flood left damage along the river.", "cn": "洪水在河边留下损害。", "sense": "损害"},
+      {"en": "Handle glasses to avoid damage.", "cn": "小心拿玻璃杯以免损坏。", "sense": "损害"}
+    ]
+  },
+  "silence": {
+    "examples": [
+      {"en": "Silence fell when the show began.", "cn": "表演开始时全场安静。", "sense": "沉默"},
+      {"en": "We enjoyed silence after the bell.", "cn": "铃响后我们享受片刻安静。", "sense": "沉默"},
+      {"en": "Forest silence feels peaceful sometimes.", "cn": "森林的寂静有时很安宁。", "sense": "沉默"}
+    ]
+  },
+  "success": {
+    "examples": [
+      {"en": "Hard work brought success to our team.", "cn": "努力给我们的队带来了成功。", "sense": "成功；成就"},
+      {"en": "Her success made the class cheer.", "cn": "她的成功让全班欢呼。", "sense": "成功；成就"},
+      {"en": "Small success still deserves a smile.", "cn": "小小的成功也值得微笑。", "sense": "成功；成就"}
+    ]
+  },
+  "wet": {
+    "examples": [
+      {"en": "Wet grass soaked my sneakers.", "cn": "湿草弄湿了我的运动鞋。", "sense": "潮湿的"},
+      {"en": "My hair stayed wet after swimming.", "cn": "游完泳头发还是湿的。", "sense": "潮湿的"},
+      {"en": "Wet roads need slow careful driving.", "cn": "湿滑的路要慢慢小心开。", "sense": "潮湿的"}
+    ]
+  },
+  "amount": {
+    "examples": [
+      {"en": "Add the right amount of flour.", "cn": "加入合适分量的面粉。", "sense": "合计；数量"},
+      {"en": "A small amount of salt is enough.", "cn": "少量盐就够了。", "sense": "合计；数量"},
+      {"en": "The amount grew each week.", "cn": "数量每周都在增加。", "sense": "合计；数量"}
+    ]
+  },
+  "manage": {
+    "examples": [
+      {"en": "Can you manage these heavy bags?", "cn": "你能应付这些重袋子吗？", "sense": "管理；应付"},
+      {"en": "She will manage the class project.", "cn": "她来管理班级项目。", "sense": "管理；应付"},
+      {"en": "I manage my time with a chart.", "cn": "我用表格管理时间。", "sense": "管理；应付"}
+    ]
+  },
+  "safety": {
+    "examples": [
+      {"en": "Helmets improve bike safety.", "cn": "头盔提高骑车安全。", "sense": "安全"},
+      {"en": "Safety rules guard the pool.", "cn": "安全规则守护游泳池。", "sense": "安全"},
+      {"en": "Fire drills teach school safety.", "cn": "消防演练教学校园安全。", "sense": "安全"}
+    ]
+  },
+  "block": {
+    "examples": [
+      {"en": "Fallen trees block the road.", "cn": "倒下的树挡住了路。", "sense": "阻碍；积木；街区"},
+      {"en": "We build a tall block tower.", "cn": "我们搭了一座高积木塔。", "sense": "阻碍；积木；街区"},
+      {"en": "One block east sits the library.", "cn": "往东一个街区就是图书馆。", "sense": "阻碍；积木；街区"}
+    ]
+  },
+  "fancy": {
+    "examples": [
+      {"en": "Fancy lights hung at the party.", "cn": "派对上挂着花哨的灯。", "sense": "幻想；花哨的"},
+      {"en": "Do you fancy a short walk?", "cn": "你想散会儿步吗？", "sense": "幻想；花哨的"},
+      {"en": "Her fancy dress sparkled on stage.", "cn": "她华丽的礼服在台上闪光。", "sense": "幻想；花哨的"}
+    ]
+  },
+  "chef": {
+    "examples": [
+      {"en": "The chef tossed pasta in a pan.", "cn": "厨师在锅里颠意面。", "sense": "厨师；大师傅"},
+      {"en": "A young chef showed us chopping skills.", "cn": "年轻厨师示范切菜技巧。", "sense": "厨师；大师傅"},
+      {"en": "Chef hats tower above the kitchen.", "cn": "厨师帽在厨房上方高高立着。", "sense": "厨师；大师傅"}
+    ]
+  },
+  "dig": {
+    "examples": [
+      {"en": "Puppies dig holes in the yard.", "cn": "小狗在院子里挖洞。", "sense": "挖；掘"},
+      {"en": "We dig for worms before fishing.", "cn": "钓鱼前我们先挖蚯蚓。", "sense": "挖；掘"},
+      {"en": "Workers dig carefully for old pipes.", "cn": "工人小心挖找旧管道。", "sense": "挖；掘"}
+    ]
+  },
+  "chest": {
+    "examples": [
+      {"en": "My chest hurt after fast running.", "cn": "快跑后我的胸口疼。", "sense": "胸；箱子"},
+      {"en": "Grandpa's chest holds old photos.", "cn": "爷爷的箱子里放着老照片。", "sense": "胸；箱子"},
+      {"en": "Treasure sat inside a wooden chest.", "cn": "财宝放在木箱里。", "sense": "胸；箱子"}
+    ]
+  },
+  "trade": {
+    "examples": [
+      {"en": "Kids trade cards at recess.", "cn": "休息时孩子们交换卡片。", "sense": "贸易；交易"},
+      {"en": "Ships trade goods between countries.", "cn": "船只在国家间贸易货物。", "sense": "贸易；交易"},
+      {"en": "Would you trade seats with me?", "cn": "你愿意跟我换座位吗？", "sense": "贸易；交易"}
+    ]
+  },
+  "journey": {
+    "examples": [
+      {"en": "Our journey took three bumpy hours.", "cn": "我们的旅程颠簸了三小时。", "sense": "旅行"},
+      {"en": "Books carry you on a journey.", "cn": "书带你踏上旅程。", "sense": "旅行"},
+      {"en": "The long journey ended at sunset.", "cn": "漫长的旅行在日落时结束。", "sense": "旅行"}
+    ]
+  },
+  "stomach": {
+    "examples": [
+      {"en": "My stomach grumbled before dinner.", "cn": "晚饭前我的胃咕咕叫。", "sense": "胃"},
+      {"en": "Hot soup warmed my empty stomach.", "cn": "热汤暖了空空的胃。", "sense": "胃"},
+      {"en": "Running too fast aches my stomach.", "cn": "跑太快我的胃会疼。", "sense": "胃"}
+    ]
+  },
+  "divorce": {
+    "examples": [
+      {"en": "Their parents chose a divorce last year.", "cn": "他们的父母去年选择了离婚。", "sense": "离婚"},
+      {"en": "A divorce changes where kids live.", "cn": "离婚会改变孩子住的地方。", "sense": "离婚"},
+      {"en": "Counselors help families after divorce.", "cn": "咨询师在离婚后帮助家庭。", "sense": "离婚"}
+    ]
+  },
+  "funeral": {
+    "examples": [
+      {"en": "We wore dark clothes at the funeral.", "cn": "葬礼上我们穿了深色衣服。", "sense": "葬礼"},
+      {"en": "Quiet songs filled the funeral hall.", "cn": "葬礼大厅里响着安静的歌。", "sense": "葬礼"},
+      {"en": "Friends shared memories at the funeral.", "cn": "朋友们在葬礼上分享回忆。", "sense": "葬礼"}
+    ]
+  },
+  "football": {
+    "examples": [
+      {"en": "Football players ran across muddy field.", "cn": "足球队员跑过泥泞的球场。", "sense": "足球；橄榄球"},
+      {"en": "We kicked a football after school.", "cn": "放学后我们踢足球。", "sense": "足球；橄榄球"},
+      {"en": "American football uses an oval ball.", "cn": "美式橄榄球用椭圆形的球。", "sense": "足球；橄榄球"}
+    ]
+  },
+  "reality": {
+    "examples": [
+      {"en": "Dreams fade when reality returns.", "cn": "回到现实时梦就淡了。", "sense": "现实"},
+      {"en": "Virtual games differ from reality.", "cn": "虚拟游戏与现实不同。", "sense": "现实"},
+      {"en": "Facing reality helps you grow.", "cn": "面对现实有助于成长。", "sense": "现实"}
+    ]
+  },
+  "theory": {
+    "examples": [
+      {"en": "Our theory explains why ice floats.", "cn": "我们的理论解释冰为何浮起。", "sense": "理论"},
+      {"en": "Scientists test each new theory.", "cn": "科学家检验每个新理论。", "sense": "理论"},
+      {"en": "A silly theory made us laugh.", "cn": "一个可笑的理论把我们逗笑了。", "sense": "理论"}
+    ]
+  },
+  "gate": {
+    "examples": [
+      {"en": "The school gate locked at dusk.", "cn": "学校大门在黄昏时锁上。", "sense": "大门"},
+      {"en": "Push the garden gate gently.", "cn": "轻轻推开花园大门。", "sense": "大门"},
+      {"en": "Tickets checked us at stadium gate.", "cn": "体育场门口检票。", "sense": "大门"}
+    ]
+  },
+  "spread": {
+    "examples": [
+      {"en": "Butter spread warm on toast.", "cn": "黄油暖暖地涂在吐司上。", "sense": "展开；涂抹"},
+      {"en": "News can spread fast online.", "cn": "消息在网上传得很快。", "sense": "展开；涂抹"},
+      {"en": "Wings spread wide as eagle flew.", "cn": "鹰飞时翅膀大大展开。", "sense": "展开；涂抹"}
+    ]
+  }
+}

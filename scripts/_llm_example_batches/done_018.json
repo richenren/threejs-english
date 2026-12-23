@@ -1,0 +1,1142 @@
+{
+  "consider": {
+    "examples": [
+      {
+        "en": "Consider both answers before you choose.",
+        "cn": "选择前考虑两个答案。",
+        "sense": "考虑， 细想"
+      },
+      {
+        "en": "We consider your idea carefully.",
+        "cn": "我们仔细考虑你的想法。",
+        "sense": "考虑， 细想"
+      },
+      {
+        "en": "Please consider helping the new student.",
+        "cn": "请考虑帮助新同学。",
+        "sense": "考虑， 细想"
+      }
+    ]
+  },
+  "weekend": {
+    "examples": [
+      {
+        "en": "We visit grandma on the weekend.",
+        "cn": "周末我们去看奶奶。",
+        "sense": "周末"
+      },
+      {
+        "en": "Our weekend plan includes a hike.",
+        "cn": "周末计划包括徒步。",
+        "sense": "周末"
+      },
+      {
+        "en": "Rainy weekends are good for reading.",
+        "cn": "下雨的周末适合读书。",
+        "sense": "周末"
+      }
+    ]
+  },
+  "lay": {
+    "examples": [
+      {
+        "en": "Lay the blanket on the grass.",
+        "cn": "把毯子铺在草地上。",
+        "sense": "躺下"
+      },
+      {
+        "en": "Hens lay eggs in the coop.",
+        "cn": "母鸡在鸡舍下蛋。",
+        "sense": "躺下"
+      },
+      {
+        "en": "Lay your head on the soft pillow.",
+        "cn": "把头枕在软枕上。",
+        "sense": "躺下"
+      }
+    ]
+  },
+  "plenty": {
+    "examples": [
+      {
+        "en": "There is plenty of fruit for everyone.",
+        "cn": "水果足够每人吃。",
+        "sense": "丰富，大量"
+      },
+      {
+        "en": "We have plenty of time to finish.",
+        "cn": "我们有充足时间完成。",
+        "sense": "丰富，大量"
+      },
+      {
+        "en": "Plenty of stars shone last night.",
+        "cn": "昨晚大量星星闪耀。",
+        "sense": "丰富，大量"
+      }
+    ]
+  },
+  "willing": {
+    "examples": [
+      {
+        "en": "She is willing to share her markers.",
+        "cn": "她乐意分享彩笔。",
+        "sense": "乐意的"
+      },
+      {
+        "en": "Are you willing to try again?",
+        "cn": "你愿意再试吗？",
+        "sense": "乐意的"
+      },
+      {
+        "en": "Volunteers are willing to help.",
+        "cn": "志愿者乐意帮忙。",
+        "sense": "乐意的"
+      }
+    ]
+  },
+  "skin": {
+    "examples": [
+      {
+        "en": "Wash your skin with gentle soap.",
+        "cn": "用温和肥皂洗皮肤。",
+        "sense": "皮"
+      },
+      {
+        "en": "Orange skin smells fresh.",
+        "cn": "橙子皮闻起来新鲜。",
+        "sense": "皮"
+      },
+      {
+        "en": "The snake sheds its skin in summer.",
+        "cn": "蛇夏天蜕皮。",
+        "sense": "皮"
+      }
+    ]
+  },
+  "excellent": {
+    "examples": [
+      {
+        "en": "Your handwriting is excellent today.",
+        "cn": "今天字写得卓越。",
+        "sense": "卓越的"
+      },
+      {
+        "en": "That was an excellent question.",
+        "cn": "那是极好的问题。",
+        "sense": "卓越的"
+      },
+      {
+        "en": "We had excellent weather for the picnic.",
+        "cn": "野餐天气好极了。",
+        "sense": "卓越的"
+      }
+    ]
+  },
+  "faith": {
+    "examples": [
+      {
+        "en": "We keep faith in our friends.",
+        "cn": "我们对朋友保持信任。",
+        "sense": "信仰"
+      },
+      {
+        "en": "Stories teach faith and hope.",
+        "cn": "故事教信仰与希望。",
+        "sense": "信仰"
+      },
+      {
+        "en": "Her faith helped her stay brave.",
+        "cn": "信仰帮她保持勇敢。",
+        "sense": "信仰"
+      }
+    ]
+  },
+  "beg": {
+    "examples": [
+      {
+        "en": "Do not beg for extra candy.",
+        "cn": "别乞讨额外糖果。",
+        "sense": "乞讨"
+      },
+      {
+        "en": "Street musicians beg with songs in the tale.",
+        "cn": "故事里街头艺人唱歌乞讨。",
+        "sense": "乞讨"
+      },
+      {
+        "en": "Puppies may beg at the table politely.",
+        "cn": "小狗可能在桌边乞食。",
+        "sense": "乞讨"
+      }
+    ]
+  },
+  "opportunity": {
+    "examples": [
+      {
+        "en": "Camp gives a chance and an opportunity to swim.",
+        "cn": "夏令营给游泳的机会。",
+        "sense": "机会， 良机"
+      },
+      {
+        "en": "Take the opportunity to say thanks.",
+        "cn": "抓住机会说谢谢。",
+        "sense": "机会， 良机"
+      },
+      {
+        "en": "Every mistake is an opportunity to learn.",
+        "cn": "每个错误都是学习良机。",
+        "sense": "机会， 良机"
+      }
+    ]
+  },
+  "common": {
+    "examples": [
+      {
+        "en": "Cats and dogs share a common love of naps.",
+        "cn": "猫狗都爱打盹。",
+        "sense": "共同的"
+      },
+      {
+        "en": "It is common to feel shy on day one.",
+        "cn": "第一天害羞很常见。",
+        "sense": "共同的"
+      },
+      {
+        "en": "We found a common hobby in drawing.",
+        "cn": "我们找到共同爱好绘画。",
+        "sense": "共同的"
+      }
+    ]
+  },
+  "bottom": {
+    "examples": [
+      {
+        "en": "Sand fills the bottom of the jar.",
+        "cn": "沙子装满底部。",
+        "sense": "底部"
+      },
+      {
+        "en": "Write your name at the bottom of the page.",
+        "cn": "在页底写名字。",
+        "sense": "底部"
+      },
+      {
+        "en": "Fish swim near the bottom of the pond.",
+        "cn": "鱼在塘底附近游。",
+        "sense": "底部"
+      }
+    ]
+  },
+  "german": {
+    "examples": [
+      {
+        "en": "We listen to a German song in class.",
+        "cn": "课上我们听德语歌。",
+        "sense": "德国的"
+      },
+      {
+        "en": "My friend is German and lives in Berlin.",
+        "cn": "朋友是德国人住柏林。",
+        "sense": "德国的"
+      },
+      {
+        "en": "The German shepherd dog is very smart.",
+        "cn": "德国牧羊犬很聪明。",
+        "sense": "德国的"
+      }
+    ]
+  },
+  "justice": {
+    "examples": [
+      {
+        "en": "Courts work for justice in the city.",
+        "cn": "法庭在城市伸张正义。",
+        "sense": "司法，法律制裁"
+      },
+      {
+        "en": "Stories teach justice and fairness.",
+        "cn": "故事教公正。",
+        "sense": "司法，法律制裁"
+      },
+      {
+        "en": "Justice means everyone follows the rules.",
+        "cn": "正义意味着人人守规则。",
+        "sense": "司法，法律制裁"
+      }
+    ]
+  },
+  "hall": {
+    "examples": [
+      {
+        "en": "We line up in the school hall.",
+        "cn": "我们在学校大厅排队。",
+        "sense": "大厅"
+      },
+      {
+        "en": "The concert hall echoed with music.",
+        "cn": "音乐厅回响音乐。",
+        "sense": "大厅"
+      },
+      {
+        "en": "Hang coats on hooks in the hall.",
+        "cn": "在大厅挂钩上挂外套。",
+        "sense": "大厅"
+      }
+    ]
+  },
+  "main": {
+    "examples": [
+      {
+        "en": "The main idea is to be kind.",
+        "cn": "要点是要友善。",
+        "sense": "主要部分，要点"
+      },
+      {
+        "en": "Turn left at the main road.",
+        "cn": "在主路左转。",
+        "sense": "主要部分，要点"
+      },
+      {
+        "en": "Water is the main drink at lunch.",
+        "cn": "午餐主要饮料是水。",
+        "sense": "主要部分，要点"
+      }
+    ]
+  },
+  "necessary": {
+    "examples": [
+      {
+        "en": "Sleep is necessary for growing kids.",
+        "cn": "睡眠对成长的孩子必要。",
+        "sense": "必要的"
+      },
+      {
+        "en": "It is necessary to wear helmets biking.",
+        "cn": "骑车戴头盔是必要的。",
+        "sense": "必要的"
+      },
+      {
+        "en": "Warm coats are necessary in winter.",
+        "cn": "冬天需要暖外套。",
+        "sense": "必要的"
+      }
+    ]
+  },
+  "although": {
+    "examples": [
+      {
+        "en": "Although it rained, we played indoors.",
+        "cn": "尽管下雨，我们在室内玩。",
+        "sense": "尽管"
+      },
+      {
+        "en": "She smiled although she was tired.",
+        "cn": "虽然累，她仍微笑。",
+        "sense": "尽管"
+      },
+      {
+        "en": "Although the hill is steep, we climbed.",
+        "cn": "尽管坡陡，我们爬上去了。",
+        "sense": "尽管"
+      }
+    ]
+  },
+  "rose": {
+    "examples": [
+      {
+        "en": "A red rose grew by the fence.",
+        "cn": "篱笆旁长了红玫瑰。",
+        "sense": "玫瑰"
+      },
+      {
+        "en": "She drew a rose for Mother's Day.",
+        "cn": "她为母亲节画玫瑰。",
+        "sense": "玫瑰"
+      },
+      {
+        "en": "The rose smelled sweet in the garden.",
+        "cn": "园里玫瑰很香。",
+        "sense": "玫瑰"
+      }
+    ]
+  },
+  "clearly": {
+    "examples": [
+      {
+        "en": "Speak clearly so everyone hears.",
+        "cn": "清楚说话让大家听见。",
+        "sense": "清晰地"
+      },
+      {
+        "en": "The sign clearly shows the exit.",
+        "cn": "标志清晰显示出口。",
+        "sense": "清晰地"
+      },
+      {
+        "en": "He clearly explained the game rules.",
+        "cn": "他清晰讲解游戏规则。",
+        "sense": "清晰地"
+      }
+    ]
+  },
+  "hat": {
+    "examples": [
+      {
+        "en": "Wear a hat in the sun.",
+        "cn": "阳光下戴帽子。",
+        "sense": "帽子"
+      },
+      {
+        "en": "My hat blew off in the wind.",
+        "cn": "风把帽子吹掉了。",
+        "sense": "帽子"
+      },
+      {
+        "en": "The magician pulled a rabbit from his hat.",
+        "cn": "魔术师从帽里变出兔。",
+        "sense": "帽子"
+      }
+    ]
+  },
+  "corner": {
+    "examples": [
+      {
+        "en": "Turn left at the next corner.",
+        "cn": "下个拐角左转。",
+        "sense": "角落，拐角处"
+      },
+      {
+        "en": "The cat sleeps in the cozy corner.",
+        "cn": "猫睡在舒适角落。",
+        "sense": "角落，拐角处"
+      },
+      {
+        "en": "Place the lamp in the corner.",
+        "cn": "把灯放在拐角处。",
+        "sense": "角落，拐角处"
+      }
+    ]
+  },
+  "note": {
+    "examples": [
+      {
+        "en": "Leave a note on the fridge.",
+        "cn": "在冰箱留便条。",
+        "sense": "笔记"
+      },
+      {
+        "en": "I took notes during the talk.",
+        "cn": "演讲时我做了笔记。",
+        "sense": "笔记"
+      },
+      {
+        "en": "The thank-you note made her smile.",
+        "cn": "感谢卡让她微笑。",
+        "sense": "笔记"
+      }
+    ]
+  },
+  "due": {
+    "examples": [
+      {
+        "en": "Homework is due on Friday.",
+        "cn": "作业周五到期。",
+        "sense": "到期的"
+      },
+      {
+        "en": "The library book is due tomorrow.",
+        "cn": "图书馆书明天到期。",
+        "sense": "到期的"
+      },
+      {
+        "en": "Rain is due this afternoon.",
+        "cn": "今天下午预计下雨。",
+        "sense": "到期的"
+      }
+    ]
+  },
+  "correct": {
+    "examples": [
+      {
+        "en": "Please correct the spelling mistake.",
+        "cn": "请改正拼写错误。",
+        "sense": "改正"
+      },
+      {
+        "en": "That answer is correct.",
+        "cn": "那个答案正确。",
+        "sense": "改正"
+      },
+      {
+        "en": "Teachers correct papers with kind notes.",
+        "cn": "老师用友善评语改作业。",
+        "sense": "改正"
+      }
+    ]
+  },
+  "apologize": {
+    "examples": [
+      {
+        "en": "I apologize for stepping on your toy.",
+        "cn": "我为踩到你玩具道歉。",
+        "sense": "道歉"
+      },
+      {
+        "en": "He apologized quickly after the push.",
+        "cn": "推了一下后他很快道歉。",
+        "sense": "道歉"
+      },
+      {
+        "en": "We apologize when we are late.",
+        "cn": "迟到时我们道歉。",
+        "sense": "道歉"
+      }
+    ]
+  },
+  "language": {
+    "examples": [
+      {
+        "en": "English is one language we study.",
+        "cn": "英语是我们学的语言之一。",
+        "sense": "语言"
+      },
+      {
+        "en": "Body language can show a smile.",
+        "cn": "肢体语言能表现微笑。",
+        "sense": "语言"
+      },
+      {
+        "en": "She speaks two languages at home.",
+        "cn": "她在家说两种语言。",
+        "sense": "语言"
+      }
+    ]
+  },
+  "fellow": {
+    "examples": [
+      {
+        "en": "My fellow students helped me carry books.",
+        "cn": "同学们帮我搬书。",
+        "sense": "家伙"
+      },
+      {
+        "en": "The fellow camper shared his snack.",
+        "cn": "那位伙伴分享了零食。",
+        "sense": "家伙"
+      },
+      {
+        "en": "Every fellow player gets a high five.",
+        "cn": "每位队员都击掌。",
+        "sense": "家伙"
+      }
+    ]
+  },
+  "several": {
+    "examples": [
+      {
+        "en": "Several ducks swam in the pond.",
+        "cn": "几只鸭子在塘里游。",
+        "sense": "几个的"
+      },
+      {
+        "en": "We tried several games at the fair.",
+        "cn": "我们在集市试了几个游戏。",
+        "sense": "几个的"
+      },
+      {
+        "en": "Several friends came to my party.",
+        "cn": "几位朋友来我的派对。",
+        "sense": "几个的"
+      }
+    ]
+  },
+  "leader": {
+    "examples": [
+      {
+        "en": "Our team leader counts the points.",
+        "cn": "队长统计分数。",
+        "sense": "领导者"
+      },
+      {
+        "en": "A good leader listens first.",
+        "cn": "好领导者先倾听。",
+        "sense": "领导者"
+      },
+      {
+        "en": "She became leader of the reading club.",
+        "cn": "她成了阅读俱乐部领导。",
+        "sense": "领导者"
+      }
+    ]
+  },
+  "restaurant": {
+    "examples": [
+      {
+        "en": "We ate noodles at a small restaurant.",
+        "cn": "我们在小餐馆吃面。",
+        "sense": "餐馆"
+      },
+      {
+        "en": "The restaurant smells like fresh bread.",
+        "cn": "餐馆闻起来像新鲜面包。",
+        "sense": "餐馆"
+      },
+      {
+        "en": "Please whisper inside the restaurant.",
+        "cn": "餐馆里请小声说话。",
+        "sense": "餐馆"
+      }
+    ]
+  },
+  "east": {
+    "examples": [
+      {
+        "en": "The sun rises in the east.",
+        "cn": "太阳从东方升起。",
+        "sense": "东方"
+      },
+      {
+        "en": "We walked east toward the lighthouse.",
+        "cn": "我们向东走向灯塔。",
+        "sense": "东方"
+      },
+      {
+        "en": "East is right on this wall map.",
+        "cn": "在这墙地图上东在右。",
+        "sense": "东方"
+      }
+    ]
+  },
+  "blind": {
+    "examples": [
+      {
+        "en": "Close your eyes and play blind tag.",
+        "cn": "闭眼玩盲抓游戏。",
+        "sense": "盲目的"
+      },
+      {
+        "en": "The blind kitten found its mum by sound.",
+        "cn": "盲小猫靠声音找到妈妈。",
+        "sense": "盲目的"
+      },
+      {
+        "en": "Do not make blind guesses; think first.",
+        "cn": "别盲目猜，先思考。",
+        "sense": "盲目的"
+      }
+    ]
+  },
+  "tight": {
+    "examples": [
+      {
+        "en": "Tie your shoes in a tight knot.",
+        "cn": "把鞋带系紧。",
+        "sense": "紧的"
+      },
+      {
+        "en": "The lid fits tight on the jar.",
+        "cn": "盖子紧盖在罐上。",
+        "sense": "紧的"
+      },
+      {
+        "en": "Hold my hand tight in the crowd.",
+        "cn": "人群里紧紧握我手。",
+        "sense": "紧的"
+      }
+    ]
+  },
+  "conversation": {
+    "examples": [
+      {
+        "en": "We had a quiet conversation at lunch.",
+        "cn": "午餐我们安静交谈。",
+        "sense": "交谈，会话"
+      },
+      {
+        "en": "Polite conversation uses please and thanks.",
+        "cn": "礼貌会话用请和谢谢。",
+        "sense": "交谈，会话"
+      },
+      {
+        "en": "The conversation turned to favorite books.",
+        "cn": "谈话转到最爱的书。",
+        "sense": "交谈，会话"
+      }
+    ]
+  },
+  "nor": {
+    "examples": [
+      {
+        "en": "Neither rain nor wind stopped the parade.",
+        "cn": "雨风都没停游行。",
+        "sense": "也不"
+      },
+      {
+        "en": "I neither sing nor dance on stage.",
+        "cn": "我既不在台上唱也不跳。",
+        "sense": "也不"
+      },
+      {
+        "en": "Nor did he forget his homework.",
+        "cn": "他也没忘作业。",
+        "sense": "也不"
+      }
+    ]
+  },
+  "speed": {
+    "examples": [
+      {
+        "en": "Do not speed on your bike near school.",
+        "cn": "学校附近别骑太快。",
+        "sense": "超速，加速"
+      },
+      {
+        "en": "The train speed is shown on the sign.",
+        "cn": "牌上显示火车速度。",
+        "sense": "超速，加速"
+      },
+      {
+        "en": "Chess needs brain speed and calm.",
+        "cn": "下棋要脑速和冷静。",
+        "sense": "超速，加速"
+      }
+    ]
+  },
+  "health": {
+    "examples": [
+      {
+        "en": "Sleep helps your health.",
+        "cn": "睡眠有益健康。",
+        "sense": "健康"
+      },
+      {
+        "en": "Fresh food is good for health.",
+        "cn": "新鲜食物对健康好。",
+        "sense": "健康"
+      },
+      {
+        "en": "Wash hands to protect your health.",
+        "cn": "洗手保护健康。",
+        "sense": "健康"
+      }
+    ]
+  },
+  "advice": {
+    "examples": [
+      {
+        "en": "Grandpa gave me advice about fishing.",
+        "cn": "爷爷给了钓鱼建议。",
+        "sense": "建议"
+      },
+      {
+        "en": "Thank you for the helpful advice.",
+        "cn": "谢谢有用的建议。",
+        "sense": "建议"
+      },
+      {
+        "en": "Ask a teacher for advice when stuck.",
+        "cn": "卡住时向老师求建议。",
+        "sense": "建议"
+      }
+    ]
+  },
+  "beyond": {
+    "examples": [
+      {
+        "en": "Stars shine beyond the hills.",
+        "cn": "星星在山丘那边闪耀。",
+        "sense": "超过"
+      },
+      {
+        "en": "Do not walk beyond the fence alone.",
+        "cn": "别独自走到围栏外。",
+        "sense": "超过"
+      },
+      {
+        "en": "Our dreams go beyond the classroom.",
+        "cn": "梦想超越教室。",
+        "sense": "超过"
+      }
+    ]
+  },
+  "rule": {
+    "examples": [
+      {
+        "en": "Follow the pool rule: no running.",
+        "cn": "遵守泳池规则：别跑。",
+        "sense": "统治"
+      },
+      {
+        "en": "The king rules the land in the story.",
+        "cn": "故事里国王统治土地。",
+        "sense": "统治"
+      },
+      {
+        "en": "One rule says share the crayons.",
+        "cn": "一条规则说分享蜡笔。",
+        "sense": "统治"
+      }
+    ]
+  },
+  "hardly": {
+    "examples": [
+      {
+        "en": "I can hardly hear with all the noise.",
+        "cn": "太吵我几乎听不见。",
+        "sense": "几乎不，简直不"
+      },
+      {
+        "en": "We hardly saw the owl at night.",
+        "cn": "夜里我们几乎没看见猫头鹰。",
+        "sense": "几乎不，简直不"
+      },
+      {
+        "en": "She hardly ever misses practice.",
+        "cn": "她几乎从不缺练习。",
+        "sense": "几乎不，简直不"
+      }
+    ]
+  },
+  "possibly": {
+    "examples": [
+      {
+        "en": "Could you possibly help me carry this?",
+        "cn": "你也许能帮我拿这个吗？",
+        "sense": "大概， 也许"
+      },
+      {
+        "en": "It will possibly rain after lunch.",
+        "cn": "午饭后可能会下雨。",
+        "sense": "大概， 也许"
+      },
+      {
+        "en": "We can possibly finish before dark.",
+        "cn": "我们也许天黑前能完成。",
+        "sense": "大概， 也许"
+      }
+    ]
+  },
+  "cousin": {
+    "examples": [
+      {
+        "en": "My cousin visits every summer.",
+        "cn": "表弟每年夏天来访。",
+        "sense": "同辈表亲"
+      },
+      {
+        "en": "We built a fort with my cousin.",
+        "cn": "我和表亲搭了堡垒。",
+        "sense": "同辈表亲"
+      },
+      {
+        "en": "Cousin Lin teaches me chess.",
+        "cn": "林表亲教我下棋。",
+        "sense": "同辈表亲"
+      }
+    ]
+  },
+  "trial": {
+    "examples": [
+      {
+        "en": "The science trial used three seeds.",
+        "cn": "科学试验用了三颗种子。",
+        "sense": "试验"
+      },
+      {
+        "en": "Free samples are a trial of new soap.",
+        "cn": "免费样品是新肥皂试用。",
+        "sense": "试验"
+      },
+      {
+        "en": "The puppy trial walk went well.",
+        "cn": "小狗试走很顺利。",
+        "sense": "试验"
+      }
+    ]
+  },
+  "emergency": {
+    "examples": [
+      {
+        "en": "Call 120 in a medical emergency.",
+        "cn": "医疗紧急情况打120。",
+        "sense": "紧急情况"
+      },
+      {
+        "en": "We learned the emergency exit path.",
+        "cn": "我们学了紧急出口路线。",
+        "sense": "紧急情况"
+      },
+      {
+        "en": "Keep calm during any emergency drill.",
+        "cn": "任何应急演练保持冷静。",
+        "sense": "紧急情况"
+      }
+    ]
+  },
+  "ought": {
+    "examples": [
+      {
+        "en": "You ought to wear a coat today.",
+        "cn": "你今天应该穿外套。",
+        "sense": "应该，应当"
+      },
+      {
+        "en": "We ought to thank the bus driver.",
+        "cn": "我们应该感谢公交司机。",
+        "sense": "应该，应当"
+      },
+      {
+        "en": "Kids ought to tell the truth.",
+        "cn": "孩子应当说实话。",
+        "sense": "应该，应当"
+      }
+    ]
+  },
+  "somehow": {
+    "examples": [
+      {
+        "en": "Somehow the kite landed in a tree.",
+        "cn": "不知怎么风筝挂树上了。",
+        "sense": "以某种方式"
+      },
+      {
+        "en": "We somehow finished the puzzle.",
+        "cn": "我们以某种方式完成了拼图。",
+        "sense": "以某种方式"
+      },
+      {
+        "en": "Somehow the cat opened the door.",
+        "cn": "猫不知怎么把门打开了。",
+        "sense": "以某种方式"
+      }
+    ]
+  },
+  "hearing": {
+    "examples": [
+      {
+        "en": "My hearing is sharp for soft music.",
+        "cn": "我对轻音乐听力敏锐。",
+        "sense": "听力"
+      },
+      {
+        "en": "The hearing test uses quiet beeps.",
+        "cn": "听力测试用轻哔声。",
+        "sense": "听力"
+      },
+      {
+        "en": "Protect your hearing from loud noise.",
+        "cn": "保护听力远离噪音。",
+        "sense": "听力"
+      }
+    ]
+  },
+  "account": {
+    "examples": [
+      {
+        "en": "Mum made a bank account for savings.",
+        "cn": "妈妈开了储蓄账户。",
+        "sense": "账户"
+      },
+      {
+        "en": "Write every coin in your account book.",
+        "cn": "把每枚硬币记在账本上。",
+        "sense": "账户"
+      },
+      {
+        "en": "The story account matches the facts.",
+        "cn": "故事叙述与事实相符。",
+        "sense": "账户"
+      }
+    ]
+  },
+  "file": {
+    "examples": [
+      {
+        "en": "Save the file on the computer.",
+        "cn": "把文件存到电脑上。",
+        "sense": "文件"
+      },
+      {
+        "en": "Put the papers in a blue file folder.",
+        "cn": "把纸放进蓝色文件夹。",
+        "sense": "文件"
+      },
+      {
+        "en": "Please file these forms alphabetically.",
+        "cn": "请按字母整理这些表格。",
+        "sense": "文件"
+      }
+    ]
+  },
+  "tape": {
+    "examples": [
+      {
+        "en": "Use tape to fix the torn page.",
+        "cn": "用胶带修破页。",
+        "sense": "胶带"
+      },
+      {
+        "en": "Masking tape holds the poster.",
+        "cn": "美纹纸胶带固定海报。",
+        "sense": "胶带"
+      },
+      {
+        "en": "We measured height with a tape measure.",
+        "cn": "我们用卷尺量身高。",
+        "sense": "胶带"
+      }
+    ]
+  },
+  "powerful": {
+    "examples": [
+      {
+        "en": "The powerful engine pulled the train.",
+        "cn": "强大引擎拉动火车。",
+        "sense": "强大的"
+      },
+      {
+        "en": "Kind words are powerful too.",
+        "cn": "友善话也很有力量。",
+        "sense": "强大的"
+      },
+      {
+        "en": "A powerful storm shook the windows.",
+        "cn": "强暴风雨摇窗。",
+        "sense": "强大的"
+      }
+    ]
+  },
+  "practice": {
+    "examples": [
+      {
+        "en": "Piano practice is every Tuesday.",
+        "cn": "钢琴练习每周二。",
+        "sense": "实践"
+      },
+      {
+        "en": "Soccer practice starts at four.",
+        "cn": "足球训练四点开始。",
+        "sense": "实践"
+      },
+      {
+        "en": "Practice makes your reading smoother.",
+        "cn": "练习让阅读更流畅。",
+        "sense": "实践"
+      }
+    ]
+  },
+  "manager": {
+    "examples": [
+      {
+        "en": "The store manager helped us find shoes.",
+        "cn": "店长帮我们找鞋。",
+        "sense": "经理"
+      },
+      {
+        "en": "Our team manager keeps the schedule.",
+        "cn": "经理保管日程。",
+        "sense": "经理"
+      },
+      {
+        "en": "The manager thanked the volunteers.",
+        "cn": "经理感谢志愿者。",
+        "sense": "经理"
+      }
+    ]
+  },
+  "pardon": {
+    "examples": [
+      {
+        "en": "Pardon me, may I pass?",
+        "cn": "对不起，我可以过一下吗？",
+        "sense": "原谅"
+      },
+      {
+        "en": "She said pardon after bumping me.",
+        "cn": "碰到我后她说请原谅。",
+        "sense": "原谅"
+      },
+      {
+        "en": "Pardon the noise; we are rehearsing.",
+        "cn": "请原谅噪音，我们在排练。",
+        "sense": "原谅"
+      }
+    ]
+  },
+  "vote": {
+    "examples": [
+      {
+        "en": "We vote for class president.",
+        "cn": "我们投票选班长。",
+        "sense": "投票，选举"
+      },
+      {
+        "en": "Each student gets one vote.",
+        "cn": "每位学生一票。",
+        "sense": "投票，选举"
+      },
+      {
+        "en": "They vote by raising hands.",
+        "cn": "他们举手投票。",
+        "sense": "投票，选举"
+      }
+    ]
+  },
+  "national": {
+    "examples": [
+      {
+        "en": "We sang the national anthem.",
+        "cn": "我们唱国歌。",
+        "sense": "国家的"
+      },
+      {
+        "en": "The national park has tall trees.",
+        "cn": "国家公园有高树。",
+        "sense": "国家的"
+      },
+      {
+        "en": "National flags waved at the fair.",
+        "cn": "国旗在集市飘扬。",
+        "sense": "国家的"
+      }
+    ]
+  },
+  "minister": {
+    "examples": [
+      {
+        "en": "The minister spoke about kindness.",
+        "cn": "部长讲友善。",
+        "sense": "部长"
+      },
+      {
+        "en": "A minister visited our school garden.",
+        "cn": "一位部长参观学校花园。",
+        "sense": "部长"
+      },
+      {
+        "en": "The health minister thanked nurses.",
+        "cn": "卫生部长感谢护士。",
+        "sense": "部长"
+      }
+    ]
+  },
+  "super": {
+    "examples": [
+      {
+        "en": "You did a super job on the project.",
+        "cn": "项目做得超级棒。",
+        "sense": "极好的， 上等的"
+      },
+      {
+        "en": "The super slide is the tallest.",
+        "cn": "超棒滑梯最高。",
+        "sense": "极好的， 上等的"
+      },
+      {
+        "en": "That super soup warmed us up.",
+        "cn": "极好的汤让我们暖和。",
+        "sense": "极好的， 上等的"
+      }
+    ]
+  }
+}

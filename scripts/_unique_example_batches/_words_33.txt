@@ -1,0 +1,40 @@
+japanese|日本的|noun
+sudden|突然的，意外的|noun
+coat|大衣|noun
+spring|春天|noun
+page|页|noun
+castle|城堡|noun
+storm|暴风雨|noun
+personally|亲自地|adv
+artist|艺术家， 画家|noun
+hill|小山|noun
+permission|许可， 允许|noun
+expensive|贵的|adj
+forest|森林|noun
+regret|遗憾|noun
+lesson|课|noun
+subject|主题|noun
+legal|法律的|adj
+ill|有病|noun
+owner|所有者|noun
+loss|减少|noun
+secretary|秘书|noun
+likely|很可能的|adj
+rent|租借，租用|noun
+connection|连接|noun
+assistant|助理的， 辅助的|noun
+painting|绘画|noun
+rush|冲进|noun
+foreign|外国的|adj
+rough|粗糙的|noun
+century|世纪，百年|noun
+pair|一对，一双，一副|noun
+pocket|口袋|noun
+farm|农场|noun
+bike|自行车|noun
+obvious|明显的|adj
+professional|职业的|noun
+goodness|int. 天哪|noun
+university|大学|noun
+europe|欧洲|noun
+ruin|废墟|noun

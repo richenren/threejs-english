@@ -1,0 +1,11013 @@
+[
+  {
+    "index": 501,
+    "word": "check",
+    "kind": "scene",
+    "cn": "检查，核对",
+    "example": "I see check."
+  },
+  {
+    "index": 502,
+    "word": "deal",
+    "kind": "scene",
+    "cn": "处理",
+    "example": "I see deal."
+  },
+  {
+    "index": 503,
+    "word": "different",
+    "kind": "glyph",
+    "cn": "不同的",
+    "example": "I see different."
+  },
+  {
+    "index": 504,
+    "word": "means",
+    "kind": "scene",
+    "cn": "手段",
+    "example": "I see means."
+  },
+  {
+    "index": 505,
+    "word": "point",
+    "kind": "scene",
+    "cn": "要点",
+    "example": "I see point."
+  },
+  {
+    "index": 506,
+    "word": "inside",
+    "kind": "scene",
+    "cn": "里面",
+    "example": "I see inside."
+  },
+  {
+    "index": 507,
+    "word": "somebody",
+    "kind": "scene",
+    "cn": "大人物",
+    "example": "I see somebody."
+  },
+  {
+    "index": 508,
+    "word": "mine",
+    "kind": "scene",
+    "cn": "我的",
+    "example": "I see mine."
+  },
+  {
+    "index": 509,
+    "word": "body",
+    "kind": "scene",
+    "cn": "身体",
+    "example": "I see body."
+  },
+  {
+    "index": 510,
+    "word": "afraid",
+    "kind": "scene",
+    "cn": "害怕",
+    "example": "I see afraid."
+  },
+  {
+    "index": 511,
+    "word": "chance",
+    "kind": "scene",
+    "cn": "机会，际遇",
+    "example": "I see chance."
+  },
+  {
+    "index": 512,
+    "word": "dear",
+    "kind": "scene",
+    "cn": "亲爱的",
+    "example": "I see dear."
+  },
+  {
+    "index": 513,
+    "word": "quite",
+    "kind": "glyph",
+    "cn": "很",
+    "example": "I see quite."
+  },
+  {
+    "index": 514,
+    "word": "four",
+    "kind": "scene",
+    "cn": "四",
+    "example": "I see four."
+  },
+  {
+    "index": 515,
+    "word": "anyway",
+    "kind": "glyph",
+    "cn": "无论如何，不管怎样",
+    "example": "I see anyway."
+  },
+  {
+    "index": 516,
+    "word": "party",
+    "kind": "scene",
+    "cn": "聚会",
+    "example": "I see party."
+  },
+  {
+    "index": 517,
+    "word": "fun",
+    "kind": "scene",
+    "cn": "乐趣",
+    "example": "I see fun."
+  },
+  {
+    "index": 518,
+    "word": "against",
+    "kind": "scene",
+    "cn": "反对",
+    "example": "I see against."
+  },
+  {
+    "index": 519,
+    "word": "word",
+    "kind": "scene",
+    "cn": "单词",
+    "example": "I see word."
+  },
+  {
+    "index": 520,
+    "word": "important",
+    "kind": "glyph",
+    "cn": "重要的，重大的",
+    "example": "I see important."
+  },
+  {
+    "index": 521,
+    "word": "set",
+    "kind": "scene",
+    "cn": "〔小心地〕放置，放下",
+    "example": "I see set."
+  },
+  {
+    "index": 522,
+    "word": "shall",
+    "kind": "grammar",
+    "cn": "将",
+    "example": "… shall …"
+  },
+  {
+    "index": 523,
+    "word": "story",
+    "kind": "scene",
+    "cn": "故事",
+    "example": "I see story."
+  },
+  {
+    "index": 524,
+    "word": "number",
+    "kind": "scene",
+    "cn": "数",
+    "example": "I see number."
+  },
+  {
+    "index": 525,
+    "word": "daughter",
+    "kind": "scene",
+    "cn": "女儿",
+    "example": "I see daughter."
+  },
+  {
+    "index": 526,
+    "word": "least",
+    "kind": "scene",
+    "cn": "最小的",
+    "example": "I see least."
+  },
+  {
+    "index": 527,
+    "word": "hurt",
+    "kind": "scene",
+    "cn": "受伤",
+    "example": "I see hurt."
+  },
+  {
+    "index": 528,
+    "word": "wish",
+    "kind": "glyph",
+    "cn": "希望",
+    "example": "I see wish."
+  },
+  {
+    "index": 529,
+    "word": "moment",
+    "kind": "scene",
+    "cn": "片刻，瞬间，时刻",
+    "example": "I see moment."
+  },
+  {
+    "index": 530,
+    "word": "week",
+    "kind": "scene",
+    "cn": "周，星期",
+    "example": "I see week."
+  },
+  {
+    "index": 531,
+    "word": "husband",
+    "kind": "scene",
+    "cn": "节约地使用",
+    "example": "I see husband."
+  },
+  {
+    "index": 532,
+    "word": "rest",
+    "kind": "scene",
+    "cn": "使休息，使轻松",
+    "example": "I see rest."
+  },
+  {
+    "index": 533,
+    "word": "married",
+    "kind": "scene",
+    "cn": "已婚的，有配偶的",
+    "example": "I see married."
+  },
+  {
+    "index": 534,
+    "word": "fire",
+    "kind": "scene",
+    "cn": "火",
+    "example": "I see fire."
+  },
+  {
+    "index": 535,
+    "word": "game",
+    "kind": "scene",
+    "cn": "游戏",
+    "example": "I see game."
+  },
+  {
+    "index": 536,
+    "word": "nobody",
+    "kind": "scene",
+    "cn": "无人，没有人",
+    "example": "I see nobody."
+  },
+  {
+    "index": 537,
+    "word": "side",
+    "kind": "scene",
+    "cn": "方面",
+    "example": "I see side."
+  },
+  {
+    "index": 538,
+    "word": "though",
+    "kind": "glyph",
+    "cn": "可是，虽然",
+    "example": "I see though."
+  },
+  {
+    "index": 539,
+    "word": "between",
+    "kind": "scene",
+    "cn": "在……之间",
+    "example": "I see between."
+  },
+  {
+    "index": 540,
+    "word": "speak",
+    "kind": "scene",
+    "cn": "会说",
+    "example": "I see speak."
+  },
+  {
+    "index": 541,
+    "word": "behind",
+    "kind": "scene",
+    "cn": "在⋯⋯后面",
+    "example": "I see behind."
+  },
+  {
+    "index": 542,
+    "word": "almost",
+    "kind": "scene",
+    "cn": "差不多，几乎",
+    "example": "I see almost."
+  },
+  {
+    "index": 543,
+    "word": "truth",
+    "kind": "scene",
+    "cn": "真理",
+    "example": "I see truth."
+  },
+  {
+    "index": 544,
+    "word": "able",
+    "kind": "scene",
+    "cn": "能",
+    "example": "I see able."
+  },
+  {
+    "index": 545,
+    "word": "lady",
+    "kind": "scene",
+    "cn": "女士，夫人",
+    "example": "I see lady."
+  },
+  {
+    "index": 546,
+    "word": "anymore",
+    "kind": "glyph",
+    "cn": "再， 更， 还",
+    "example": "I see anymore."
+  },
+  {
+    "index": 547,
+    "word": "shot",
+    "kind": "scene",
+    "cn": "发射",
+    "example": "I see shot."
+  },
+  {
+    "index": 548,
+    "word": "reason",
+    "kind": "scene",
+    "cn": "推断， 分析",
+    "example": "I see reason."
+  },
+  {
+    "index": 549,
+    "word": "trouble",
+    "kind": "scene",
+    "cn": "麻烦",
+    "example": "I see trouble."
+  },
+  {
+    "index": 550,
+    "word": "break",
+    "kind": "scene",
+    "cn": "打破",
+    "example": "I see break."
+  },
+  {
+    "index": 551,
+    "word": "city",
+    "kind": "scene",
+    "cn": "城市，都市",
+    "example": "I see city."
+  },
+  {
+    "index": 552,
+    "word": "town",
+    "kind": "scene",
+    "cn": "城镇，市镇",
+    "example": "I see town."
+  },
+  {
+    "index": 553,
+    "word": "trust",
+    "kind": "scene",
+    "cn": "信任，信赖",
+    "example": "I see trust."
+  },
+  {
+    "index": 554,
+    "word": "office",
+    "kind": "scene",
+    "cn": "办公室",
+    "example": "I see office."
+  },
+  {
+    "index": 555,
+    "word": "question",
+    "kind": "glyph",
+    "cn": "问题，疑问",
+    "example": "I see question."
+  },
+  {
+    "index": 556,
+    "word": "yours",
+    "kind": "scene",
+    "cn": "你的",
+    "example": "I see yours."
+  },
+  {
+    "index": 557,
+    "word": "welcome",
+    "kind": "scene",
+    "cn": "受欢迎的",
+    "example": "I see welcome."
+  },
+  {
+    "index": 558,
+    "word": "high",
+    "kind": "scene",
+    "cn": "高的",
+    "example": "I see high."
+  },
+  {
+    "index": 559,
+    "word": "couple",
+    "kind": "scene",
+    "cn": "对",
+    "example": "I see couple."
+  },
+  {
+    "index": 560,
+    "word": "half",
+    "kind": "scene",
+    "cn": "一半",
+    "example": "I see half."
+  },
+  {
+    "index": 561,
+    "word": "cool",
+    "kind": "scene",
+    "cn": "凉的",
+    "example": "I see cool."
+  },
+  {
+    "index": 562,
+    "word": "free",
+    "kind": "scene",
+    "cn": "免费的",
+    "example": "I see free."
+  },
+  {
+    "index": 563,
+    "word": "either",
+    "kind": "scene",
+    "cn": "两者之中任一的",
+    "example": "I see either."
+  },
+  {
+    "index": 564,
+    "word": "power",
+    "kind": "scene",
+    "cn": "力量，能力",
+    "example": "I see power."
+  },
+  {
+    "index": 565,
+    "word": "bye",
+    "kind": "scene",
+    "cn": "int. 再见",
+    "example": "I see bye."
+  },
+  {
+    "index": 566,
+    "word": "buy",
+    "kind": "scene",
+    "cn": "买",
+    "example": "I see buy."
+  },
+  {
+    "index": 567,
+    "word": "honey",
+    "kind": "scene",
+    "cn": "蜜， 蜂蜜",
+    "example": "I see honey."
+  },
+  {
+    "index": 568,
+    "word": "front",
+    "kind": "scene",
+    "cn": "正面",
+    "example": "I see front."
+  },
+  {
+    "index": 569,
+    "word": "team",
+    "kind": "scene",
+    "cn": "队",
+    "example": "I see team."
+  },
+  {
+    "index": 570,
+    "word": "answer",
+    "kind": "scene",
+    "cn": "回答",
+    "example": "I see answer."
+  },
+  {
+    "index": 571,
+    "word": "line",
+    "kind": "scene",
+    "cn": "路线，航线",
+    "example": "I see line."
+  },
+  {
+    "index": 572,
+    "word": "send",
+    "kind": "scene",
+    "cn": "邮寄",
+    "example": "I see send."
+  },
+  {
+    "index": 573,
+    "word": "news",
+    "kind": "scene",
+    "cn": "新闻，消息",
+    "example": "I see news."
+  },
+  {
+    "index": 574,
+    "word": "stupid",
+    "kind": "scene",
+    "cn": "愚蠢的",
+    "example": "I see stupid."
+  },
+  {
+    "index": 575,
+    "word": "hurry",
+    "kind": "scene",
+    "cn": "匆忙，急忙",
+    "example": "I see hurry."
+  },
+  {
+    "index": 576,
+    "word": "full",
+    "kind": "scene",
+    "cn": "完全的，完整的",
+    "example": "I see full."
+  },
+  {
+    "index": 577,
+    "word": "save",
+    "kind": "scene",
+    "cn": "节省",
+    "example": "I see save."
+  },
+  {
+    "index": 578,
+    "word": "sometimes",
+    "kind": "scene",
+    "cn": "有时",
+    "example": "I see sometimes."
+  },
+  {
+    "index": 579,
+    "word": "become",
+    "kind": "scene",
+    "cn": "变成",
+    "example": "I see become."
+  },
+  {
+    "index": 580,
+    "word": "along",
+    "kind": "scene",
+    "cn": "一起",
+    "example": "I see along."
+  },
+  {
+    "index": 581,
+    "word": "hate",
+    "kind": "scene",
+    "cn": "憎恨",
+    "example": "I see hate."
+  },
+  {
+    "index": 582,
+    "word": "food",
+    "kind": "scene",
+    "cn": "食物",
+    "example": "I see food."
+  },
+  {
+    "index": 583,
+    "word": "outside",
+    "kind": "scene",
+    "cn": "在户外",
+    "example": "I see outside."
+  },
+  {
+    "index": 584,
+    "word": "light",
+    "kind": "scene",
+    "cn": "电灯",
+    "example": "I see light."
+  },
+  {
+    "index": 585,
+    "word": "country",
+    "kind": "scene",
+    "cn": "国家",
+    "example": "I see country."
+  },
+  {
+    "index": 586,
+    "word": "clear",
+    "kind": "scene",
+    "cn": "清楚的",
+    "example": "I see clear."
+  },
+  {
+    "index": 587,
+    "word": "order",
+    "kind": "scene",
+    "cn": "命令",
+    "example": "I see order."
+  },
+  {
+    "index": 588,
+    "word": "fact",
+    "kind": "scene",
+    "cn": "事实",
+    "example": "I see fact."
+  },
+  {
+    "index": 589,
+    "word": "captain",
+    "kind": "scene",
+    "cn": "队长，首领",
+    "example": "I see captain."
+  },
+  {
+    "index": 590,
+    "word": "six",
+    "kind": "scene",
+    "cn": "六",
+    "example": "I see six."
+  },
+  {
+    "index": 591,
+    "word": "hot",
+    "kind": "scene",
+    "cn": "热的",
+    "example": "I see hot."
+  },
+  {
+    "index": 592,
+    "word": "funny",
+    "kind": "scene",
+    "cn": "滑稽的",
+    "example": "I see funny."
+  },
+  {
+    "index": 593,
+    "word": "alive",
+    "kind": "scene",
+    "cn": "活着的",
+    "example": "I see alive."
+  },
+  {
+    "index": 594,
+    "word": "pick",
+    "kind": "scene",
+    "cn": "摘",
+    "example": "I see pick."
+  },
+  {
+    "index": 595,
+    "word": "feeling",
+    "kind": "glyph",
+    "cn": "感觉，触觉",
+    "example": "I see feeling."
+  },
+  {
+    "index": 596,
+    "word": "living",
+    "kind": "scene",
+    "cn": "活的",
+    "example": "I see living."
+  },
+  {
+    "index": 597,
+    "word": "cause",
+    "kind": "glyph",
+    "cn": "原因",
+    "example": "I see cause."
+  },
+  {
+    "index": 598,
+    "word": "ahead",
+    "kind": "scene",
+    "cn": "向前",
+    "example": "I see ahead."
+  },
+  {
+    "index": 599,
+    "word": "lose",
+    "kind": "scene",
+    "cn": "失去， 损失",
+    "example": "I see lose."
+  },
+  {
+    "index": 600,
+    "word": "king",
+    "kind": "scene",
+    "cn": "国王",
+    "example": "I see king."
+  },
+  {
+    "index": 601,
+    "word": "plan",
+    "kind": "scene",
+    "cn": "计划",
+    "example": "I see plan."
+  },
+  {
+    "index": 602,
+    "word": "dinner",
+    "kind": "scene",
+    "cn": "正餐",
+    "example": "I see dinner."
+  },
+  {
+    "index": 603,
+    "word": "sort",
+    "kind": "scene",
+    "cn": "种类",
+    "example": "I see sort."
+  },
+  {
+    "index": 604,
+    "word": "running",
+    "kind": "scene",
+    "cn": "运转",
+    "example": "I see running."
+  },
+  {
+    "index": 605,
+    "word": "boss",
+    "kind": "scene",
+    "cn": "老板",
+    "example": "I see boss."
+  },
+  {
+    "index": 606,
+    "word": "alright",
+    "kind": "scene",
+    "cn": "好， 好吧",
+    "example": "I see alright."
+  },
+  {
+    "index": 607,
+    "word": "promise",
+    "kind": "scene",
+    "cn": "许诺，允诺",
+    "example": "I see promise."
+  },
+  {
+    "index": 608,
+    "word": "safe",
+    "kind": "scene",
+    "cn": "安全的",
+    "example": "I see safe."
+  },
+  {
+    "index": 609,
+    "word": "hour",
+    "kind": "scene",
+    "cn": "小时",
+    "example": "I see hour."
+  },
+  {
+    "index": 610,
+    "word": "anybody",
+    "kind": "glyph",
+    "cn": "任何人",
+    "example": "I see anybody."
+  },
+  {
+    "index": 611,
+    "word": "small",
+    "kind": "scene",
+    "cn": "小的",
+    "example": "I see small."
+  },
+  {
+    "index": 612,
+    "word": "perfect",
+    "kind": "scene",
+    "cn": "完美的",
+    "example": "I see perfect."
+  },
+  {
+    "index": 613,
+    "word": "special",
+    "kind": "scene",
+    "cn": "特殊的",
+    "example": "I see special."
+  },
+  {
+    "index": 614,
+    "word": "himself",
+    "kind": "scene",
+    "cn": "他自己",
+    "example": "I see himself."
+  },
+  {
+    "index": 615,
+    "word": "perhaps",
+    "kind": "scene",
+    "cn": "或许",
+    "example": "I see perhaps."
+  },
+  {
+    "index": 616,
+    "word": "serious",
+    "kind": "scene",
+    "cn": "严肃的，严重的",
+    "example": "I see serious."
+  },
+  {
+    "index": 617,
+    "word": "sick",
+    "kind": "scene",
+    "cn": "厌恶的",
+    "example": "I see sick."
+  },
+  {
+    "index": 618,
+    "word": "company",
+    "kind": "scene",
+    "cn": "公司",
+    "example": "I see company."
+  },
+  {
+    "index": 619,
+    "word": "scared",
+    "kind": "scene",
+    "cn": "惊恐的， 恐惧的",
+    "example": "I see scared."
+  },
+  {
+    "index": 620,
+    "word": "uncle",
+    "kind": "scene",
+    "cn": "叔叔",
+    "example": "I see uncle."
+  },
+  {
+    "index": 621,
+    "word": "poor",
+    "kind": "scene",
+    "cn": "贫穷的",
+    "example": "I see poor."
+  },
+  {
+    "index": 622,
+    "word": "past",
+    "kind": "scene",
+    "cn": "过去",
+    "example": "I see past."
+  },
+  {
+    "index": 623,
+    "word": "earth",
+    "kind": "scene",
+    "cn": "地球",
+    "example": "I see earth."
+  },
+  {
+    "index": 624,
+    "word": "possible",
+    "kind": "glyph",
+    "cn": "可能的",
+    "example": "I see possible."
+  },
+  {
+    "index": 625,
+    "word": "shoot",
+    "kind": "scene",
+    "cn": "发射， 射击",
+    "example": "I see shoot."
+  },
+  {
+    "index": 626,
+    "word": "touch",
+    "kind": "scene",
+    "cn": "接触",
+    "example": "I see touch."
+  },
+  {
+    "index": 627,
+    "word": "sound",
+    "kind": "scene",
+    "cn": "听起来好像",
+    "example": "I see sound."
+  },
+  {
+    "index": 628,
+    "word": "top",
+    "kind": "scene",
+    "cn": "顶部，顶端",
+    "example": "I see top."
+  },
+  {
+    "index": 629,
+    "word": "win",
+    "kind": "scene",
+    "cn": "获胜",
+    "example": "I see win."
+  },
+  {
+    "index": 630,
+    "word": "glad",
+    "kind": "scene",
+    "cn": "高兴的",
+    "example": "I see glad."
+  },
+  {
+    "index": 631,
+    "word": "control",
+    "kind": "scene",
+    "cn": "控制",
+    "example": "I see control."
+  },
+  {
+    "index": 632,
+    "word": "human",
+    "kind": "scene",
+    "cn": "人的",
+    "example": "I see human."
+  },
+  {
+    "index": 633,
+    "word": "drive",
+    "kind": "glyph",
+    "cn": "驱赶，驱使，迫使…去〔某处〕",
+    "example": "I see drive."
+  },
+  {
+    "index": 634,
+    "word": "luck",
+    "kind": "scene",
+    "cn": "运气",
+    "example": "I see luck."
+  },
+  {
+    "index": 635,
+    "word": "air",
+    "kind": "scene",
+    "cn": "空气，大气",
+    "example": "I see air."
+  },
+  {
+    "index": 636,
+    "word": "ten",
+    "kind": "scene",
+    "cn": "十",
+    "example": "I see ten."
+  },
+  {
+    "index": 637,
+    "word": "fast",
+    "kind": "scene",
+    "cn": "快的",
+    "example": "I see fast."
+  },
+  {
+    "index": 638,
+    "word": "cold",
+    "kind": "scene",
+    "cn": "冷的",
+    "example": "I see cold."
+  },
+  {
+    "index": 639,
+    "word": "seem",
+    "kind": "scene",
+    "cn": "似乎",
+    "example": "I see seem."
+  },
+  {
+    "index": 640,
+    "word": "hospital",
+    "kind": "scene",
+    "cn": "医院",
+    "example": "I see hospital."
+  },
+  {
+    "index": 641,
+    "word": "street",
+    "kind": "scene",
+    "cn": "大街",
+    "example": "I see street."
+  },
+  {
+    "index": 642,
+    "word": "hang",
+    "kind": "scene",
+    "cn": "悬挂， 吊",
+    "example": "I see hang."
+  },
+  {
+    "index": 643,
+    "word": "meeting",
+    "kind": "scene",
+    "cn": "会议",
+    "example": "I see meeting."
+  },
+  {
+    "index": 644,
+    "word": "till",
+    "kind": "scene",
+    "cn": "直到",
+    "example": "I see till."
+  },
+  {
+    "index": 645,
+    "word": "catch",
+    "kind": "scene",
+    "cn": "抓住， 接住",
+    "example": "I see catch."
+  },
+  {
+    "index": 646,
+    "word": "follow",
+    "kind": "scene",
+    "cn": "跟随",
+    "example": "I see follow."
+  },
+  {
+    "index": 647,
+    "word": "sense",
+    "kind": "glyph",
+    "cn": "感觉，功能",
+    "example": "I see sense."
+  },
+  {
+    "index": 648,
+    "word": "lie",
+    "kind": "scene",
+    "cn": "躺",
+    "example": "I see lie."
+  },
+  {
+    "index": 649,
+    "word": "evening",
+    "kind": "scene",
+    "cn": "晚上",
+    "example": "I see evening."
+  },
+  {
+    "index": 650,
+    "word": "master",
+    "kind": "scene",
+    "cn": "控制",
+    "example": "I see master."
+  },
+  {
+    "index": 651,
+    "word": "dream",
+    "kind": "scene",
+    "cn": "梦",
+    "example": "I see dream."
+  },
+  {
+    "index": 652,
+    "word": "million",
+    "kind": "scene",
+    "cn": "num. 百万",
+    "example": "I see million."
+  },
+  {
+    "index": 653,
+    "word": "voice",
+    "kind": "scene",
+    "cn": "声音",
+    "example": "I see voice."
+  },
+  {
+    "index": 654,
+    "word": "sweet",
+    "kind": "scene",
+    "cn": "甜的",
+    "example": "I see sweet."
+  },
+  {
+    "index": 655,
+    "word": "rather",
+    "kind": "scene",
+    "cn": "宁可，宁愿",
+    "example": "I see rather."
+  },
+  {
+    "index": 656,
+    "word": "sign",
+    "kind": "scene",
+    "cn": "签",
+    "example": "I see sign."
+  },
+  {
+    "index": 657,
+    "word": "lucky",
+    "kind": "scene",
+    "cn": "幸运的",
+    "example": "I see lucky."
+  },
+  {
+    "index": 658,
+    "word": "somewhere",
+    "kind": "glyph",
+    "cn": "在某处",
+    "example": "I see somewhere."
+  },
+  {
+    "index": 659,
+    "word": "quiet",
+    "kind": "scene",
+    "cn": "安静的",
+    "example": "I see quiet."
+  },
+  {
+    "index": 660,
+    "word": "less",
+    "kind": "glyph",
+    "cn": "更少地， 更小地",
+    "example": "I see less."
+  },
+  {
+    "index": 661,
+    "word": "pull",
+    "kind": "scene",
+    "cn": "拉",
+    "example": "I see pull."
+  },
+  {
+    "index": 662,
+    "word": "beat",
+    "kind": "scene",
+    "cn": "打， 击， 敲",
+    "example": "I see beat."
+  },
+  {
+    "index": 663,
+    "word": "careful",
+    "kind": "scene",
+    "cn": "仔细的，小心的",
+    "example": "I see careful."
+  },
+  {
+    "index": 664,
+    "word": "coffee",
+    "kind": "scene",
+    "cn": "咖啡",
+    "example": "I see coffee."
+  },
+  {
+    "index": 665,
+    "word": "return",
+    "kind": "scene",
+    "cn": "返回",
+    "example": "I see return."
+  },
+  {
+    "index": 666,
+    "word": "secret",
+    "kind": "scene",
+    "cn": "秘密",
+    "example": "I see secret."
+  },
+  {
+    "index": 667,
+    "word": "date",
+    "kind": "scene",
+    "cn": "日期",
+    "example": "I see date."
+  },
+  {
+    "index": 668,
+    "word": "fall",
+    "kind": "scene",
+    "cn": "落下",
+    "example": "I see fall."
+  },
+  {
+    "index": 669,
+    "word": "fault",
+    "kind": "scene",
+    "cn": "故障",
+    "example": "I see fault."
+  },
+  {
+    "index": 670,
+    "word": "straight",
+    "kind": "scene",
+    "cn": "笔直的",
+    "example": "I see straight."
+  },
+  {
+    "index": 671,
+    "word": "song",
+    "kind": "scene",
+    "cn": "歌曲",
+    "example": "I see song."
+  },
+  {
+    "index": 672,
+    "word": "future",
+    "kind": "scene",
+    "cn": "未来",
+    "example": "I see future."
+  },
+  {
+    "index": 673,
+    "word": "road",
+    "kind": "scene",
+    "cn": "公路，马路",
+    "example": "I see road."
+  },
+  {
+    "index": 674,
+    "word": "calm",
+    "kind": "scene",
+    "cn": "镇静的，镇定的",
+    "example": "I see calm."
+  },
+  {
+    "index": 675,
+    "word": "wonderful",
+    "kind": "scene",
+    "cn": "极好的",
+    "example": "I see wonderful."
+  },
+  {
+    "index": 676,
+    "word": "mad",
+    "kind": "scene",
+    "cn": "疯狂的",
+    "example": "I see mad."
+  },
+  {
+    "index": 677,
+    "word": "drop",
+    "kind": "scene",
+    "cn": "滴",
+    "example": "I see drop."
+  },
+  {
+    "index": 678,
+    "word": "learn",
+    "kind": "scene",
+    "cn": "学习",
+    "example": "I see learn."
+  },
+  {
+    "index": 679,
+    "word": "step",
+    "kind": "scene",
+    "cn": "步，脚步",
+    "example": "I see step."
+  },
+  {
+    "index": 680,
+    "word": "early",
+    "kind": "scene",
+    "cn": "早到的",
+    "example": "I see early."
+  },
+  {
+    "index": 681,
+    "word": "explain",
+    "kind": "scene",
+    "cn": "说明",
+    "example": "I see explain."
+  },
+  {
+    "index": 682,
+    "word": "clean",
+    "kind": "scene",
+    "cn": "打扫",
+    "example": "I see clean."
+  },
+  {
+    "index": 683,
+    "word": "piece",
+    "kind": "scene",
+    "cn": "块",
+    "example": "I see piece."
+  },
+  {
+    "index": 684,
+    "word": "yesterday",
+    "kind": "scene",
+    "cn": "昨天",
+    "example": "I see yesterday."
+  },
+  {
+    "index": 685,
+    "word": "throw",
+    "kind": "scene",
+    "cn": "投， 扔， 抛",
+    "example": "I see throw."
+  },
+  {
+    "index": 686,
+    "word": "picture",
+    "kind": "scene",
+    "cn": "图画",
+    "example": "I see picture."
+  },
+  {
+    "index": 687,
+    "word": "land",
+    "kind": "scene",
+    "cn": "国土",
+    "example": "I see land."
+  },
+  {
+    "index": 688,
+    "word": "wonder",
+    "kind": "scene",
+    "cn": "惊奇",
+    "example": "I see wonder."
+  },
+  {
+    "index": 689,
+    "word": "worth",
+    "kind": "scene",
+    "cn": "值…的",
+    "example": "I see worth."
+  },
+  {
+    "index": 690,
+    "word": "president",
+    "kind": "scene",
+    "cn": "总统",
+    "example": "I see president."
+  },
+  {
+    "index": 691,
+    "word": "quick",
+    "kind": "scene",
+    "cn": "核心",
+    "example": "I see quick."
+  },
+  {
+    "index": 692,
+    "word": "figure",
+    "kind": "scene",
+    "cn": "数字",
+    "example": "I see figure."
+  },
+  {
+    "index": 693,
+    "word": "state",
+    "kind": "scene",
+    "cn": "国家",
+    "example": "I see state."
+  },
+  {
+    "index": 694,
+    "word": "strong",
+    "kind": "scene",
+    "cn": "强壮的",
+    "example": "I see strong."
+  },
+  {
+    "index": 695,
+    "word": "none",
+    "kind": "scene",
+    "cn": "没有人",
+    "example": "I see none."
+  },
+  {
+    "index": 696,
+    "word": "amazing",
+    "kind": "scene",
+    "cn": "令人惊奇的",
+    "example": "I see amazing."
+  },
+  {
+    "index": 697,
+    "word": "works",
+    "kind": "scene",
+    "cn": "作品",
+    "example": "I see works."
+  },
+  {
+    "index": 698,
+    "word": "act",
+    "kind": "scene",
+    "cn": "扮演",
+    "example": "I see act."
+  },
+  {
+    "index": 699,
+    "word": "law",
+    "kind": "scene",
+    "cn": "法律",
+    "example": "I see law."
+  },
+  {
+    "index": 700,
+    "word": "worried",
+    "kind": "scene",
+    "cn": "担心的",
+    "example": "I see worried."
+  },
+  {
+    "index": 701,
+    "word": "report",
+    "kind": "scene",
+    "cn": "报告",
+    "example": "I see report."
+  },
+  {
+    "index": 702,
+    "word": "choice",
+    "kind": "scene",
+    "cn": "选择",
+    "example": "I see choice."
+  },
+  {
+    "index": 703,
+    "word": "chief",
+    "kind": "scene",
+    "cn": "首领",
+    "example": "I see chief."
+  },
+  {
+    "index": 704,
+    "word": "wedding",
+    "kind": "scene",
+    "cn": "婚礼，婚宴",
+    "example": "I see wedding."
+  },
+  {
+    "index": 705,
+    "word": "strange",
+    "kind": "scene",
+    "cn": "奇怪的",
+    "example": "I see strange."
+  },
+  {
+    "index": 706,
+    "word": "general",
+    "kind": "scene",
+    "cn": "一般的，普通的",
+    "example": "I see general."
+  },
+  {
+    "index": 707,
+    "word": "pain",
+    "kind": "scene",
+    "cn": "使痛苦",
+    "example": "I see pain."
+  },
+  {
+    "index": 708,
+    "word": "pass",
+    "kind": "scene",
+    "cn": "给",
+    "example": "I see pass."
+  },
+  {
+    "index": 709,
+    "word": "tired",
+    "kind": "scene",
+    "cn": "疲倦的",
+    "example": "I see tired."
+  },
+  {
+    "index": 710,
+    "word": "class",
+    "kind": "scene",
+    "cn": "班级",
+    "example": "I see class."
+  },
+  {
+    "index": 711,
+    "word": "officer",
+    "kind": "scene",
+    "cn": "军官，警官",
+    "example": "I see officer."
+  },
+  {
+    "index": 712,
+    "word": "worse",
+    "kind": "glyph",
+    "cn": "更坏的",
+    "example": "I see worse."
+  },
+  {
+    "index": 713,
+    "word": "busy",
+    "kind": "scene",
+    "cn": "忙的",
+    "example": "I see busy."
+  },
+  {
+    "index": 714,
+    "word": "mistake",
+    "kind": "scene",
+    "cn": "〔行为、看法、言辞等上的〕错误",
+    "example": "I see mistake."
+  },
+  {
+    "index": 715,
+    "word": "kiss",
+    "kind": "scene",
+    "cn": "吻",
+    "example": "I see kiss."
+  },
+  {
+    "index": 716,
+    "word": "court",
+    "kind": "scene",
+    "cn": "献殷勤",
+    "example": "I see court."
+  },
+  {
+    "index": 717,
+    "word": "building",
+    "kind": "scene",
+    "cn": "建筑",
+    "example": "I see building."
+  },
+  {
+    "index": 718,
+    "word": "finish",
+    "kind": "scene",
+    "cn": "完成",
+    "example": "I see finish."
+  },
+  {
+    "index": 719,
+    "word": "during",
+    "kind": "scene",
+    "cn": "在……期间",
+    "example": "I see during."
+  },
+  {
+    "index": 720,
+    "word": "age",
+    "kind": "scene",
+    "cn": "年龄",
+    "example": "I see age."
+  },
+  {
+    "index": 721,
+    "word": "ship",
+    "kind": "scene",
+    "cn": "船",
+    "example": "I see ship."
+  },
+  {
+    "index": 722,
+    "word": "marry",
+    "kind": "scene",
+    "cn": "嫁",
+    "example": "I see marry."
+  },
+  {
+    "index": 723,
+    "word": "sell",
+    "kind": "scene",
+    "cn": "卖， 出售",
+    "example": "I see sell."
+  },
+  {
+    "index": 724,
+    "word": "dark",
+    "kind": "scene",
+    "cn": "黑暗的，深色的",
+    "example": "I see dark."
+  },
+  {
+    "index": 725,
+    "word": "system",
+    "kind": "scene",
+    "cn": "制度，体制",
+    "example": "I see system."
+  },
+  {
+    "index": 726,
+    "word": "suppose",
+    "kind": "scene",
+    "cn": "假设",
+    "example": "I see suppose."
+  },
+  {
+    "index": 727,
+    "word": "evidence",
+    "kind": "scene",
+    "cn": "证据，证明",
+    "example": "I see evidence."
+  },
+  {
+    "index": 728,
+    "word": "movie",
+    "kind": "scene",
+    "cn": "电影",
+    "example": "I see movie."
+  },
+  {
+    "index": 729,
+    "word": "ride",
+    "kind": "scene",
+    "cn": "骑",
+    "example": "I see ride."
+  },
+  {
+    "index": 730,
+    "word": "totally",
+    "kind": "scene",
+    "cn": "完全地",
+    "example": "I see totally."
+  },
+  {
+    "index": 731,
+    "word": "birthday",
+    "kind": "scene",
+    "cn": "生日，诞辰",
+    "example": "I see birthday."
+  },
+  {
+    "index": 732,
+    "word": "tv",
+    "kind": "glyph",
+    "cn": "电视",
+    "example": "I see tv."
+  },
+  {
+    "index": 733,
+    "word": "forgive",
+    "kind": "scene",
+    "cn": "原谅",
+    "example": "I see forgive."
+  },
+  {
+    "index": 734,
+    "word": "born",
+    "kind": "scene",
+    "cn": "出世",
+    "example": "I see born."
+  },
+  {
+    "index": 735,
+    "word": "imagine",
+    "kind": "scene",
+    "cn": "想像",
+    "example": "I see imagine."
+  },
+  {
+    "index": 736,
+    "word": "information",
+    "kind": "scene",
+    "cn": "信息，资料",
+    "example": "I see information."
+  },
+  {
+    "index": 737,
+    "word": "instead",
+    "kind": "scene",
+    "cn": "代替",
+    "example": "I see instead."
+  },
+  {
+    "index": 738,
+    "word": "security",
+    "kind": "scene",
+    "cn": "安全",
+    "example": "I see security."
+  },
+  {
+    "index": 739,
+    "word": "certainly",
+    "kind": "scene",
+    "cn": "当然",
+    "example": "I see certainly."
+  },
+  {
+    "index": 740,
+    "word": "film",
+    "kind": "scene",
+    "cn": "电影",
+    "example": "I see film."
+  },
+  {
+    "index": 741,
+    "word": "month",
+    "kind": "scene",
+    "cn": "月，一个月的时间",
+    "example": "I see month."
+  },
+  {
+    "index": 742,
+    "word": "unless",
+    "kind": "glyph",
+    "cn": "除非，如果不",
+    "example": "I see unless."
+  },
+  {
+    "index": 743,
+    "word": "train",
+    "kind": "scene",
+    "cn": "火车",
+    "example": "I see train."
+  },
+  {
+    "index": 744,
+    "word": "seven",
+    "kind": "scene",
+    "cn": "七",
+    "example": "I see seven."
+  },
+  {
+    "index": 745,
+    "word": "wear",
+    "kind": "scene",
+    "cn": "戴",
+    "example": "I see wear."
+  },
+  {
+    "index": 746,
+    "word": "clothes",
+    "kind": "scene",
+    "cn": "服装",
+    "example": "I see clothes."
+  },
+  {
+    "index": 747,
+    "word": "hotel",
+    "kind": "scene",
+    "cn": "旅馆",
+    "example": "I see hotel."
+  },
+  {
+    "index": 748,
+    "word": "christmas",
+    "kind": "scene",
+    "cn": "圣诞节",
+    "example": "I see christmas."
+  },
+  {
+    "index": 749,
+    "word": "round",
+    "kind": "scene",
+    "cn": "圆",
+    "example": "I see round."
+  },
+  {
+    "index": 750,
+    "word": "expect",
+    "kind": "scene",
+    "cn": "期望",
+    "example": "I see expect."
+  },
+  {
+    "index": 751,
+    "word": "terrible",
+    "kind": "scene",
+    "cn": "可怕的",
+    "example": "I see terrible."
+  },
+  {
+    "index": 752,
+    "word": "bag",
+    "kind": "scene",
+    "cn": "包",
+    "example": "I see bag."
+  },
+  {
+    "index": 753,
+    "word": "history",
+    "kind": "scene",
+    "cn": "历史，历史学",
+    "example": "I see history."
+  },
+  {
+    "index": 754,
+    "word": "near",
+    "kind": "scene",
+    "cn": "距离近",
+    "example": "I see near."
+  },
+  {
+    "index": 755,
+    "word": "station",
+    "kind": "scene",
+    "cn": "车站",
+    "example": "I see station."
+  },
+  {
+    "index": 756,
+    "word": "forever",
+    "kind": "scene",
+    "cn": "永远",
+    "example": "I see forever."
+  },
+  {
+    "index": 757,
+    "word": "except",
+    "kind": "scene",
+    "cn": "不计",
+    "example": "I see except."
+  },
+  {
+    "index": 758,
+    "word": "message",
+    "kind": "scene",
+    "cn": "消息",
+    "example": "I see message."
+  },
+  {
+    "index": 759,
+    "word": "entire",
+    "kind": "scene",
+    "cn": "全部的，整个的",
+    "example": "I see entire."
+  },
+  {
+    "index": 760,
+    "word": "across",
+    "kind": "scene",
+    "cn": "穿过",
+    "example": "I see across."
+  },
+  {
+    "index": 761,
+    "word": "rock",
+    "kind": "scene",
+    "cn": "岩石",
+    "example": "I see rock."
+  },
+  {
+    "index": 762,
+    "word": "lovely",
+    "kind": "scene",
+    "cn": "可爱的",
+    "example": "I see lovely."
+  },
+  {
+    "index": 763,
+    "word": "handle",
+    "kind": "scene",
+    "cn": "把手",
+    "example": "I see handle."
+  },
+  {
+    "index": 764,
+    "word": "middle",
+    "kind": "scene",
+    "cn": "中间的，中部的",
+    "example": "I see middle."
+  },
+  {
+    "index": 765,
+    "word": "protect",
+    "kind": "scene",
+    "cn": "保护，防卫",
+    "example": "I see protect."
+  },
+  {
+    "index": 766,
+    "word": "floor",
+    "kind": "scene",
+    "cn": "地板",
+    "example": "I see floor."
+  },
+  {
+    "index": 767,
+    "word": "swear",
+    "kind": "scene",
+    "cn": "发誓",
+    "example": "I see swear."
+  },
+  {
+    "index": 768,
+    "word": "spend",
+    "kind": "scene",
+    "cn": "花费， 用",
+    "example": "I see spend."
+  },
+  {
+    "index": 769,
+    "word": "situation",
+    "kind": "scene",
+    "cn": "情况",
+    "example": "I see situation."
+  },
+  {
+    "index": 770,
+    "word": "ring",
+    "kind": "scene",
+    "cn": "戒指",
+    "example": "I see ring."
+  },
+  {
+    "index": 771,
+    "word": "anywhere",
+    "kind": "glyph",
+    "cn": "在任何地方",
+    "example": "I see anywhere."
+  },
+  {
+    "index": 772,
+    "word": "dangerous",
+    "kind": "scene",
+    "cn": "危险的",
+    "example": "I see dangerous."
+  },
+  {
+    "index": 773,
+    "word": "bill",
+    "kind": "scene",
+    "cn": "法案",
+    "example": "I see bill."
+  },
+  {
+    "index": 774,
+    "word": "lead",
+    "kind": "scene",
+    "cn": "领导",
+    "example": "I see lead."
+  },
+  {
+    "index": 775,
+    "word": "fair",
+    "kind": "scene",
+    "cn": "公平的",
+    "example": "I see fair."
+  },
+  {
+    "index": 776,
+    "word": "letter",
+    "kind": "scene",
+    "cn": "信",
+    "example": "I see letter."
+  },
+  {
+    "index": 777,
+    "word": "fool",
+    "kind": "scene",
+    "cn": "蠢人",
+    "example": "I see fool."
+  },
+  {
+    "index": 778,
+    "word": "attention",
+    "kind": "scene",
+    "cn": "注意",
+    "example": "I see attention."
+  },
+  {
+    "index": 779,
+    "word": "club",
+    "kind": "scene",
+    "cn": "俱乐部",
+    "example": "I see club."
+  },
+  {
+    "index": 780,
+    "word": "simple",
+    "kind": "scene",
+    "cn": "简单的",
+    "example": "I see simple."
+  },
+  {
+    "index": 781,
+    "word": "interesting",
+    "kind": "scene",
+    "cn": "有趣的",
+    "example": "I see interesting."
+  },
+  {
+    "index": 782,
+    "word": "space",
+    "kind": "glyph",
+    "cn": "太空",
+    "example": "I see space."
+  },
+  {
+    "index": 783,
+    "word": "test",
+    "kind": "scene",
+    "cn": "试验",
+    "example": "I see test."
+  },
+  {
+    "index": 784,
+    "word": "box",
+    "kind": "scene",
+    "cn": "盒",
+    "example": "I see box."
+  },
+  {
+    "index": 785,
+    "word": "group",
+    "kind": "scene",
+    "cn": "组",
+    "example": "I see group."
+  },
+  {
+    "index": 786,
+    "word": "single",
+    "kind": "scene",
+    "cn": "单一的",
+    "example": "I see single."
+  },
+  {
+    "index": 787,
+    "word": "marriage",
+    "kind": "scene",
+    "cn": "结婚",
+    "example": "I see marriage."
+  },
+  {
+    "index": 788,
+    "word": "join",
+    "kind": "scene",
+    "cn": "加入",
+    "example": "I see join."
+  },
+  {
+    "index": 789,
+    "word": "fear",
+    "kind": "scene",
+    "cn": "害怕",
+    "example": "I see fear."
+  },
+  {
+    "index": 790,
+    "word": "peace",
+    "kind": "scene",
+    "cn": "和平",
+    "example": "I see peace."
+  },
+  {
+    "index": 791,
+    "word": "force",
+    "kind": "scene",
+    "cn": "力量",
+    "example": "I see force."
+  },
+  {
+    "index": 792,
+    "word": "short",
+    "kind": "scene",
+    "cn": "矮的",
+    "example": "I see short."
+  },
+  {
+    "index": 793,
+    "word": "normal",
+    "kind": "scene",
+    "cn": "正常的",
+    "example": "I see normal."
+  },
+  {
+    "index": 794,
+    "word": "present",
+    "kind": "scene",
+    "cn": "提出",
+    "example": "I see present."
+  },
+  {
+    "index": 795,
+    "word": "enjoy",
+    "kind": "scene",
+    "cn": "享受⋯⋯的乐趣",
+    "example": "I see enjoy."
+  },
+  {
+    "index": 796,
+    "word": "ground",
+    "kind": "scene",
+    "cn": "地面",
+    "example": "I see ground."
+  },
+  {
+    "index": 797,
+    "word": "american",
+    "kind": "scene",
+    "cn": "美国的",
+    "example": "I see american."
+  },
+  {
+    "index": 798,
+    "word": "count",
+    "kind": "scene",
+    "cn": "数数",
+    "example": "I see count."
+  },
+  {
+    "index": 799,
+    "word": "area",
+    "kind": "scene",
+    "cn": "区域，地区",
+    "example": "I see area."
+  },
+  {
+    "index": 800,
+    "word": "charge",
+    "kind": "scene",
+    "cn": "费用",
+    "example": "I see charge."
+  },
+  {
+    "index": 801,
+    "word": "honor",
+    "kind": "scene",
+    "cn": "尊敬",
+    "example": "I see honor."
+  },
+  {
+    "index": 802,
+    "word": "lunch",
+    "kind": "scene",
+    "cn": "午饭",
+    "example": "I see lunch."
+  },
+  {
+    "index": 803,
+    "word": "radio",
+    "kind": "scene",
+    "cn": "收音机",
+    "example": "I see radio."
+  },
+  {
+    "index": 804,
+    "word": "ball",
+    "kind": "scene",
+    "cn": "球",
+    "example": "I see ball."
+  },
+  {
+    "index": 805,
+    "word": "surprise",
+    "kind": "scene",
+    "cn": "惊奇，诧异",
+    "example": "I see surprise."
+  },
+  {
+    "index": 806,
+    "word": "key",
+    "kind": "scene",
+    "cn": "钥匙",
+    "example": "I see key."
+  },
+  {
+    "index": 807,
+    "word": "boat",
+    "kind": "scene",
+    "cn": "小船",
+    "example": "I see boat."
+  },
+  {
+    "index": 808,
+    "word": "gold",
+    "kind": "scene",
+    "cn": "金，黄金",
+    "example": "I see gold."
+  },
+  {
+    "index": 809,
+    "word": "bar",
+    "kind": "scene",
+    "cn": "条，棒",
+    "example": "I see bar."
+  },
+  {
+    "index": 810,
+    "word": "mark",
+    "kind": "scene",
+    "cn": "标志",
+    "example": "I see mark."
+  },
+  {
+    "index": 811,
+    "word": "accident",
+    "kind": "scene",
+    "cn": "事故",
+    "example": "I see accident."
+  },
+  {
+    "index": 812,
+    "word": "government",
+    "kind": "scene",
+    "cn": "政府",
+    "example": "I see government."
+  },
+  {
+    "index": 813,
+    "word": "eight",
+    "kind": "scene",
+    "cn": "八",
+    "example": "I see eight."
+  },
+  {
+    "index": 814,
+    "word": "cover",
+    "kind": "scene",
+    "cn": "包括",
+    "example": "I see cover."
+  },
+  {
+    "index": 815,
+    "word": "certain",
+    "kind": "glyph",
+    "cn": "某一",
+    "example": "I see certain."
+  },
+  {
+    "index": 816,
+    "word": "deep",
+    "kind": "scene",
+    "cn": "深的",
+    "example": "I see deep."
+  },
+  {
+    "index": 817,
+    "word": "agree",
+    "kind": "scene",
+    "cn": "同意，赞成",
+    "example": "I see agree."
+  },
+  {
+    "index": 818,
+    "word": "detective",
+    "kind": "scene",
+    "cn": "侦探的",
+    "example": "I see detective."
+  },
+  {
+    "index": 819,
+    "word": "major",
+    "kind": "scene",
+    "cn": "较大的",
+    "example": "I see major."
+  },
+  {
+    "index": 820,
+    "word": "stick",
+    "kind": "scene",
+    "cn": "粘，贴",
+    "example": "I see stick."
+  },
+  {
+    "index": 821,
+    "word": "offer",
+    "kind": "scene",
+    "cn": "提供",
+    "example": "I see offer."
+  },
+  {
+    "index": 822,
+    "word": "difficult",
+    "kind": "scene",
+    "cn": "困难的",
+    "example": "I see difficult."
+  },
+  {
+    "index": 823,
+    "word": "smart",
+    "kind": "scene",
+    "cn": "聪明的",
+    "example": "I see smart."
+  },
+  {
+    "index": 824,
+    "word": "personal",
+    "kind": "scene",
+    "cn": "个人的",
+    "example": "I see personal."
+  },
+  {
+    "index": 825,
+    "word": "record",
+    "kind": "scene",
+    "cn": "记录，记载",
+    "example": "I see record."
+  },
+  {
+    "index": 826,
+    "word": "hide",
+    "kind": "scene",
+    "cn": "把…藏起来，隐藏",
+    "example": "I see hide."
+  },
+  {
+    "index": 827,
+    "word": "whether",
+    "kind": "glyph",
+    "cn": "是否",
+    "example": "I see whether."
+  },
+  {
+    "index": 828,
+    "word": "bank",
+    "kind": "scene",
+    "cn": "银行",
+    "example": "I see bank."
+  },
+  {
+    "index": 829,
+    "word": "trip",
+    "kind": "scene",
+    "cn": "旅行",
+    "example": "I see trip."
+  },
+  {
+    "index": 830,
+    "word": "relax",
+    "kind": "scene",
+    "cn": "放松，休息",
+    "example": "I see relax."
+  },
+  {
+    "index": 831,
+    "word": "america",
+    "kind": "scene",
+    "cn": "美洲",
+    "example": "I see america."
+  },
+  {
+    "index": 832,
+    "word": "public",
+    "kind": "scene",
+    "cn": "公众的",
+    "example": "I see public."
+  },
+  {
+    "index": 833,
+    "word": "list",
+    "kind": "scene",
+    "cn": "列表",
+    "example": "I see list."
+  },
+  {
+    "index": 834,
+    "word": "afternoon",
+    "kind": "scene",
+    "cn": "午后，下午",
+    "example": "I see afternoon."
+  },
+  {
+    "index": 835,
+    "word": "brain",
+    "kind": "scene",
+    "cn": "头脑，智力",
+    "example": "I see brain."
+  },
+  {
+    "index": 836,
+    "word": "fix",
+    "kind": "scene",
+    "cn": "使固定",
+    "example": "I see fix."
+  },
+  {
+    "index": 837,
+    "word": "proud",
+    "kind": "scene",
+    "cn": "自豪的",
+    "example": "I see proud."
+  },
+  {
+    "index": 838,
+    "word": "tea",
+    "kind": "scene",
+    "cn": "茶",
+    "example": "I see tea."
+  },
+  {
+    "index": 839,
+    "word": "service",
+    "kind": "scene",
+    "cn": "服务，服侍",
+    "example": "I see service."
+  },
+  {
+    "index": 840,
+    "word": "forward",
+    "kind": "scene",
+    "cn": "向前的",
+    "example": "I see forward."
+  },
+  {
+    "index": 841,
+    "word": "angry",
+    "kind": "scene",
+    "cn": "生气的",
+    "example": "I see angry."
+  },
+  {
+    "index": 842,
+    "word": "park",
+    "kind": "scene",
+    "cn": "公园",
+    "example": "I see park."
+  },
+  {
+    "index": 843,
+    "word": "soul",
+    "kind": "scene",
+    "cn": "灵魂",
+    "example": "I see soul."
+  },
+  {
+    "index": 844,
+    "word": "rich",
+    "kind": "scene",
+    "cn": "富有的",
+    "example": "I see rich."
+  },
+  {
+    "index": 845,
+    "word": "agent",
+    "kind": "scene",
+    "cn": "代理人， 代理商， 经纪人",
+    "example": "I see agent."
+  },
+  {
+    "index": 846,
+    "word": "blow",
+    "kind": "scene",
+    "cn": "〔风〕吹，刮",
+    "example": "I see blow."
+  },
+  {
+    "index": 847,
+    "word": "dress",
+    "kind": "scene",
+    "cn": "连衣裙",
+    "example": "I see dress."
+  },
+  {
+    "index": 848,
+    "word": "scene",
+    "kind": "scene",
+    "cn": "一场， 一个镜头， 一节",
+    "example": "I see scene."
+  },
+  {
+    "index": 849,
+    "word": "mm",
+    "kind": "glyph",
+    "cn": "缅甸的域名",
+    "example": "I see mm."
+  },
+  {
+    "index": 850,
+    "word": "respect",
+    "kind": "scene",
+    "cn": "尊敬，尊重",
+    "example": "I see respect."
+  },
+  {
+    "index": 851,
+    "word": "ice",
+    "kind": "scene",
+    "cn": "冰",
+    "example": "I see ice."
+  },
+  {
+    "index": 852,
+    "word": "mess",
+    "kind": "scene",
+    "cn": "凌乱的状态， 脏乱的状态",
+    "example": "I see mess."
+  },
+  {
+    "index": 853,
+    "word": "tough",
+    "kind": "scene",
+    "cn": "艰苦的，困难的",
+    "example": "I see tough."
+  },
+  {
+    "index": 854,
+    "word": "church",
+    "kind": "scene",
+    "cn": "教堂",
+    "example": "I see church."
+  },
+  {
+    "index": 855,
+    "word": "sad",
+    "kind": "scene",
+    "cn": "难过的",
+    "example": "I see sad."
+  },
+  {
+    "index": 856,
+    "word": "cell",
+    "kind": "scene",
+    "cn": "细胞",
+    "example": "I see cell."
+  },
+  {
+    "index": 857,
+    "word": "drunk",
+    "kind": "scene",
+    "cn": "喝酒",
+    "example": "I see drunk."
+  },
+  {
+    "index": 858,
+    "word": "share",
+    "kind": "scene",
+    "cn": "分享",
+    "example": "I see share."
+  },
+  {
+    "index": 859,
+    "word": "camera",
+    "kind": "scene",
+    "cn": "照相机",
+    "example": "I see camera."
+  },
+  {
+    "index": 860,
+    "word": "within",
+    "kind": "scene",
+    "cn": "在……之内",
+    "example": "I see within."
+  },
+  {
+    "index": 861,
+    "word": "card",
+    "kind": "scene",
+    "cn": "卡片",
+    "example": "I see card."
+  },
+  {
+    "index": 862,
+    "word": "fly",
+    "kind": "scene",
+    "cn": "放",
+    "example": "I see fly."
+  },
+  {
+    "index": 863,
+    "word": "girlfriend",
+    "kind": "scene",
+    "cn": "女朋友",
+    "example": "I see girlfriend."
+  },
+  {
+    "index": 864,
+    "word": "laugh",
+    "kind": "scene",
+    "cn": "笑",
+    "example": "I see laugh."
+  },
+  {
+    "index": 865,
+    "word": "smell",
+    "kind": "scene",
+    "cn": "气味",
+    "example": "I see smell."
+  },
+  {
+    "index": 866,
+    "word": "broken",
+    "kind": "scene",
+    "cn": "破损的",
+    "example": "I see broken."
+  },
+  {
+    "index": 867,
+    "word": "honest",
+    "kind": "scene",
+    "cn": "诚实的，实在的",
+    "example": "I see honest."
+  },
+  {
+    "index": 868,
+    "word": "often",
+    "kind": "scene",
+    "cn": "时常",
+    "example": "I see often."
+  },
+  {
+    "index": 869,
+    "word": "third",
+    "kind": "scene",
+    "cn": "第三",
+    "example": "I see third."
+  },
+  {
+    "index": 870,
+    "word": "english",
+    "kind": "scene",
+    "cn": "英国人的",
+    "example": "I see english."
+  },
+  {
+    "index": 871,
+    "word": "visit",
+    "kind": "scene",
+    "cn": "拜访",
+    "example": "I see visit."
+  },
+  {
+    "index": 872,
+    "word": "judge",
+    "kind": "scene",
+    "cn": "判断",
+    "example": "I see judge."
+  },
+  {
+    "index": 873,
+    "word": "hungry",
+    "kind": "scene",
+    "cn": "饥饿的",
+    "example": "I see hungry."
+  },
+  {
+    "index": 874,
+    "word": "dare",
+    "kind": "scene",
+    "cn": "挑战",
+    "example": "I see dare."
+  },
+  {
+    "index": 875,
+    "word": "relationship",
+    "kind": "scene",
+    "cn": "关系",
+    "example": "I see relationship."
+  },
+  {
+    "index": 876,
+    "word": "prove",
+    "kind": "scene",
+    "cn": "证明",
+    "example": "I see prove."
+  },
+  {
+    "index": 877,
+    "word": "private",
+    "kind": "scene",
+    "cn": "私人的",
+    "example": "I see private."
+  },
+  {
+    "index": 878,
+    "word": "wall",
+    "kind": "scene",
+    "cn": "墙壁",
+    "example": "I see wall."
+  },
+  {
+    "index": 879,
+    "word": "seat",
+    "kind": "scene",
+    "cn": "座位",
+    "example": "I see seat."
+  },
+  {
+    "index": 880,
+    "word": "position",
+    "kind": "scene",
+    "cn": "位置，方位",
+    "example": "I see position."
+  },
+  {
+    "index": 881,
+    "word": "realize",
+    "kind": "scene",
+    "cn": "认识到",
+    "example": "I see realize."
+  },
+  {
+    "index": 882,
+    "word": "especially",
+    "kind": "scene",
+    "cn": "特别",
+    "example": "I see especially."
+  },
+  {
+    "index": 883,
+    "word": "machine",
+    "kind": "scene",
+    "cn": "机械，机器",
+    "example": "I see machine."
+  },
+  {
+    "index": 884,
+    "word": "art",
+    "kind": "scene",
+    "cn": "艺术",
+    "example": "I see art."
+  },
+  {
+    "index": 885,
+    "word": "pleasure",
+    "kind": "scene",
+    "cn": "快乐",
+    "example": "I see pleasure."
+  },
+  {
+    "index": 886,
+    "word": "college",
+    "kind": "scene",
+    "cn": "大学",
+    "example": "I see college."
+  },
+  {
+    "index": 887,
+    "word": "french",
+    "kind": "scene",
+    "cn": "法国人",
+    "example": "I see french."
+  },
+  {
+    "index": 888,
+    "word": "cry",
+    "kind": "scene",
+    "cn": "叫喊",
+    "example": "I see cry."
+  },
+  {
+    "index": 889,
+    "word": "impossible",
+    "kind": "glyph",
+    "cn": "不可能的， 办不到的",
+    "example": "I see impossible."
+  },
+  {
+    "index": 890,
+    "word": "neither",
+    "kind": "glyph",
+    "cn": "也不",
+    "example": "I see neither."
+  },
+  {
+    "index": 891,
+    "word": "accept",
+    "kind": "scene",
+    "cn": "接受",
+    "example": "I see accept."
+  },
+  {
+    "index": 892,
+    "word": "besides",
+    "kind": "scene",
+    "cn": "此外",
+    "example": "I see besides."
+  },
+  {
+    "index": 893,
+    "word": "queen",
+    "kind": "scene",
+    "cn": "女王，王后",
+    "example": "I see queen."
+  },
+  {
+    "index": 894,
+    "word": "carry",
+    "kind": "scene",
+    "cn": "拿，扛",
+    "example": "I see carry."
+  },
+  {
+    "index": 895,
+    "word": "teach",
+    "kind": "scene",
+    "cn": "教",
+    "example": "I see teach."
+  },
+  {
+    "index": 896,
+    "word": "apartment",
+    "kind": "scene",
+    "cn": "公寓",
+    "example": "I see apartment."
+  },
+  {
+    "index": 897,
+    "word": "upset",
+    "kind": "scene",
+    "cn": "心烦的， 苦恼的",
+    "example": "I see upset."
+  },
+  {
+    "index": 898,
+    "word": "cute",
+    "kind": "scene",
+    "cn": "可爱的",
+    "example": "I see cute."
+  },
+  {
+    "index": 899,
+    "word": "professor",
+    "kind": "scene",
+    "cn": "教授",
+    "example": "I see professor."
+  },
+  {
+    "index": 900,
+    "word": "joke",
+    "kind": "scene",
+    "cn": "玩笑，笑话",
+    "example": "I see joke."
+  },
+  {
+    "index": 901,
+    "word": "huge",
+    "kind": "scene",
+    "cn": "巨大的",
+    "example": "I see huge."
+  },
+  {
+    "index": 902,
+    "word": "holy",
+    "kind": "scene",
+    "cn": "圣洁的，神圣的",
+    "example": "I see holy."
+  },
+  {
+    "index": 903,
+    "word": "store",
+    "kind": "scene",
+    "cn": "商店",
+    "example": "I see store."
+  },
+  {
+    "index": 904,
+    "word": "lawyer",
+    "kind": "scene",
+    "cn": "律师",
+    "example": "I see lawyer."
+  },
+  {
+    "index": 905,
+    "word": "doubt",
+    "kind": "scene",
+    "cn": "怀疑",
+    "example": "I see doubt."
+  },
+  {
+    "index": 906,
+    "word": "continue",
+    "kind": "scene",
+    "cn": "继续，延续",
+    "example": "I see continue."
+  },
+  {
+    "index": 907,
+    "word": "appreciate",
+    "kind": "scene",
+    "cn": "欣赏",
+    "example": "I see appreciate."
+  },
+  {
+    "index": 908,
+    "word": "shop",
+    "kind": "scene",
+    "cn": "购物",
+    "example": "I see shop."
+  },
+  {
+    "index": 909,
+    "word": "village",
+    "kind": "scene",
+    "cn": "村庄",
+    "example": "I see village."
+  },
+  {
+    "index": 910,
+    "word": "quit",
+    "kind": "scene",
+    "cn": "离开",
+    "example": "I see quit."
+  },
+  {
+    "index": 911,
+    "word": "field",
+    "kind": "scene",
+    "cn": "领域",
+    "example": "I see field."
+  },
+  {
+    "index": 912,
+    "word": "decision",
+    "kind": "scene",
+    "cn": "决定，决心",
+    "example": "I see decision."
+  },
+  {
+    "index": 913,
+    "word": "south",
+    "kind": "scene",
+    "cn": "南方，南边",
+    "example": "I see south."
+  },
+  {
+    "index": 914,
+    "word": "slow",
+    "kind": "scene",
+    "cn": "慢的",
+    "example": "I see slow."
+  },
+  {
+    "index": 915,
+    "word": "laughter",
+    "kind": "scene",
+    "cn": "笑",
+    "example": "I see laughter."
+  },
+  {
+    "index": 916,
+    "word": "island",
+    "kind": "scene",
+    "cn": "岛",
+    "example": "I see island."
+  },
+  {
+    "index": 917,
+    "word": "beginning",
+    "kind": "scene",
+    "cn": "开始",
+    "example": "I see beginning."
+  },
+  {
+    "index": 918,
+    "word": "cash",
+    "kind": "scene",
+    "cn": "现款，现金",
+    "example": "I see cash."
+  },
+  {
+    "index": 919,
+    "word": "hundred",
+    "kind": "scene",
+    "cn": "一百",
+    "example": "I see hundred."
+  },
+  {
+    "index": 920,
+    "word": "whose",
+    "kind": "scene",
+    "cn": "谁的",
+    "example": "I see whose."
+  },
+  {
+    "index": 921,
+    "word": "difference",
+    "kind": "scene",
+    "cn": "差异",
+    "example": "I see difference."
+  },
+  {
+    "index": 922,
+    "word": "plane",
+    "kind": "scene",
+    "cn": "飞机",
+    "example": "I see plane."
+  },
+  {
+    "index": 923,
+    "word": "push",
+    "kind": "scene",
+    "cn": "推动，增加",
+    "example": "I see push."
+  },
+  {
+    "index": 924,
+    "word": "north",
+    "kind": "scene",
+    "cn": "北，北方",
+    "example": "I see north."
+  },
+  {
+    "index": 925,
+    "word": "madam",
+    "kind": "scene",
+    "cn": "夫人",
+    "example": "I see madam."
+  },
+  {
+    "index": 926,
+    "word": "gift",
+    "kind": "scene",
+    "cn": "礼物",
+    "example": "I see gift."
+  },
+  {
+    "index": 927,
+    "word": "truck",
+    "kind": "scene",
+    "cn": "卡车",
+    "example": "I see truck."
+  },
+  {
+    "index": 928,
+    "word": "board",
+    "kind": "scene",
+    "cn": "董事会",
+    "example": "I see board."
+  },
+  {
+    "index": 929,
+    "word": "magic",
+    "kind": "scene",
+    "cn": "巫术",
+    "example": "I see magic."
+  },
+  {
+    "index": 930,
+    "word": "support",
+    "kind": "scene",
+    "cn": "支撑， 扶持， 拥护",
+    "example": "I see support."
+  },
+  {
+    "index": 931,
+    "word": "partner",
+    "kind": "scene",
+    "cn": "做…的搭档",
+    "example": "I see partner."
+  },
+  {
+    "index": 932,
+    "word": "reach",
+    "kind": "scene",
+    "cn": "达到",
+    "example": "I see reach."
+  },
+  {
+    "index": 933,
+    "word": "immediately",
+    "kind": "scene",
+    "cn": "立即，立刻",
+    "example": "I see immediately."
+  },
+  {
+    "index": 934,
+    "word": "thousand",
+    "kind": "scene",
+    "cn": "一千",
+    "example": "I see thousand."
+  },
+  {
+    "index": 935,
+    "word": "experience",
+    "kind": "scene",
+    "cn": "经验",
+    "example": "I see experience."
+  },
+  {
+    "index": 936,
+    "word": "cheers",
+    "kind": "scene",
+    "cn": "感谢",
+    "example": "I see cheers."
+  },
+  {
+    "index": 937,
+    "word": "victim",
+    "kind": "scene",
+    "cn": "受害人",
+    "example": "I see victim."
+  },
+  {
+    "index": 938,
+    "word": "upon",
+    "kind": "scene",
+    "cn": "在…之上",
+    "example": "I see upon."
+  },
+  {
+    "index": 939,
+    "word": "computer",
+    "kind": "scene",
+    "cn": "计算机",
+    "example": "I see computer."
+  },
+  {
+    "index": 940,
+    "word": "planet",
+    "kind": "scene",
+    "cn": "行星",
+    "example": "I see planet."
+  },
+  {
+    "index": 941,
+    "word": "bus",
+    "kind": "scene",
+    "cn": "公共汽车",
+    "example": "I see bus."
+  },
+  {
+    "index": 942,
+    "word": "dirty",
+    "kind": "scene",
+    "cn": "肮脏的",
+    "example": "I see dirty."
+  },
+  {
+    "index": 943,
+    "word": "search",
+    "kind": "scene",
+    "cn": "搜寻",
+    "example": "I see search."
+  },
+  {
+    "index": 944,
+    "word": "arrest",
+    "kind": "scene",
+    "cn": "逮捕",
+    "example": "I see arrest."
+  },
+  {
+    "index": 945,
+    "word": "usually",
+    "kind": "scene",
+    "cn": "通常地",
+    "example": "I see usually."
+  },
+  {
+    "index": 946,
+    "word": "rid",
+    "kind": "scene",
+    "cn": "使摆脱",
+    "example": "I see rid."
+  },
+  {
+    "index": 947,
+    "word": "knock",
+    "kind": "scene",
+    "cn": "敲",
+    "example": "I see knock."
+  },
+  {
+    "index": 948,
+    "word": "owe",
+    "kind": "scene",
+    "cn": "欠",
+    "example": "I see owe."
+  },
+  {
+    "index": 949,
+    "word": "grow",
+    "kind": "scene",
+    "cn": "发展",
+    "example": "I see grow."
+  },
+  {
+    "index": 950,
+    "word": "worst",
+    "kind": "scene",
+    "cn": "adv&",
+    "example": "I see worst."
+  },
+  {
+    "index": 951,
+    "word": "aunt",
+    "kind": "scene",
+    "cn": "阿姨",
+    "example": "I see aunt."
+  },
+  {
+    "index": 952,
+    "word": "patient",
+    "kind": "scene",
+    "cn": "有耐心的，能容忍的",
+    "example": "I see patient."
+  },
+  {
+    "index": 953,
+    "word": "fat",
+    "kind": "scene",
+    "cn": "胖的",
+    "example": "I see fat."
+  },
+  {
+    "index": 954,
+    "word": "final",
+    "kind": "scene",
+    "cn": "最终的",
+    "example": "I see final."
+  },
+  {
+    "index": 955,
+    "word": "summer",
+    "kind": "scene",
+    "cn": "夏天",
+    "example": "I see summer."
+  },
+  {
+    "index": 956,
+    "word": "escape",
+    "kind": "scene",
+    "cn": "逃脱，逃走",
+    "example": "I see escape."
+  },
+  {
+    "index": 957,
+    "word": "everywhere",
+    "kind": "scene",
+    "cn": "处处",
+    "example": "I see everywhere."
+  },
+  {
+    "index": 958,
+    "word": "address",
+    "kind": "scene",
+    "cn": "演说",
+    "example": "I see address."
+  },
+  {
+    "index": 959,
+    "word": "match",
+    "kind": "scene",
+    "cn": "使比赛",
+    "example": "I see match."
+  },
+  {
+    "index": 960,
+    "word": "grand",
+    "kind": "scene",
+    "cn": "宏伟的",
+    "example": "I see grand."
+  },
+  {
+    "index": 961,
+    "word": "nervous",
+    "kind": "scene",
+    "cn": "神经的",
+    "example": "I see nervous."
+  },
+  {
+    "index": 962,
+    "word": "choose",
+    "kind": "scene",
+    "cn": "选择， 挑选",
+    "example": "I see choose."
+  },
+  {
+    "index": 963,
+    "word": "themselves",
+    "kind": "scene",
+    "cn": "他们自己",
+    "example": "I see themselves."
+  },
+  {
+    "index": 964,
+    "word": "decide",
+    "kind": "scene",
+    "cn": "决定",
+    "example": "I see decide."
+  },
+  {
+    "index": 965,
+    "word": "press",
+    "kind": "scene",
+    "cn": "压， 按， 挤",
+    "example": "I see press."
+  },
+  {
+    "index": 966,
+    "word": "bother",
+    "kind": "scene",
+    "cn": "打扰，麻烦",
+    "example": "I see bother."
+  },
+  {
+    "index": 967,
+    "word": "blame",
+    "kind": "scene",
+    "cn": "责备",
+    "example": "I see blame."
+  },
+  {
+    "index": 968,
+    "word": "type",
+    "kind": "scene",
+    "cn": "打字",
+    "example": "I see type."
+  },
+  {
+    "index": 969,
+    "word": "heaven",
+    "kind": "scene",
+    "cn": "天堂",
+    "example": "I see heaven."
+  },
+  {
+    "index": 970,
+    "word": "paris",
+    "kind": "scene",
+    "cn": "巴黎",
+    "example": "I see paris."
+  },
+  {
+    "index": 971,
+    "word": "race",
+    "kind": "scene",
+    "cn": "赛跑",
+    "example": "I see race."
+  },
+  {
+    "index": 972,
+    "word": "risk",
+    "kind": "scene",
+    "cn": "风险",
+    "example": "I see risk."
+  },
+  {
+    "index": 973,
+    "word": "action",
+    "kind": "scene",
+    "cn": "行动",
+    "example": "I see action."
+  },
+  {
+    "index": 974,
+    "word": "learned",
+    "kind": "scene",
+    "cn": "博学的",
+    "example": "I see learned."
+  },
+  {
+    "index": 975,
+    "word": "price",
+    "kind": "scene",
+    "cn": "价格",
+    "example": "I see price."
+  },
+  {
+    "index": 976,
+    "word": "otherwise",
+    "kind": "scene",
+    "cn": "否则",
+    "example": "I see otherwise."
+  },
+  {
+    "index": 977,
+    "word": "fit",
+    "kind": "scene",
+    "cn": "安装",
+    "example": "I see fit."
+  },
+  {
+    "index": 978,
+    "word": "notice",
+    "kind": "scene",
+    "cn": "通知，布告",
+    "example": "I see notice."
+  },
+  {
+    "index": 979,
+    "word": "awesome",
+    "kind": "scene",
+    "cn": "令人敬畏的",
+    "example": "I see awesome."
+  },
+  {
+    "index": 980,
+    "word": "director",
+    "kind": "scene",
+    "cn": "主任，主管",
+    "example": "I see director."
+  },
+  {
+    "index": 981,
+    "word": "guard",
+    "kind": "scene",
+    "cn": "守卫",
+    "example": "I see guard."
+  },
+  {
+    "index": 982,
+    "word": "begin",
+    "kind": "scene",
+    "cn": "开始",
+    "example": "I see begin."
+  },
+  {
+    "index": 983,
+    "word": "spot",
+    "kind": "scene",
+    "cn": "地点， 处所",
+    "example": "I see spot."
+  },
+  {
+    "index": 984,
+    "word": "innocent",
+    "kind": "scene",
+    "cn": "无辜的",
+    "example": "I see innocent."
+  },
+  {
+    "index": 985,
+    "word": "herself",
+    "kind": "scene",
+    "cn": "她自己",
+    "example": "I see herself."
+  },
+  {
+    "index": 986,
+    "word": "london",
+    "kind": "scene",
+    "cn": "伦敦",
+    "example": "I see london."
+  },
+  {
+    "index": 987,
+    "word": "enemy",
+    "kind": "scene",
+    "cn": "敌人，仇敌",
+    "example": "I see enemy."
+  },
+  {
+    "index": 988,
+    "word": "battle",
+    "kind": "scene",
+    "cn": "战役",
+    "example": "I see battle."
+  },
+  {
+    "index": 989,
+    "word": "ourselves",
+    "kind": "scene",
+    "cn": "我们自己",
+    "example": "I see ourselves."
+  },
+  {
+    "index": 990,
+    "word": "allow",
+    "kind": "scene",
+    "cn": "允许",
+    "example": "I see allow."
+  },
+  {
+    "index": 991,
+    "word": "nine",
+    "kind": "scene",
+    "cn": "九",
+    "example": "I see nine."
+  },
+  {
+    "index": 992,
+    "word": "gay",
+    "kind": "scene",
+    "cn": "快乐的",
+    "example": "I see gay."
+  },
+  {
+    "index": 993,
+    "word": "department",
+    "kind": "scene",
+    "cn": "部， 局， 处， 科",
+    "example": "I see department."
+  },
+  {
+    "index": 994,
+    "word": "guilty",
+    "kind": "scene",
+    "cn": "有罪的",
+    "example": "I see guilty."
+  },
+  {
+    "index": 995,
+    "word": "apart",
+    "kind": "scene",
+    "cn": "相距",
+    "example": "I see apart."
+  },
+  {
+    "index": 996,
+    "word": "duty",
+    "kind": "scene",
+    "cn": "责任",
+    "example": "I see duty."
+  },
+  {
+    "index": 997,
+    "word": "suit",
+    "kind": "scene",
+    "cn": "一套衣服",
+    "example": "I see suit."
+  },
+  {
+    "index": 998,
+    "word": "bell",
+    "kind": "scene",
+    "cn": "铃，钟",
+    "example": "I see bell."
+  },
+  {
+    "index": 999,
+    "word": "west",
+    "kind": "scene",
+    "cn": "西",
+    "example": "I see west."
+  },
+  {
+    "index": 1000,
+    "word": "hero",
+    "kind": "scene",
+    "cn": "英雄， 勇士",
+    "example": "I see hero."
+  },
+  {
+    "index": 1001,
+    "word": "destroy",
+    "kind": "scene",
+    "cn": "破坏， 毁灭",
+    "example": "I see destroy."
+  },
+  {
+    "index": 1002,
+    "word": "stage",
+    "kind": "scene",
+    "cn": "舞台， 后台",
+    "example": "I see stage."
+  },
+  {
+    "index": 1003,
+    "word": "bunch",
+    "kind": "scene",
+    "cn": "群",
+    "example": "I see bunch."
+  },
+  {
+    "index": 1004,
+    "word": "low",
+    "kind": "scene",
+    "cn": "低的，浅的",
+    "example": "I see low."
+  },
+  {
+    "index": 1005,
+    "word": "admit",
+    "kind": "scene",
+    "cn": "承认",
+    "example": "I see admit."
+  },
+  {
+    "index": 1006,
+    "word": "witness",
+    "kind": "scene",
+    "cn": "证人",
+    "example": "I see witness."
+  },
+  {
+    "index": 1007,
+    "word": "upstairs",
+    "kind": "scene",
+    "cn": "在楼上，向楼上",
+    "example": "I see upstairs."
+  },
+  {
+    "index": 1008,
+    "word": "kick",
+    "kind": "scene",
+    "cn": "踢",
+    "example": "I see kick."
+  },
+  {
+    "index": 1009,
+    "word": "twice",
+    "kind": "scene",
+    "cn": "两次",
+    "example": "I see twice."
+  },
+  {
+    "index": 1010,
+    "word": "cross",
+    "kind": "scene",
+    "cn": "交叉，十字",
+    "example": "I see cross."
+  },
+  {
+    "index": 1011,
+    "word": "indeed",
+    "kind": "scene",
+    "cn": "的确",
+    "example": "I see indeed."
+  },
+  {
+    "index": 1012,
+    "word": "gas",
+    "kind": "scene",
+    "cn": "气体",
+    "example": "I see gas."
+  },
+  {
+    "index": 1013,
+    "word": "energy",
+    "kind": "scene",
+    "cn": "能量",
+    "example": "I see energy."
+  },
+  {
+    "index": 1014,
+    "word": "pregnant",
+    "kind": "scene",
+    "cn": "怀孕的",
+    "example": "I see pregnant."
+  },
+  {
+    "index": 1015,
+    "word": "waste",
+    "kind": "scene",
+    "cn": "浪费",
+    "example": "I see waste."
+  },
+  {
+    "index": 1016,
+    "word": "favorite",
+    "kind": "scene",
+    "cn": "特别喜爱的",
+    "example": "I see favorite."
+  },
+  {
+    "index": 1017,
+    "word": "taste",
+    "kind": "scene",
+    "cn": "味道",
+    "example": "I see taste."
+  },
+  {
+    "index": 1018,
+    "word": "writing",
+    "kind": "scene",
+    "cn": "书写",
+    "example": "I see writing."
+  },
+  {
+    "index": 1019,
+    "word": "form",
+    "kind": "scene",
+    "cn": "形式，形状",
+    "example": "I see form."
+  },
+  {
+    "index": 1020,
+    "word": "silly",
+    "kind": "scene",
+    "cn": "愚蠢的",
+    "example": "I see silly."
+  },
+  {
+    "index": 1021,
+    "word": "mention",
+    "kind": "scene",
+    "cn": "提到，谈到",
+    "example": "I see mention."
+  },
+  {
+    "index": 1022,
+    "word": "build",
+    "kind": "scene",
+    "cn": "建筑，建造，盖",
+    "example": "I see build."
+  },
+  {
+    "index": 1023,
+    "word": "throat",
+    "kind": "scene",
+    "cn": "咽喉， 嗓子",
+    "example": "I see throat."
+  },
+  {
+    "index": 1024,
+    "word": "hole",
+    "kind": "scene",
+    "cn": "洞， 孔眼",
+    "example": "I see hole."
+  },
+  {
+    "index": 1025,
+    "word": "track",
+    "kind": "scene",
+    "cn": "轨道",
+    "example": "I see track."
+  },
+  {
+    "index": 1026,
+    "word": "lock",
+    "kind": "scene",
+    "cn": "锁，锁上",
+    "example": "I see lock."
+  },
+  {
+    "index": 1027,
+    "word": "above",
+    "kind": "scene",
+    "cn": "在⋯⋯上面",
+    "example": "I see above."
+  },
+  {
+    "index": 1028,
+    "word": "breakfast",
+    "kind": "scene",
+    "cn": "早餐",
+    "example": "I see breakfast."
+  },
+  {
+    "index": 1029,
+    "word": "engine",
+    "kind": "scene",
+    "cn": "引擎，发动机",
+    "example": "I see engine."
+  },
+  {
+    "index": 1030,
+    "word": "complete",
+    "kind": "scene",
+    "cn": "完整的",
+    "example": "I see complete."
+  },
+  {
+    "index": 1031,
+    "word": "video",
+    "kind": "scene",
+    "cn": "视频",
+    "example": "I see video."
+  },
+  {
+    "index": 1032,
+    "word": "however",
+    "kind": "glyph",
+    "cn": "无论如何",
+    "example": "I see however."
+  },
+  {
+    "index": 1033,
+    "word": "pressure",
+    "kind": "scene",
+    "cn": "对…施加压力",
+    "example": "I see pressure."
+  },
+  {
+    "index": 1034,
+    "word": "fresh",
+    "kind": "scene",
+    "cn": "新鲜的",
+    "example": "I see fresh."
+  },
+  {
+    "index": 1035,
+    "word": "study",
+    "kind": "scene",
+    "cn": "书房",
+    "example": "I see study."
+  },
+  {
+    "index": 1036,
+    "word": "burn",
+    "kind": "scene",
+    "cn": "燃烧， 点燃",
+    "example": "I see burn."
+  },
+  {
+    "index": 1037,
+    "word": "reading",
+    "kind": "scene",
+    "cn": "阅读，朗读",
+    "example": "I see reading."
+  },
+  {
+    "index": 1038,
+    "word": "crowd",
+    "kind": "scene",
+    "cn": "聚集， 群集",
+    "example": "I see crowd."
+  },
+  {
+    "index": 1039,
+    "word": "treat",
+    "kind": "scene",
+    "cn": "对待，处理",
+    "example": "I see treat."
+  },
+  {
+    "index": 1040,
+    "word": "roll",
+    "kind": "scene",
+    "cn": "滚动",
+    "example": "I see roll."
+  },
+  {
+    "index": 1041,
+    "word": "double",
+    "kind": "scene",
+    "cn": "两倍",
+    "example": "I see double."
+  },
+  {
+    "index": 1042,
+    "word": "spirit",
+    "kind": "scene",
+    "cn": "精神",
+    "example": "I see spirit."
+  },
+  {
+    "index": 1043,
+    "word": "danger",
+    "kind": "scene",
+    "cn": "危险",
+    "example": "I see danger."
+  },
+  {
+    "index": 1044,
+    "word": "cost",
+    "kind": "scene",
+    "cn": "费用",
+    "example": "I see cost."
+  },
+  {
+    "index": 1045,
+    "word": "empty",
+    "kind": "scene",
+    "cn": "空的",
+    "example": "I see empty."
+  },
+  {
+    "index": 1046,
+    "word": "level",
+    "kind": "scene",
+    "cn": "水平",
+    "example": "I see level."
+  },
+  {
+    "index": 1047,
+    "word": "memory",
+    "kind": "scene",
+    "cn": "记忆，记忆力",
+    "example": "I see memory."
+  },
+  {
+    "index": 1048,
+    "word": "itself",
+    "kind": "scene",
+    "cn": "它自己",
+    "example": "I see itself."
+  },
+  {
+    "index": 1049,
+    "word": "interest",
+    "kind": "scene",
+    "cn": "兴趣，爱好",
+    "example": "I see interest."
+  },
+  {
+    "index": 1050,
+    "word": "following",
+    "kind": "scene",
+    "cn": "下面的",
+    "example": "I see following."
+  },
+  {
+    "index": 1051,
+    "word": "ray",
+    "kind": "scene",
+    "cn": "光辉， 光线",
+    "example": "I see ray."
+  },
+  {
+    "index": 1052,
+    "word": "band",
+    "kind": "scene",
+    "cn": "乐队",
+    "example": "I see band."
+  },
+  {
+    "index": 1053,
+    "word": "flight",
+    "kind": "scene",
+    "cn": "航班， 班机",
+    "example": "I see flight."
+  },
+  {
+    "index": 1054,
+    "word": "nature",
+    "kind": "scene",
+    "cn": "自然界",
+    "example": "I see nature."
+  },
+  {
+    "index": 1055,
+    "word": "raise",
+    "kind": "scene",
+    "cn": "提高",
+    "example": "I see raise."
+  },
+  {
+    "index": 1056,
+    "word": "pop",
+    "kind": "glyph",
+    "cn": "突然地从〔某物〕中出来，蹦出，离开，脱落",
+    "example": "I see pop."
+  },
+  {
+    "index": 1057,
+    "word": "neck",
+    "kind": "scene",
+    "cn": "脖子",
+    "example": "I see neck."
+  },
+  {
+    "index": 1058,
+    "word": "suspect",
+    "kind": "scene",
+    "cn": "嫌疑犯",
+    "example": "I see suspect."
+  },
+  {
+    "index": 1059,
+    "word": "warm",
+    "kind": "scene",
+    "cn": "温暖的",
+    "example": "I see warm."
+  },
+  {
+    "index": 1060,
+    "word": "extra",
+    "kind": "scene",
+    "cn": "特别地",
+    "example": "I see extra."
+  },
+  {
+    "index": 1061,
+    "word": "heavy",
+    "kind": "scene",
+    "cn": "沉重的",
+    "example": "I see heavy."
+  },
+  {
+    "index": 1062,
+    "word": "mommy",
+    "kind": "scene",
+    "cn": "妈咪",
+    "example": "I see mommy."
+  },
+  {
+    "index": 1063,
+    "word": "wild",
+    "kind": "scene",
+    "cn": "野生的， 未驯化的",
+    "example": "I see wild."
+  },
+  {
+    "index": 1064,
+    "word": "ridiculous",
+    "kind": "scene",
+    "cn": "可笑的",
+    "example": "I see ridiculous."
+  },
+  {
+    "index": 1065,
+    "word": "simply",
+    "kind": "scene",
+    "cn": "简单地",
+    "example": "I see simply."
+  },
+  {
+    "index": 1066,
+    "word": "animal",
+    "kind": "scene",
+    "cn": "动物",
+    "example": "I see animal."
+  },
+  {
+    "index": 1067,
+    "word": "shooting",
+    "kind": "scene",
+    "cn": "射击",
+    "example": "I see shooting."
+  },
+  {
+    "index": 1068,
+    "word": "camp",
+    "kind": "scene",
+    "cn": "野营",
+    "example": "I see camp."
+  },
+  {
+    "index": 1069,
+    "word": "medical",
+    "kind": "scene",
+    "cn": "医学的",
+    "example": "I see medical."
+  },
+  {
+    "index": 1070,
+    "word": "shame",
+    "kind": "scene",
+    "cn": "羞耻，羞愧",
+    "example": "I see shame."
+  },
+  {
+    "index": 1071,
+    "word": "whom",
+    "kind": "scene",
+    "cn": "谁",
+    "example": "I see whom."
+  },
+  {
+    "index": 1072,
+    "word": "famous",
+    "kind": "scene",
+    "cn": "著名的",
+    "example": "I see famous."
+  },
+  {
+    "index": 1073,
+    "word": "asleep",
+    "kind": "scene",
+    "cn": "睡着的",
+    "example": "I see asleep."
+  },
+  {
+    "index": 1074,
+    "word": "beauty",
+    "kind": "scene",
+    "cn": "美， 美丽",
+    "example": "I see beauty."
+  },
+  {
+    "index": 1075,
+    "word": "driver",
+    "kind": "scene",
+    "cn": "司机",
+    "example": "I see driver."
+  },
+  {
+    "index": 1076,
+    "word": "awful",
+    "kind": "scene",
+    "cn": "极坏的",
+    "example": "I see awful."
+  },
+  {
+    "index": 1077,
+    "word": "large",
+    "kind": "scene",
+    "cn": "大的",
+    "example": "I see large."
+  },
+  {
+    "index": 1078,
+    "word": "local",
+    "kind": "scene",
+    "cn": "地方性的，本地的",
+    "example": "I see local."
+  },
+  {
+    "index": 1079,
+    "word": "deserve",
+    "kind": "scene",
+    "cn": "应受，应得",
+    "example": "I see deserve."
+  },
+  {
+    "index": 1080,
+    "word": "stone",
+    "kind": "scene",
+    "cn": "石头",
+    "example": "I see stone."
+  },
+  {
+    "index": 1081,
+    "word": "consider",
+    "kind": "scene",
+    "cn": "考虑， 细想",
+    "example": "I see consider."
+  },
+  {
+    "index": 1082,
+    "word": "weekend",
+    "kind": "scene",
+    "cn": "周末",
+    "example": "I see weekend."
+  },
+  {
+    "index": 1083,
+    "word": "lay",
+    "kind": "scene",
+    "cn": "躺下",
+    "example": "I see lay."
+  },
+  {
+    "index": 1084,
+    "word": "plenty",
+    "kind": "scene",
+    "cn": "丰富，大量",
+    "example": "I see plenty."
+  },
+  {
+    "index": 1085,
+    "word": "willing",
+    "kind": "scene",
+    "cn": "乐意的",
+    "example": "I see willing."
+  },
+  {
+    "index": 1086,
+    "word": "skin",
+    "kind": "scene",
+    "cn": "皮",
+    "example": "I see skin."
+  },
+  {
+    "index": 1087,
+    "word": "excellent",
+    "kind": "scene",
+    "cn": "卓越的",
+    "example": "I see excellent."
+  },
+  {
+    "index": 1088,
+    "word": "faith",
+    "kind": "scene",
+    "cn": "信仰",
+    "example": "I see faith."
+  },
+  {
+    "index": 1089,
+    "word": "beg",
+    "kind": "scene",
+    "cn": "乞讨",
+    "example": "I see beg."
+  },
+  {
+    "index": 1090,
+    "word": "opportunity",
+    "kind": "scene",
+    "cn": "机会， 良机",
+    "example": "I see opportunity."
+  },
+  {
+    "index": 1091,
+    "word": "common",
+    "kind": "scene",
+    "cn": "共同的",
+    "example": "I see common."
+  },
+  {
+    "index": 1092,
+    "word": "bottom",
+    "kind": "scene",
+    "cn": "底部",
+    "example": "I see bottom."
+  },
+  {
+    "index": 1093,
+    "word": "german",
+    "kind": "scene",
+    "cn": "德国的",
+    "example": "I see german."
+  },
+  {
+    "index": 1094,
+    "word": "justice",
+    "kind": "scene",
+    "cn": "司法，法律制裁",
+    "example": "I see justice."
+  },
+  {
+    "index": 1095,
+    "word": "hall",
+    "kind": "scene",
+    "cn": "大厅",
+    "example": "I see hall."
+  },
+  {
+    "index": 1096,
+    "word": "main",
+    "kind": "scene",
+    "cn": "主要部分，要点",
+    "example": "I see main."
+  },
+  {
+    "index": 1097,
+    "word": "necessary",
+    "kind": "scene",
+    "cn": "必要的",
+    "example": "I see necessary."
+  },
+  {
+    "index": 1098,
+    "word": "although",
+    "kind": "scene",
+    "cn": "尽管",
+    "example": "I see although."
+  },
+  {
+    "index": 1099,
+    "word": "rose",
+    "kind": "scene",
+    "cn": "玫瑰",
+    "example": "I see rose."
+  },
+  {
+    "index": 1100,
+    "word": "clearly",
+    "kind": "scene",
+    "cn": "清晰地",
+    "example": "I see clearly."
+  },
+  {
+    "index": 1101,
+    "word": "hat",
+    "kind": "scene",
+    "cn": "帽子",
+    "example": "I see hat."
+  },
+  {
+    "index": 1102,
+    "word": "corner",
+    "kind": "scene",
+    "cn": "角落，拐角处",
+    "example": "I see corner."
+  },
+  {
+    "index": 1103,
+    "word": "note",
+    "kind": "scene",
+    "cn": "笔记",
+    "example": "I see note."
+  },
+  {
+    "index": 1104,
+    "word": "due",
+    "kind": "scene",
+    "cn": "到期的",
+    "example": "I see due."
+  },
+  {
+    "index": 1105,
+    "word": "correct",
+    "kind": "scene",
+    "cn": "改正",
+    "example": "I see correct."
+  },
+  {
+    "index": 1106,
+    "word": "apologize",
+    "kind": "scene",
+    "cn": "道歉",
+    "example": "I see apologize."
+  },
+  {
+    "index": 1107,
+    "word": "language",
+    "kind": "scene",
+    "cn": "语言",
+    "example": "I see language."
+  },
+  {
+    "index": 1108,
+    "word": "fellow",
+    "kind": "scene",
+    "cn": "家伙",
+    "example": "I see fellow."
+  },
+  {
+    "index": 1109,
+    "word": "several",
+    "kind": "scene",
+    "cn": "几个的",
+    "example": "I see several."
+  },
+  {
+    "index": 1110,
+    "word": "leader",
+    "kind": "scene",
+    "cn": "领导者",
+    "example": "I see leader."
+  },
+  {
+    "index": 1111,
+    "word": "restaurant",
+    "kind": "scene",
+    "cn": "餐馆",
+    "example": "I see restaurant."
+  },
+  {
+    "index": 1112,
+    "word": "east",
+    "kind": "scene",
+    "cn": "东方",
+    "example": "I see east."
+  },
+  {
+    "index": 1113,
+    "word": "blind",
+    "kind": "scene",
+    "cn": "盲目的",
+    "example": "I see blind."
+  },
+  {
+    "index": 1114,
+    "word": "tight",
+    "kind": "scene",
+    "cn": "紧的",
+    "example": "I see tight."
+  },
+  {
+    "index": 1115,
+    "word": "conversation",
+    "kind": "scene",
+    "cn": "交谈，会话",
+    "example": "I see conversation."
+  },
+  {
+    "index": 1116,
+    "word": "nor",
+    "kind": "glyph",
+    "cn": "也不",
+    "example": "I see nor."
+  },
+  {
+    "index": 1117,
+    "word": "speed",
+    "kind": "scene",
+    "cn": "超速，加速",
+    "example": "I see speed."
+  },
+  {
+    "index": 1118,
+    "word": "health",
+    "kind": "scene",
+    "cn": "健康",
+    "example": "I see health."
+  },
+  {
+    "index": 1119,
+    "word": "advice",
+    "kind": "scene",
+    "cn": "建议",
+    "example": "I see advice."
+  },
+  {
+    "index": 1120,
+    "word": "beyond",
+    "kind": "scene",
+    "cn": "超过",
+    "example": "I see beyond."
+  },
+  {
+    "index": 1121,
+    "word": "rule",
+    "kind": "scene",
+    "cn": "统治",
+    "example": "I see rule."
+  },
+  {
+    "index": 1122,
+    "word": "hardly",
+    "kind": "scene",
+    "cn": "几乎不，简直不",
+    "example": "I see hardly."
+  },
+  {
+    "index": 1123,
+    "word": "possibly",
+    "kind": "glyph",
+    "cn": "大概， 也许",
+    "example": "I see possibly."
+  },
+  {
+    "index": 1124,
+    "word": "cousin",
+    "kind": "scene",
+    "cn": "同辈表亲",
+    "example": "I see cousin."
+  },
+  {
+    "index": 1125,
+    "word": "trial",
+    "kind": "scene",
+    "cn": "试验",
+    "example": "I see trial."
+  },
+  {
+    "index": 1126,
+    "word": "emergency",
+    "kind": "scene",
+    "cn": "紧急情况",
+    "example": "I see emergency."
+  },
+  {
+    "index": 1127,
+    "word": "ought",
+    "kind": "grammar",
+    "cn": "应该，应当",
+    "example": "… ought …"
+  },
+  {
+    "index": 1128,
+    "word": "somehow",
+    "kind": "glyph",
+    "cn": "以某种方式",
+    "example": "I see somehow."
+  },
+  {
+    "index": 1129,
+    "word": "hearing",
+    "kind": "scene",
+    "cn": "听力",
+    "example": "I see hearing."
+  },
+  {
+    "index": 1130,
+    "word": "account",
+    "kind": "scene",
+    "cn": "账户",
+    "example": "I see account."
+  },
+  {
+    "index": 1131,
+    "word": "file",
+    "kind": "scene",
+    "cn": "文件",
+    "example": "I see file."
+  },
+  {
+    "index": 1132,
+    "word": "tape",
+    "kind": "scene",
+    "cn": "胶带",
+    "example": "I see tape."
+  },
+  {
+    "index": 1133,
+    "word": "powerful",
+    "kind": "scene",
+    "cn": "强大的",
+    "example": "I see powerful."
+  },
+  {
+    "index": 1134,
+    "word": "practice",
+    "kind": "scene",
+    "cn": "实践",
+    "example": "I see practice."
+  },
+  {
+    "index": 1135,
+    "word": "manager",
+    "kind": "scene",
+    "cn": "经理",
+    "example": "I see manager."
+  },
+  {
+    "index": 1136,
+    "word": "pardon",
+    "kind": "scene",
+    "cn": "原谅",
+    "example": "I see pardon."
+  },
+  {
+    "index": 1137,
+    "word": "vote",
+    "kind": "scene",
+    "cn": "投票，选举",
+    "example": "I see vote."
+  },
+  {
+    "index": 1138,
+    "word": "national",
+    "kind": "scene",
+    "cn": "国家的",
+    "example": "I see national."
+  },
+  {
+    "index": 1139,
+    "word": "minister",
+    "kind": "scene",
+    "cn": "部长",
+    "example": "I see minister."
+  },
+  {
+    "index": 1140,
+    "word": "super",
+    "kind": "scene",
+    "cn": "极好的， 上等的",
+    "example": "I see super."
+  },
+  {
+    "index": 1141,
+    "word": "natural",
+    "kind": "scene",
+    "cn": "自然的",
+    "example": "I see natural."
+  },
+  {
+    "index": 1142,
+    "word": "copy",
+    "kind": "scene",
+    "cn": "复制",
+    "example": "I see copy."
+  },
+  {
+    "index": 1143,
+    "word": "plus",
+    "kind": "scene",
+    "cn": "正号，加号",
+    "example": "I see plus."
+  },
+  {
+    "index": 1144,
+    "word": "freedom",
+    "kind": "scene",
+    "cn": "自由，自主",
+    "example": "I see freedom."
+  },
+  {
+    "index": 1145,
+    "word": "among",
+    "kind": "scene",
+    "cn": "在…中间",
+    "example": "I see among."
+  },
+  {
+    "index": 1146,
+    "word": "breath",
+    "kind": "scene",
+    "cn": "呼吸",
+    "example": "I see breath."
+  },
+  {
+    "index": 1147,
+    "word": "operation",
+    "kind": "scene",
+    "cn": "操作",
+    "example": "I see operation."
+  },
+  {
+    "index": 1148,
+    "word": "crew",
+    "kind": "scene",
+    "cn": "队，组",
+    "example": "I see crew."
+  },
+  {
+    "index": 1149,
+    "word": "challenge",
+    "kind": "scene",
+    "cn": "向…挑战",
+    "example": "I see challenge."
+  },
+  {
+    "index": 1150,
+    "word": "market",
+    "kind": "scene",
+    "cn": "市场",
+    "example": "I see market."
+  },
+  {
+    "index": 1151,
+    "word": "towards",
+    "kind": "scene",
+    "cn": "向， 朝， 面对",
+    "example": "I see towards."
+  },
+  {
+    "index": 1152,
+    "word": "student",
+    "kind": "scene",
+    "cn": "\"学生",
+    "example": "I see student."
+  },
+  {
+    "index": 1153,
+    "word": "strength",
+    "kind": "scene",
+    "cn": "力量",
+    "example": "I see strength."
+  },
+  {
+    "index": 1154,
+    "word": "size",
+    "kind": "scene",
+    "cn": "尺码",
+    "example": "I see size."
+  },
+  {
+    "index": 1155,
+    "word": "breathe",
+    "kind": "scene",
+    "cn": "呼吸",
+    "example": "I see breathe."
+  },
+  {
+    "index": 1156,
+    "word": "color",
+    "kind": "scene",
+    "cn": "颜色",
+    "example": "I see color."
+  },
+  {
+    "index": 1157,
+    "word": "monster",
+    "kind": "scene",
+    "cn": "巨大的， 庞大的",
+    "example": "I see monster."
+  },
+  {
+    "index": 1158,
+    "word": "loud",
+    "kind": "scene",
+    "cn": "大声的",
+    "example": "I see loud."
+  },
+  {
+    "index": 1159,
+    "word": "photo",
+    "kind": "scene",
+    "cn": "照片",
+    "example": "I see photo."
+  },
+  {
+    "index": 1160,
+    "word": "nearly",
+    "kind": "scene",
+    "cn": "差不多，几乎",
+    "example": "I see nearly."
+  },
+  {
+    "index": 1161,
+    "word": "sight",
+    "kind": "scene",
+    "cn": "视力",
+    "example": "I see sight."
+  },
+  {
+    "index": 1162,
+    "word": "bridge",
+    "kind": "scene",
+    "cn": "桥",
+    "example": "I see bridge."
+  },
+  {
+    "index": 1163,
+    "word": "horrible",
+    "kind": "scene",
+    "cn": "可怕的",
+    "example": "I see horrible."
+  },
+  {
+    "index": 1164,
+    "word": "coach",
+    "kind": "scene",
+    "cn": "教练",
+    "example": "I see coach."
+  },
+  {
+    "index": 1165,
+    "word": "fantastic",
+    "kind": "scene",
+    "cn": "奇异的",
+    "example": "I see fantastic."
+  },
+  {
+    "index": 1166,
+    "word": "serve",
+    "kind": "scene",
+    "cn": "为…服务",
+    "example": "I see serve."
+  },
+  {
+    "index": 1167,
+    "word": "center",
+    "kind": "scene",
+    "cn": "集中于",
+    "example": "I see center."
+  },
+  {
+    "index": 1168,
+    "word": "pack",
+    "kind": "scene",
+    "cn": "收拾",
+    "example": "I see pack."
+  },
+  {
+    "index": 1169,
+    "word": "project",
+    "kind": "scene",
+    "cn": "投射， 发射",
+    "example": "I see project."
+  },
+  {
+    "index": 1170,
+    "word": "training",
+    "kind": "scene",
+    "cn": "训练",
+    "example": "I see training."
+  },
+  {
+    "index": 1171,
+    "word": "example",
+    "kind": "scene",
+    "cn": "例子",
+    "example": "I see example."
+  },
+  {
+    "index": 1172,
+    "word": "trick",
+    "kind": "scene",
+    "cn": "诡计",
+    "example": "I see trick."
+  },
+  {
+    "index": 1173,
+    "word": "science",
+    "kind": "scene",
+    "cn": "科学",
+    "example": "I see science."
+  },
+  {
+    "index": 1174,
+    "word": "travel",
+    "kind": "scene",
+    "cn": "旅行",
+    "example": "I see travel."
+  },
+  {
+    "index": 1175,
+    "word": "character",
+    "kind": "scene",
+    "cn": "性格",
+    "example": "I see character."
+  },
+  {
+    "index": 1176,
+    "word": "chinese",
+    "kind": "scene",
+    "cn": "中文，汉语",
+    "example": "I see chinese."
+  },
+  {
+    "index": 1177,
+    "word": "truly",
+    "kind": "scene",
+    "cn": "真实地，不假",
+    "example": "I see truly."
+  },
+  {
+    "index": 1178,
+    "word": "survive",
+    "kind": "scene",
+    "cn": "幸存",
+    "example": "I see survive."
+  },
+  {
+    "index": 1179,
+    "word": "target",
+    "kind": "scene",
+    "cn": "目标",
+    "example": "I see target."
+  },
+  {
+    "index": 1180,
+    "word": "feed",
+    "kind": "scene",
+    "cn": "喂， 为…提供食物",
+    "example": "I see feed."
+  },
+  {
+    "index": 1181,
+    "word": "nurse",
+    "kind": "scene",
+    "cn": "护士",
+    "example": "I see nurse."
+  },
+  {
+    "index": 1182,
+    "word": "oil",
+    "kind": "scene",
+    "cn": "油",
+    "example": "I see oil."
+  },
+  {
+    "index": 1183,
+    "word": "belong",
+    "kind": "scene",
+    "cn": "属于， 应归入",
+    "example": "I see belong."
+  },
+  {
+    "index": 1184,
+    "word": "remain",
+    "kind": "scene",
+    "cn": "保持",
+    "example": "I see remain."
+  },
+  {
+    "index": 1185,
+    "word": "original",
+    "kind": "scene",
+    "cn": "最初的，原始的",
+    "example": "I see original."
+  },
+  {
+    "index": 1186,
+    "word": "onto",
+    "kind": "scene",
+    "cn": "在…之上",
+    "example": "I see onto."
+  },
+  {
+    "index": 1187,
+    "word": "credit",
+    "kind": "scene",
+    "cn": "信用，信誉",
+    "example": "I see credit."
+  },
+  {
+    "index": 1188,
+    "word": "discuss",
+    "kind": "scene",
+    "cn": "讨论",
+    "example": "I see discuss."
+  },
+  {
+    "index": 1189,
+    "word": "research",
+    "kind": "scene",
+    "cn": "研究",
+    "example": "I see research."
+  },
+  {
+    "index": 1190,
+    "word": "view",
+    "kind": "scene",
+    "cn": "考虑， 认为",
+    "example": "I see view."
+  },
+  {
+    "index": 1191,
+    "word": "strike",
+    "kind": "scene",
+    "cn": "打，打击",
+    "example": "I see strike."
+  },
+  {
+    "index": 1192,
+    "word": "fill",
+    "kind": "scene",
+    "cn": "装满，使充满",
+    "example": "I see fill."
+  },
+  {
+    "index": 1193,
+    "word": "condition",
+    "kind": "scene",
+    "cn": "条件",
+    "example": "I see condition."
+  },
+  {
+    "index": 1194,
+    "word": "nowhere",
+    "kind": "scene",
+    "cn": "无处",
+    "example": "I see nowhere."
+  },
+  {
+    "index": 1195,
+    "word": "turning",
+    "kind": "scene",
+    "cn": "转向",
+    "example": "I see turning."
+  },
+  {
+    "index": 1196,
+    "word": "recognize",
+    "kind": "scene",
+    "cn": "认出",
+    "example": "I see recognize."
+  },
+  {
+    "index": 1197,
+    "word": "audience",
+    "kind": "scene",
+    "cn": "观众",
+    "example": "I see audience."
+  },
+  {
+    "index": 1198,
+    "word": "pretend",
+    "kind": "scene",
+    "cn": "假装， 佯作",
+    "example": "I see pretend."
+  },
+  {
+    "index": 1199,
+    "word": "society",
+    "kind": "scene",
+    "cn": "社会",
+    "example": "I see society."
+  },
+  {
+    "index": 1200,
+    "word": "shirt",
+    "kind": "scene",
+    "cn": "衬衫",
+    "example": "I see shirt."
+  },
+  {
+    "index": 1201,
+    "word": "comfortable",
+    "kind": "scene",
+    "cn": "舒适的，舒服的",
+    "example": "I see comfortable."
+  },
+  {
+    "index": 1202,
+    "word": "meaning",
+    "kind": "scene",
+    "cn": "意义",
+    "example": "I see meaning."
+  },
+  {
+    "index": 1203,
+    "word": "guest",
+    "kind": "scene",
+    "cn": "客人，宾客",
+    "example": "I see guest."
+  },
+  {
+    "index": 1204,
+    "word": "dry",
+    "kind": "scene",
+    "cn": "干的",
+    "example": "I see dry."
+  },
+  {
+    "index": 1205,
+    "word": "female",
+    "kind": "scene",
+    "cn": "女性的",
+    "example": "I see female."
+  },
+  {
+    "index": 1206,
+    "word": "pray",
+    "kind": "scene",
+    "cn": "祈祷",
+    "example": "I see pray."
+  },
+  {
+    "index": 1207,
+    "word": "unfortunately",
+    "kind": "scene",
+    "cn": "不幸地",
+    "example": "I see unfortunately."
+  },
+  {
+    "index": 1208,
+    "word": "universe",
+    "kind": "scene",
+    "cn": "宇宙",
+    "example": "I see universe."
+  },
+  {
+    "index": 1209,
+    "word": "prepare",
+    "kind": "scene",
+    "cn": "准备",
+    "example": "I see prepare."
+  },
+  {
+    "index": 1210,
+    "word": "opinion",
+    "kind": "scene",
+    "cn": "意见， 主张",
+    "example": "I see opinion."
+  },
+  {
+    "index": 1211,
+    "word": "program",
+    "kind": "scene",
+    "cn": "节目单",
+    "example": "I see program."
+  },
+  {
+    "index": 1212,
+    "word": "heat",
+    "kind": "scene",
+    "cn": "高温",
+    "example": "I see heat."
+  },
+  {
+    "index": 1213,
+    "word": "usual",
+    "kind": "scene",
+    "cn": "通常的，惯例的",
+    "example": "I see usual."
+  },
+  {
+    "index": 1214,
+    "word": "ticket",
+    "kind": "scene",
+    "cn": "加标签于",
+    "example": "I see ticket."
+  },
+  {
+    "index": 1215,
+    "word": "prefer",
+    "kind": "glyph",
+    "cn": "更喜欢， 宁愿",
+    "example": "I see prefer."
+  },
+  {
+    "index": 1216,
+    "word": "aware",
+    "kind": "scene",
+    "cn": "意识到的",
+    "example": "I see aware."
+  },
+  {
+    "index": 1217,
+    "word": "male",
+    "kind": "scene",
+    "cn": "男性的",
+    "example": "I see male."
+  },
+  {
+    "index": 1218,
+    "word": "base",
+    "kind": "scene",
+    "cn": "基础",
+    "example": "I see base."
+  },
+  {
+    "index": 1219,
+    "word": "lift",
+    "kind": "scene",
+    "cn": "举起",
+    "example": "I see lift."
+  },
+  {
+    "index": 1220,
+    "word": "lab",
+    "kind": "scene",
+    "cn": "实验室，研究室",
+    "example": "I see lab."
+  },
+  {
+    "index": 1221,
+    "word": "command",
+    "kind": "scene",
+    "cn": "命令，指挥",
+    "example": "I see command."
+  },
+  {
+    "index": 1222,
+    "word": "cream",
+    "kind": "scene",
+    "cn": "奶油色的",
+    "example": "I see cream."
+  },
+  {
+    "index": 1223,
+    "word": "create",
+    "kind": "scene",
+    "cn": "创造，创作",
+    "example": "I see create."
+  },
+  {
+    "index": 1224,
+    "word": "afford",
+    "kind": "scene",
+    "cn": "给予，提供",
+    "example": "I see afford."
+  },
+  {
+    "index": 1225,
+    "word": "sunday",
+    "kind": "scene",
+    "cn": "星期日",
+    "example": "I see sunday."
+  },
+  {
+    "index": 1226,
+    "word": "total",
+    "kind": "scene",
+    "cn": "全部的",
+    "example": "I see total."
+  },
+  {
+    "index": 1227,
+    "word": "france",
+    "kind": "scene",
+    "cn": "法国",
+    "example": "I see france."
+  },
+  {
+    "index": 1228,
+    "word": "birth",
+    "kind": "scene",
+    "cn": "出生",
+    "example": "I see birth."
+  },
+  {
+    "index": 1229,
+    "word": "british",
+    "kind": "scene",
+    "cn": "英国的",
+    "example": "I see british."
+  },
+  {
+    "index": 1230,
+    "word": "noise",
+    "kind": "scene",
+    "cn": "噪音",
+    "example": "I see noise."
+  },
+  {
+    "index": 1231,
+    "word": "social",
+    "kind": "scene",
+    "cn": "社会的，社交的",
+    "example": "I see social."
+  },
+  {
+    "index": 1232,
+    "word": "brilliant",
+    "kind": "scene",
+    "cn": "灿烂的，闪耀的",
+    "example": "I see brilliant."
+  },
+  {
+    "index": 1233,
+    "word": "tie",
+    "kind": "scene",
+    "cn": "系",
+    "example": "I see tie."
+  },
+  {
+    "index": 1234,
+    "word": "ours",
+    "kind": "scene",
+    "cn": "我们的",
+    "example": "I see ours."
+  },
+  {
+    "index": 1235,
+    "word": "ugly",
+    "kind": "scene",
+    "cn": "丑陋的",
+    "example": "I see ugly."
+  },
+  {
+    "index": 1236,
+    "word": "focus",
+    "kind": "scene",
+    "cn": "焦点",
+    "example": "I see focus."
+  },
+  {
+    "index": 1237,
+    "word": "exist",
+    "kind": "glyph",
+    "cn": "存在",
+    "example": "I see exist."
+  },
+  {
+    "index": 1238,
+    "word": "england",
+    "kind": "scene",
+    "cn": "英格兰",
+    "example": "I see england."
+  },
+  {
+    "index": 1239,
+    "word": "purpose",
+    "kind": "scene",
+    "cn": "目的， 意图",
+    "example": "I see purpose."
+  },
+  {
+    "index": 1240,
+    "word": "opening",
+    "kind": "scene",
+    "cn": "开始",
+    "example": "I see opening."
+  },
+  {
+    "index": 1241,
+    "word": "season",
+    "kind": "scene",
+    "cn": "季节",
+    "example": "I see season."
+  },
+  {
+    "index": 1242,
+    "word": "suggest",
+    "kind": "scene",
+    "cn": "提议，建议",
+    "example": "I see suggest."
+  },
+  {
+    "index": 1243,
+    "word": "joy",
+    "kind": "scene",
+    "cn": "欢乐，快乐",
+    "example": "I see joy."
+  },
+  {
+    "index": 1244,
+    "word": "distance",
+    "kind": "scene",
+    "cn": "距离， 间距",
+    "example": "I see distance."
+  },
+  {
+    "index": 1245,
+    "word": "responsibility",
+    "kind": "scene",
+    "cn": "责任，职责",
+    "example": "I see responsibility."
+  },
+  {
+    "index": 1246,
+    "word": "whenever",
+    "kind": "scene",
+    "cn": "每当",
+    "example": "I see whenever."
+  },
+  {
+    "index": 1247,
+    "word": "process",
+    "kind": "scene",
+    "cn": "处理",
+    "example": "I see process."
+  },
+  {
+    "index": 1248,
+    "word": "sword",
+    "kind": "scene",
+    "cn": "刀，剑",
+    "example": "I see sword."
+  },
+  {
+    "index": 1249,
+    "word": "shower",
+    "kind": "scene",
+    "cn": "淋浴",
+    "example": "I see shower."
+  },
+  {
+    "index": 1250,
+    "word": "weak",
+    "kind": "scene",
+    "cn": "疲软的",
+    "example": "I see weak."
+  },
+  {
+    "index": 1251,
+    "word": "lonely",
+    "kind": "scene",
+    "cn": "寂寞的",
+    "example": "I see lonely."
+  },
+  {
+    "index": 1252,
+    "word": "happiness",
+    "kind": "scene",
+    "cn": "幸福",
+    "example": "I see happiness."
+  },
+  {
+    "index": 1253,
+    "word": "tiny",
+    "kind": "scene",
+    "cn": "微小的",
+    "example": "I see tiny."
+  },
+  {
+    "index": 1254,
+    "word": "pool",
+    "kind": "scene",
+    "cn": "联营",
+    "example": "I see pool."
+  },
+  {
+    "index": 1255,
+    "word": "settle",
+    "kind": "scene",
+    "cn": "解决",
+    "example": "I see settle."
+  },
+  {
+    "index": 1256,
+    "word": "weight",
+    "kind": "scene",
+    "cn": "重量，重力",
+    "example": "I see weight."
+  },
+  {
+    "index": 1257,
+    "word": "bite",
+    "kind": "scene",
+    "cn": "咬",
+    "example": "I see bite."
+  },
+  {
+    "index": 1258,
+    "word": "friday",
+    "kind": "scene",
+    "cn": "星期五",
+    "example": "I see friday."
+  },
+  {
+    "index": 1259,
+    "word": "interview",
+    "kind": "scene",
+    "cn": "接见，采访",
+    "example": "I see interview."
+  },
+  {
+    "index": 1260,
+    "word": "ancient",
+    "kind": "scene",
+    "cn": "古代的",
+    "example": "I see ancient."
+  },
+  {
+    "index": 1261,
+    "word": "handsome",
+    "kind": "scene",
+    "cn": "英俊的",
+    "example": "I see handsome."
+  },
+  {
+    "index": 1262,
+    "word": "saturday",
+    "kind": "scene",
+    "cn": "星期六",
+    "example": "I see saturday."
+  },
+  {
+    "index": 1263,
+    "word": "staff",
+    "kind": "scene",
+    "cn": "为…配备人员， 任职于",
+    "example": "I see staff."
+  },
+  {
+    "index": 1264,
+    "word": "unit",
+    "kind": "scene",
+    "cn": "单位，单元",
+    "example": "I see unit."
+  },
+  {
+    "index": 1265,
+    "word": "fan",
+    "kind": "scene",
+    "cn": "风扇",
+    "example": "I see fan."
+  },
+  {
+    "index": 1266,
+    "word": "gentleman",
+    "kind": "scene",
+    "cn": "先生",
+    "example": "I see gentleman."
+  },
+  {
+    "index": 1267,
+    "word": "introduce",
+    "kind": "scene",
+    "cn": "介绍",
+    "example": "I see introduce."
+  },
+  {
+    "index": 1268,
+    "word": "split",
+    "kind": "scene",
+    "cn": "分离",
+    "example": "I see split."
+  },
+  {
+    "index": 1269,
+    "word": "add",
+    "kind": "scene",
+    "cn": "加",
+    "example": "I see add."
+  },
+  {
+    "index": 1270,
+    "word": "alarm",
+    "kind": "scene",
+    "cn": "闹钟",
+    "example": "I see alarm."
+  },
+  {
+    "index": 1271,
+    "word": "member",
+    "kind": "scene",
+    "cn": "成员",
+    "example": "I see member."
+  },
+  {
+    "index": 1272,
+    "word": "enter",
+    "kind": "scene",
+    "cn": "进入",
+    "example": "I see enter."
+  },
+  {
+    "index": 1273,
+    "word": "spanish",
+    "kind": "scene",
+    "cn": "西班牙的",
+    "example": "I see spanish."
+  },
+  {
+    "index": 1274,
+    "word": "garden",
+    "kind": "scene",
+    "cn": "花园",
+    "example": "I see garden."
+  },
+  {
+    "index": 1275,
+    "word": "brave",
+    "kind": "scene",
+    "cn": "勇敢的",
+    "example": "I see brave."
+  },
+  {
+    "index": 1276,
+    "word": "model",
+    "kind": "scene",
+    "cn": "模型",
+    "example": "I see model."
+  },
+  {
+    "index": 1277,
+    "word": "medicine",
+    "kind": "scene",
+    "cn": "药",
+    "example": "I see medicine."
+  },
+  {
+    "index": 1278,
+    "word": "access",
+    "kind": "scene",
+    "cn": "使用",
+    "example": "I see access."
+  },
+  {
+    "index": 1279,
+    "word": "flat",
+    "kind": "scene",
+    "cn": "平的",
+    "example": "I see flat."
+  },
+  {
+    "index": 1280,
+    "word": "easily",
+    "kind": "scene",
+    "cn": "容易地， 不费力地",
+    "example": "I see easily."
+  },
+  {
+    "index": 1281,
+    "word": "weather",
+    "kind": "scene",
+    "cn": "天气",
+    "example": "I see weather."
+  },
+  {
+    "index": 1282,
+    "word": "path",
+    "kind": "scene",
+    "cn": "道路",
+    "example": "I see path."
+  },
+  {
+    "index": 1283,
+    "word": "soft",
+    "kind": "scene",
+    "cn": "软的，柔软的",
+    "example": "I see soft."
+  },
+  {
+    "index": 1284,
+    "word": "harm",
+    "kind": "scene",
+    "cn": "伤害",
+    "example": "I see harm."
+  },
+  {
+    "index": 1285,
+    "word": "style",
+    "kind": "scene",
+    "cn": "风格， 文体",
+    "example": "I see style."
+  },
+  {
+    "index": 1286,
+    "word": "signal",
+    "kind": "scene",
+    "cn": "信号",
+    "example": "I see signal."
+  },
+  {
+    "index": 1287,
+    "word": "spare",
+    "kind": "scene",
+    "cn": "备用的",
+    "example": "I see spare."
+  },
+  {
+    "index": 1288,
+    "word": "speech",
+    "kind": "scene",
+    "cn": "演讲",
+    "example": "I see speech."
+  },
+  {
+    "index": 1289,
+    "word": "shake",
+    "kind": "scene",
+    "cn": "n&",
+    "example": "I see shake."
+  },
+  {
+    "index": 1290,
+    "word": "loose",
+    "kind": "scene",
+    "cn": "宽松的",
+    "example": "I see loose."
+  },
+  {
+    "index": 1291,
+    "word": "russian",
+    "kind": "scene",
+    "cn": "俄国的",
+    "example": "I see russian."
+  },
+  {
+    "index": 1292,
+    "word": "lake",
+    "kind": "scene",
+    "cn": "湖",
+    "example": "I see lake."
+  },
+  {
+    "index": 1293,
+    "word": "bright",
+    "kind": "scene",
+    "cn": "明亮的，鲜明的",
+    "example": "I see bright."
+  },
+  {
+    "index": 1294,
+    "word": "roof",
+    "kind": "scene",
+    "cn": "屋顶",
+    "example": "I see roof."
+  },
+  {
+    "index": 1295,
+    "word": "paint",
+    "kind": "scene",
+    "cn": "绘画",
+    "example": "I see paint."
+  },
+  {
+    "index": 1296,
+    "word": "remind",
+    "kind": "scene",
+    "cn": "提醒",
+    "example": "I see remind."
+  },
+  {
+    "index": 1297,
+    "word": "post",
+    "kind": "scene",
+    "cn": "岗位",
+    "example": "I see post."
+  },
+  {
+    "index": 1298,
+    "word": "sugar",
+    "kind": "scene",
+    "cn": "糖",
+    "example": "I see sugar."
+  },
+  {
+    "index": 1299,
+    "word": "damage",
+    "kind": "scene",
+    "cn": "损害",
+    "example": "I see damage."
+  },
+  {
+    "index": 1300,
+    "word": "silence",
+    "kind": "scene",
+    "cn": "沉默",
+    "example": "I see silence."
+  },
+  {
+    "index": 1301,
+    "word": "success",
+    "kind": "scene",
+    "cn": "成功，成就",
+    "example": "I see success."
+  },
+  {
+    "index": 1302,
+    "word": "wet",
+    "kind": "scene",
+    "cn": "潮湿的",
+    "example": "I see wet."
+  },
+  {
+    "index": 1303,
+    "word": "amount",
+    "kind": "scene",
+    "cn": "合计",
+    "example": "I see amount."
+  },
+  {
+    "index": 1304,
+    "word": "manage",
+    "kind": "scene",
+    "cn": "管理",
+    "example": "I see manage."
+  },
+  {
+    "index": 1305,
+    "word": "safety",
+    "kind": "scene",
+    "cn": "安全",
+    "example": "I see safety."
+  },
+  {
+    "index": 1306,
+    "word": "block",
+    "kind": "scene",
+    "cn": "阻碍",
+    "example": "I see block."
+  },
+  {
+    "index": 1307,
+    "word": "fancy",
+    "kind": "scene",
+    "cn": "幻想",
+    "example": "I see fancy."
+  },
+  {
+    "index": 1308,
+    "word": "chef",
+    "kind": "scene",
+    "cn": "厨师，大师傅",
+    "example": "I see chef."
+  },
+  {
+    "index": 1309,
+    "word": "dig",
+    "kind": "scene",
+    "cn": "挖，掘",
+    "example": "I see dig."
+  },
+  {
+    "index": 1310,
+    "word": "chest",
+    "kind": "scene",
+    "cn": "胸，胸部",
+    "example": "I see chest."
+  },
+  {
+    "index": 1311,
+    "word": "trade",
+    "kind": "scene",
+    "cn": "贸易，交易",
+    "example": "I see trade."
+  },
+  {
+    "index": 1312,
+    "word": "journey",
+    "kind": "scene",
+    "cn": "旅行",
+    "example": "I see journey."
+  },
+  {
+    "index": 1313,
+    "word": "stomach",
+    "kind": "scene",
+    "cn": "胃",
+    "example": "I see stomach."
+  },
+  {
+    "index": 1314,
+    "word": "divorce",
+    "kind": "scene",
+    "cn": "离婚",
+    "example": "I see divorce."
+  },
+  {
+    "index": 1315,
+    "word": "funeral",
+    "kind": "scene",
+    "cn": "葬礼",
+    "example": "I see funeral."
+  },
+  {
+    "index": 1316,
+    "word": "football",
+    "kind": "scene",
+    "cn": "足球，橄榄球",
+    "example": "I see football."
+  },
+  {
+    "index": 1317,
+    "word": "reality",
+    "kind": "scene",
+    "cn": "现实",
+    "example": "I see reality."
+  },
+  {
+    "index": 1318,
+    "word": "theory",
+    "kind": "scene",
+    "cn": "理论",
+    "example": "I see theory."
+  },
+  {
+    "index": 1319,
+    "word": "gate",
+    "kind": "scene",
+    "cn": "大门",
+    "example": "I see gate."
+  },
+  {
+    "index": 1320,
+    "word": "spread",
+    "kind": "scene",
+    "cn": "展开，伸开",
+    "example": "I see spread."
+  },
+  {
+    "index": 1321,
+    "word": "japanese",
+    "kind": "scene",
+    "cn": "日本的",
+    "example": "I see japanese."
+  },
+  {
+    "index": 1322,
+    "word": "sudden",
+    "kind": "scene",
+    "cn": "突然的，意外的",
+    "example": "I see sudden."
+  },
+  {
+    "index": 1323,
+    "word": "coat",
+    "kind": "scene",
+    "cn": "大衣",
+    "example": "I see coat."
+  },
+  {
+    "index": 1324,
+    "word": "spring",
+    "kind": "scene",
+    "cn": "春天",
+    "example": "I see spring."
+  },
+  {
+    "index": 1325,
+    "word": "page",
+    "kind": "scene",
+    "cn": "页",
+    "example": "I see page."
+  },
+  {
+    "index": 1326,
+    "word": "castle",
+    "kind": "scene",
+    "cn": "城堡",
+    "example": "I see castle."
+  },
+  {
+    "index": 1327,
+    "word": "storm",
+    "kind": "scene",
+    "cn": "暴风雨",
+    "example": "I see storm."
+  },
+  {
+    "index": 1328,
+    "word": "personally",
+    "kind": "scene",
+    "cn": "亲自地",
+    "example": "I see personally."
+  },
+  {
+    "index": 1329,
+    "word": "artist",
+    "kind": "scene",
+    "cn": "艺术家， 画家",
+    "example": "I see artist."
+  },
+  {
+    "index": 1330,
+    "word": "hill",
+    "kind": "scene",
+    "cn": "小山",
+    "example": "I see hill."
+  },
+  {
+    "index": 1331,
+    "word": "permission",
+    "kind": "scene",
+    "cn": "许可， 允许",
+    "example": "I see permission."
+  },
+  {
+    "index": 1332,
+    "word": "expensive",
+    "kind": "scene",
+    "cn": "贵的",
+    "example": "I see expensive."
+  },
+  {
+    "index": 1333,
+    "word": "forest",
+    "kind": "scene",
+    "cn": "森林",
+    "example": "I see forest."
+  },
+  {
+    "index": 1334,
+    "word": "regret",
+    "kind": "scene",
+    "cn": "遗憾",
+    "example": "I see regret."
+  },
+  {
+    "index": 1335,
+    "word": "lesson",
+    "kind": "scene",
+    "cn": "课",
+    "example": "I see lesson."
+  },
+  {
+    "index": 1336,
+    "word": "subject",
+    "kind": "scene",
+    "cn": "主题",
+    "example": "I see subject."
+  },
+  {
+    "index": 1337,
+    "word": "legal",
+    "kind": "scene",
+    "cn": "法律的",
+    "example": "I see legal."
+  },
+  {
+    "index": 1338,
+    "word": "ill",
+    "kind": "scene",
+    "cn": "有病",
+    "example": "I see ill."
+  },
+  {
+    "index": 1339,
+    "word": "owner",
+    "kind": "scene",
+    "cn": "所有者",
+    "example": "I see owner."
+  },
+  {
+    "index": 1340,
+    "word": "loss",
+    "kind": "scene",
+    "cn": "减少",
+    "example": "I see loss."
+  },
+  {
+    "index": 1341,
+    "word": "secretary",
+    "kind": "scene",
+    "cn": "秘书",
+    "example": "I see secretary."
+  },
+  {
+    "index": 1342,
+    "word": "likely",
+    "kind": "glyph",
+    "cn": "很可能的",
+    "example": "I see likely."
+  },
+  {
+    "index": 1343,
+    "word": "rent",
+    "kind": "scene",
+    "cn": "租借，租用",
+    "example": "I see rent."
+  },
+  {
+    "index": 1344,
+    "word": "connection",
+    "kind": "scene",
+    "cn": "连接",
+    "example": "I see connection."
+  },
+  {
+    "index": 1345,
+    "word": "assistant",
+    "kind": "scene",
+    "cn": "助理的， 辅助的",
+    "example": "I see assistant."
+  },
+  {
+    "index": 1346,
+    "word": "painting",
+    "kind": "scene",
+    "cn": "绘画",
+    "example": "I see painting."
+  },
+  {
+    "index": 1347,
+    "word": "rush",
+    "kind": "scene",
+    "cn": "冲进",
+    "example": "I see rush."
+  },
+  {
+    "index": 1348,
+    "word": "foreign",
+    "kind": "scene",
+    "cn": "外国的",
+    "example": "I see foreign."
+  },
+  {
+    "index": 1349,
+    "word": "rough",
+    "kind": "scene",
+    "cn": "粗糙的",
+    "example": "I see rough."
+  },
+  {
+    "index": 1350,
+    "word": "century",
+    "kind": "scene",
+    "cn": "世纪，百年",
+    "example": "I see century."
+  },
+  {
+    "index": 1351,
+    "word": "pair",
+    "kind": "scene",
+    "cn": "一对，一双，一副",
+    "example": "I see pair."
+  },
+  {
+    "index": 1352,
+    "word": "pocket",
+    "kind": "scene",
+    "cn": "口袋",
+    "example": "I see pocket."
+  },
+  {
+    "index": 1353,
+    "word": "farm",
+    "kind": "scene",
+    "cn": "农场",
+    "example": "I see farm."
+  },
+  {
+    "index": 1354,
+    "word": "bike",
+    "kind": "scene",
+    "cn": "自行车",
+    "example": "I see bike."
+  },
+  {
+    "index": 1355,
+    "word": "obvious",
+    "kind": "scene",
+    "cn": "明显的",
+    "example": "I see obvious."
+  },
+  {
+    "index": 1356,
+    "word": "professional",
+    "kind": "scene",
+    "cn": "职业的",
+    "example": "I see professional."
+  },
+  {
+    "index": 1357,
+    "word": "goodness",
+    "kind": "scene",
+    "cn": "int. 天哪",
+    "example": "I see goodness."
+  },
+  {
+    "index": 1358,
+    "word": "university",
+    "kind": "scene",
+    "cn": "大学",
+    "example": "I see university."
+  },
+  {
+    "index": 1359,
+    "word": "europe",
+    "kind": "scene",
+    "cn": "欧洲",
+    "example": "I see europe."
+  },
+  {
+    "index": 1360,
+    "word": "ruin",
+    "kind": "scene",
+    "cn": "废墟",
+    "example": "I see ruin."
+  },
+  {
+    "index": 1361,
+    "word": "winter",
+    "kind": "scene",
+    "cn": "冬天",
+    "example": "I see winter."
+  },
+  {
+    "index": 1362,
+    "word": "tongue",
+    "kind": "scene",
+    "cn": "舌头",
+    "example": "I see tongue."
+  },
+  {
+    "index": 1363,
+    "word": "cancer",
+    "kind": "scene",
+    "cn": "癌症",
+    "example": "I see cancer."
+  },
+  {
+    "index": 1364,
+    "word": "ocean",
+    "kind": "scene",
+    "cn": "洋， 海洋",
+    "example": "I see ocean."
+  },
+  {
+    "index": 1365,
+    "word": "tour",
+    "kind": "scene",
+    "cn": "n&",
+    "example": "I see tour."
+  },
+  {
+    "index": 1366,
+    "word": "competition",
+    "kind": "scene",
+    "cn": "竞争",
+    "example": "I see competition."
+  },
+  {
+    "index": 1367,
+    "word": "boring",
+    "kind": "scene",
+    "cn": "无聊的",
+    "example": "I see boring."
+  },
+  {
+    "index": 1368,
+    "word": "plant",
+    "kind": "scene",
+    "cn": "植物",
+    "example": "I see plant."
+  },
+  {
+    "index": 1369,
+    "word": "bless",
+    "kind": "scene",
+    "cn": "祝福",
+    "example": "I see bless."
+  },
+  {
+    "index": 1370,
+    "word": "warning",
+    "kind": "scene",
+    "cn": "警告",
+    "example": "I see warning."
+  },
+  {
+    "index": 1371,
+    "word": "crash",
+    "kind": "scene",
+    "cn": "撞碎",
+    "example": "I see crash."
+  },
+  {
+    "index": 1372,
+    "word": "silver",
+    "kind": "scene",
+    "cn": "镀银",
+    "example": "I see silver."
+  },
+  {
+    "index": 1373,
+    "word": "defense",
+    "kind": "scene",
+    "cn": "防卫，防护",
+    "example": "I see defense."
+  },
+  {
+    "index": 1374,
+    "word": "toilet",
+    "kind": "scene",
+    "cn": "厕所，盥洗室",
+    "example": "I see toilet."
+  },
+  {
+    "index": 1375,
+    "word": "event",
+    "kind": "scene",
+    "cn": "事件，大事",
+    "example": "I see event."
+  },
+  {
+    "index": 1376,
+    "word": "shape",
+    "kind": "scene",
+    "cn": "形状",
+    "example": "I see shape."
+  },
+  {
+    "index": 1377,
+    "word": "royal",
+    "kind": "scene",
+    "cn": "皇家的",
+    "example": "I see royal."
+  },
+  {
+    "index": 1378,
+    "word": "cheap",
+    "kind": "scene",
+    "cn": "便宜的",
+    "example": "I see cheap."
+  },
+  {
+    "index": 1379,
+    "word": "downstairs",
+    "kind": "scene",
+    "cn": "在楼下",
+    "example": "I see downstairs."
+  },
+  {
+    "index": 1380,
+    "word": "invite",
+    "kind": "scene",
+    "cn": "邀请，招待",
+    "example": "I see invite."
+  },
+  {
+    "index": 1381,
+    "word": "fortune",
+    "kind": "scene",
+    "cn": "财富",
+    "example": "I see fortune."
+  },
+  {
+    "index": 1382,
+    "word": "avoid",
+    "kind": "scene",
+    "cn": "避免",
+    "example": "I see avoid."
+  },
+  {
+    "index": 1383,
+    "word": "familiar",
+    "kind": "scene",
+    "cn": "熟悉的",
+    "example": "I see familiar."
+  },
+  {
+    "index": 1384,
+    "word": "telephone",
+    "kind": "scene",
+    "cn": "电话",
+    "example": "I see telephone."
+  },
+  {
+    "index": 1385,
+    "word": "airport",
+    "kind": "scene",
+    "cn": "机场",
+    "example": "I see airport."
+  },
+  {
+    "index": 1386,
+    "word": "insurance",
+    "kind": "scene",
+    "cn": "保险",
+    "example": "I see insurance."
+  },
+  {
+    "index": 1387,
+    "word": "scare",
+    "kind": "scene",
+    "cn": "惊吓",
+    "example": "I see scare."
+  },
+  {
+    "index": 1388,
+    "word": "pleased",
+    "kind": "scene",
+    "cn": "高兴的",
+    "example": "I see pleased."
+  },
+  {
+    "index": 1389,
+    "word": "period",
+    "kind": "scene",
+    "cn": "周期，期间",
+    "example": "I see period."
+  },
+  {
+    "index": 1390,
+    "word": "political",
+    "kind": "scene",
+    "cn": "政治的",
+    "example": "I see political."
+  },
+  {
+    "index": 1391,
+    "word": "player",
+    "kind": "scene",
+    "cn": "选手， 队员",
+    "example": "I see player."
+  },
+  {
+    "index": 1392,
+    "word": "repeat",
+    "kind": "scene",
+    "cn": "重复",
+    "example": "I see repeat."
+  },
+  {
+    "index": 1393,
+    "word": "statement",
+    "kind": "scene",
+    "cn": "陈述， 声明",
+    "example": "I see statement."
+  },
+  {
+    "index": 1394,
+    "word": "suck",
+    "kind": "scene",
+    "cn": "吸吮",
+    "example": "I see suck."
+  },
+  {
+    "index": 1395,
+    "word": "china",
+    "kind": "scene",
+    "cn": "中国",
+    "example": "I see china."
+  },
+  {
+    "index": 1396,
+    "word": "delicious",
+    "kind": "scene",
+    "cn": "美味的",
+    "example": "I see delicious."
+  },
+  {
+    "index": 1397,
+    "word": "particular",
+    "kind": "glyph",
+    "cn": "特定的， 某一的",
+    "example": "I see particular."
+  },
+  {
+    "index": 1398,
+    "word": "proper",
+    "kind": "scene",
+    "cn": "适当的",
+    "example": "I see proper."
+  },
+  {
+    "index": 1399,
+    "word": "bath",
+    "kind": "scene",
+    "cn": "沐浴",
+    "example": "I see bath."
+  },
+  {
+    "index": 1400,
+    "word": "knowledge",
+    "kind": "scene",
+    "cn": "知识，学问",
+    "example": "I see knowledge."
+  },
+  {
+    "index": 1401,
+    "word": "celebrate",
+    "kind": "scene",
+    "cn": "庆祝",
+    "example": "I see celebrate."
+  },
+  {
+    "index": 1402,
+    "word": "map",
+    "kind": "scene",
+    "cn": "地图",
+    "example": "I see map."
+  },
+  {
+    "index": 1403,
+    "word": "eventually",
+    "kind": "scene",
+    "cn": "最后，终于",
+    "example": "I see eventually."
+  },
+  {
+    "index": 1404,
+    "word": "pity",
+    "kind": "scene",
+    "cn": "怜悯，同情",
+    "example": "I see pity."
+  },
+  {
+    "index": 1405,
+    "word": "ashamed",
+    "kind": "scene",
+    "cn": "惭愧的，感到难为情的",
+    "example": "I see ashamed."
+  },
+  {
+    "index": 1406,
+    "word": "assume",
+    "kind": "scene",
+    "cn": "假定",
+    "example": "I see assume."
+  },
+  {
+    "index": 1407,
+    "word": "rise",
+    "kind": "scene",
+    "cn": "升起， 上升",
+    "example": "I see rise."
+  },
+  {
+    "index": 1408,
+    "word": "request",
+    "kind": "scene",
+    "cn": "请求",
+    "example": "I see request."
+  },
+  {
+    "index": 1409,
+    "word": "data",
+    "kind": "scene",
+    "cn": "数据",
+    "example": "I see data."
+  },
+  {
+    "index": 1410,
+    "word": "per",
+    "kind": "scene",
+    "cn": "每",
+    "example": "I see per."
+  },
+  {
+    "index": 1411,
+    "word": "positive",
+    "kind": "scene",
+    "cn": "积极的， 正面的",
+    "example": "I see positive."
+  },
+  {
+    "index": 1412,
+    "word": "direction",
+    "kind": "scene",
+    "cn": "方向",
+    "example": "I see direction."
+  },
+  {
+    "index": 1413,
+    "word": "useless",
+    "kind": "scene",
+    "cn": "无用的",
+    "example": "I see useless."
+  },
+  {
+    "index": 1414,
+    "word": "meal",
+    "kind": "scene",
+    "cn": "一餐，一顿饭",
+    "example": "I see meal."
+  },
+  {
+    "index": 1415,
+    "word": "deliver",
+    "kind": "scene",
+    "cn": "交付",
+    "example": "I see deliver."
+  },
+  {
+    "index": 1416,
+    "word": "temple",
+    "kind": "scene",
+    "cn": "庙宇",
+    "example": "I see temple."
+  },
+  {
+    "index": 1417,
+    "word": "scary",
+    "kind": "scene",
+    "cn": "恐怖的， 吓人的",
+    "example": "I see scary."
+  },
+  {
+    "index": 1418,
+    "word": "regular",
+    "kind": "scene",
+    "cn": "规则的",
+    "example": "I see regular."
+  },
+  {
+    "index": 1419,
+    "word": "official",
+    "kind": "scene",
+    "cn": "官方的， 政府的",
+    "example": "I see official."
+  },
+  {
+    "index": 1420,
+    "word": "jacket",
+    "kind": "scene",
+    "cn": "夹克衫",
+    "example": "I see jacket."
+  },
+  {
+    "index": 1421,
+    "word": "switch",
+    "kind": "scene",
+    "cn": "转换",
+    "example": "I see switch."
+  },
+  {
+    "index": 1422,
+    "word": "chase",
+    "kind": "scene",
+    "cn": "追赶",
+    "example": "I see chase."
+  },
+  {
+    "index": 1423,
+    "word": "role",
+    "kind": "scene",
+    "cn": "角色",
+    "example": "I see role."
+  },
+  {
+    "index": 1424,
+    "word": "badly",
+    "kind": "glyph",
+    "cn": "非常，很",
+    "example": "I see badly."
+  },
+  {
+    "index": 1425,
+    "word": "tall",
+    "kind": "scene",
+    "cn": "高的",
+    "example": "I see tall."
+  },
+  {
+    "index": 1426,
+    "word": "affair",
+    "kind": "scene",
+    "cn": "事情",
+    "example": "I see affair."
+  },
+  {
+    "index": 1427,
+    "word": "television",
+    "kind": "scene",
+    "cn": "电视，电视机",
+    "example": "I see television."
+  },
+  {
+    "index": 1428,
+    "word": "shock",
+    "kind": "scene",
+    "cn": "震动， 冲击",
+    "example": "I see shock."
+  },
+  {
+    "index": 1429,
+    "word": "golden",
+    "kind": "scene",
+    "cn": "金色的，黄金般的",
+    "example": "I see golden."
+  },
+  {
+    "index": 1430,
+    "word": "suffer",
+    "kind": "scene",
+    "cn": "遭受",
+    "example": "I see suffer."
+  },
+  {
+    "index": 1431,
+    "word": "wherever",
+    "kind": "glyph",
+    "cn": "无论什么地方",
+    "example": "I see wherever."
+  },
+  {
+    "index": 1432,
+    "word": "appear",
+    "kind": "scene",
+    "cn": "出现",
+    "example": "I see appear."
+  },
+  {
+    "index": 1433,
+    "word": "chocolate",
+    "kind": "scene",
+    "cn": "巧克力",
+    "example": "I see chocolate."
+  },
+  {
+    "index": 1434,
+    "word": "clever",
+    "kind": "scene",
+    "cn": "聪明的",
+    "example": "I see clever."
+  },
+  {
+    "index": 1435,
+    "word": "mercy",
+    "kind": "scene",
+    "cn": "仁慈，宽容",
+    "example": "I see mercy."
+  },
+  {
+    "index": 1436,
+    "word": "trap",
+    "kind": "scene",
+    "cn": "诱捕",
+    "example": "I see trap."
+  },
+  {
+    "index": 1437,
+    "word": "bang",
+    "kind": "scene",
+    "cn": "刘海",
+    "example": "I see bang."
+  },
+  {
+    "index": 1438,
+    "word": "poison",
+    "kind": "scene",
+    "cn": "污染",
+    "example": "I see poison."
+  },
+  {
+    "index": 1439,
+    "word": "yourselves",
+    "kind": "scene",
+    "cn": "你们自己",
+    "example": "I see yourselves."
+  },
+  {
+    "index": 1440,
+    "word": "mystery",
+    "kind": "scene",
+    "cn": "秘密， 神秘的事物",
+    "example": "I see mystery."
+  },
+  {
+    "index": 1441,
+    "word": "wound",
+    "kind": "scene",
+    "cn": "创伤，伤口",
+    "example": "I see wound."
+  },
+  {
+    "index": 1442,
+    "word": "traffic",
+    "kind": "scene",
+    "cn": "交通",
+    "example": "I see traffic."
+  },
+  {
+    "index": 1443,
+    "word": "courage",
+    "kind": "scene",
+    "cn": "勇气",
+    "example": "I see courage."
+  },
+  {
+    "index": 1444,
+    "word": "hunt",
+    "kind": "scene",
+    "cn": "打猎",
+    "example": "I see hunt."
+  },
+  {
+    "index": 1445,
+    "word": "indian",
+    "kind": "scene",
+    "cn": "印度的",
+    "example": "I see indian."
+  },
+  {
+    "index": 1446,
+    "word": "rat",
+    "kind": "scene",
+    "cn": "鼠",
+    "example": "I see rat."
+  },
+  {
+    "index": 1447,
+    "word": "italian",
+    "kind": "scene",
+    "cn": "意大利的",
+    "example": "I see italian."
+  },
+  {
+    "index": 1448,
+    "word": "disease",
+    "kind": "scene",
+    "cn": "病， 疾病",
+    "example": "I see disease."
+  },
+  {
+    "index": 1449,
+    "word": "winner",
+    "kind": "scene",
+    "cn": "胜利者",
+    "example": "I see winner."
+  },
+  {
+    "index": 1450,
+    "word": "appointment",
+    "kind": "scene",
+    "cn": "约会",
+    "example": "I see appointment."
+  },
+  {
+    "index": 1451,
+    "word": "monday",
+    "kind": "scene",
+    "cn": "星期一",
+    "example": "I see monday."
+  },
+  {
+    "index": 1452,
+    "word": "physical",
+    "kind": "scene",
+    "cn": "物理的",
+    "example": "I see physical."
+  },
+  {
+    "index": 1453,
+    "word": "nation",
+    "kind": "scene",
+    "cn": "国家",
+    "example": "I see nation."
+  },
+  {
+    "index": 1454,
+    "word": "healthy",
+    "kind": "scene",
+    "cn": "健康的",
+    "example": "I see healthy."
+  },
+  {
+    "index": 1455,
+    "word": "victory",
+    "kind": "scene",
+    "cn": "胜利",
+    "example": "I see victory."
+  },
+  {
+    "index": 1456,
+    "word": "disgusting",
+    "kind": "scene",
+    "cn": "令人厌恶的",
+    "example": "I see disgusting."
+  },
+  {
+    "index": 1457,
+    "word": "palace",
+    "kind": "scene",
+    "cn": "宫殿",
+    "example": "I see palace."
+  },
+  {
+    "index": 1458,
+    "word": "below",
+    "kind": "scene",
+    "cn": "在下面，在较低处",
+    "example": "I see below."
+  },
+  {
+    "index": 1459,
+    "word": "shopping",
+    "kind": "scene",
+    "cn": "购物，买东西",
+    "example": "I see shopping."
+  },
+  {
+    "index": 1460,
+    "word": "march",
+    "kind": "scene",
+    "cn": "三月",
+    "example": "I see march."
+  },
+  {
+    "index": 1461,
+    "word": "midnight",
+    "kind": "scene",
+    "cn": "午夜，半夜12点钟",
+    "example": "I see midnight."
+  },
+  {
+    "index": 1462,
+    "word": "advantage",
+    "kind": "scene",
+    "cn": "优点， 好处， 优势",
+    "example": "I see advantage."
+  },
+  {
+    "index": 1463,
+    "word": "pure",
+    "kind": "scene",
+    "cn": "纯的",
+    "example": "I see pure."
+  },
+  {
+    "index": 1464,
+    "word": "india",
+    "kind": "scene",
+    "cn": "印度",
+    "example": "I see india."
+  },
+  {
+    "index": 1465,
+    "word": "aside",
+    "kind": "scene",
+    "cn": "离开，撇开",
+    "example": "I see aside."
+  },
+  {
+    "index": 1466,
+    "word": "mail",
+    "kind": "scene",
+    "cn": "邮件",
+    "example": "I see mail."
+  },
+  {
+    "index": 1467,
+    "word": "dawn",
+    "kind": "scene",
+    "cn": "黎明",
+    "example": "I see dawn."
+  },
+  {
+    "index": 1468,
+    "word": "effect",
+    "kind": "scene",
+    "cn": "影响",
+    "example": "I see effect."
+  },
+  {
+    "index": 1469,
+    "word": "spell",
+    "kind": "scene",
+    "cn": "咒语， 符咒",
+    "example": "I see spell."
+  },
+  {
+    "index": 1470,
+    "word": "wood",
+    "kind": "scene",
+    "cn": "木材",
+    "example": "I see wood."
+  },
+  {
+    "index": 1471,
+    "word": "awake",
+    "kind": "scene",
+    "cn": "醒着的",
+    "example": "I see awake."
+  },
+  {
+    "index": 1472,
+    "word": "vacation",
+    "kind": "scene",
+    "cn": "假期",
+    "example": "I see vacation."
+  },
+  {
+    "index": 1473,
+    "word": "modern",
+    "kind": "scene",
+    "cn": "现代的，近代的",
+    "example": "I see modern."
+  },
+  {
+    "index": 1474,
+    "word": "firm",
+    "kind": "scene",
+    "cn": "坚实的， 结实的",
+    "example": "I see firm."
+  },
+  {
+    "index": 1475,
+    "word": "talent",
+    "kind": "scene",
+    "cn": "天资， 才能",
+    "example": "I see talent."
+  },
+  {
+    "index": 1476,
+    "word": "piano",
+    "kind": "scene",
+    "cn": "钢琴",
+    "example": "I see piano."
+  },
+  {
+    "index": 1477,
+    "word": "license",
+    "kind": "scene",
+    "cn": "执照，许可证",
+    "example": "I see license."
+  },
+  {
+    "index": 1478,
+    "word": "honour",
+    "kind": "scene",
+    "cn": "荣誉",
+    "example": "I see honour."
+  },
+  {
+    "index": 1479,
+    "word": "concern",
+    "kind": "scene",
+    "cn": "涉及，关系到",
+    "example": "I see concern."
+  },
+  {
+    "index": 1480,
+    "word": "available",
+    "kind": "scene",
+    "cn": "可获得的",
+    "example": "I see available."
+  },
+  {
+    "index": 1481,
+    "word": "factory",
+    "kind": "scene",
+    "cn": "工厂",
+    "example": "I see factory."
+  },
+  {
+    "index": 1482,
+    "word": "value",
+    "kind": "scene",
+    "cn": "值",
+    "example": "I see value."
+  },
+  {
+    "index": 1483,
+    "word": "central",
+    "kind": "scene",
+    "cn": "中心的",
+    "example": "I see central."
+  },
+  {
+    "index": 1484,
+    "word": "union",
+    "kind": "scene",
+    "cn": "联盟，协会",
+    "example": "I see union."
+  },
+  {
+    "index": 1485,
+    "word": "studio",
+    "kind": "scene",
+    "cn": "工作室",
+    "example": "I see studio."
+  },
+  {
+    "index": 1486,
+    "word": "media",
+    "kind": "scene",
+    "cn": "媒体",
+    "example": "I see media."
+  },
+  {
+    "index": 1487,
+    "word": "taxi",
+    "kind": "scene",
+    "cn": "出租汽车",
+    "example": "I see taxi."
+  },
+  {
+    "index": 1488,
+    "word": "iron",
+    "kind": "scene",
+    "cn": "熨斗",
+    "example": "I see iron."
+  },
+  {
+    "index": 1489,
+    "word": "desire",
+    "kind": "scene",
+    "cn": "欲望",
+    "example": "I see desire."
+  },
+  {
+    "index": 1490,
+    "word": "rob",
+    "kind": "scene",
+    "cn": "抢劫",
+    "example": "I see rob."
+  },
+  {
+    "index": 1491,
+    "word": "pride",
+    "kind": "scene",
+    "cn": "自豪",
+    "example": "I see pride."
+  },
+  {
+    "index": 1492,
+    "word": "swim",
+    "kind": "scene",
+    "cn": "游泳",
+    "example": "I see swim."
+  },
+  {
+    "index": 1493,
+    "word": "christian",
+    "kind": "scene",
+    "cn": "基督徒，信徒",
+    "example": "I see christian."
+  },
+  {
+    "index": 1494,
+    "word": "hook",
+    "kind": "scene",
+    "cn": "挂钩，吊钩",
+    "example": "I see hook."
+  },
+  {
+    "index": 1495,
+    "word": "protection",
+    "kind": "scene",
+    "cn": "保护",
+    "example": "I see protection."
+  },
+  {
+    "index": 1496,
+    "word": "treatment",
+    "kind": "scene",
+    "cn": "治疗，疗法",
+    "example": "I see treatment."
+  },
+  {
+    "index": 1497,
+    "word": "metal",
+    "kind": "scene",
+    "cn": "金属",
+    "example": "I see metal."
+  },
+  {
+    "index": 1498,
+    "word": "disappear",
+    "kind": "scene",
+    "cn": "消失",
+    "example": "I see disappear."
+  },
+  {
+    "index": 1499,
+    "word": "grateful",
+    "kind": "scene",
+    "cn": "感谢的",
+    "example": "I see grateful."
+  },
+  {
+    "index": 1500,
+    "word": "extremely",
+    "kind": "glyph",
+    "cn": "非常，极其",
+    "example": "I see extremely."
+  },
+  {
+    "index": 1501,
+    "word": "treasure",
+    "kind": "scene",
+    "cn": "财富，财产",
+    "example": "I see treasure."
+  },
+  {
+    "index": 1502,
+    "word": "rescue",
+    "kind": "scene",
+    "cn": "营救",
+    "example": "I see rescue."
+  },
+  {
+    "index": 1503,
+    "word": "result",
+    "kind": "scene",
+    "cn": "结果",
+    "example": "I see result."
+  },
+  {
+    "index": 1504,
+    "word": "suffering",
+    "kind": "scene",
+    "cn": "受难",
+    "example": "I see suffering."
+  },
+  {
+    "index": 1505,
+    "word": "text",
+    "kind": "scene",
+    "cn": "文本",
+    "example": "I see text."
+  },
+  {
+    "index": 1506,
+    "word": "remove",
+    "kind": "scene",
+    "cn": "移动，迁移",
+    "example": "I see remove."
+  },
+  {
+    "index": 1507,
+    "word": "performance",
+    "kind": "scene",
+    "cn": "性能",
+    "example": "I see performance."
+  },
+  {
+    "index": 1508,
+    "word": "rate",
+    "kind": "scene",
+    "cn": "比率，率",
+    "example": "I see rate."
+  },
+  {
+    "index": 1509,
+    "word": "deeply",
+    "kind": "scene",
+    "cn": "深刻地",
+    "example": "I see deeply."
+  },
+  {
+    "index": 1510,
+    "word": "scream",
+    "kind": "scene",
+    "cn": "尖叫",
+    "example": "I see scream."
+  },
+  {
+    "index": 1511,
+    "word": "desert",
+    "kind": "scene",
+    "cn": "遗弃",
+    "example": "I see desert."
+  },
+  {
+    "index": 1512,
+    "word": "vehicle",
+    "kind": "scene",
+    "cn": "车辆",
+    "example": "I see vehicle."
+  },
+  {
+    "index": 1513,
+    "word": "illegal",
+    "kind": "scene",
+    "cn": "非法的",
+    "example": "I see illegal."
+  },
+  {
+    "index": 1514,
+    "word": "unbelievable",
+    "kind": "scene",
+    "cn": "难以置信的",
+    "example": "I see unbelievable."
+  },
+  {
+    "index": 1515,
+    "word": "zero",
+    "kind": "scene",
+    "cn": "零点，零度 num. 零",
+    "example": "I see zero."
+  },
+  {
+    "index": 1516,
+    "word": "curious",
+    "kind": "scene",
+    "cn": "好奇的，有求知欲的",
+    "example": "I see curious."
+  },
+  {
+    "index": 1517,
+    "word": "candy",
+    "kind": "scene",
+    "cn": "糖果",
+    "example": "I see candy."
+  },
+  {
+    "index": 1518,
+    "word": "bone",
+    "kind": "scene",
+    "cn": "骨",
+    "example": "I see bone."
+  },
+  {
+    "index": 1519,
+    "word": "edge",
+    "kind": "scene",
+    "cn": "边缘",
+    "example": "I see edge."
+  },
+  {
+    "index": 1520,
+    "word": "load",
+    "kind": "scene",
+    "cn": "负载，负荷",
+    "example": "I see load."
+  },
+  {
+    "index": 1521,
+    "word": "boom",
+    "kind": "scene",
+    "cn": "使兴旺",
+    "example": "I see boom."
+  },
+  {
+    "index": 1522,
+    "word": "former",
+    "kind": "scene",
+    "cn": "从前的，前者的",
+    "example": "I see former."
+  },
+  {
+    "index": 1523,
+    "word": "holiday",
+    "kind": "scene",
+    "cn": "节日",
+    "example": "I see holiday."
+  },
+  {
+    "index": 1524,
+    "word": "arrive",
+    "kind": "scene",
+    "cn": "到达",
+    "example": "I see arrive."
+  },
+  {
+    "index": 1525,
+    "word": "tip",
+    "kind": "scene",
+    "cn": "给小费",
+    "example": "I see tip."
+  },
+  {
+    "index": 1526,
+    "word": "fail",
+    "kind": "scene",
+    "cn": "失败，不及格",
+    "example": "I see fail."
+  },
+  {
+    "index": 1527,
+    "word": "bride",
+    "kind": "scene",
+    "cn": "新娘",
+    "example": "I see bride."
+  },
+  {
+    "index": 1528,
+    "word": "penny",
+    "kind": "scene",
+    "cn": "便士， 分",
+    "example": "I see penny."
+  },
+  {
+    "index": 1529,
+    "word": "friendship",
+    "kind": "scene",
+    "cn": "友谊",
+    "example": "I see friendship."
+  },
+  {
+    "index": 1530,
+    "word": "desperate",
+    "kind": "glyph",
+    "cn": "不顾一切的",
+    "example": "I see desperate."
+  },
+  {
+    "index": 1531,
+    "word": "refuse",
+    "kind": "scene",
+    "cn": "垃圾",
+    "example": "I see refuse."
+  },
+  {
+    "index": 1532,
+    "word": "solve",
+    "kind": "scene",
+    "cn": "解决， 处理",
+    "example": "I see solve."
+  },
+  {
+    "index": 1533,
+    "word": "theme",
+    "kind": "scene",
+    "cn": "主题， 题目",
+    "example": "I see theme."
+  },
+  {
+    "index": 1534,
+    "word": "loving",
+    "kind": "scene",
+    "cn": "爱的",
+    "example": "I see loving."
+  },
+  {
+    "index": 1535,
+    "word": "properly",
+    "kind": "scene",
+    "cn": "适当地",
+    "example": "I see properly."
+  },
+  {
+    "index": 1536,
+    "word": "surface",
+    "kind": "scene",
+    "cn": "表面",
+    "example": "I see surface."
+  },
+  {
+    "index": 1537,
+    "word": "false",
+    "kind": "scene",
+    "cn": "错误的",
+    "example": "I see false."
+  },
+  {
+    "index": 1538,
+    "word": "cast",
+    "kind": "scene",
+    "cn": "投，抛",
+    "example": "I see cast."
+  },
+  {
+    "index": 1539,
+    "word": "junior",
+    "kind": "scene",
+    "cn": "年少的",
+    "example": "I see junior."
+  },
+  {
+    "index": 1540,
+    "word": "silent",
+    "kind": "scene",
+    "cn": "沉默的",
+    "example": "I see silent."
+  },
+  {
+    "index": 1541,
+    "word": "germany",
+    "kind": "scene",
+    "cn": "德国",
+    "example": "I see germany."
+  },
+  {
+    "index": 1542,
+    "word": "africa",
+    "kind": "scene",
+    "cn": "非洲",
+    "example": "I see africa."
+  },
+  {
+    "index": 1543,
+    "word": "intelligence",
+    "kind": "scene",
+    "cn": "智力",
+    "example": "I see intelligence."
+  },
+  {
+    "index": 1544,
+    "word": "borrow",
+    "kind": "scene",
+    "cn": "借",
+    "example": "I see borrow."
+  },
+  {
+    "index": 1545,
+    "word": "popular",
+    "kind": "scene",
+    "cn": "流行的，通俗的",
+    "example": "I see popular."
+  },
+  {
+    "index": 1546,
+    "word": "warn",
+    "kind": "scene",
+    "cn": "警告，提醒",
+    "example": "I see warn."
+  },
+  {
+    "index": 1547,
+    "word": "dust",
+    "kind": "scene",
+    "cn": "灰尘",
+    "example": "I see dust."
+  },
+  {
+    "index": 1548,
+    "word": "stranger",
+    "kind": "scene",
+    "cn": "陌生人",
+    "example": "I see stranger."
+  },
+  {
+    "index": 1549,
+    "word": "tear",
+    "kind": "scene",
+    "cn": "扯破， 撕开",
+    "example": "I see tear."
+  },
+  {
+    "index": 1550,
+    "word": "internet",
+    "kind": "scene",
+    "cn": "互联网",
+    "example": "I see internet."
+  },
+  {
+    "index": 1551,
+    "word": "therefore",
+    "kind": "glyph",
+    "cn": "因此， 所以",
+    "example": "I see therefore."
+  },
+  {
+    "index": 1552,
+    "word": "technology",
+    "kind": "scene",
+    "cn": "技术",
+    "example": "I see technology."
+  },
+  {
+    "index": 1553,
+    "word": "toast",
+    "kind": "scene",
+    "cn": "烘， 烤",
+    "example": "I see toast."
+  },
+  {
+    "index": 1554,
+    "word": "wise",
+    "kind": "scene",
+    "cn": "明智的",
+    "example": "I see wise."
+  },
+  {
+    "index": 1555,
+    "word": "april",
+    "kind": "scene",
+    "cn": "四月",
+    "example": "I see april."
+  },
+  {
+    "index": 1556,
+    "word": "wolf",
+    "kind": "scene",
+    "cn": "狼",
+    "example": "I see wolf."
+  },
+  {
+    "index": 1557,
+    "word": "precious",
+    "kind": "scene",
+    "cn": "宝贵的",
+    "example": "I see precious."
+  },
+  {
+    "index": 1558,
+    "word": "coast",
+    "kind": "scene",
+    "cn": "滑行",
+    "example": "I see coast."
+  },
+  {
+    "index": 1559,
+    "word": "material",
+    "kind": "scene",
+    "cn": "物质的， 实际的",
+    "example": "I see material."
+  },
+  {
+    "index": 1560,
+    "word": "uniform",
+    "kind": "glyph",
+    "cn": "相同的， 一致的",
+    "example": "I see uniform."
+  },
+  {
+    "index": 1561,
+    "word": "exchange",
+    "kind": "scene",
+    "cn": "调换，",
+    "example": "I see exchange."
+  },
+  {
+    "index": 1562,
+    "word": "convince",
+    "kind": "scene",
+    "cn": "说服",
+    "example": "I see convince."
+  },
+  {
+    "index": 1563,
+    "word": "beast",
+    "kind": "scene",
+    "cn": "野兽",
+    "example": "I see beast."
+  },
+  {
+    "index": 1564,
+    "word": "drag",
+    "kind": "scene",
+    "cn": "拖累",
+    "example": "I see drag."
+  },
+  {
+    "index": 1565,
+    "word": "cab",
+    "kind": "scene",
+    "cn": "驾驶室",
+    "example": "I see cab."
+  },
+  {
+    "index": 1566,
+    "word": "ordinary",
+    "kind": "scene",
+    "cn": "普通的",
+    "example": "I see ordinary."
+  },
+  {
+    "index": 1567,
+    "word": "successful",
+    "kind": "scene",
+    "cn": "成功的",
+    "example": "I see successful."
+  },
+  {
+    "index": 1568,
+    "word": "japan",
+    "kind": "scene",
+    "cn": "日本",
+    "example": "I see japan."
+  },
+  {
+    "index": 1569,
+    "word": "creature",
+    "kind": "scene",
+    "cn": "生物， 动物， 人",
+    "example": "I see creature."
+  },
+  {
+    "index": 1570,
+    "word": "fourth",
+    "kind": "scene",
+    "cn": "第四",
+    "example": "I see fourth."
+  },
+  {
+    "index": 1571,
+    "word": "separate",
+    "kind": "scene",
+    "cn": "使分离",
+    "example": "I see separate."
+  },
+  {
+    "index": 1572,
+    "word": "exact",
+    "kind": "scene",
+    "cn": "准确的，精密的",
+    "example": "I see exact."
+  },
+  {
+    "index": 1573,
+    "word": "goal",
+    "kind": "scene",
+    "cn": "射门",
+    "example": "I see goal."
+  },
+  {
+    "index": 1574,
+    "word": "expert",
+    "kind": "scene",
+    "cn": "熟练的",
+    "example": "I see expert."
+  },
+  {
+    "index": 1575,
+    "word": "direct",
+    "kind": "scene",
+    "cn": "直接的",
+    "example": "I see direct."
+  },
+  {
+    "index": 1576,
+    "word": "score",
+    "kind": "scene",
+    "cn": "分数",
+    "example": "I see score."
+  },
+  {
+    "index": 1577,
+    "word": "row",
+    "kind": "scene",
+    "cn": "行，排",
+    "example": "I see row."
+  },
+  {
+    "index": 1578,
+    "word": "twenty",
+    "kind": "scene",
+    "cn": "二十",
+    "example": "I see twenty."
+  },
+  {
+    "index": 1579,
+    "word": "receive",
+    "kind": "scene",
+    "cn": "收到",
+    "example": "I see receive."
+  },
+  {
+    "index": 1580,
+    "word": "section",
+    "kind": "scene",
+    "cn": "截面",
+    "example": "I see section."
+  },
+  {
+    "index": 1581,
+    "word": "pilot",
+    "kind": "scene",
+    "cn": "飞行员",
+    "example": "I see pilot."
+  },
+  {
+    "index": 1582,
+    "word": "darkness",
+    "kind": "scene",
+    "cn": "黑暗",
+    "example": "I see darkness."
+  },
+  {
+    "index": 1583,
+    "word": "sale",
+    "kind": "scene",
+    "cn": "特价销售",
+    "example": "I see sale."
+  },
+  {
+    "index": 1584,
+    "word": "cure",
+    "kind": "scene",
+    "cn": "治疗",
+    "example": "I see cure."
+  },
+  {
+    "index": 1585,
+    "word": "spoken",
+    "kind": "scene",
+    "cn": "口头的， 口语的",
+    "example": "I see spoken."
+  },
+  {
+    "index": 1586,
+    "word": "rare",
+    "kind": "scene",
+    "cn": "稀有的",
+    "example": "I see rare."
+  },
+  {
+    "index": 1587,
+    "word": "grade",
+    "kind": "scene",
+    "cn": "年级",
+    "example": "I see grade."
+  },
+  {
+    "index": 1588,
+    "word": "wide",
+    "kind": "scene",
+    "cn": "广泛的",
+    "example": "I see wide."
+  },
+  {
+    "index": 1589,
+    "word": "tower",
+    "kind": "scene",
+    "cn": "塔",
+    "example": "I see tower."
+  },
+  {
+    "index": 1590,
+    "word": "solution",
+    "kind": "scene",
+    "cn": "解决， 解答， 解决办法",
+    "example": "I see solution."
+  },
+  {
+    "index": 1591,
+    "word": "schedule",
+    "kind": "scene",
+    "cn": "工作计划",
+    "example": "I see schedule."
+  },
+  {
+    "index": 1592,
+    "word": "wheel",
+    "kind": "scene",
+    "cn": "车轮",
+    "example": "I see wheel."
+  },
+  {
+    "index": 1593,
+    "word": "fruit",
+    "kind": "scene",
+    "cn": "水果",
+    "example": "I see fruit."
+  },
+  {
+    "index": 1594,
+    "word": "sacrifice",
+    "kind": "scene",
+    "cn": "牺牲",
+    "example": "I see sacrifice."
+  },
+  {
+    "index": 1595,
+    "word": "range",
+    "kind": "scene",
+    "cn": "范围",
+    "example": "I see range."
+  },
+  {
+    "index": 1596,
+    "word": "button",
+    "kind": "scene",
+    "cn": "按钮",
+    "example": "I see button."
+  },
+  {
+    "index": 1597,
+    "word": "pie",
+    "kind": "scene",
+    "cn": "馅饼",
+    "example": "I see pie."
+  },
+  {
+    "index": 1598,
+    "word": "effort",
+    "kind": "scene",
+    "cn": "努力",
+    "example": "I see effort."
+  },
+  {
+    "index": 1599,
+    "word": "youth",
+    "kind": "scene",
+    "cn": "青年",
+    "example": "I see youth."
+  },
+  {
+    "index": 1600,
+    "word": "garage",
+    "kind": "scene",
+    "cn": "车库",
+    "example": "I see garage."
+  },
+  {
+    "index": 1601,
+    "word": "parking",
+    "kind": "scene",
+    "cn": "停车",
+    "example": "I see parking."
+  },
+  {
+    "index": 1602,
+    "word": "ambulance",
+    "kind": "scene",
+    "cn": "救护车",
+    "example": "I see ambulance."
+  },
+  {
+    "index": 1603,
+    "word": "progress",
+    "kind": "scene",
+    "cn": "进步，发展",
+    "example": "I see progress."
+  },
+  {
+    "index": 1604,
+    "word": "unusual",
+    "kind": "scene",
+    "cn": "不平常的， 少有的",
+    "example": "I see unusual."
+  },
+  {
+    "index": 1605,
+    "word": "stairs",
+    "kind": "scene",
+    "cn": "楼梯",
+    "example": "I see stairs."
+  },
+  {
+    "index": 1606,
+    "word": "campaign",
+    "kind": "scene",
+    "cn": "作战",
+    "example": "I see campaign."
+  },
+  {
+    "index": 1607,
+    "word": "reporter",
+    "kind": "scene",
+    "cn": "记者",
+    "example": "I see reporter."
+  },
+  {
+    "index": 1608,
+    "word": "equipment",
+    "kind": "scene",
+    "cn": "装备， 配备",
+    "example": "I see equipment."
+  },
+  {
+    "index": 1609,
+    "word": "mass",
+    "kind": "scene",
+    "cn": "块，团",
+    "example": "I see mass."
+  },
+  {
+    "index": 1610,
+    "word": "alien",
+    "kind": "scene",
+    "cn": "外国的",
+    "example": "I see alien."
+  },
+  {
+    "index": 1611,
+    "word": "route",
+    "kind": "scene",
+    "cn": "路线， 路程",
+    "example": "I see route."
+  },
+  {
+    "index": 1612,
+    "word": "defend",
+    "kind": "scene",
+    "cn": "辩护",
+    "example": "I see defend."
+  },
+  {
+    "index": 1613,
+    "word": "magazine",
+    "kind": "scene",
+    "cn": "杂志",
+    "example": "I see magazine."
+  },
+  {
+    "index": 1614,
+    "word": "rude",
+    "kind": "scene",
+    "cn": "粗鲁的， 无礼的",
+    "example": "I see rude."
+  },
+  {
+    "index": 1615,
+    "word": "merry",
+    "kind": "scene",
+    "cn": "愉快的",
+    "example": "I see merry."
+  },
+  {
+    "index": 1616,
+    "word": "zone",
+    "kind": "scene",
+    "cn": "地带",
+    "example": "I see zone."
+  },
+  {
+    "index": 1617,
+    "word": "senior",
+    "kind": "scene",
+    "cn": "高级的",
+    "example": "I see senior."
+  },
+  {
+    "index": 1618,
+    "word": "freeze",
+    "kind": "scene",
+    "cn": "结冰，冻结",
+    "example": "I see freeze."
+  },
+  {
+    "index": 1619,
+    "word": "emperor",
+    "kind": "scene",
+    "cn": "皇帝，君主",
+    "example": "I see emperor."
+  },
+  {
+    "index": 1620,
+    "word": "incident",
+    "kind": "scene",
+    "cn": "事件，事变",
+    "example": "I see incident."
+  },
+  {
+    "index": 1621,
+    "word": "snake",
+    "kind": "scene",
+    "cn": "蛇",
+    "example": "I see snake."
+  },
+  {
+    "index": 1622,
+    "word": "mexico",
+    "kind": "scene",
+    "cn": "墨西哥",
+    "example": "I see mexico."
+  },
+  {
+    "index": 1623,
+    "word": "actor",
+    "kind": "scene",
+    "cn": "男演员",
+    "example": "I see actor."
+  },
+  {
+    "index": 1624,
+    "word": "newspaper",
+    "kind": "scene",
+    "cn": "报纸",
+    "example": "I see newspaper."
+  },
+  {
+    "index": 1625,
+    "word": "sentence",
+    "kind": "scene",
+    "cn": "句子，命题",
+    "example": "I see sentence."
+  },
+  {
+    "index": 1626,
+    "word": "leading",
+    "kind": "scene",
+    "cn": "领导的",
+    "example": "I see leading."
+  },
+  {
+    "index": 1627,
+    "word": "friendly",
+    "kind": "scene",
+    "cn": "友好的",
+    "example": "I see friendly."
+  },
+  {
+    "index": 1628,
+    "word": "anger",
+    "kind": "scene",
+    "cn": "怒，愤怒",
+    "example": "I see anger."
+  },
+  {
+    "index": 1629,
+    "word": "spy",
+    "kind": "scene",
+    "cn": "侦察",
+    "example": "I see spy."
+  },
+  {
+    "index": 1630,
+    "word": "sharp",
+    "kind": "scene",
+    "cn": "急剧的",
+    "example": "I see sharp."
+  },
+  {
+    "index": 1631,
+    "word": "shadow",
+    "kind": "scene",
+    "cn": "影子",
+    "example": "I see shadow."
+  },
+  {
+    "index": 1632,
+    "word": "elevator",
+    "kind": "scene",
+    "cn": "电梯",
+    "example": "I see elevator."
+  },
+  {
+    "index": 1633,
+    "word": "kingdom",
+    "kind": "scene",
+    "cn": "王国",
+    "example": "I see kingdom."
+  },
+  {
+    "index": 1634,
+    "word": "wave",
+    "kind": "scene",
+    "cn": "挥手示意",
+    "example": "I see wave."
+  },
+  {
+    "index": 1635,
+    "word": "attitude",
+    "kind": "scene",
+    "cn": "态度",
+    "example": "I see attitude."
+  },
+  {
+    "index": 1636,
+    "word": "negative",
+    "kind": "scene",
+    "cn": "否定的",
+    "example": "I see negative."
+  },
+  {
+    "index": 1637,
+    "word": "screen",
+    "kind": "scene",
+    "cn": "屏，幕",
+    "example": "I see screen."
+  },
+  {
+    "index": 1638,
+    "word": "bored",
+    "kind": "scene",
+    "cn": "无聊的， 无趣的",
+    "example": "I see bored."
+  },
+  {
+    "index": 1639,
+    "word": "similar",
+    "kind": "scene",
+    "cn": "相似的",
+    "example": "I see similar."
+  },
+  {
+    "index": 1640,
+    "word": "understanding",
+    "kind": "scene",
+    "cn": "谅解，理解",
+    "example": "I see understanding."
+  },
+  {
+    "index": 1641,
+    "word": "chain",
+    "kind": "scene",
+    "cn": "链",
+    "example": "I see chain."
+  },
+  {
+    "index": 1642,
+    "word": "collect",
+    "kind": "scene",
+    "cn": "收集",
+    "example": "I see collect."
+  },
+  {
+    "index": 1643,
+    "word": "writer",
+    "kind": "scene",
+    "cn": "作者， 作家",
+    "example": "I see writer."
+  },
+  {
+    "index": 1644,
+    "word": "empire",
+    "kind": "scene",
+    "cn": "帝国",
+    "example": "I see empire."
+  },
+  {
+    "index": 1645,
+    "word": "international",
+    "kind": "scene",
+    "cn": "国际组织",
+    "example": "I see international."
+  },
+  {
+    "index": 1646,
+    "word": "hire",
+    "kind": "scene",
+    "cn": "雇用，租用",
+    "example": "I see hire."
+  },
+  {
+    "index": 1647,
+    "word": "hug",
+    "kind": "scene",
+    "cn": "拥抱",
+    "example": "I see hug."
+  },
+  {
+    "index": 1648,
+    "word": "design",
+    "kind": "scene",
+    "cn": "设计",
+    "example": "I see design."
+  },
+  {
+    "index": 1649,
+    "word": "movement",
+    "kind": "scene",
+    "cn": "运动",
+    "example": "I see movement."
+  },
+  {
+    "index": 1650,
+    "word": "thunder",
+    "kind": "scene",
+    "cn": "雷",
+    "example": "I see thunder."
+  },
+  {
+    "index": 1651,
+    "word": "object",
+    "kind": "scene",
+    "cn": "目标",
+    "example": "I see object."
+  },
+  {
+    "index": 1652,
+    "word": "politics",
+    "kind": "scene",
+    "cn": "政治，政治学",
+    "example": "I see politics."
+  },
+  {
+    "index": 1653,
+    "word": "climb",
+    "kind": "scene",
+    "cn": "爬",
+    "example": "I see climb."
+  },
+  {
+    "index": 1654,
+    "word": "conference",
+    "kind": "scene",
+    "cn": "会议",
+    "example": "I see conference."
+  },
+  {
+    "index": 1655,
+    "word": "provide",
+    "kind": "scene",
+    "cn": "提供",
+    "example": "I see provide."
+  },
+  {
+    "index": 1656,
+    "word": "seek",
+    "kind": "scene",
+    "cn": "寻找， 追求",
+    "example": "I see seek."
+  },
+  {
+    "index": 1657,
+    "word": "earn",
+    "kind": "scene",
+    "cn": "赚，赚得",
+    "example": "I see earn."
+  },
+  {
+    "index": 1658,
+    "word": "trash",
+    "kind": "scene",
+    "cn": "垃圾， 废物",
+    "example": "I see trash."
+  },
+  {
+    "index": 1659,
+    "word": "valley",
+    "kind": "scene",
+    "cn": "山谷",
+    "example": "I see valley."
+  },
+  {
+    "index": 1660,
+    "word": "fashion",
+    "kind": "scene",
+    "cn": "流行款式， 时兴式样",
+    "example": "I see fashion."
+  },
+  {
+    "index": 1661,
+    "word": "prize",
+    "kind": "scene",
+    "cn": "奖品",
+    "example": "I see prize."
+  },
+  {
+    "index": 1662,
+    "word": "debt",
+    "kind": "scene",
+    "cn": "债务",
+    "example": "I see debt."
+  },
+  {
+    "index": 1663,
+    "word": "wire",
+    "kind": "scene",
+    "cn": "电线",
+    "example": "I see wire."
+  },
+  {
+    "index": 1664,
+    "word": "approach",
+    "kind": "scene",
+    "cn": "方法",
+    "example": "I see approach."
+  },
+  {
+    "index": 1665,
+    "word": "percent",
+    "kind": "scene",
+    "cn": "百分比，百分率",
+    "example": "I see percent."
+  },
+  {
+    "index": 1666,
+    "word": "tail",
+    "kind": "scene",
+    "cn": "尾巴",
+    "example": "I see tail."
+  },
+  {
+    "index": 1667,
+    "word": "education",
+    "kind": "scene",
+    "cn": "教育",
+    "example": "I see education."
+  },
+  {
+    "index": 1668,
+    "word": "library",
+    "kind": "scene",
+    "cn": "图书馆",
+    "example": "I see library."
+  },
+  {
+    "index": 1669,
+    "word": "tank",
+    "kind": "scene",
+    "cn": "坦克",
+    "example": "I see tank."
+  },
+  {
+    "index": 1670,
+    "word": "authority",
+    "kind": "scene",
+    "cn": "权力，管辖权",
+    "example": "I see authority."
+  },
+  {
+    "index": 1671,
+    "word": "failure",
+    "kind": "scene",
+    "cn": "失败",
+    "example": "I see failure."
+  },
+  {
+    "index": 1672,
+    "word": "glory",
+    "kind": "scene",
+    "cn": "光荣，荣誉",
+    "example": "I see glory."
+  },
+  {
+    "index": 1673,
+    "word": "agency",
+    "kind": "scene",
+    "cn": "代理，中介",
+    "example": "I see agency."
+  },
+  {
+    "index": 1674,
+    "word": "border",
+    "kind": "scene",
+    "cn": "给…加上边， 围",
+    "example": "I see border."
+  },
+  {
+    "index": 1675,
+    "word": "rope",
+    "kind": "scene",
+    "cn": "绳，绳索",
+    "example": "I see rope."
+  },
+  {
+    "index": 1676,
+    "word": "reputation",
+    "kind": "scene",
+    "cn": "名声，名誉",
+    "example": "I see reputation."
+  },
+  {
+    "index": 1677,
+    "word": "yard",
+    "kind": "scene",
+    "cn": "院子",
+    "example": "I see yard."
+  },
+  {
+    "index": 1678,
+    "word": "lack",
+    "kind": "scene",
+    "cn": "缺乏",
+    "example": "I see lack."
+  },
+  {
+    "index": 1679,
+    "word": "actual",
+    "kind": "scene",
+    "cn": "真实的，实际的",
+    "example": "I see actual."
+  },
+  {
+    "index": 1680,
+    "word": "mental",
+    "kind": "scene",
+    "cn": "精神的",
+    "example": "I see mental."
+  },
+  {
+    "index": 1681,
+    "word": "salt",
+    "kind": "scene",
+    "cn": "盐",
+    "example": "I see salt."
+  },
+  {
+    "index": 1682,
+    "word": "flesh",
+    "kind": "scene",
+    "cn": "肉",
+    "example": "I see flesh."
+  },
+  {
+    "index": 1683,
+    "word": "secure",
+    "kind": "scene",
+    "cn": "安全的",
+    "example": "I see secure."
+  },
+  {
+    "index": 1684,
+    "word": "federal",
+    "kind": "scene",
+    "cn": "联邦的",
+    "example": "I see federal."
+  },
+  {
+    "index": 1685,
+    "word": "sand",
+    "kind": "scene",
+    "cn": "沙",
+    "example": "I see sand."
+  },
+  {
+    "index": 1686,
+    "word": "reward",
+    "kind": "scene",
+    "cn": "报酬",
+    "example": "I see reward."
+  },
+  {
+    "index": 1687,
+    "word": "theater",
+    "kind": "scene",
+    "cn": "戏院， 剧场",
+    "example": "I see theater."
+  },
+  {
+    "index": 1688,
+    "word": "commit",
+    "kind": "scene",
+    "cn": "犯罪，做错事",
+    "example": "I see commit."
+  },
+  {
+    "index": 1689,
+    "word": "extraordinary",
+    "kind": "scene",
+    "cn": "非凡的",
+    "example": "I see extraordinary."
+  },
+  {
+    "index": 1690,
+    "word": "opposite",
+    "kind": "scene",
+    "cn": "对面的，对立的，相反的",
+    "example": "I see opposite."
+  },
+  {
+    "index": 1691,
+    "word": "chat",
+    "kind": "scene",
+    "cn": "n&",
+    "example": "I see chat."
+  },
+  {
+    "index": 1692,
+    "word": "bay",
+    "kind": "scene",
+    "cn": "海湾",
+    "example": "I see bay."
+  },
+  {
+    "index": 1693,
+    "word": "slip",
+    "kind": "scene",
+    "cn": "滑动",
+    "example": "I see slip."
+  },
+  {
+    "index": 1694,
+    "word": "disappointed",
+    "kind": "scene",
+    "cn": "失望的",
+    "example": "I see disappointed."
+  },
+  {
+    "index": 1695,
+    "word": "background",
+    "kind": "scene",
+    "cn": "背景",
+    "example": "I see background."
+  },
+  {
+    "index": 1696,
+    "word": "garbage",
+    "kind": "scene",
+    "cn": "垃圾",
+    "example": "I see garbage."
+  },
+  {
+    "index": 1697,
+    "word": "panic",
+    "kind": "scene",
+    "cn": "恐慌，惊慌",
+    "example": "I see panic."
+  },
+  {
+    "index": 1698,
+    "word": "belt",
+    "kind": "scene",
+    "cn": "地带， 地区",
+    "example": "I see belt."
+  },
+  {
+    "index": 1699,
+    "word": "agreement",
+    "kind": "scene",
+    "cn": "协议",
+    "example": "I see agreement."
+  },
+  {
+    "index": 1700,
+    "word": "ability",
+    "kind": "scene",
+    "cn": "能力，能耐",
+    "example": "I see ability."
+  },
+  {
+    "index": 1701,
+    "word": "culture",
+    "kind": "scene",
+    "cn": "文化，文明",
+    "example": "I see culture."
+  },
+  {
+    "index": 1702,
+    "word": "task",
+    "kind": "scene",
+    "cn": "分派任务",
+    "example": "I see task."
+  },
+  {
+    "index": 1703,
+    "word": "solid",
+    "kind": "scene",
+    "cn": "固体的",
+    "example": "I see solid."
+  },
+  {
+    "index": 1704,
+    "word": "doll",
+    "kind": "scene",
+    "cn": "洋娃娃",
+    "example": "I see doll."
+  },
+  {
+    "index": 1705,
+    "word": "intend",
+    "kind": "scene",
+    "cn": "想要， 打算",
+    "example": "I see intend."
+  },
+  {
+    "index": 1706,
+    "word": "district",
+    "kind": "scene",
+    "cn": "地区， 区域",
+    "example": "I see district."
+  },
+  {
+    "index": 1707,
+    "word": "ignore",
+    "kind": "scene",
+    "cn": "驳回诉讼",
+    "example": "I see ignore."
+  },
+  {
+    "index": 1708,
+    "word": "useful",
+    "kind": "scene",
+    "cn": "有用的，有益的",
+    "example": "I see useful."
+  },
+  {
+    "index": 1709,
+    "word": "attempt",
+    "kind": "scene",
+    "cn": "n&",
+    "example": "I see attempt."
+  },
+  {
+    "index": 1710,
+    "word": "guarantee",
+    "kind": "scene",
+    "cn": "vt&",
+    "example": "I see guarantee."
+  },
+  {
+    "index": 1711,
+    "word": "gather",
+    "kind": "scene",
+    "cn": "收集",
+    "example": "I see gather."
+  },
+  {
+    "index": 1712,
+    "word": "policy",
+    "kind": "scene",
+    "cn": "政策，方针",
+    "example": "I see policy."
+  },
+  {
+    "index": 1713,
+    "word": "maid",
+    "kind": "scene",
+    "cn": "女仆",
+    "example": "I see maid."
+  },
+  {
+    "index": 1714,
+    "word": "childhood",
+    "kind": "scene",
+    "cn": "童年时期",
+    "example": "I see childhood."
+  },
+  {
+    "index": 1715,
+    "word": "bow",
+    "kind": "scene",
+    "cn": "n&",
+    "example": "I see bow."
+  },
+  {
+    "index": 1716,
+    "word": "chick",
+    "kind": "scene",
+    "cn": "小鸡",
+    "example": "I see chick."
+  },
+  {
+    "index": 1717,
+    "word": "disaster",
+    "kind": "scene",
+    "cn": "灾难，灾祸",
+    "example": "I see disaster."
+  },
+  {
+    "index": 1718,
+    "word": "revolution",
+    "kind": "scene",
+    "cn": "革命",
+    "example": "I see revolution."
+  },
+  {
+    "index": 1719,
+    "word": "online",
+    "kind": "scene",
+    "cn": "在线的",
+    "example": "I see online."
+  },
+  {
+    "index": 1720,
+    "word": "heavily",
+    "kind": "scene",
+    "cn": "沉重地",
+    "example": "I see heavily."
+  },
+  {
+    "index": 1721,
+    "word": "coincidence",
+    "kind": "scene",
+    "cn": "巧合",
+    "example": "I see coincidence."
+  },
+  {
+    "index": 1722,
+    "word": "perform",
+    "kind": "scene",
+    "cn": "做， 履行， 完成",
+    "example": "I see perform."
+  },
+  {
+    "index": 1723,
+    "word": "thin",
+    "kind": "scene",
+    "cn": "瘦的",
+    "example": "I see thin."
+  },
+  {
+    "index": 1724,
+    "word": "identity",
+    "kind": "scene",
+    "cn": "身份",
+    "example": "I see identity."
+  },
+  {
+    "index": 1725,
+    "word": "potential",
+    "kind": "scene",
+    "cn": "潜能",
+    "example": "I see potential."
+  },
+  {
+    "index": 1726,
+    "word": "committee",
+    "kind": "scene",
+    "cn": "委员会",
+    "example": "I see committee."
+  },
+  {
+    "index": 1727,
+    "word": "dozen",
+    "kind": "scene",
+    "cn": "十二个，一打",
+    "example": "I see dozen."
+  },
+  {
+    "index": 1728,
+    "word": "advance",
+    "kind": "scene",
+    "cn": "发展",
+    "example": "I see advance."
+  },
+  {
+    "index": 1729,
+    "word": "hunter",
+    "kind": "scene",
+    "cn": "猎人",
+    "example": "I see hunter."
+  },
+  {
+    "index": 1730,
+    "word": "latest",
+    "kind": "scene",
+    "cn": "最近的",
+    "example": "I see latest."
+  },
+  {
+    "index": 1731,
+    "word": "swing",
+    "kind": "scene",
+    "cn": "摇摆",
+    "example": "I see swing."
+  },
+  {
+    "index": 1732,
+    "word": "capital",
+    "kind": "scene",
+    "cn": "首都，省会",
+    "example": "I see capital."
+  },
+  {
+    "index": 1733,
+    "word": "dirt",
+    "kind": "scene",
+    "cn": "污垢，泥土",
+    "example": "I see dirt."
+  },
+  {
+    "index": 1734,
+    "word": "whistle",
+    "kind": "scene",
+    "cn": "口哨",
+    "example": "I see whistle."
+  },
+  {
+    "index": 1735,
+    "word": "urgent",
+    "kind": "scene",
+    "cn": "紧急的",
+    "example": "I see urgent."
+  },
+  {
+    "index": 1736,
+    "word": "explanation",
+    "kind": "scene",
+    "cn": "说明，解释",
+    "example": "I see explanation."
+  },
+  {
+    "index": 1737,
+    "word": "unique",
+    "kind": "scene",
+    "cn": "独特的，稀罕的",
+    "example": "I see unique."
+  },
+  {
+    "index": 1738,
+    "word": "billion",
+    "kind": "scene",
+    "cn": "十亿",
+    "example": "I see billion."
+  },
+  {
+    "index": 1739,
+    "word": "production",
+    "kind": "scene",
+    "cn": "成果",
+    "example": "I see production."
+  },
+  {
+    "index": 1740,
+    "word": "slave",
+    "kind": "scene",
+    "cn": "奴隶",
+    "example": "I see slave."
+  },
+  {
+    "index": 1741,
+    "word": "cruel",
+    "kind": "scene",
+    "cn": "残酷的，残忍的",
+    "example": "I see cruel."
+  },
+  {
+    "index": 1742,
+    "word": "mask",
+    "kind": "scene",
+    "cn": "面具",
+    "example": "I see mask."
+  },
+  {
+    "index": 1743,
+    "word": "behave",
+    "kind": "scene",
+    "cn": "表现",
+    "example": "I see behave."
+  },
+  {
+    "index": 1744,
+    "word": "bury",
+    "kind": "scene",
+    "cn": "埋葬",
+    "example": "I see bury."
+  },
+  {
+    "index": 1745,
+    "word": "struggle",
+    "kind": "scene",
+    "cn": "奋斗，努力",
+    "example": "I see struggle."
+  },
+  {
+    "index": 1746,
+    "word": "dish",
+    "kind": "scene",
+    "cn": "盘",
+    "example": "I see dish."
+  },
+  {
+    "index": 1747,
+    "word": "channel",
+    "kind": "scene",
+    "cn": "引导，开导",
+    "example": "I see channel."
+  },
+  {
+    "index": 1748,
+    "word": "swimming",
+    "kind": "scene",
+    "cn": "游泳",
+    "example": "I see swimming."
+  },
+  {
+    "index": 1749,
+    "word": "daily",
+    "kind": "scene",
+    "cn": "日常的",
+    "example": "I see daily."
+  },
+  {
+    "index": 1750,
+    "word": "basement",
+    "kind": "scene",
+    "cn": "地下室",
+    "example": "I see basement."
+  },
+  {
+    "index": 1751,
+    "word": "quarter",
+    "kind": "scene",
+    "cn": "四分之一",
+    "example": "I see quarter."
+  },
+  {
+    "index": 1752,
+    "word": "bound",
+    "kind": "scene",
+    "cn": "有义务的",
+    "example": "I see bound."
+  },
+  {
+    "index": 1753,
+    "word": "navy",
+    "kind": "scene",
+    "cn": "海军",
+    "example": "I see navy."
+  },
+  {
+    "index": 1754,
+    "word": "article",
+    "kind": "scene",
+    "cn": "文章",
+    "example": "I see article."
+  },
+  {
+    "index": 1755,
+    "word": "guide",
+    "kind": "scene",
+    "cn": "指南",
+    "example": "I see guide."
+  },
+  {
+    "index": 1756,
+    "word": "quality",
+    "kind": "scene",
+    "cn": "优良的， 优质的",
+    "example": "I see quality."
+  },
+  {
+    "index": 1757,
+    "word": "cheer",
+    "kind": "scene",
+    "cn": "欢呼",
+    "example": "I see cheer."
+  },
+  {
+    "index": 1758,
+    "word": "shoe",
+    "kind": "scene",
+    "cn": "鞋",
+    "example": "I see shoe."
+  },
+  {
+    "index": 1759,
+    "word": "title",
+    "kind": "scene",
+    "cn": "冠军",
+    "example": "I see title."
+  },
+  {
+    "index": 1760,
+    "word": "shy",
+    "kind": "scene",
+    "cn": "羞怯的",
+    "example": "I see shy."
+  },
+  {
+    "index": 1761,
+    "word": "punishment",
+    "kind": "scene",
+    "cn": "惩罚",
+    "example": "I see punishment."
+  },
+  {
+    "index": 1762,
+    "word": "fever",
+    "kind": "scene",
+    "cn": "发烧，发热",
+    "example": "I see fever."
+  },
+  {
+    "index": 1763,
+    "word": "flash",
+    "kind": "scene",
+    "cn": "使闪光",
+    "example": "I see flash."
+  },
+  {
+    "index": 1764,
+    "word": "supply",
+    "kind": "scene",
+    "cn": "供给，补给",
+    "example": "I see supply."
+  },
+  {
+    "index": 1765,
+    "word": "sensitive",
+    "kind": "scene",
+    "cn": "敏感的",
+    "example": "I see sensitive."
+  },
+  {
+    "index": 1766,
+    "word": "dollar",
+    "kind": "scene",
+    "cn": "元",
+    "example": "I see dollar."
+  },
+  {
+    "index": 1767,
+    "word": "demand",
+    "kind": "scene",
+    "cn": "要求",
+    "example": "I see demand."
+  },
+  {
+    "index": 1768,
+    "word": "museum",
+    "kind": "scene",
+    "cn": "博物馆",
+    "example": "I see museum."
+  },
+  {
+    "index": 1769,
+    "word": "unknown",
+    "kind": "scene",
+    "cn": "未知的",
+    "example": "I see unknown."
+  },
+  {
+    "index": 1770,
+    "word": "adult",
+    "kind": "scene",
+    "cn": "发育成熟的",
+    "example": "I see adult."
+  },
+  {
+    "index": 1771,
+    "word": "steady",
+    "kind": "scene",
+    "cn": "稳定的",
+    "example": "I see steady."
+  },
+  {
+    "index": 1772,
+    "word": "package",
+    "kind": "scene",
+    "cn": "包，包裹",
+    "example": "I see package."
+  },
+  {
+    "index": 1773,
+    "word": "thursday",
+    "kind": "scene",
+    "cn": "星期四",
+    "example": "I see thursday."
+  },
+  {
+    "index": 1774,
+    "word": "possibility",
+    "kind": "glyph",
+    "cn": "可能性",
+    "example": "I see possibility."
+  },
+  {
+    "index": 1775,
+    "word": "civil",
+    "kind": "scene",
+    "cn": "公民的",
+    "example": "I see civil."
+  },
+  {
+    "index": 1776,
+    "word": "june",
+    "kind": "scene",
+    "cn": "六月",
+    "example": "I see june."
+  },
+  {
+    "index": 1777,
+    "word": "baseball",
+    "kind": "scene",
+    "cn": "棒球",
+    "example": "I see baseball."
+  },
+  {
+    "index": 1778,
+    "word": "express",
+    "kind": "scene",
+    "cn": "表达",
+    "example": "I see express."
+  },
+  {
+    "index": 1779,
+    "word": "tuesday",
+    "kind": "scene",
+    "cn": "星期二",
+    "example": "I see tuesday."
+  },
+  {
+    "index": 1780,
+    "word": "shine",
+    "kind": "scene",
+    "cn": "照耀",
+    "example": "I see shine."
+  },
+  {
+    "index": 1781,
+    "word": "argue",
+    "kind": "scene",
+    "cn": "争论， 争吵， 争辩",
+    "example": "I see argue."
+  },
+  {
+    "index": 1782,
+    "word": "collection",
+    "kind": "scene",
+    "cn": "采集，聚集",
+    "example": "I see collection."
+  },
+  {
+    "index": 1783,
+    "word": "accent",
+    "kind": "scene",
+    "cn": "口音",
+    "example": "I see accent."
+  },
+  {
+    "index": 1784,
+    "word": "embarrassed",
+    "kind": "scene",
+    "cn": "尴尬的， 为难的",
+    "example": "I see embarrassed."
+  },
+  {
+    "index": 1785,
+    "word": "mobile",
+    "kind": "scene",
+    "cn": "可移动的",
+    "example": "I see mobile."
+  },
+  {
+    "index": 1786,
+    "word": "customer",
+    "kind": "scene",
+    "cn": "顾客",
+    "example": "I see customer."
+  },
+  {
+    "index": 1787,
+    "word": "charity",
+    "kind": "scene",
+    "cn": "慈善， 施舍",
+    "example": "I see charity."
+  },
+  {
+    "index": 1788,
+    "word": "flag",
+    "kind": "scene",
+    "cn": "标记",
+    "example": "I see flag."
+  },
+  {
+    "index": 1789,
+    "word": "italy",
+    "kind": "scene",
+    "cn": "意大利",
+    "example": "I see italy."
+  },
+  {
+    "index": 1790,
+    "word": "balance",
+    "kind": "scene",
+    "cn": "使平衡， 使均衡",
+    "example": "I see balance."
+  },
+  {
+    "index": 1791,
+    "word": "nuclear",
+    "kind": "scene",
+    "cn": "原子能的",
+    "example": "I see nuclear."
+  },
+  {
+    "index": 1792,
+    "word": "wallet",
+    "kind": "scene",
+    "cn": "皮夹子",
+    "example": "I see wallet."
+  },
+  {
+    "index": 1793,
+    "word": "shout",
+    "kind": "scene",
+    "cn": "呼喊",
+    "example": "I see shout."
+  },
+  {
+    "index": 1794,
+    "word": "impression",
+    "kind": "scene",
+    "cn": "印象",
+    "example": "I see impression."
+  },
+  {
+    "index": 1795,
+    "word": "favour",
+    "kind": "scene",
+    "cn": "偏爱",
+    "example": "I see favour."
+  },
+  {
+    "index": 1796,
+    "word": "network",
+    "kind": "scene",
+    "cn": "网络",
+    "example": "I see network."
+  },
+  {
+    "index": 1797,
+    "word": "version",
+    "kind": "scene",
+    "cn": "版本",
+    "example": "I see version."
+  },
+  {
+    "index": 1798,
+    "word": "concert",
+    "kind": "scene",
+    "cn": "音乐会",
+    "example": "I see concert."
+  },
+  {
+    "index": 1799,
+    "word": "singer",
+    "kind": "scene",
+    "cn": "歌手",
+    "example": "I see singer."
+  },
+  {
+    "index": 1800,
+    "word": "diamond",
+    "kind": "scene",
+    "cn": "钻石，金刚石",
+    "example": "I see diamond."
+  },
+  {
+    "index": 1801,
+    "word": "defeat",
+    "kind": "scene",
+    "cn": "击败，战胜",
+    "example": "I see defeat."
+  },
+  {
+    "index": 1802,
+    "word": "wounded",
+    "kind": "scene",
+    "cn": "受伤的",
+    "example": "I see wounded."
+  },
+  {
+    "index": 1803,
+    "word": "ceremony",
+    "kind": "scene",
+    "cn": "典礼，仪式",
+    "example": "I see ceremony."
+  },
+  {
+    "index": 1804,
+    "word": "league",
+    "kind": "scene",
+    "cn": "联盟",
+    "example": "I see league."
+  },
+  {
+    "index": 1805,
+    "word": "specific",
+    "kind": "scene",
+    "cn": "特定的，特有的",
+    "example": "I see specific."
+  },
+  {
+    "index": 1806,
+    "word": "plastic",
+    "kind": "scene",
+    "cn": "塑料的",
+    "example": "I see plastic."
+  },
+  {
+    "index": 1807,
+    "word": "fifth",
+    "kind": "scene",
+    "cn": "第五",
+    "example": "I see fifth."
+  },
+  {
+    "index": 1808,
+    "word": "term",
+    "kind": "scene",
+    "cn": "术语",
+    "example": "I see term."
+  },
+  {
+    "index": 1809,
+    "word": "self",
+    "kind": "scene",
+    "cn": "自己，自我",
+    "example": "I see self."
+  },
+  {
+    "index": 1810,
+    "word": "mysterious",
+    "kind": "glyph",
+    "cn": "神秘的， 难以理解的",
+    "example": "I see mysterious."
+  },
+  {
+    "index": 1811,
+    "word": "entrance",
+    "kind": "scene",
+    "cn": "入口",
+    "example": "I see entrance."
+  },
+  {
+    "index": 1812,
+    "word": "neighbor",
+    "kind": "scene",
+    "cn": "邻居",
+    "example": "I see neighbor."
+  },
+  {
+    "index": 1813,
+    "word": "aboard",
+    "kind": "scene",
+    "cn": "在飞机上",
+    "example": "I see aboard."
+  },
+  {
+    "index": 1814,
+    "word": "sweat",
+    "kind": "scene",
+    "cn": "使出汗",
+    "example": "I see sweat."
+  },
+  {
+    "index": 1815,
+    "word": "afterwards",
+    "kind": "scene",
+    "cn": "后来",
+    "example": "I see afterwards."
+  },
+  {
+    "index": 1816,
+    "word": "comfort",
+    "kind": "scene",
+    "cn": "安慰",
+    "example": "I see comfort."
+  },
+  {
+    "index": 1817,
+    "word": "gym",
+    "kind": "scene",
+    "cn": "体育馆",
+    "example": "I see gym."
+  },
+  {
+    "index": 1818,
+    "word": "stress",
+    "kind": "scene",
+    "cn": "强调， 着重",
+    "example": "I see stress."
+  },
+  {
+    "index": 1819,
+    "word": "cave",
+    "kind": "scene",
+    "cn": "山洞",
+    "example": "I see cave."
+  },
+  {
+    "index": 1820,
+    "word": "wing",
+    "kind": "scene",
+    "cn": "翼",
+    "example": "I see wing."
+  },
+  {
+    "index": 1821,
+    "word": "arrange",
+    "kind": "scene",
+    "cn": "安排",
+    "example": "I see arrange."
+  },
+  {
+    "index": 1822,
+    "word": "comrade",
+    "kind": "scene",
+    "cn": "同志",
+    "example": "I see comrade."
+  },
+  {
+    "index": 1823,
+    "word": "noble",
+    "kind": "scene",
+    "cn": "高尚的",
+    "example": "I see noble."
+  },
+  {
+    "index": 1824,
+    "word": "legend",
+    "kind": "scene",
+    "cn": "传说",
+    "example": "I see legend."
+  },
+  {
+    "index": 1825,
+    "word": "golf",
+    "kind": "scene",
+    "cn": "高尔夫球",
+    "example": "I see golf."
+  },
+  {
+    "index": 1826,
+    "word": "fox",
+    "kind": "scene",
+    "cn": "欺骗",
+    "example": "I see fox."
+  },
+  {
+    "index": 1827,
+    "word": "tax",
+    "kind": "scene",
+    "cn": "向…课税",
+    "example": "I see tax."
+  },
+  {
+    "index": 1828,
+    "word": "insist",
+    "kind": "scene",
+    "cn": "坚持，强调",
+    "example": "I see insist."
+  },
+  {
+    "index": 1829,
+    "word": "classic",
+    "kind": "scene",
+    "cn": "经典的",
+    "example": "I see classic."
+  },
+  {
+    "index": 1830,
+    "word": "selfish",
+    "kind": "scene",
+    "cn": "自私的",
+    "example": "I see selfish."
+  },
+  {
+    "index": 1831,
+    "word": "bat",
+    "kind": "scene",
+    "cn": "蝙蝠",
+    "example": "I see bat."
+  },
+  {
+    "index": 1832,
+    "word": "print",
+    "kind": "scene",
+    "cn": "印刷业",
+    "example": "I see print."
+  },
+  {
+    "index": 1833,
+    "word": "champion",
+    "kind": "scene",
+    "cn": "拥护",
+    "example": "I see champion."
+  },
+  {
+    "index": 1834,
+    "word": "lifetime",
+    "kind": "scene",
+    "cn": "一生",
+    "example": "I see lifetime."
+  },
+  {
+    "index": 1835,
+    "word": "throughout",
+    "kind": "scene",
+    "cn": "自始至终，到处",
+    "example": "I see throughout."
+  },
+  {
+    "index": 1836,
+    "word": "toward",
+    "kind": "scene",
+    "cn": "向， 朝， 面对",
+    "example": "I see toward."
+  },
+  {
+    "index": 1837,
+    "word": "sauce",
+    "kind": "scene",
+    "cn": "沙司",
+    "example": "I see sauce."
+  },
+  {
+    "index": 1838,
+    "word": "experiment",
+    "kind": "scene",
+    "cn": "尝试",
+    "example": "I see experiment."
+  },
+  {
+    "index": 1839,
+    "word": "describe",
+    "kind": "scene",
+    "cn": "描述，形容",
+    "example": "I see describe."
+  },
+  {
+    "index": 1840,
+    "word": "cheat",
+    "kind": "scene",
+    "cn": "欺骗",
+    "example": "I see cheat."
+  },
+  {
+    "index": 1841,
+    "word": "attend",
+    "kind": "scene",
+    "cn": "出席",
+    "example": "I see attend."
+  },
+  {
+    "index": 1842,
+    "word": "homework",
+    "kind": "scene",
+    "cn": "作业",
+    "example": "I see homework."
+  },
+  {
+    "index": 1843,
+    "word": "servant",
+    "kind": "scene",
+    "cn": "仆人，佣人",
+    "example": "I see servant."
+  },
+  {
+    "index": 1844,
+    "word": "cap",
+    "kind": "scene",
+    "cn": "帽子",
+    "example": "I see cap."
+  },
+  {
+    "index": 1845,
+    "word": "steel",
+    "kind": "scene",
+    "cn": "钢铁",
+    "example": "I see steel."
+  },
+  {
+    "index": 1846,
+    "word": "wipe",
+    "kind": "scene",
+    "cn": "擦",
+    "example": "I see wipe."
+  },
+  {
+    "index": 1847,
+    "word": "generation",
+    "kind": "scene",
+    "cn": "一代",
+    "example": "I see generation."
+  },
+  {
+    "index": 1848,
+    "word": "industry",
+    "kind": "scene",
+    "cn": "产业",
+    "example": "I see industry."
+  },
+  {
+    "index": 1849,
+    "word": "bond",
+    "kind": "scene",
+    "cn": "债券",
+    "example": "I see bond."
+  },
+  {
+    "index": 1850,
+    "word": "brand",
+    "kind": "scene",
+    "cn": "铭刻于，铭记",
+    "example": "I see brand."
+  },
+  {
+    "index": 1851,
+    "word": "degree",
+    "kind": "scene",
+    "cn": "度",
+    "example": "I see degree."
+  },
+  {
+    "index": 1852,
+    "word": "painful",
+    "kind": "scene",
+    "cn": "痛苦的",
+    "example": "I see painful."
+  },
+  {
+    "index": 1853,
+    "word": "religion",
+    "kind": "scene",
+    "cn": "宗教",
+    "example": "I see religion."
+  },
+  {
+    "index": 1854,
+    "word": "influence",
+    "kind": "scene",
+    "cn": "影响",
+    "example": "I see influence."
+  },
+  {
+    "index": 1855,
+    "word": "fuel",
+    "kind": "scene",
+    "cn": "得到燃料",
+    "example": "I see fuel."
+  },
+  {
+    "index": 1856,
+    "word": "drawing",
+    "kind": "scene",
+    "cn": "图画",
+    "example": "I see drawing."
+  },
+  {
+    "index": 1857,
+    "word": "exercise",
+    "kind": "scene",
+    "cn": "活动",
+    "example": "I see exercise."
+  },
+  {
+    "index": 1858,
+    "word": "attractive",
+    "kind": "scene",
+    "cn": "吸引人的",
+    "example": "I see attractive."
+  },
+  {
+    "index": 1859,
+    "word": "virus",
+    "kind": "scene",
+    "cn": "病毒",
+    "example": "I see virus."
+  },
+  {
+    "index": 1860,
+    "word": "plain",
+    "kind": "scene",
+    "cn": "平的",
+    "example": "I see plain."
+  },
+  {
+    "index": 1861,
+    "word": "recent",
+    "kind": "scene",
+    "cn": "最近的",
+    "example": "I see recent."
+  },
+  {
+    "index": 1862,
+    "word": "sacred",
+    "kind": "scene",
+    "cn": "神的",
+    "example": "I see sacred."
+  },
+  {
+    "index": 1863,
+    "word": "robot",
+    "kind": "scene",
+    "cn": "机器人",
+    "example": "I see robot."
+  },
+  {
+    "index": 1864,
+    "word": "confirm",
+    "kind": "scene",
+    "cn": "确认",
+    "example": "I see confirm."
+  },
+  {
+    "index": 1865,
+    "word": "mile",
+    "kind": "scene",
+    "cn": "英里",
+    "example": "I see mile."
+  },
+  {
+    "index": 1866,
+    "word": "division",
+    "kind": "scene",
+    "cn": "除法",
+    "example": "I see division."
+  },
+  {
+    "index": 1867,
+    "word": "scratch",
+    "kind": "scene",
+    "cn": "擦伤",
+    "example": "I see scratch."
+  },
+  {
+    "index": 1868,
+    "word": "ending",
+    "kind": "scene",
+    "cn": "结局",
+    "example": "I see ending."
+  },
+  {
+    "index": 1869,
+    "word": "russia",
+    "kind": "scene",
+    "cn": "俄国， 俄罗斯",
+    "example": "I see russia."
+  },
+  {
+    "index": 1870,
+    "word": "valuable",
+    "kind": "scene",
+    "cn": "有价值的",
+    "example": "I see valuable."
+  },
+  {
+    "index": 1871,
+    "word": "distant",
+    "kind": "scene",
+    "cn": "遥远的",
+    "example": "I see distant."
+  },
+  {
+    "index": 1872,
+    "word": "electricity",
+    "kind": "scene",
+    "cn": "电力",
+    "example": "I see electricity."
+  },
+  {
+    "index": 1873,
+    "word": "centre",
+    "kind": "scene",
+    "cn": "以…为中心",
+    "example": "I see centre."
+  },
+  {
+    "index": 1874,
+    "word": "seal",
+    "kind": "scene",
+    "cn": "封， 密封",
+    "example": "I see seal."
+  },
+  {
+    "index": 1875,
+    "word": "standard",
+    "kind": "scene",
+    "cn": "标准",
+    "example": "I see standard."
+  },
+  {
+    "index": 1876,
+    "word": "inform",
+    "kind": "scene",
+    "cn": "通知",
+    "example": "I see inform."
+  },
+  {
+    "index": 1877,
+    "word": "gentle",
+    "kind": "scene",
+    "cn": "温柔的， 慈祥的",
+    "example": "I see gentle."
+  },
+  {
+    "index": 1878,
+    "word": "status",
+    "kind": "scene",
+    "cn": "地位",
+    "example": "I see status."
+  },
+  {
+    "index": 1879,
+    "word": "purse",
+    "kind": "scene",
+    "cn": "手提袋",
+    "example": "I see purse."
+  },
+  {
+    "index": 1880,
+    "word": "construction",
+    "kind": "scene",
+    "cn": "建设",
+    "example": "I see construction."
+  },
+  {
+    "index": 1881,
+    "word": "exit",
+    "kind": "scene",
+    "cn": "出口，通道",
+    "example": "I see exit."
+  },
+  {
+    "index": 1882,
+    "word": "cancel",
+    "kind": "scene",
+    "cn": "取消",
+    "example": "I see cancel."
+  },
+  {
+    "index": 1883,
+    "word": "argument",
+    "kind": "scene",
+    "cn": "论证",
+    "example": "I see argument."
+  },
+  {
+    "index": 1884,
+    "word": "turkey",
+    "kind": "scene",
+    "cn": "火鸡",
+    "example": "I see turkey."
+  },
+  {
+    "index": 1885,
+    "word": "clinic",
+    "kind": "scene",
+    "cn": "临床",
+    "example": "I see clinic."
+  },
+  {
+    "index": 1886,
+    "word": "vice",
+    "kind": "scene",
+    "cn": "恶习",
+    "example": "I see vice."
+  },
+  {
+    "index": 1887,
+    "word": "toy",
+    "kind": "scene",
+    "cn": "玩具",
+    "example": "I see toy."
+  },
+  {
+    "index": 1888,
+    "word": "everyday",
+    "kind": "scene",
+    "cn": "每天的，日常的",
+    "example": "I see everyday."
+  },
+  {
+    "index": 1889,
+    "word": "generous",
+    "kind": "scene",
+    "cn": "慷慨的，大方的",
+    "example": "I see generous."
+  },
+  {
+    "index": 1890,
+    "word": "gain",
+    "kind": "scene",
+    "cn": "增加",
+    "example": "I see gain."
+  },
+  {
+    "index": 1891,
+    "word": "jungle",
+    "kind": "scene",
+    "cn": "丛林， 密林",
+    "example": "I see jungle."
+  },
+  {
+    "index": 1892,
+    "word": "link",
+    "kind": "scene",
+    "cn": "链环，环节",
+    "example": "I see link."
+  },
+  {
+    "index": 1893,
+    "word": "underground",
+    "kind": "scene",
+    "cn": "在地下",
+    "example": "I see underground."
+  },
+  {
+    "index": 1894,
+    "word": "product",
+    "kind": "scene",
+    "cn": "产品， 产物",
+    "example": "I see product."
+  },
+  {
+    "index": 1895,
+    "word": "beef",
+    "kind": "scene",
+    "cn": "牛肉",
+    "example": "I see beef."
+  },
+  {
+    "index": 1896,
+    "word": "religious",
+    "kind": "scene",
+    "cn": "宗教的",
+    "example": "I see religious."
+  },
+  {
+    "index": 1897,
+    "word": "chip",
+    "kind": "scene",
+    "cn": "削下",
+    "example": "I see chip."
+  },
+  {
+    "index": 1898,
+    "word": "routine",
+    "kind": "scene",
+    "cn": "程序",
+    "example": "I see routine."
+  },
+  {
+    "index": 1899,
+    "word": "temperature",
+    "kind": "scene",
+    "cn": "温度",
+    "example": "I see temperature."
+  },
+  {
+    "index": 1900,
+    "word": "equal",
+    "kind": "scene",
+    "cn": "平等的",
+    "example": "I see equal."
+  },
+  {
+    "index": 1901,
+    "word": "spit",
+    "kind": "scene",
+    "cn": "吐痰",
+    "example": "I see spit."
+  },
+  {
+    "index": 1902,
+    "word": "port",
+    "kind": "scene",
+    "cn": "港口，口岸",
+    "example": "I see port."
+  },
+  {
+    "index": 1903,
+    "word": "nephew",
+    "kind": "scene",
+    "cn": "侄子",
+    "example": "I see nephew."
+  },
+  {
+    "index": 1904,
+    "word": "patience",
+    "kind": "scene",
+    "cn": "耐性，耐心",
+    "example": "I see patience."
+  },
+  {
+    "index": 1905,
+    "word": "foolish",
+    "kind": "scene",
+    "cn": "愚蠢的",
+    "example": "I see foolish."
+  },
+  {
+    "index": 1906,
+    "word": "tokyo",
+    "kind": "scene",
+    "cn": "东京",
+    "example": "I see tokyo."
+  },
+  {
+    "index": 1907,
+    "word": "costume",
+    "kind": "scene",
+    "cn": "戏装",
+    "example": "I see costume."
+  },
+  {
+    "index": 1908,
+    "word": "pet",
+    "kind": "scene",
+    "cn": "宠物",
+    "example": "I see pet."
+  },
+  {
+    "index": 1909,
+    "word": "cage",
+    "kind": "scene",
+    "cn": "笼子",
+    "example": "I see cage."
+  },
+  {
+    "index": 1910,
+    "word": "spain",
+    "kind": "scene",
+    "cn": "西班牙",
+    "example": "I see spain."
+  },
+  {
+    "index": 1911,
+    "word": "awkward",
+    "kind": "scene",
+    "cn": "尴尬的",
+    "example": "I see awkward."
+  },
+  {
+    "index": 1912,
+    "word": "pattern",
+    "kind": "scene",
+    "cn": "模式",
+    "example": "I see pattern."
+  },
+  {
+    "index": 1913,
+    "word": "concentrate",
+    "kind": "scene",
+    "cn": "全神贯注，全力以赴",
+    "example": "I see concentrate."
+  },
+  {
+    "index": 1914,
+    "word": "aim",
+    "kind": "scene",
+    "cn": "瞄准， 对准",
+    "example": "I see aim."
+  },
+  {
+    "index": 1915,
+    "word": "thick",
+    "kind": "scene",
+    "cn": "最拥挤部分",
+    "example": "I see thick."
+  },
+  {
+    "index": 1916,
+    "word": "sport",
+    "kind": "scene",
+    "cn": "体育运动",
+    "example": "I see sport."
+  },
+  {
+    "index": 1917,
+    "word": "basic",
+    "kind": "scene",
+    "cn": "基本的",
+    "example": "I see basic."
+  },
+  {
+    "index": 1918,
+    "word": "electric",
+    "kind": "scene",
+    "cn": "电的",
+    "example": "I see electric."
+  },
+  {
+    "index": 1919,
+    "word": "pleasant",
+    "kind": "scene",
+    "cn": "令人愉快的，舒适的",
+    "example": "I see pleasant."
+  },
+  {
+    "index": 1920,
+    "word": "nail",
+    "kind": "scene",
+    "cn": "钉",
+    "example": "I see nail."
+  },
+  {
+    "index": 1921,
+    "word": "environment",
+    "kind": "scene",
+    "cn": "环境，外界",
+    "example": "I see environment."
+  },
+  {
+    "index": 1922,
+    "word": "western",
+    "kind": "scene",
+    "cn": "西方的，西部的",
+    "example": "I see western."
+  },
+  {
+    "index": 1923,
+    "word": "average",
+    "kind": "scene",
+    "cn": "平均",
+    "example": "I see average."
+  },
+  {
+    "index": 1924,
+    "word": "ease",
+    "kind": "scene",
+    "cn": "减轻，缓和",
+    "example": "I see ease."
+  },
+  {
+    "index": 1925,
+    "word": "interrupt",
+    "kind": "scene",
+    "cn": "中断",
+    "example": "I see interrupt."
+  },
+  {
+    "index": 1926,
+    "word": "anniversary",
+    "kind": "scene",
+    "cn": "周年纪念日",
+    "example": "I see anniversary."
+  },
+  {
+    "index": 1927,
+    "word": "fetch",
+    "kind": "scene",
+    "cn": "取来",
+    "example": "I see fetch."
+  },
+  {
+    "index": 1928,
+    "word": "complex",
+    "kind": "scene",
+    "cn": "复杂的",
+    "example": "I see complex."
+  },
+  {
+    "index": 1929,
+    "word": "replace",
+    "kind": "scene",
+    "cn": "取代，代替",
+    "example": "I see replace."
+  },
+  {
+    "index": 1930,
+    "word": "prayer",
+    "kind": "scene",
+    "cn": "祈祷，祷告",
+    "example": "I see prayer."
+  },
+  {
+    "index": 1931,
+    "word": "skip",
+    "kind": "scene",
+    "cn": "跳跃",
+    "example": "I see skip."
+  },
+  {
+    "index": 1932,
+    "word": "tune",
+    "kind": "scene",
+    "cn": "曲调",
+    "example": "I see tune."
+  },
+  {
+    "index": 1933,
+    "word": "woo",
+    "kind": "scene",
+    "cn": "追求",
+    "example": "I see woo."
+  },
+  {
+    "index": 1934,
+    "word": "conscience",
+    "kind": "scene",
+    "cn": "道德心，良心",
+    "example": "I see conscience."
+  },
+  {
+    "index": 1935,
+    "word": "unhappy",
+    "kind": "scene",
+    "cn": "不快乐的",
+    "example": "I see unhappy."
+  },
+  {
+    "index": 1936,
+    "word": "booth",
+    "kind": "scene",
+    "cn": "货摊",
+    "example": "I see booth."
+  },
+  {
+    "index": 1937,
+    "word": "behalf",
+    "kind": "scene",
+    "cn": "代表",
+    "example": "I see behalf."
+  },
+  {
+    "index": 1938,
+    "word": "reasonable",
+    "kind": "scene",
+    "cn": "合理的，公道的",
+    "example": "I see reasonable."
+  },
+  {
+    "index": 1939,
+    "word": "trunk",
+    "kind": "scene",
+    "cn": "树干",
+    "example": "I see trunk."
+  },
+  {
+    "index": 1940,
+    "word": "festival",
+    "kind": "scene",
+    "cn": "节日",
+    "example": "I see festival."
+  },
+  {
+    "index": 1941,
+    "word": "tradition",
+    "kind": "scene",
+    "cn": "惯例，传统",
+    "example": "I see tradition."
+  },
+  {
+    "index": 1942,
+    "word": "beside",
+    "kind": "scene",
+    "cn": "在旁边",
+    "example": "I see beside."
+  },
+  {
+    "index": 1943,
+    "word": "bishop",
+    "kind": "scene",
+    "cn": "主教",
+    "example": "I see bishop."
+  },
+  {
+    "index": 1944,
+    "word": "ouch",
+    "kind": "scene",
+    "cn": "扣环 int. 哎哟",
+    "example": "I see ouch."
+  },
+  {
+    "index": 1945,
+    "word": "nearby",
+    "kind": "scene",
+    "cn": "在附近",
+    "example": "I see nearby."
+  },
+  {
+    "index": 1946,
+    "word": "benefit",
+    "kind": "scene",
+    "cn": "利益，好处",
+    "example": "I see benefit."
+  },
+  {
+    "index": 1947,
+    "word": "adventure",
+    "kind": "scene",
+    "cn": "冒险",
+    "example": "I see adventure."
+  },
+  {
+    "index": 1948,
+    "word": "apology",
+    "kind": "scene",
+    "cn": "道歉",
+    "example": "I see apology."
+  },
+  {
+    "index": 1949,
+    "word": "unlike",
+    "kind": "glyph",
+    "cn": "不同的，不相似的",
+    "example": "I see unlike."
+  },
+  {
+    "index": 1950,
+    "word": "thus",
+    "kind": "scene",
+    "cn": "因此",
+    "example": "I see thus."
+  },
+  {
+    "index": 1951,
+    "word": "clay",
+    "kind": "scene",
+    "cn": "粘土",
+    "example": "I see clay."
+  },
+  {
+    "index": 1952,
+    "word": "pipe",
+    "kind": "scene",
+    "cn": "管",
+    "example": "I see pipe."
+  },
+  {
+    "index": 1953,
+    "word": "goods",
+    "kind": "scene",
+    "cn": "商品",
+    "example": "I see goods."
+  },
+  {
+    "index": 1954,
+    "word": "favourite",
+    "kind": "scene",
+    "cn": "特别喜欢的",
+    "example": "I see favourite."
+  },
+  {
+    "index": 1955,
+    "word": "salad",
+    "kind": "scene",
+    "cn": "沙拉",
+    "example": "I see salad."
+  },
+  {
+    "index": 1956,
+    "word": "atmosphere",
+    "kind": "scene",
+    "cn": "气氛",
+    "example": "I see atmosphere."
+  },
+  {
+    "index": 1957,
+    "word": "mouse",
+    "kind": "scene",
+    "cn": "老鼠",
+    "example": "I see mouse."
+  },
+  {
+    "index": 1958,
+    "word": "downtown",
+    "kind": "scene",
+    "cn": "往闹市区",
+    "example": "I see downtown."
+  },
+  {
+    "index": 1959,
+    "word": "organization",
+    "kind": "scene",
+    "cn": "组织",
+    "example": "I see organization."
+  },
+  {
+    "index": 1960,
+    "word": "exam",
+    "kind": "scene",
+    "cn": "考试",
+    "example": "I see exam."
+  },
+  {
+    "index": 1961,
+    "word": "cock",
+    "kind": "scene",
+    "cn": "公鸡",
+    "example": "I see cock."
+  },
+  {
+    "index": 1962,
+    "word": "comment",
+    "kind": "scene",
+    "cn": "评论",
+    "example": "I see comment."
+  },
+  {
+    "index": 1963,
+    "word": "activity",
+    "kind": "scene",
+    "cn": "活动",
+    "example": "I see activity."
+  },
+  {
+    "index": 1964,
+    "word": "habit",
+    "kind": "scene",
+    "cn": "习惯，习性",
+    "example": "I see habit."
+  },
+  {
+    "index": 1965,
+    "word": "shelter",
+    "kind": "scene",
+    "cn": "庇护",
+    "example": "I see shelter."
+  },
+  {
+    "index": 1966,
+    "word": "flow",
+    "kind": "scene",
+    "cn": "流动，涌流",
+    "example": "I see flow."
+  },
+  {
+    "index": 1967,
+    "word": "prevent",
+    "kind": "scene",
+    "cn": "预防，防止",
+    "example": "I see prevent."
+  },
+  {
+    "index": 1968,
+    "word": "lend",
+    "kind": "scene",
+    "cn": "把…借给， 出借",
+    "example": "I see lend."
+  },
+  {
+    "index": 1969,
+    "word": "produce",
+    "kind": "scene",
+    "cn": "生产",
+    "example": "I see produce."
+  },
+  {
+    "index": 1970,
+    "word": "laundry",
+    "kind": "scene",
+    "cn": "洗衣店，洗衣房",
+    "example": "I see laundry."
+  },
+  {
+    "index": 1971,
+    "word": "existence",
+    "kind": "glyph",
+    "cn": "存在，实在",
+    "example": "I see existence."
+  },
+  {
+    "index": 1972,
+    "word": "belly",
+    "kind": "scene",
+    "cn": "腹部",
+    "example": "I see belly."
+  },
+  {
+    "index": 1973,
+    "word": "ward",
+    "kind": "scene",
+    "cn": "病房",
+    "example": "I see ward."
+  },
+  {
+    "index": 1974,
+    "word": "actress",
+    "kind": "scene",
+    "cn": "女演员",
+    "example": "I see actress."
+  },
+  {
+    "index": 1975,
+    "word": "chairman",
+    "kind": "scene",
+    "cn": "主席，会长",
+    "example": "I see chairman."
+  },
+  {
+    "index": 1976,
+    "word": "fence",
+    "kind": "scene",
+    "cn": "围住， 隔开",
+    "example": "I see fence."
+  },
+  {
+    "index": 1977,
+    "word": "confident",
+    "kind": "scene",
+    "cn": "确信的， 肯定的",
+    "example": "I see confident."
+  },
+  {
+    "index": 1978,
+    "word": "mistaken",
+    "kind": "scene",
+    "cn": "错误的",
+    "example": "I see mistaken."
+  },
+  {
+    "index": 1979,
+    "word": "limit",
+    "kind": "scene",
+    "cn": "限制",
+    "example": "I see limit."
+  },
+  {
+    "index": 1980,
+    "word": "uncomfortable",
+    "kind": "scene",
+    "cn": "不舒服的",
+    "example": "I see uncomfortable."
+  },
+  {
+    "index": 1981,
+    "word": "wednesday",
+    "kind": "scene",
+    "cn": "星期三",
+    "example": "I see wednesday."
+  },
+  {
+    "index": 1982,
+    "word": "policeman",
+    "kind": "scene",
+    "cn": "警察，警员",
+    "example": "I see policeman."
+  },
+  {
+    "index": 1983,
+    "word": "greek",
+    "kind": "scene",
+    "cn": "希腊语",
+    "example": "I see greek."
+  },
+  {
+    "index": 1984,
+    "word": "merely",
+    "kind": "scene",
+    "cn": "仅仅，只不过",
+    "example": "I see merely."
+  },
+  {
+    "index": 1985,
+    "word": "underwear",
+    "kind": "scene",
+    "cn": "内衣物",
+    "example": "I see underwear."
+  },
+  {
+    "index": 1986,
+    "word": "reveal",
+    "kind": "scene",
+    "cn": "揭露， 揭示",
+    "example": "I see reveal."
+  },
+  {
+    "index": 1987,
+    "word": "colour",
+    "kind": "scene",
+    "cn": "把…涂颜色，粉饰",
+    "example": "I see colour."
+  },
+  {
+    "index": 1988,
+    "word": "worker",
+    "kind": "scene",
+    "cn": "工人",
+    "example": "I see worker."
+  },
+  {
+    "index": 1989,
+    "word": "relief",
+    "kind": "scene",
+    "cn": "救济",
+    "example": "I see relief."
+  },
+  {
+    "index": 1990,
+    "word": "host",
+    "kind": "scene",
+    "cn": "主人",
+    "example": "I see host."
+  },
+  {
+    "index": 1991,
+    "word": "circus",
+    "kind": "scene",
+    "cn": "马戏",
+    "example": "I see circus."
+  },
+  {
+    "index": 1992,
+    "word": "mud",
+    "kind": "scene",
+    "cn": "泥",
+    "example": "I see mud."
+  },
+  {
+    "index": 1993,
+    "word": "pulse",
+    "kind": "scene",
+    "cn": "脉冲",
+    "example": "I see pulse."
+  },
+  {
+    "index": 1994,
+    "word": "ad",
+    "kind": "glyph",
+    "cn": "公元",
+    "example": "I see ad."
+  },
+  {
+    "index": 1995,
+    "word": "hers",
+    "kind": "scene",
+    "cn": "她的",
+    "example": "I see hers."
+  },
+  {
+    "index": 1996,
+    "word": "signature",
+    "kind": "scene",
+    "cn": "署名",
+    "example": "I see signature."
+  },
+  {
+    "index": 1997,
+    "word": "complain",
+    "kind": "scene",
+    "cn": "抱怨， 诉苦",
+    "example": "I see complain."
+  },
+  {
+    "index": 1998,
+    "word": "monitor",
+    "kind": "scene",
+    "cn": "监视器",
+    "example": "I see monitor."
+  },
+  {
+    "index": 1999,
+    "word": "britain",
+    "kind": "scene",
+    "cn": "英国",
+    "example": "I see britain."
+  },
+  {
+    "index": 2000,
+    "word": "yell",
+    "kind": "scene",
+    "cn": "大叫，叫喊",
+    "example": "I see yell."
+  },
+  {
+    "index": 2001,
+    "word": "smooth",
+    "kind": "scene",
+    "cn": "顺利的",
+    "example": "I see smooth."
+  },
+  {
+    "index": 2002,
+    "word": "resist",
+    "kind": "scene",
+    "cn": "抵抗，抗拒",
+    "example": "I see resist."
+  },
+  {
+    "index": 2003,
+    "word": "fantasy",
+    "kind": "scene",
+    "cn": "幻想",
+    "example": "I see fantasy."
+  },
+  {
+    "index": 2004,
+    "word": "passport",
+    "kind": "scene",
+    "cn": "护照，通行证",
+    "example": "I see passport."
+  },
+  {
+    "index": 2005,
+    "word": "hammer",
+    "kind": "scene",
+    "cn": "锤击",
+    "example": "I see hammer."
+  },
+  {
+    "index": 2006,
+    "word": "noon",
+    "kind": "scene",
+    "cn": "中午",
+    "example": "I see noon."
+  },
+  {
+    "index": 2007,
+    "word": "helicopter",
+    "kind": "scene",
+    "cn": "直升机",
+    "example": "I see helicopter."
+  },
+  {
+    "index": 2008,
+    "word": "spin",
+    "kind": "scene",
+    "cn": "旋转",
+    "example": "I see spin."
+  },
+  {
+    "index": 2009,
+    "word": "apply",
+    "kind": "scene",
+    "cn": "申请",
+    "example": "I see apply."
+  },
+  {
+    "index": 2010,
+    "word": "discover",
+    "kind": "scene",
+    "cn": "发现",
+    "example": "I see discover."
+  },
+  {
+    "index": 2011,
+    "word": "previous",
+    "kind": "scene",
+    "cn": "在前的， 早先的",
+    "example": "I see previous."
+  },
+  {
+    "index": 2012,
+    "word": "photograph",
+    "kind": "scene",
+    "cn": "拍照",
+    "example": "I see photograph."
+  },
+  {
+    "index": 2013,
+    "word": "fifty",
+    "kind": "scene",
+    "cn": "五十",
+    "example": "I see fifty."
+  },
+  {
+    "index": 2014,
+    "word": "beneath",
+    "kind": "scene",
+    "cn": "在…之下",
+    "example": "I see beneath."
+  },
+  {
+    "index": 2015,
+    "word": "represent",
+    "kind": "scene",
+    "cn": "作为…的代表",
+    "example": "I see represent."
+  },
+  {
+    "index": 2016,
+    "word": "deaf",
+    "kind": "scene",
+    "cn": "聋的",
+    "example": "I see deaf."
+  },
+  {
+    "index": 2017,
+    "word": "citizen",
+    "kind": "scene",
+    "cn": "公民",
+    "example": "I see citizen."
+  },
+  {
+    "index": 2018,
+    "word": "twelve",
+    "kind": "scene",
+    "cn": "十二",
+    "example": "I see twelve."
+  },
+  {
+    "index": 2019,
+    "word": "extreme",
+    "kind": "scene",
+    "cn": "极端的",
+    "example": "I see extreme."
+  },
+  {
+    "index": 2020,
+    "word": "oxygen",
+    "kind": "scene",
+    "cn": "氧气， 氧",
+    "example": "I see oxygen."
+  },
+  {
+    "index": 2021,
+    "word": "theatre",
+    "kind": "scene",
+    "cn": "戏院， 剧场",
+    "example": "I see theatre."
+  },
+  {
+    "index": 2022,
+    "word": "scientific",
+    "kind": "scene",
+    "cn": "科学的， 科学上的",
+    "example": "I see scientific."
+  },
+  {
+    "index": 2023,
+    "word": "chaos",
+    "kind": "scene",
+    "cn": "混沌，混乱",
+    "example": "I see chaos."
+  },
+  {
+    "index": 2024,
+    "word": "rocket",
+    "kind": "scene",
+    "cn": "迅速上升",
+    "example": "I see rocket."
+  },
+  {
+    "index": 2025,
+    "word": "math",
+    "kind": "scene",
+    "cn": "数学",
+    "example": "I see math."
+  },
+  {
+    "index": 2026,
+    "word": "stubborn",
+    "kind": "scene",
+    "cn": "顽固的",
+    "example": "I see stubborn."
+  },
+  {
+    "index": 2027,
+    "word": "august",
+    "kind": "scene",
+    "cn": "八月",
+    "example": "I see august."
+  },
+  {
+    "index": 2028,
+    "word": "chips",
+    "kind": "scene",
+    "cn": "炸土豆条",
+    "example": "I see chips."
+  },
+  {
+    "index": 2029,
+    "word": "grey",
+    "kind": "scene",
+    "cn": "灰色的",
+    "example": "I see grey."
+  },
+  {
+    "index": 2030,
+    "word": "angle",
+    "kind": "scene",
+    "cn": "钓鱼",
+    "example": "I see angle."
+  },
+  {
+    "index": 2031,
+    "word": "invitation",
+    "kind": "scene",
+    "cn": "邀请",
+    "example": "I see invitation."
+  },
+  {
+    "index": 2032,
+    "word": "respond",
+    "kind": "scene",
+    "cn": "回答",
+    "example": "I see respond."
+  },
+  {
+    "index": 2033,
+    "word": "thirty",
+    "kind": "scene",
+    "cn": "三十",
+    "example": "I see thirty."
+  },
+  {
+    "index": 2034,
+    "word": "procedure",
+    "kind": "scene",
+    "cn": "程序，手续",
+    "example": "I see procedure."
+  },
+  {
+    "index": 2035,
+    "word": "absolute",
+    "kind": "scene",
+    "cn": "绝对的",
+    "example": "I see absolute."
+  },
+  {
+    "index": 2036,
+    "word": "stable",
+    "kind": "scene",
+    "cn": "马厩",
+    "example": "I see stable."
+  },
+  {
+    "index": 2037,
+    "word": "session",
+    "kind": "scene",
+    "cn": "会议",
+    "example": "I see session."
+  },
+  {
+    "index": 2038,
+    "word": "bush",
+    "kind": "scene",
+    "cn": "灌木， 灌木丛",
+    "example": "I see bush."
+  },
+  {
+    "index": 2039,
+    "word": "unable",
+    "kind": "scene",
+    "cn": "不能的， 不会的",
+    "example": "I see unable."
+  },
+  {
+    "index": 2040,
+    "word": "mars",
+    "kind": "scene",
+    "cn": "火星",
+    "example": "I see mars."
+  },
+  {
+    "index": 2041,
+    "word": "increase",
+    "kind": "scene",
+    "cn": "增加，增长",
+    "example": "I see increase."
+  },
+  {
+    "index": 2042,
+    "word": "meanwhile",
+    "kind": "scene",
+    "cn": "同时，其间",
+    "example": "I see meanwhile."
+  },
+  {
+    "index": 2043,
+    "word": "chop",
+    "kind": "scene",
+    "cn": "切，劈，砍",
+    "example": "I see chop."
+  },
+  {
+    "index": 2044,
+    "word": "commercial",
+    "kind": "scene",
+    "cn": "商业的",
+    "example": "I see commercial."
+  },
+  {
+    "index": 2045,
+    "word": "worthy",
+    "kind": "scene",
+    "cn": "值得的",
+    "example": "I see worthy."
+  },
+  {
+    "index": 2046,
+    "word": "academy",
+    "kind": "scene",
+    "cn": "学院",
+    "example": "I see academy."
+  },
+  {
+    "index": 2047,
+    "word": "furniture",
+    "kind": "scene",
+    "cn": "家具",
+    "example": "I see furniture."
+  },
+  {
+    "index": 2048,
+    "word": "engineer",
+    "kind": "scene",
+    "cn": "工程师",
+    "example": "I see engineer."
+  },
+  {
+    "index": 2049,
+    "word": "shark",
+    "kind": "scene",
+    "cn": "鲨鱼",
+    "example": "I see shark."
+  },
+  {
+    "index": 2050,
+    "word": "transport",
+    "kind": "scene",
+    "cn": "运输",
+    "example": "I see transport."
+  },
+  {
+    "index": 2051,
+    "word": "population",
+    "kind": "scene",
+    "cn": "人口",
+    "example": "I see population."
+  },
+  {
+    "index": 2052,
+    "word": "succeed",
+    "kind": "scene",
+    "cn": "成功",
+    "example": "I see succeed."
+  },
+  {
+    "index": 2053,
+    "word": "lightning",
+    "kind": "scene",
+    "cn": "闪电的",
+    "example": "I see lightning."
+  },
+  {
+    "index": 2054,
+    "word": "shell",
+    "kind": "scene",
+    "cn": "剥…的壳",
+    "example": "I see shell."
+  },
+  {
+    "index": 2055,
+    "word": "instance",
+    "kind": "scene",
+    "cn": "例子， 实例， 事例",
+    "example": "I see instance."
+  },
+  {
+    "index": 2056,
+    "word": "pin",
+    "kind": "scene",
+    "cn": "大头针，别针，针",
+    "example": "I see pin."
+  },
+  {
+    "index": 2057,
+    "word": "drill",
+    "kind": "scene",
+    "cn": "训练",
+    "example": "I see drill."
+  },
+  {
+    "index": 2058,
+    "word": "necklace",
+    "kind": "scene",
+    "cn": "项链",
+    "example": "I see necklace."
+  },
+  {
+    "index": 2059,
+    "word": "junk",
+    "kind": "scene",
+    "cn": "丢弃， 废弃",
+    "example": "I see junk."
+  },
+  {
+    "index": 2060,
+    "word": "southern",
+    "kind": "scene",
+    "cn": "南的",
+    "example": "I see southern."
+  },
+  {
+    "index": 2061,
+    "word": "surgeon",
+    "kind": "scene",
+    "cn": "外科医生",
+    "example": "I see surgeon."
+  },
+  {
+    "index": 2062,
+    "word": "jazz",
+    "kind": "scene",
+    "cn": "爵士乐的",
+    "example": "I see jazz."
+  },
+  {
+    "index": 2063,
+    "word": "july",
+    "kind": "scene",
+    "cn": "七月",
+    "example": "I see july."
+  },
+  {
+    "index": 2064,
+    "word": "typical",
+    "kind": "scene",
+    "cn": "典型的",
+    "example": "I see typical."
+  },
+  {
+    "index": 2065,
+    "word": "obey",
+    "kind": "scene",
+    "cn": "服从， 听从",
+    "example": "I see obey."
+  },
+  {
+    "index": 2066,
+    "word": "remote",
+    "kind": "scene",
+    "cn": "遥远的",
+    "example": "I see remote."
+  },
+  {
+    "index": 2067,
+    "word": "strategy",
+    "kind": "scene",
+    "cn": "谋略， 战略， 策略",
+    "example": "I see strategy."
+  },
+  {
+    "index": 2068,
+    "word": "parent",
+    "kind": "scene",
+    "cn": "父亲",
+    "example": "I see parent."
+  },
+  {
+    "index": 2069,
+    "word": "album",
+    "kind": "scene",
+    "cn": "粘贴簿",
+    "example": "I see album."
+  },
+  {
+    "index": 2070,
+    "word": "rubbish",
+    "kind": "scene",
+    "cn": "垃圾，废物",
+    "example": "I see rubbish."
+  },
+  {
+    "index": 2071,
+    "word": "helpful",
+    "kind": "scene",
+    "cn": "有用的",
+    "example": "I see helpful."
+  },
+  {
+    "index": 2072,
+    "word": "powder",
+    "kind": "scene",
+    "cn": "粉",
+    "example": "I see powder."
+  },
+  {
+    "index": 2073,
+    "word": "alley",
+    "kind": "scene",
+    "cn": "小巷",
+    "example": "I see alley."
+  }
+]

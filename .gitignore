@@ -1,0 +1,33 @@
+node_modules/
+dist/
+target/
+/build/
+.env
+.idea/
+.DS_Store
+
+# Local backend secrets (do not commit)
+/backend/config/application-local.yml
+/backend/config/application-local.yaml
+/backend/config/application-local.properties
+/backend/config/*secret*.yml
+/backend/config/*secret*.yaml
+/backend/config/*secret*.properties
+# Keep the sanitized, committed template
+!/backend/config/application-local.example.yml
+
+# Vocabulary auto-generation runtime (scripts/vocab_auto_generate.py)
+/scripts/vocab_auto.env
+/scripts/.vocab_auto_state.json
+/scripts/.vocab_auto.log
+/scripts/.vocab_scene_cache/
+/scripts/.vocab_enrichment_state.json
+
+# Large phonetic source dumps (regenerate via scripts/generate_vocab_enrichment.py)
+/data/ipa-dict/en_US.txt
+/data/ipa-dict/en_UK.txt
+
+# Local runtime data and caches
+/backend/data/
+**/__pycache__/
+/data/tatoeba/

@@ -1,0 +1,762 @@
+{
+  "sight": {
+    "examples": [
+      {
+        "en": "Her sight is sharp with new glasses.",
+        "cn": "新眼镜让她视力清晰。",
+        "sense": "视力"
+      },
+      {
+        "en": "The tower came into sight slowly.",
+        "cn": "塔慢慢映入眼帘。",
+        "sense": "视力"
+      },
+      {
+        "en": "Lose sight of friends on busy streets.",
+        "cn": "繁忙街上别跟丢朋友。",
+        "sense": "视力"
+      }
+    ]
+  },
+  "bridge": {
+    "examples": [
+      {
+        "en": "We crossed the wooden bridge together.",
+        "cn": "我们一起过了木桥。",
+        "sense": "桥"
+      },
+      {
+        "en": "A stone bridge arches over creek.",
+        "cn": "石桥拱跨小溪。",
+        "sense": "桥"
+      },
+      {
+        "en": "Drawbridge workers raised the bridge.",
+        "cn": "吊桥工人升起桥面。",
+        "sense": "桥"
+      }
+    ]
+  },
+  "horrible": {
+    "examples": [
+      {
+        "en": "The horrible smell came from trash.",
+        "cn": "难闻气味从垃圾来。",
+        "sense": "可怕的"
+      },
+      {
+        "en": "We had horrible traffic after concert.",
+        "cn": "音乐会后交通糟透了。",
+        "sense": "可怕的"
+      },
+      {
+        "en": "That horrible dream woke me early.",
+        "cn": "噩梦早早把我惊醒。",
+        "sense": "可怕的"
+      }
+    ]
+  },
+  "coach": {
+    "examples": [
+      {
+        "en": "Our coach taught us fair play.",
+        "cn": "教练教我们公平竞赛。",
+        "sense": "教练"
+      },
+      {
+        "en": "The bus coach stopped at school.",
+        "cn": "长途汽车停在门口。",
+        "sense": "教练"
+      },
+      {
+        "en": "Our coach clapped after hard drills.",
+        "cn": "教练在苦练后鼓掌。",
+        "sense": "教练"
+      }
+    ]
+  },
+  "fantastic": {
+    "examples": [
+      {
+        "en": "Your fantastic map won first prize.",
+        "cn": "你精彩的地图得第一。",
+        "sense": "奇异的"
+      },
+      {
+        "en": "We saw fantastic lights at festival.",
+        "cn": "节日里看到奇妙灯光。",
+        "sense": "奇异的"
+      },
+      {
+        "en": "That fantastic catch saved the game.",
+        "cn": "那记精彩接球救了比赛。",
+        "sense": "奇异的"
+      }
+    ]
+  },
+  "serve": {
+    "examples": [
+      {
+        "en": "Volunteers serve soup at the shelter.",
+        "cn": "志愿者在收容所盛汤。",
+        "sense": "为…服务"
+      },
+      {
+        "en": "Rules serve to keep games fair.",
+        "cn": "规则为保比赛公平。",
+        "sense": "为…服务"
+      },
+      {
+        "en": "May I serve you some iced tea?",
+        "cn": "我给你倒冰茶好吗？",
+        "sense": "为…服务"
+      }
+    ]
+  },
+  "center": {
+    "examples": [
+      {
+        "en": "Stand at the center of circle.",
+        "cn": "站在圆圈中央。",
+        "sense": "集中于"
+      },
+      {
+        "en": "The toy top spins around its center.",
+        "cn": "陀螺绕中心旋转。",
+        "sense": "集中于"
+      },
+      {
+        "en": "Community center hosts art classes.",
+        "cn": "社区中心办美术班。",
+        "sense": "集中于"
+      }
+    ]
+  },
+  "pack": {
+    "examples": [
+      {
+        "en": "Pack snacks before the long hike.",
+        "cn": "长途徒步前装零食。",
+        "sense": "收拾"
+      },
+      {
+        "en": "Wolves travel in a tight pack.",
+        "cn": "狼成群结队走。",
+        "sense": "收拾"
+      },
+      {
+        "en": "Pack books flat inside your bag.",
+        "cn": "把书平放进书包。",
+        "sense": "收拾"
+      }
+    ]
+  },
+  "project": {
+    "examples": [
+      {
+        "en": "Our science project used solar cells.",
+        "cn": "我们的科学项目用太阳能。",
+        "sense": "投射， 发射"
+      },
+      {
+        "en": "They project stars onto the dome.",
+        "cn": "他们把星星投影到穹顶。",
+        "sense": "投射， 发射"
+      },
+      {
+        "en": "Finish the art project by Friday.",
+        "cn": "周五前完成艺术项目。",
+        "sense": "投射， 发射"
+      }
+    ]
+  },
+  "training": {
+    "examples": [
+      {
+        "en": "Puppy training needs patience and treats.",
+        "cn": "训小狗要耐心和小奖励。",
+        "sense": "训练"
+      },
+      {
+        "en": "Firefighter training looks very tough.",
+        "cn": "消防员训练看起来很苦。",
+        "sense": "训练"
+      },
+      {
+        "en": "Daily training built stronger legs.",
+        "cn": "日常训练练出更强腿。",
+        "sense": "训练"
+      }
+    ]
+  },
+  "example": {
+    "examples": [
+      {
+        "en": "Set a good example for younger kids.",
+        "cn": "给弟弟妹妹做好榜样。",
+        "sense": "例子"
+      },
+      {
+        "en": "This example shows how fractions work.",
+        "cn": "这个例子说明分数怎么用。",
+        "sense": "例子"
+      },
+      {
+        "en": "Follow the example on the board.",
+        "cn": "照着黑板上的例子做。",
+        "sense": "例子"
+      }
+    ]
+  },
+  "trick": {
+    "examples": [
+      {
+        "en": "The magic trick surprised the class.",
+        "cn": "魔术把戏让全班惊喜。",
+        "sense": "诡计"
+      },
+      {
+        "en": "One tricky math trick uses fingers.",
+        "cn": "一个数学窍门用手指。",
+        "sense": "诡计"
+      },
+      {
+        "en": "Do not trick friends on April day.",
+        "cn": "愚人节别骗朋友。",
+        "sense": "诡计"
+      }
+    ]
+  },
+  "science": {
+    "examples": [
+      {
+        "en": "Science class grew beans in jars.",
+        "cn": "科学课在罐里种豆子。",
+        "sense": "科学"
+      },
+      {
+        "en": "We love science books about space.",
+        "cn": "我们爱太空科学书。",
+        "sense": "科学"
+      },
+      {
+        "en": "Science fairs show clever kid projects.",
+        "cn": "科学展展示聪明项目。",
+        "sense": "科学"
+      }
+    ]
+  },
+  "travel": {
+    "examples": [
+      {
+        "en": "We travel by train on holidays.",
+        "cn": "假期我们坐火车旅行。",
+        "sense": "旅行"
+      },
+      {
+        "en": "Birds travel south before winter.",
+        "cn": "鸟在冬天前南飞。",
+        "sense": "旅行"
+      },
+      {
+        "en": "Travel light with one small bag.",
+        "cn": "轻装旅行只带小包。",
+        "sense": "旅行"
+      }
+    ]
+  },
+  "character": {
+    "examples": [
+      {
+        "en": "Kind character matters more than grades.",
+        "cn": "品格比分数更重要。",
+        "sense": "性格"
+      },
+      {
+        "en": "Draw a cartoon character with hats.",
+        "cn": "画个戴帽的卡通人物。",
+        "sense": "性格"
+      },
+      {
+        "en": "Her character shines when helping others.",
+        "cn": "她助人时品格发光。",
+        "sense": "性格"
+      }
+    ]
+  },
+  "chinese": {
+    "examples": [
+      {
+        "en": "Chinese class writes strokes in order.",
+        "cn": "中文课按顺序写笔画。",
+        "sense": "中文，汉语"
+      },
+      {
+        "en": "Grandma speaks Chinese at home.",
+        "cn": "奶奶在家说中文。",
+        "sense": "中文，汉语"
+      },
+      {
+        "en": "We ordered Chinese noodles for lunch.",
+        "cn": "午餐我们点了中式面。",
+        "sense": "中文，汉语"
+      }
+    ]
+  },
+  "truly": {
+    "examples": [
+      {
+        "en": "I truly enjoyed the museum trip.",
+        "cn": "我真的很喜欢博物馆之行。",
+        "sense": "真实地，不假"
+      },
+      {
+        "en": "She truly meant her thank-you note.",
+        "cn": "她的感谢信是真心的。",
+        "sense": "真实地，不假"
+      },
+      {
+        "en": "Truly cold winds blew last night.",
+        "cn": "昨晚风真的很冷。",
+        "sense": "真实地，不假"
+      }
+    ]
+  },
+  "survive": {
+    "examples": [
+      {
+        "en": "Seeds survive winter under snow.",
+        "cn": "种子在雪下过冬存活。",
+        "sense": "幸存"
+      },
+      {
+        "en": "Fish survive in deep cold lakes.",
+        "cn": "鱼在深冷湖里存活。",
+        "sense": "幸存"
+      },
+      {
+        "en": "Plants survive drought with deep roots.",
+        "cn": "深根让植物熬过干旱。",
+        "sense": "幸存"
+      }
+    ]
+  },
+  "target": {
+    "examples": [
+      {
+        "en": "Aim at the target with calm hands.",
+        "cn": "冷静瞄准靶子。",
+        "sense": "目标"
+      },
+      {
+        "en": "Our target is ten books this month.",
+        "cn": "本月目标是十本书。",
+        "sense": "目标"
+      },
+      {
+        "en": "Missed target means try again tomorrow.",
+        "cn": "没中靶明天再试。",
+        "sense": "目标"
+      }
+    ]
+  },
+  "feed": {
+    "examples": [
+      {
+        "en": "Hens feed chicks at dawn.",
+        "cn": "母鸡黎明喂小鸡。",
+        "sense": "喂， 为…提供食物"
+      },
+      {
+        "en": "Cafeteria workers feed many students daily.",
+        "cn": "食堂员工每天供餐。",
+        "sense": "喂， 为…提供食物"
+      },
+      {
+        "en": "Rivers feed lakes with fresh water.",
+        "cn": "河流把淡水送入湖泊。",
+        "sense": "喂， 为…提供食物"
+      }
+    ]
+  },
+  "nurse": {
+    "examples": [
+      {
+        "en": "The nurse checked my temperature gently.",
+        "cn": "护士轻轻量我体温。",
+        "sense": "护士"
+      },
+      {
+        "en": "A school nurse keeps bandages ready.",
+        "cn": "校医备好绷带。",
+        "sense": "护士"
+      },
+      {
+        "en": "Nurse Lin smiled after the shot.",
+        "cn": "林护士打针后微笑。",
+        "sense": "护士"
+      }
+    ]
+  },
+  "oil": {
+    "examples": [
+      {
+        "en": "A little oil stops squeaky hinges.",
+        "cn": "一点油止住门铰吱呀声。",
+        "sense": "油"
+      },
+      {
+        "en": "Olive oil dresses the fresh salad.",
+        "cn": "橄榄油拌新鲜沙拉。",
+        "sense": "油"
+      },
+      {
+        "en": "Paint and oil do not mix well.",
+        "cn": "颜料和油不易混合。",
+        "sense": "油"
+      }
+    ]
+  },
+  "belong": {
+    "examples": [
+      {
+        "en": "These boots belong in the mud room.",
+        "cn": "这些靴子该放泥房。",
+        "sense": "属于， 应归入"
+      },
+      {
+        "en": "You belong on our friendly team.",
+        "cn": "你属于我们友好队。",
+        "sense": "属于， 应归入"
+      },
+      {
+        "en": "Books belong back on library shelves.",
+        "cn": "书应放回图书馆架。",
+        "sense": "属于， 应归入"
+      }
+    ]
+  },
+  "remain": {
+    "examples": [
+      {
+        "en": "Please remain seated until wheels stop.",
+        "cn": "车轮停前请坐好。",
+        "sense": "保持"
+      },
+      {
+        "en": "Only three cookies remain in jar.",
+        "cn": "罐里只剩三块饼干。",
+        "sense": "保持"
+      },
+      {
+        "en": "Remain calm if you get lost.",
+        "cn": "迷路时保持冷静。",
+        "sense": "保持"
+      }
+    ]
+  },
+  "original": {
+    "examples": [
+      {
+        "en": "Keep the original drawing for contest.",
+        "cn": "保留原画参赛。",
+        "sense": "最初的，原始的"
+      },
+      {
+        "en": "This original song uses ukulele chords.",
+        "cn": "这首原创歌用尤克里里。",
+        "sense": "最初的，原始的"
+      },
+      {
+        "en": "Copy the plan from the original map.",
+        "cn": "按原地图复制路线。",
+        "sense": "最初的，原始的"
+      }
+    ]
+  },
+  "onto": {
+    "examples": [
+      {
+        "en": "Step onto the bus one at time.",
+        "cn": "一次一人上公交。",
+        "sense": "在…之上"
+      },
+      {
+        "en": "Cat jumped onto the warm roof.",
+        "cn": "猫跳到暖屋顶上。",
+        "sense": "在…之上"
+      },
+      {
+        "en": "Hold onto the rail going upstairs.",
+        "cn": "上楼抓紧扶手。",
+        "sense": "在…之上"
+      }
+    ]
+  },
+  "credit": {
+    "examples": [
+      {
+        "en": "Give credit to teammates who helped.",
+        "cn": "感谢帮你的队友。",
+        "sense": "信用，信誉"
+      },
+      {
+        "en": "Good credit takes years to build.",
+        "cn": "好信用要多年建立。",
+        "sense": "信用，信誉"
+      },
+      {
+        "en": "Photo credit lists the young artist.",
+        "cn": "图片署名列出小画家。",
+        "sense": "信用，信誉"
+      }
+    ]
+  },
+  "discuss": {
+    "examples": [
+      {
+        "en": "Let us discuss the field trip plan.",
+        "cn": "我们讨论郊游计划吧。",
+        "sense": "讨论"
+      },
+      {
+        "en": "Discuss ideas before you build prototypes.",
+        "cn": "做模型前先讨论想法。",
+        "sense": "讨论"
+      },
+      {
+        "en": "Parents discuss rules at open house.",
+        "cn": "家长会在开放日讨论规则。",
+        "sense": "讨论"
+      }
+    ]
+  },
+  "research": {
+    "examples": [
+      {
+        "en": "Library research helped my bird report.",
+        "cn": "图书馆研究帮了鸟类报告。",
+        "sense": "研究"
+      },
+      {
+        "en": "We research safe plants for gardens.",
+        "cn": "我们研究适合花园的安全植物。",
+        "sense": "研究"
+      },
+      {
+        "en": "Team research found three frog species.",
+        "cn": "小组研究找到三种蛙。",
+        "sense": "研究"
+      }
+    ]
+  },
+  "view": {
+    "examples": [
+      {
+        "en": "The hill view stretches over valleys.",
+        "cn": "山丘视野延绵过山谷。",
+        "sense": "考虑， 认为"
+      },
+      {
+        "en": "I view honesty as very important.",
+        "cn": "我认为诚实很重要。",
+        "sense": "考虑， 认为"
+      },
+      {
+        "en": "Window view showed pink sunset clouds.",
+        "cn": "窗景映出粉色晚霞。",
+        "sense": "考虑， 认为"
+      }
+    ]
+  },
+  "strike": {
+    "examples": [
+      {
+        "en": "Lightning may strike tall lonely trees.",
+        "cn": "闪电可能击中高树。",
+        "sense": "打，打击"
+      },
+      {
+        "en": "Workers strike the drum for rhythm.",
+        "cn": "工人击鼓打节拍。",
+        "sense": "打，打击"
+      },
+      {
+        "en": "Do not strike others in anger.",
+        "cn": "生气时不要打人。",
+        "sense": "打，打击"
+      }
+    ]
+  },
+  "fill": {
+    "examples": [
+      {
+        "en": "Fill the bottle with clean water.",
+        "cn": "瓶里装满清水。",
+        "sense": "装满，使充满"
+      },
+      {
+        "en": "Colors fill the sky at dusk.",
+        "cn": "黄昏色彩填满天空。",
+        "sense": "装满，使充满"
+      },
+      {
+        "en": "Fill each box before moving day.",
+        "cn": "搬家前装满每个箱子。",
+        "sense": "装满，使充满"
+      }
+    ]
+  },
+  "condition": {
+    "examples": [
+      {
+        "en": "Ice made the road bad condition.",
+        "cn": "冰让路状况很差。",
+        "sense": "条件"
+      },
+      {
+        "en": "Keep books in dry cool condition.",
+        "cn": "书要放在干燥阴凉处。",
+        "sense": "条件"
+      },
+      {
+        "en": "One condition is finish homework first.",
+        "cn": "一个条件是先完成作业。",
+        "sense": "条件"
+      }
+    ]
+  },
+  "nowhere": {
+    "examples": [
+      {
+        "en": "My keys were nowhere in bag.",
+        "cn": "钥匙在包里哪儿都没有。",
+        "sense": "无处"
+      },
+      {
+        "en": "We had nowhere to sit inside.",
+        "cn": "室内没地方坐。",
+        "sense": "无处"
+      },
+      {
+        "en": "Nowhere else smells like fresh bread.",
+        "cn": "别处没有新鲜面包香。",
+        "sense": "无处"
+      }
+    ]
+  },
+  "turning": {
+    "examples": [
+      {
+        "en": "Keep turning the knob until click.",
+        "cn": "继续拧旋钮直到咔哒响。",
+        "sense": "转向"
+      },
+      {
+        "en": "The path keeps turning through pines.",
+        "cn": "小路在松林间不断转弯。",
+        "sense": "转向"
+      },
+      {
+        "en": "Turning pages, she found the map.",
+        "cn": "翻页时她找到了地图。",
+        "sense": "转向"
+      }
+    ]
+  },
+  "recognize": {
+    "examples": [
+      {
+        "en": "I recognize that tune from camp.",
+        "cn": "我认出营里听过的曲子。",
+        "sense": "认出"
+      },
+      {
+        "en": "Birds recognize feeders they trust.",
+        "cn": "鸟认出它们信任的食槽。",
+        "sense": "认出"
+      },
+      {
+        "en": "Can you recognize this old photo?",
+        "cn": "你能认出这张旧照片吗？",
+        "sense": "认出"
+      }
+    ]
+  },
+  "audience": {
+    "examples": [
+      {
+        "en": "The audience clapped after the play.",
+        "cn": "戏后观众鼓掌。",
+        "sense": "观众"
+      },
+      {
+        "en": "Our audience sat on gym bleachers.",
+        "cn": "观众坐在体育馆看台上。",
+        "sense": "观众"
+      },
+      {
+        "en": "Quiet audience helps actors hear lines.",
+        "cn": "安静观众帮演员听台词。",
+        "sense": "观众"
+      }
+    ]
+  },
+  "pretend": {
+    "examples": [
+      {
+        "en": "Kids pretend the floor is lava.",
+        "cn": "孩子们假装地板是熔岩。",
+        "sense": "假装， 佯作"
+      },
+      {
+        "en": "Do not pretend you forgot homework.",
+        "cn": "别假装忘了作业。",
+        "sense": "假装， 佯作"
+      },
+      {
+        "en": "We pretend to be explorers outside.",
+        "cn": "我们在外面假装探险家。",
+        "sense": "假装， 佯作"
+      }
+    ]
+  },
+  "society": {
+    "examples": [
+      {
+        "en": "Kindness helps any society stay strong.",
+        "cn": "善意让社会更稳固。",
+        "sense": "社会"
+      },
+      {
+        "en": "Bee society works like a team.",
+        "cn": "蜜蜂社会像团队合作。",
+        "sense": "社会"
+      },
+      {
+        "en": "Our school society planted trees together.",
+        "cn": "学校社团一起植树。",
+        "sense": "社会"
+      }
+    ]
+  },
+  "shirt": {
+    "examples": [
+      {
+        "en": "His blue shirt matched his socks.",
+        "cn": "蓝衬衫和袜子很配。",
+        "sense": "衬衫"
+      },
+      {
+        "en": "Iron the shirt before picture day.",
+        "cn": "拍照日前烫衬衫。",
+        "sense": "衬衫"
+      },
+      {
+        "en": "Grass stains covered my white shirt.",
+        "cn": "白衬衫沾满草渍。",
+        "sense": "衬衫"
+      }
+    ]
+  }
+}

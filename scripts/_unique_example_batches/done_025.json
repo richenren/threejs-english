@@ -1,0 +1,762 @@
+{
+  "destroy": {
+    "examples": [
+      {
+        "en": "Storms can destroy weak fences.",
+        "cn": "风暴能摧毁不牢的篱笆。",
+        "sense": "破坏， 毁灭"
+      },
+      {
+        "en": "Fire may destroy old dry wood.",
+        "cn": "火可能烧毁干枯旧木。",
+        "sense": "破坏， 毁灭"
+      },
+      {
+        "en": "Do not destroy nests in trees.",
+        "cn": "别破坏树上的鸟巢。",
+        "sense": "破坏， 毁灭"
+      }
+    ]
+  },
+  "stage": {
+    "examples": [
+      {
+        "en": "Actors wait behind the stage curtain.",
+        "cn": "演员在舞台幕布后等待。",
+        "sense": "舞台， 后台"
+      },
+      {
+        "en": "Our class built a small stage.",
+        "cn": "我们班搭了一个小舞台。",
+        "sense": "舞台， 后台"
+      },
+      {
+        "en": "Lights brightened the empty stage.",
+        "cn": "灯光照亮空荡的舞台。",
+        "sense": "舞台， 后台"
+      }
+    ]
+  },
+  "bunch": {
+    "examples": [
+      {
+        "en": "A bunch of keys jingled in pocket.",
+        "cn": "一串钥匙在口袋里响。",
+        "sense": "群"
+      },
+      {
+        "en": "She picked a bunch of daisies.",
+        "cn": "她采了一束雏菊。",
+        "sense": "群"
+      },
+      {
+        "en": "A bunch of kids ran outside.",
+        "cn": "一群孩子跑到外面。",
+        "sense": "群"
+      }
+    ]
+  },
+  "low": {
+    "examples": [
+      {
+        "en": "The shelf is too low for me.",
+        "cn": "架子对我来说太低。",
+        "sense": "低的，浅的"
+      },
+      {
+        "en": "Clouds hung low before the rain.",
+        "cn": "雨前云压得很低。",
+        "sense": "低的，浅的"
+      },
+      {
+        "en": "Speak in a low voice inside.",
+        "cn": "在里面请低声说话。",
+        "sense": "低的，浅的"
+      }
+    ]
+  },
+  "admit": {
+    "examples": [
+      {
+        "en": "I must admit I forgot homework.",
+        "cn": "我得承认忘了作业。",
+        "sense": "承认"
+      },
+      {
+        "en": "Will you admit you were wrong?",
+        "cn": "你会承认你错了吗？",
+        "sense": "承认"
+      },
+      {
+        "en": "The club will admit new members.",
+        "cn": "俱乐部将接纳新成员。",
+        "sense": "承认"
+      }
+    ]
+  },
+  "witness": {
+    "examples": [
+      {
+        "en": "One witness saw the green car.",
+        "cn": "一位证人看见绿车。",
+        "sense": "证人"
+      },
+      {
+        "en": "The witness told the judge facts.",
+        "cn": "证人向法官陈述事实。",
+        "sense": "证人"
+      },
+      {
+        "en": "A neighbor became a helpful witness.",
+        "cn": "邻居成了有用的证人。",
+        "sense": "证人"
+      }
+    ]
+  },
+  "upstairs": {
+    "examples": [
+      {
+        "en": "Grandpa sleeps upstairs every night.",
+        "cn": "爷爷每晚在楼上睡。",
+        "sense": "在楼上，向楼上"
+      },
+      {
+        "en": "Carry these boxes upstairs carefully.",
+        "cn": "小心把这些箱子搬上楼。",
+        "sense": "在楼上，向楼上"
+      },
+      {
+        "en": "Noise came from upstairs again.",
+        "cn": "楼上又传来响声。",
+        "sense": "在楼上，向楼上"
+      }
+    ]
+  },
+  "kick": {
+    "examples": [
+      {
+        "en": "Do not kick the classroom door.",
+        "cn": "别踢教室门。",
+        "sense": "踢"
+      },
+      {
+        "en": "She can kick the ball far.",
+        "cn": "她能把球踢很远。",
+        "sense": "踢"
+      },
+      {
+        "en": "A gentle kick moved the puck.",
+        "cn": "轻轻一踢动了冰球。",
+        "sense": "踢"
+      }
+    ]
+  },
+  "twice": {
+    "examples": [
+      {
+        "en": "Brush your teeth twice daily.",
+        "cn": "每天刷两次牙。",
+        "sense": "两次"
+      },
+      {
+        "en": "I checked my bag twice today.",
+        "cn": "今天我查了两次书包。",
+        "sense": "两次"
+      },
+      {
+        "en": "The bell rang twice at noon.",
+        "cn": "中午铃响了两遍。",
+        "sense": "两次"
+      }
+    ]
+  },
+  "cross": {
+    "examples": [
+      {
+        "en": "Draw a cross on the map spot.",
+        "cn": "在地图点上画十字。",
+        "sense": "交叉，十字"
+      },
+      {
+        "en": "Red lines cross on the flag.",
+        "cn": "红旗上红线交叉。",
+        "sense": "交叉，十字"
+      },
+      {
+        "en": "We cross the bridge after school.",
+        "cn": "放学后我们过桥。",
+        "sense": "交叉，十字"
+      }
+    ]
+  },
+  "indeed": {
+    "examples": [
+      {
+        "en": "It is indeed a long walk.",
+        "cn": "这的确是一段远路。",
+        "sense": "的确"
+      },
+      {
+        "en": "She indeed finished the puzzle first.",
+        "cn": "她确实第一个拼完拼图。",
+        "sense": "的确"
+      },
+      {
+        "en": "That was indeed a kind gift.",
+        "cn": "那确实是一份好礼物。",
+        "sense": "的确"
+      }
+    ]
+  },
+  "gas": {
+    "examples": [
+      {
+        "en": "Helium is a light gas.",
+        "cn": "氦气是一种轻气体。",
+        "sense": "气体"
+      },
+      {
+        "en": "The stove uses gas to cook.",
+        "cn": "炉子用气体做饭。",
+        "sense": "气体"
+      },
+      {
+        "en": "Scientists measured gas in the tube.",
+        "cn": "科学家测量管里气体。",
+        "sense": "气体"
+      }
+    ]
+  },
+  "energy": {
+    "examples": [
+      {
+        "en": "Food gives you energy to run.",
+        "cn": "食物给你跑步的能量。",
+        "sense": "能量"
+      },
+      {
+        "en": "Solar panels store clean energy.",
+        "cn": "太阳能板储存清洁能源。",
+        "sense": "能量"
+      },
+      {
+        "en": "Rest saves energy for tomorrow.",
+        "cn": "休息为明天存能量。",
+        "sense": "能量"
+      }
+    ]
+  },
+  "pregnant": {
+    "examples": [
+      {
+        "en": "The cat is pregnant with kittens.",
+        "cn": "猫怀孕了，要有小猫。",
+        "sense": "怀孕的"
+      },
+      {
+        "en": "A pregnant whale swims slowly.",
+        "cn": "怀孕的鲸鱼游得慢。",
+        "sense": "怀孕的"
+      },
+      {
+        "en": "The vet said the dog is pregnant.",
+        "cn": "兽医说狗怀孕了。",
+        "sense": "怀孕的"
+      }
+    ]
+  },
+  "waste": {
+    "examples": [
+      {
+        "en": "Do not waste water while brushing.",
+        "cn": "刷牙别浪费水。",
+        "sense": "浪费"
+      },
+      {
+        "en": "Left food is a sad waste.",
+        "cn": "剩饭是可惜的浪费。",
+        "sense": "浪费"
+      },
+      {
+        "en": "Turn off lights to waste less.",
+        "cn": "关灯少浪费电。",
+        "sense": "浪费"
+      }
+    ]
+  },
+  "favorite": {
+    "examples": [
+      {
+        "en": "Blue is my favorite crayon color.",
+        "cn": "蓝色是我最爱的蜡笔色。",
+        "sense": "特别喜爱的"
+      },
+      {
+        "en": "What is your favorite winter sport?",
+        "cn": "你最喜欢的冬季运动是什么？",
+        "sense": "特别喜爱的"
+      },
+      {
+        "en": "Her favorite book has dragons.",
+        "cn": "她最爱的书里有龙。",
+        "sense": "特别喜爱的"
+      }
+    ]
+  },
+  "taste": {
+    "examples": [
+      {
+        "en": "This soup has a mild taste.",
+        "cn": "这汤味道很淡。",
+        "sense": "味道"
+      },
+      {
+        "en": "Lemons taste sour but fresh.",
+        "cn": "柠檬尝起来酸但清新。",
+        "sense": "味道"
+      },
+      {
+        "en": "Try a taste before you add salt.",
+        "cn": "加盐前先尝一点。",
+        "sense": "味道"
+      }
+    ]
+  },
+  "writing": {
+    "examples": [
+      {
+        "en": "Neat writing helps teachers read homework.",
+        "cn": "工整书写帮老师看作业。",
+        "sense": "书写"
+      },
+      {
+        "en": "Practice writing letters every morning.",
+        "cn": "每天早上练写字母。",
+        "sense": "书写"
+      },
+      {
+        "en": "Her writing won a school prize.",
+        "cn": "她的书写得了校奖。",
+        "sense": "书写"
+      }
+    ]
+  },
+  "form": {
+    "examples": [
+      {
+        "en": "Fill out this form with care.",
+        "cn": "认真填写这张表格。",
+        "sense": "形式，形状"
+      },
+      {
+        "en": "Clouds form funny shapes at dusk.",
+        "cn": "黄昏云形成有趣形状。",
+        "sense": "形式，形状"
+      },
+      {
+        "en": "Teams form a circle for games.",
+        "cn": "队员们围成圈做游戏。",
+        "sense": "形式，形状"
+      }
+    ]
+  },
+  "silly": {
+    "examples": [
+      {
+        "en": "That silly hat made us laugh.",
+        "cn": "那顶傻帽子逗笑我们。",
+        "sense": "愚蠢的"
+      },
+      {
+        "en": "Do not make silly faces in class.",
+        "cn": "上课别做鬼脸。",
+        "sense": "愚蠢的"
+      },
+      {
+        "en": "A silly joke broke the silence.",
+        "cn": "傻笑话打破了安静。",
+        "sense": "愚蠢的"
+      }
+    ]
+  },
+  "mention": {
+    "examples": [
+      {
+        "en": "Did the letter mention our trip?",
+        "cn": "信里提到我们的旅行吗？",
+        "sense": "提到，谈到"
+      },
+      {
+        "en": "Do not mention secrets in hall.",
+        "cn": "别在走廊说秘密。",
+        "sense": "提到，谈到"
+      },
+      {
+        "en": "She forgot to mention the time.",
+        "cn": "她忘了提时间。",
+        "sense": "提到，谈到"
+      }
+    ]
+  },
+  "build": {
+    "examples": [
+      {
+        "en": "We build a birdhouse after school.",
+        "cn": "放学后我们做鸟屋。",
+        "sense": "建筑，建造，盖"
+      },
+      {
+        "en": "Ants build tiny hills in grass.",
+        "cn": "蚂蚁在草里建小丘。",
+        "sense": "建筑，建造，盖"
+      },
+      {
+        "en": "Teams build bridges from cardboard.",
+        "cn": "小组用纸板搭桥。",
+        "sense": "建筑，建造，盖"
+      }
+    ]
+  },
+  "throat": {
+    "examples": [
+      {
+        "en": "Warm tea soothed her sore throat.",
+        "cn": "热茶缓解了喉咙痛。",
+        "sense": "咽喉， 嗓子"
+      },
+      {
+        "en": "Sing softly to rest your throat.",
+        "cn": "轻声唱让嗓子休息。",
+        "sense": "咽喉， 嗓子"
+      },
+      {
+        "en": "A tickle hit his throat suddenly.",
+        "cn": "他突然喉咙发痒。",
+        "sense": "咽喉， 嗓子"
+      }
+    ]
+  },
+  "hole": {
+    "examples": [
+      {
+        "en": "A tiny hole let light through.",
+        "cn": "小孔透进一点光。",
+        "sense": "洞， 孔眼"
+      },
+      {
+        "en": "Dig one hole for each seed.",
+        "cn": "每颗种子挖一个坑。",
+        "sense": "洞， 孔眼"
+      },
+      {
+        "en": "The sock had a hole near toe.",
+        "cn": "袜子脚尖有个洞。",
+        "sense": "洞， 孔眼"
+      }
+    ]
+  },
+  "track": {
+    "examples": [
+      {
+        "en": "Trains run on a steel track.",
+        "cn": "火车在铁轨上跑。",
+        "sense": "轨道"
+      },
+      {
+        "en": "Mud covered the running track.",
+        "cn": "泥盖住了跑道。",
+        "sense": "轨道"
+      },
+      {
+        "en": "Follow the track through pine woods.",
+        "cn": "沿小径穿过松林。",
+        "sense": "轨道"
+      }
+    ]
+  },
+  "lock": {
+    "examples": [
+      {
+        "en": "Turn the key in the lock.",
+        "cn": "钥匙在锁里转动。",
+        "sense": "锁，锁上"
+      },
+      {
+        "en": "Do not forget to lock gate.",
+        "cn": "别忘了锁大门。",
+        "sense": "锁，锁上"
+      },
+      {
+        "en": "The old lock needs some oil.",
+        "cn": "旧锁需要上点油。",
+        "sense": "锁，锁上"
+      }
+    ]
+  },
+  "above": {
+    "examples": [
+      {
+        "en": "Kites flew high above the field.",
+        "cn": "风筝在田野上空飞。",
+        "sense": "在⋯⋯上面"
+      },
+      {
+        "en": "Hang the sign above the door.",
+        "cn": "把牌子挂在门上方。",
+        "sense": "在⋯⋯上面"
+      },
+      {
+        "en": "Stars sparkle above the quiet lake.",
+        "cn": "静湖上方星星闪烁。",
+        "sense": "在⋯⋯上面"
+      }
+    ]
+  },
+  "breakfast": {
+    "examples": [
+      {
+        "en": "Oatmeal is warm breakfast today.",
+        "cn": "今天早餐是热燕麦。",
+        "sense": "早餐"
+      },
+      {
+        "en": "We ate breakfast before the hike.",
+        "cn": "徒步前我们吃了早餐。",
+        "sense": "早餐"
+      },
+      {
+        "en": "Early breakfast gave us energy.",
+        "cn": "早早餐给我们能量。",
+        "sense": "早餐"
+      }
+    ]
+  },
+  "engine": {
+    "examples": [
+      {
+        "en": "The engine hummed as bus started.",
+        "cn": "公交启动时引擎嗡嗡响。",
+        "sense": "引擎，发动机"
+      },
+      {
+        "en": "Oil keeps the engine running smooth.",
+        "cn": "机油让发动机运转顺。",
+        "sense": "引擎，发动机"
+      },
+      {
+        "en": "Mechanics checked the small engine.",
+        "cn": "师傅检查了小发动机。",
+        "sense": "引擎，发动机"
+      }
+    ]
+  },
+  "complete": {
+    "examples": [
+      {
+        "en": "Your puzzle is almost complete now.",
+        "cn": "你的拼图快完成了。",
+        "sense": "完整的"
+      },
+      {
+        "en": "A complete set has twelve cards.",
+        "cn": "完整一套有十二张卡。",
+        "sense": "完整的"
+      },
+      {
+        "en": "Finish one complete lap around track.",
+        "cn": "完整跑一圈跑道。",
+        "sense": "完整的"
+      }
+    ]
+  },
+  "video": {
+    "examples": [
+      {
+        "en": "We watched a short science video.",
+        "cn": "我们看了一段科学视频。",
+        "sense": "视频"
+      },
+      {
+        "en": "Dad saved the birthday video.",
+        "cn": "爸爸存了生日视频。",
+        "sense": "视频"
+      },
+      {
+        "en": "The video showed how bees dance.",
+        "cn": "视频展示蜜蜂如何跳舞。",
+        "sense": "视频"
+      }
+    ]
+  },
+  "however": {
+    "examples": [
+      {
+        "en": "It rained; however, we played inside.",
+        "cn": "下雨了，不过我们在室内玩。",
+        "sense": "无论如何"
+      },
+      {
+        "en": "She was tired; however, she smiled.",
+        "cn": "她累了，但仍微笑。",
+        "sense": "无论如何"
+      },
+      {
+        "en": "However hard it is, keep trying.",
+        "cn": "不管多难，继续试。",
+        "sense": "无论如何"
+      }
+    ]
+  },
+  "pressure": {
+    "examples": [
+      {
+        "en": "Do not pressure friends to cheat.",
+        "cn": "别逼朋友作弊。",
+        "sense": "对…施加压力"
+      },
+      {
+        "en": "Air pressure changed before the storm.",
+        "cn": "暴风雨前气压变了。",
+        "sense": "对…施加压力"
+      },
+      {
+        "en": "Deep water adds pressure on ears.",
+        "cn": "深水给耳朵加压。",
+        "sense": "对…施加压力"
+      }
+    ]
+  },
+  "fresh": {
+    "examples": [
+      {
+        "en": "Fresh bread smells warm and sweet.",
+        "cn": "新鲜面包又香又暖。",
+        "sense": "新鲜的"
+      },
+      {
+        "en": "We picked fresh herbs from garden.",
+        "cn": "我们从花园采新鲜香草。",
+        "sense": "新鲜的"
+      },
+      {
+        "en": "Open the window for fresh air.",
+        "cn": "开窗换新鲜空气。",
+        "sense": "新鲜的"
+      }
+    ]
+  },
+  "study": {
+    "examples": [
+      {
+        "en": "Dad reads maps in his study.",
+        "cn": "爸爸在书房看地图。",
+        "sense": "书房"
+      },
+      {
+        "en": "Quiet rules apply in the study.",
+        "cn": "书房里要保持安静。",
+        "sense": "书房"
+      },
+      {
+        "en": "Her study has shelves of books.",
+        "cn": "她的书房满墙书架。",
+        "sense": "书房"
+      }
+    ]
+  },
+  "burn": {
+    "examples": [
+      {
+        "en": "Candles burn with a soft glow.",
+        "cn": "蜡烛燃烧发出柔光。",
+        "sense": "燃烧， 点燃"
+      },
+      {
+        "en": "Do not burn paper near curtains.",
+        "cn": "别在窗帘旁烧纸。",
+        "sense": "燃烧， 点燃"
+      },
+      {
+        "en": "Logs burn slowly in the stove.",
+        "cn": "木柴在炉里慢慢燃。",
+        "sense": "燃烧， 点燃"
+      }
+    ]
+  },
+  "reading": {
+    "examples": [
+      {
+        "en": "Night reading needs a small lamp.",
+        "cn": "夜间阅读需要小台灯。",
+        "sense": "阅读，朗读"
+      },
+      {
+        "en": "Our reading club meets on Fridays.",
+        "cn": "读书俱乐部周五聚。",
+        "sense": "阅读，朗读"
+      },
+      {
+        "en": "Silent reading filled the library.",
+        "cn": "图书馆里静悄悄阅读。",
+        "sense": "阅读，朗读"
+      }
+    ]
+  },
+  "crowd": {
+    "examples": [
+      {
+        "en": "A crowd gathered for the parade.",
+        "cn": "人群聚来看游行。",
+        "sense": "聚集， 群集"
+      },
+      {
+        "en": "Stay close in a busy crowd.",
+        "cn": "人多时要待在一起。",
+        "sense": "聚集， 群集"
+      },
+      {
+        "en": "The crowd cheered for the band.",
+        "cn": "人群为乐队欢呼。",
+        "sense": "聚集， 群集"
+      }
+    ]
+  },
+  "treat": {
+    "examples": [
+      {
+        "en": "Treat others the way you like.",
+        "cn": "用你喜欢的方式待人。",
+        "sense": "对待，处理"
+      },
+      {
+        "en": "Ice cream is a rare treat.",
+        "cn": "冰淇淋是难得的款待。",
+        "sense": "对待，处理"
+      },
+      {
+        "en": "Vets treat sick pets with care.",
+        "cn": "兽医细心治疗病宠。",
+        "sense": "对待，处理"
+      }
+    ]
+  },
+  "roll": {
+    "examples": [
+      {
+        "en": "Roll the dough into a ball.",
+        "cn": "把面团滚成球。",
+        "sense": "滚动"
+      },
+      {
+        "en": "Wheels roll faster downhill.",
+        "cn": "轮子下坡滚更快。",
+        "sense": "滚动"
+      },
+      {
+        "en": "Clouds roll in before rain.",
+        "cn": "雨前云滚滚而来。",
+        "sense": "滚动"
+      }
+    ]
+  }
+}

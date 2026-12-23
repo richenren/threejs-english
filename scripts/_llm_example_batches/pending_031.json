@@ -1,0 +1,302 @@
+[
+  {
+    "word": "recent",
+    "meaningCn": "最近的",
+    "kind": "adj"
+  },
+  {
+    "word": "sacred",
+    "meaningCn": "神的",
+    "kind": "adj"
+  },
+  {
+    "word": "robot",
+    "meaningCn": "机器人",
+    "kind": "noun"
+  },
+  {
+    "word": "confirm",
+    "meaningCn": "确认",
+    "kind": "verb"
+  },
+  {
+    "word": "mile",
+    "meaningCn": "英里",
+    "kind": "noun"
+  },
+  {
+    "word": "division",
+    "meaningCn": "除法",
+    "kind": "noun"
+  },
+  {
+    "word": "scratch",
+    "meaningCn": "擦伤",
+    "kind": "noun"
+  },
+  {
+    "word": "ending",
+    "meaningCn": "结局",
+    "kind": "noun"
+  },
+  {
+    "word": "russia",
+    "meaningCn": "俄国， 俄罗斯",
+    "kind": "noun"
+  },
+  {
+    "word": "valuable",
+    "meaningCn": "有价值的",
+    "kind": "adj"
+  },
+  {
+    "word": "distant",
+    "meaningCn": "遥远的",
+    "kind": "adj"
+  },
+  {
+    "word": "electricity",
+    "meaningCn": "电力",
+    "kind": "noun"
+  },
+  {
+    "word": "centre",
+    "meaningCn": "以…为中心",
+    "kind": "noun"
+  },
+  {
+    "word": "seal",
+    "meaningCn": "封， 密封",
+    "kind": "noun"
+  },
+  {
+    "word": "standard",
+    "meaningCn": "标准",
+    "kind": "noun"
+  },
+  {
+    "word": "inform",
+    "meaningCn": "通知",
+    "kind": "verb"
+  },
+  {
+    "word": "gentle",
+    "meaningCn": "温柔的， 慈祥的",
+    "kind": "adj"
+  },
+  {
+    "word": "status",
+    "meaningCn": "地位",
+    "kind": "noun"
+  },
+  {
+    "word": "purse",
+    "meaningCn": "手提袋",
+    "kind": "noun"
+  },
+  {
+    "word": "construction",
+    "meaningCn": "建设",
+    "kind": "noun"
+  },
+  {
+    "word": "exit",
+    "meaningCn": "出口，通道",
+    "kind": "noun"
+  },
+  {
+    "word": "cancel",
+    "meaningCn": "取消",
+    "kind": "noun"
+  },
+  {
+    "word": "argument",
+    "meaningCn": "论证",
+    "kind": "noun"
+  },
+  {
+    "word": "turkey",
+    "meaningCn": "火鸡",
+    "kind": "noun"
+  },
+  {
+    "word": "clinic",
+    "meaningCn": "临床",
+    "kind": "noun"
+  },
+  {
+    "word": "vice",
+    "meaningCn": "恶习",
+    "kind": "noun"
+  },
+  {
+    "word": "toy",
+    "meaningCn": "玩具",
+    "kind": "noun"
+  },
+  {
+    "word": "everyday",
+    "meaningCn": "每天的，日常的",
+    "kind": "adj"
+  },
+  {
+    "word": "generous",
+    "meaningCn": "慷慨的，大方的",
+    "kind": "adj"
+  },
+  {
+    "word": "gain",
+    "meaningCn": "增加",
+    "kind": "noun"
+  },
+  {
+    "word": "jungle",
+    "meaningCn": "丛林， 密林",
+    "kind": "noun"
+  },
+  {
+    "word": "link",
+    "meaningCn": "链环，环节",
+    "kind": "noun"
+  },
+  {
+    "word": "underground",
+    "meaningCn": "在地下",
+    "kind": "noun"
+  },
+  {
+    "word": "product",
+    "meaningCn": "产品， 产物",
+    "kind": "noun"
+  },
+  {
+    "word": "beef",
+    "meaningCn": "牛肉",
+    "kind": "noun"
+  },
+  {
+    "word": "religious",
+    "meaningCn": "宗教的",
+    "kind": "adj"
+  },
+  {
+    "word": "chip",
+    "meaningCn": "削下",
+    "kind": "noun"
+  },
+  {
+    "word": "routine",
+    "meaningCn": "程序",
+    "kind": "noun"
+  },
+  {
+    "word": "temperature",
+    "meaningCn": "温度",
+    "kind": "noun"
+  },
+  {
+    "word": "equal",
+    "meaningCn": "平等的",
+    "kind": "noun"
+  },
+  {
+    "word": "spit",
+    "meaningCn": "吐痰",
+    "kind": "noun"
+  },
+  {
+    "word": "port",
+    "meaningCn": "港口，口岸",
+    "kind": "noun"
+  },
+  {
+    "word": "nephew",
+    "meaningCn": "侄子",
+    "kind": "noun"
+  },
+  {
+    "word": "patience",
+    "meaningCn": "耐性，耐心",
+    "kind": "noun"
+  },
+  {
+    "word": "foolish",
+    "meaningCn": "愚蠢的",
+    "kind": "adj"
+  },
+  {
+    "word": "tokyo",
+    "meaningCn": "东京",
+    "kind": "noun"
+  },
+  {
+    "word": "costume",
+    "meaningCn": "戏装",
+    "kind": "noun"
+  },
+  {
+    "word": "pet",
+    "meaningCn": "宠物",
+    "kind": "noun"
+  },
+  {
+    "word": "cage",
+    "meaningCn": "笼子",
+    "kind": "noun"
+  },
+  {
+    "word": "spain",
+    "meaningCn": "西班牙",
+    "kind": "noun"
+  },
+  {
+    "word": "awkward",
+    "meaningCn": "尴尬的",
+    "kind": "adj"
+  },
+  {
+    "word": "pattern",
+    "meaningCn": "模式",
+    "kind": "noun"
+  },
+  {
+    "word": "concentrate",
+    "meaningCn": "全神贯注，全力以赴",
+    "kind": "noun"
+  },
+  {
+    "word": "aim",
+    "meaningCn": "瞄准， 对准",
+    "kind": "noun"
+  },
+  {
+    "word": "thick",
+    "meaningCn": "最拥挤部分",
+    "kind": "adj"
+  },
+  {
+    "word": "sport",
+    "meaningCn": "体育运动",
+    "kind": "noun"
+  },
+  {
+    "word": "basic",
+    "meaningCn": "基本的",
+    "kind": "noun"
+  },
+  {
+    "word": "electric",
+    "meaningCn": "电的",
+    "kind": "adj"
+  },
+  {
+    "word": "pleasant",
+    "meaningCn": "令人愉快的，舒适的",
+    "kind": "adj"
+  },
+  {
+    "word": "nail",
+    "meaningCn": "钉",
+    "kind": "noun"
+  }
+]

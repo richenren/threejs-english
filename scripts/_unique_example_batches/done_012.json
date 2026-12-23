@@ -1,0 +1,762 @@
+{
+  "person": {
+    "examples": [
+      {
+        "en": "That person wears a red hat.",
+        "cn": "那个人戴着红帽子。",
+        "sense": "人"
+      },
+      {
+        "en": "Each person needs a name tag.",
+        "cn": "每个人都需要姓名牌。",
+        "sense": "人"
+      },
+      {
+        "en": "A helpful person fixed our flat tire.",
+        "cn": "一位热心人帮我们补了胎。",
+        "sense": "人"
+      }
+    ]
+  },
+  "part": {
+    "examples": [
+      {
+        "en": "This part of the map tore.",
+        "cn": "地图这部分撕了。",
+        "sense": "部分"
+      },
+      {
+        "en": "Take part in the school choir.",
+        "cn": "参加学校合唱团。",
+        "sense": "部分"
+      },
+      {
+        "en": "Which part goes on top first?",
+        "cn": "哪部分先放上面？",
+        "sense": "部分"
+      }
+    ]
+  },
+  "late": {
+    "examples": [
+      {
+        "en": "Sorry, I am late for class.",
+        "cn": "对不起，我上课迟到了。",
+        "sense": "晚的"
+      },
+      {
+        "en": "We stayed up too late reading.",
+        "cn": "我们读书睡得太晚。",
+        "sense": "晚的"
+      },
+      {
+        "en": "The train was late in rain.",
+        "cn": "下雨时火车晚点了。",
+        "sense": "晚的"
+      }
+    ]
+  },
+  "exactly": {
+    "examples": [
+      {
+        "en": "That is exactly what I meant.",
+        "cn": "那正是我的意思。",
+        "sense": "确切地"
+      },
+      {
+        "en": "Measure exactly ten centimeters here.",
+        "cn": "在这儿正好量十厘米。",
+        "sense": "正好"
+      },
+      {
+        "en": "We arrived exactly at noon.",
+        "cn": "我们正好中午到。",
+        "sense": "正好"
+      }
+    ]
+  },
+  "under": {
+    "examples": [
+      {
+        "en": "The cat sleeps under the bench.",
+        "cn": "猫睡在长椅下。",
+        "sense": "在……下面"
+      },
+      {
+        "en": "Hide under the blanket during drills.",
+        "cn": "演练时躲在毯子下。",
+        "sense": "在……下面"
+      },
+      {
+        "en": "Roots grow under the dark soil.",
+        "cn": "根长在黑土下面。",
+        "sense": "在……下面"
+      }
+    ]
+  },
+  "minute": {
+    "examples": [
+      {
+        "en": "Wait one minute before stirring soup.",
+        "cn": "搅汤前等一分钟。",
+        "sense": "分钟"
+      },
+      {
+        "en": "We were late by five minutes.",
+        "cn": "我们晚了五分钟。",
+        "sense": "分钟"
+      },
+      {
+        "en": "Every minute counts in relays.",
+        "cn": "接力赛每一分钟都重要。",
+        "sense": "分钟"
+      }
+    ]
+  },
+  "pay": {
+    "examples": [
+      {
+        "en": "I will pay for the tickets.",
+        "cn": "我来付票钱。",
+        "sense": "付钱"
+      },
+      {
+        "en": "Did you pay the library fine?",
+        "cn": "你付图书馆罚款了吗？",
+        "sense": "付钱"
+      },
+      {
+        "en": "Mom will pay at the counter.",
+        "cn": "妈妈要在柜台付款。",
+        "sense": "付钱"
+      }
+    ]
+  },
+  "crazy": {
+    "examples": [
+      {
+        "en": "That crazy wind flipped our hats.",
+        "cn": "那阵怪风掀翻了我们的帽子。",
+        "sense": "疯狂的"
+      },
+      {
+        "en": "Am I crazy to love winter?",
+        "cn": "我喜欢冬天很疯狂吗？",
+        "sense": "疯狂的"
+      },
+      {
+        "en": "A crazy idea became our best game.",
+        "cn": "一个疯狂主意成了最好游戏。",
+        "sense": "疯狂的"
+      }
+    ]
+  },
+  "forget": {
+    "examples": [
+      {
+        "en": "Do not forget your lunch box.",
+        "cn": "别忘了你的午餐盒。",
+        "sense": "忘记"
+      },
+      {
+        "en": "I forget names when I am nervous.",
+        "cn": "紧张时我会忘名字。",
+        "sense": "忘记"
+      },
+      {
+        "en": "Never forget to say thank you.",
+        "cn": "别忘了说谢谢。",
+        "sense": "忘记"
+      }
+    ]
+  },
+  "everybody": {
+    "examples": [
+      {
+        "en": "Everybody sang the birthday song.",
+        "cn": "大家唱了生日歌。",
+        "sense": "每个人"
+      },
+      {
+        "en": "Everybody wash hands before eating.",
+        "cn": "吃饭前大家洗手。",
+        "sense": "每个人"
+      },
+      {
+        "en": "Did everybody get a fair turn?",
+        "cn": "每个人都公平轮到了吗？",
+        "sense": "每个人"
+      }
+    ]
+  },
+  "kid": {
+    "examples": [
+      {
+        "en": "The kid built a cardboard robot.",
+        "cn": "小孩用纸板做了机器人。",
+        "sense": "小孩"
+      },
+      {
+        "en": "Every kid drew a self portrait.",
+        "cn": "每个小孩画了自画像。",
+        "sense": "小孩"
+      },
+      {
+        "en": "That kid jumps rope very fast.",
+        "cn": "那个小孩跳绳很快。",
+        "sense": "小孩"
+      }
+    ]
+  },
+  "change": {
+    "examples": [
+      {
+        "en": "Weather can change quickly in mountains.",
+        "cn": "山里天气变得很快。",
+        "sense": "改变"
+      },
+      {
+        "en": "Let us change seats after break.",
+        "cn": "休息后我们换座位吧。",
+        "sense": "改变"
+      },
+      {
+        "en": "Colors change when we mix paint.",
+        "cn": "混合颜料时颜色会改变。",
+        "sense": "改变"
+      }
+    ]
+  },
+  "happen": {
+    "examples": [
+      {
+        "en": "What will happen if we wait?",
+        "cn": "要是等我们会发生什么？",
+        "sense": "发生"
+      },
+      {
+        "en": "Accidents happen when we rush.",
+        "cn": "赶时间时容易出事。",
+        "sense": "发生"
+      },
+      {
+        "en": "Did anything fun happen today?",
+        "cn": "今天发生什么有趣的事了吗？",
+        "sense": "发生"
+      }
+    ]
+  },
+  "five": {
+    "examples": [
+      {
+        "en": "Five frogs jumped into the pond.",
+        "cn": "五只青蛙跳进池塘。",
+        "sense": "五"
+      },
+      {
+        "en": "Count to five before hiding.",
+        "cn": "躲之前数到五。",
+        "sense": "五"
+      },
+      {
+        "en": "She scored five goals in practice.",
+        "cn": "她练习进了五个球。",
+        "sense": "五"
+      }
+    ]
+  },
+  "far": {
+    "examples": [
+      {
+        "en": "The farm is far from town.",
+        "cn": "农场离城镇很远。",
+        "sense": "远的"
+      },
+      {
+        "en": "How far can you throw the ball?",
+        "cn": "你能把球扔多远？",
+        "sense": "远的"
+      },
+      {
+        "en": "We walked far along the beach.",
+        "cn": "我们沿海滩走了很远。",
+        "sense": "远的"
+      }
+    ]
+  },
+  "its": {
+    "examples": [
+      {
+        "en": "The bird built its nest high.",
+        "cn": "鸟把巢筑得很高。",
+        "sense": "它的"
+      },
+      {
+        "en": "The robot lost its left wheel.",
+        "cn": "机器人丢了左轮子。",
+        "sense": "它的"
+      },
+      {
+        "en": "Winter lost its icy grip slowly.",
+        "cn": "冬天慢慢失去寒意。",
+        "sense": "它的"
+      }
+    ]
+  },
+  "whatever": {
+    "examples": [
+      {
+        "en": "Take whatever snack you prefer.",
+        "cn": "你想吃什么零食就拿什么。",
+        "sense": "无论什么"
+      },
+      {
+        "en": "Whatever happens, stay with friends.",
+        "cn": "无论发生什么都要和朋友在一起。",
+        "sense": "无论什么"
+      },
+      {
+        "en": "Choose whatever color you like best.",
+        "cn": "选你最喜欢的颜色。",
+        "sense": "无论什么"
+      }
+    ]
+  },
+  "shut": {
+    "examples": [
+      {
+        "en": "Shut the gate so goats stay in.",
+        "cn": "关上门让山羊别出去。",
+        "sense": "关闭"
+      },
+      {
+        "en": "Please shut the window; rain comes.",
+        "cn": "请关窗，要下雨了。",
+        "sense": "关闭"
+      },
+      {
+        "en": "The shop will shut at dusk.",
+        "cn": "商店黄昏关门。",
+        "sense": "关闭"
+      }
+    ]
+  },
+  "hit": {
+    "examples": [
+      {
+        "en": "The ball hit the fence softly.",
+        "cn": "球轻轻打在围栏上。",
+        "sense": "击中"
+      },
+      {
+        "en": "Do not hit your drum so hard.",
+        "cn": "别那么用力敲鼓。",
+        "sense": "打"
+      },
+      {
+        "en": "Lightning hit a tree far away.",
+        "cn": "闪电击中了远处的树。",
+        "sense": "击中"
+      }
+    ]
+  },
+  "easy": {
+    "examples": [
+      {
+        "en": "This recipe is easy to follow.",
+        "cn": "这食谱很容易做。",
+        "sense": "容易的"
+      },
+      {
+        "en": "Take it easy after the long run.",
+        "cn": "长跑后放松一下。",
+        "sense": "容易的"
+      },
+      {
+        "en": "An easy path leads to the lake.",
+        "cn": "一条好走的路通向湖边。",
+        "sense": "容易的"
+      }
+    ]
+  },
+  "check": {
+    "examples": [
+      {
+        "en": "Check your answers one more time.",
+        "cn": "再检查一遍答案。",
+        "sense": "检查"
+      },
+      {
+        "en": "I will check the weather app.",
+        "cn": "我会查天气应用。",
+        "sense": "检查"
+      },
+      {
+        "en": "Check that the door is locked.",
+        "cn": "确认门已锁好。",
+        "sense": "检查"
+      }
+    ]
+  },
+  "deal": {
+    "examples": [
+      {
+        "en": "We made a fair trade deal.",
+        "cn": "我们做了公平交换。",
+        "sense": "处理"
+      },
+      {
+        "en": "I can deal with spilled paint.",
+        "cn": "洒了的颜料我能处理。",
+        "sense": "处理"
+      },
+      {
+        "en": "Big deal, we can fix it.",
+        "cn": "没什么大不了，我们能修好。",
+        "sense": "处理"
+      }
+    ]
+  },
+  "different": {
+    "examples": [
+      {
+        "en": "Each leaf looks different in fall.",
+        "cn": "秋天每片叶子都不一样。",
+        "sense": "不同的"
+      },
+      {
+        "en": "We tried three different routes home.",
+        "cn": "我们试了三条不同的回家路。",
+        "sense": "不同的"
+      },
+      {
+        "en": "Different drums make different sounds.",
+        "cn": "不同的鼓发出不同的声音。",
+        "sense": "不同的"
+      }
+    ]
+  },
+  "means": {
+    "examples": [
+      {
+        "en": "Walking is a safe means of travel.",
+        "cn": "步行是一种安全的出行方式。",
+        "sense": "手段"
+      },
+      {
+        "en": "We tried other means to fix it.",
+        "cn": "我们试了别的办法来修。",
+        "sense": "手段"
+      },
+      {
+        "en": "Maps are useful means for hikers.",
+        "cn": "地图对徒步者很有用。",
+        "sense": "手段"
+      }
+    ]
+  },
+  "point": {
+    "examples": [
+      {
+        "en": "What is the main point here?",
+        "cn": "这里的要点是什么？",
+        "sense": "要点"
+      },
+      {
+        "en": "Point to the country on the map.",
+        "cn": "在地图上指出那个国家。",
+        "sense": "要点"
+      },
+      {
+        "en": "At this point, we need water.",
+        "cn": "到这时候我们需要水。",
+        "sense": "要点"
+      }
+    ]
+  },
+  "inside": {
+    "examples": [
+      {
+        "en": "Stay inside during the thunder.",
+        "cn": "打雷时待在室内。",
+        "sense": "里面"
+      },
+      {
+        "en": "Cookies hide inside the blue tin.",
+        "cn": "饼干藏在蓝铁盒里。",
+        "sense": "里面"
+      },
+      {
+        "en": "Look inside before you close it.",
+        "cn": "关上之前先看看里面。",
+        "sense": "里面"
+      }
+    ]
+  },
+  "somebody": {
+    "examples": [
+      {
+        "en": "Somebody famous opened the fair.",
+        "cn": "有位名人来为集市剪彩。",
+        "sense": "大人物"
+      },
+      {
+        "en": "Somebody left a note on desk.",
+        "cn": "有人在课桌上留了便条。",
+        "sense": "大人物"
+      },
+      {
+        "en": "Somebody should help carry boxes.",
+        "cn": "应该有人帮忙搬箱子。",
+        "sense": "大人物"
+      }
+    ]
+  },
+  "mine": {
+    "examples": [
+      {
+        "en": "That blue bike is mine.",
+        "cn": "那辆蓝自行车是我的。",
+        "sense": "我的"
+      },
+      {
+        "en": "The last cookie is mine, sorry.",
+        "cn": "最后一块饼干是我的，抱歉。",
+        "sense": "我的"
+      },
+      {
+        "en": "This seat is mine, thanks.",
+        "cn": "这个座位是我的，谢谢。",
+        "sense": "我的"
+      }
+    ]
+  },
+  "body": {
+    "examples": [
+      {
+        "en": "Stretch your body after long sitting.",
+        "cn": "久坐后伸展身体。",
+        "sense": "身体"
+      },
+      {
+        "en": "Exercise keeps the body strong.",
+        "cn": "运动让身体更强壮。",
+        "sense": "身体"
+      },
+      {
+        "en": "Water helps your body stay cool.",
+        "cn": "水帮助身体保持凉爽。",
+        "sense": "身体"
+      }
+    ]
+  },
+  "afraid": {
+    "examples": [
+      {
+        "en": "I am afraid of loud thunder.",
+        "cn": "我怕大声的雷。",
+        "sense": "害怕"
+      },
+      {
+        "en": "Do not be afraid to ask help.",
+        "cn": "别害怕求助。",
+        "sense": "害怕"
+      },
+      {
+        "en": "She felt afraid on the dark stairs.",
+        "cn": "她在黑楼梯上感到害怕。",
+        "sense": "害怕"
+      }
+    ]
+  },
+  "chance": {
+    "examples": [
+      {
+        "en": "Give everyone a chance to speak.",
+        "cn": "给每个人说话的机会。",
+        "sense": "机会"
+      },
+      {
+        "en": "We had a chance to see whales.",
+        "cn": "我们有机会看到鲸鱼。",
+        "sense": "机会"
+      },
+      {
+        "en": "Take a chance and try diving.",
+        "cn": "抓住机会试试跳水。",
+        "sense": "机会"
+      }
+    ]
+  },
+  "dear": {
+    "examples": [
+      {
+        "en": "Dear friend, thanks for visiting.",
+        "cn": "亲爱的朋友，谢谢来访。",
+        "sense": "亲爱的"
+      },
+      {
+        "en": "Write dear at the letter start.",
+        "cn": "信开头写亲爱的。",
+        "sense": "亲爱的"
+      },
+      {
+        "en": "My dear aunt sends warm hugs.",
+        "cn": "亲爱的阿姨送来拥抱。",
+        "sense": "亲爱的"
+      }
+    ]
+  },
+  "quite": {
+    "examples": [
+      {
+        "en": "The soup is quite hot still.",
+        "cn": "汤还挺烫。",
+        "sense": "很"
+      },
+      {
+        "en": "I am quite ready to leave.",
+        "cn": "我相当准备好出发了。",
+        "sense": "很"
+      },
+      {
+        "en": "That hill is quite steep today.",
+        "cn": "今天那座山很陡。",
+        "sense": "很"
+      }
+    ]
+  },
+  "four": {
+    "examples": [
+      {
+        "en": "Four chairs circle the small table.",
+        "cn": "四把椅子围着小桌。",
+        "sense": "四"
+      },
+      {
+        "en": "We need four eggs for pancakes.",
+        "cn": "做薄饼要四个鸡蛋。",
+        "sense": "四"
+      },
+      {
+        "en": "Four seasons change the whole year.",
+        "cn": "四季改变一整年。",
+        "sense": "四"
+      }
+    ]
+  },
+  "anyway": {
+    "examples": [
+      {
+        "en": "It is raining; let us play anyway.",
+        "cn": "下雨了，我们还是玩吧。",
+        "sense": "无论如何"
+      },
+      {
+        "en": "Anyway, thanks for the warm ride.",
+        "cn": "不管怎样，谢谢载我们。",
+        "sense": "无论如何"
+      },
+      {
+        "en": "I lost, but I tried anyway.",
+        "cn": "我输了，但我尽力了。",
+        "sense": "无论如何"
+      }
+    ]
+  },
+  "party": {
+    "examples": [
+      {
+        "en": "Our party had games and music.",
+        "cn": "我们的聚会有游戏和音乐。",
+        "sense": "聚会"
+      },
+      {
+        "en": "Birthday party starts after lunch.",
+        "cn": "生日派对午饭后开始。",
+        "sense": "聚会"
+      },
+      {
+        "en": "They planned a surprise party quietly.",
+        "cn": "他们悄悄策划惊喜派对。",
+        "sense": "聚会"
+      }
+    ]
+  },
+  "fun": {
+    "examples": [
+      {
+        "en": "We had fun building a fort.",
+        "cn": "搭堡垒我们玩得很开心。",
+        "sense": "乐趣"
+      },
+      {
+        "en": "Math games make learning more fun.",
+        "cn": "数学游戏让学习更有趣。",
+        "sense": "乐趣"
+      },
+      {
+        "en": "It is fun to skate on ice.",
+        "cn": "在冰上滑冰很有趣。",
+        "sense": "乐趣"
+      }
+    ]
+  },
+  "against": {
+    "examples": [
+      {
+        "en": "We voted against the noisy plan.",
+        "cn": "我们投票反对吵闹的计划。",
+        "sense": "反对"
+      },
+      {
+        "en": "Do not go against safety rules.",
+        "cn": "别违反安全规则。",
+        "sense": "反对"
+      },
+      {
+        "en": "They spoke against staying out late.",
+        "cn": "他们反对太晚待在外面。",
+        "sense": "反对"
+      }
+    ]
+  },
+  "word": {
+    "examples": [
+      {
+        "en": "Learn one new word each day.",
+        "cn": "每天学一个新单词。",
+        "sense": "单词"
+      },
+      {
+        "en": "Spell the word slowly and clearly.",
+        "cn": "慢慢清楚地拼这个单词。",
+        "sense": "单词"
+      },
+      {
+        "en": "That kind word cheered her up.",
+        "cn": "那句友善的话让她开心。",
+        "sense": "单词"
+      }
+    ]
+  },
+  "important": {
+    "examples": [
+      {
+        "en": "Sleep is important for growing kids.",
+        "cn": "睡眠对成长中的孩子很重要。",
+        "sense": "重要的"
+      },
+      {
+        "en": "It is important to tell the truth.",
+        "cn": "说实话很重要。",
+        "sense": "重要的"
+      },
+      {
+        "en": "An important meeting starts at nine.",
+        "cn": "重要会议九点开始。",
+        "sense": "重要的"
+      }
+    ]
+  }
+}

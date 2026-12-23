@@ -1,0 +1,282 @@
+{
+  "winter": {
+    "examples": [
+      {"en": "Winter frost painted the window white.", "cn": "冬霜把窗户涂成白色。", "sense": "冬天"},
+      {"en": "We sled down hills each winter.", "cn": "每年冬天我们从坡上滑雪橇。", "sense": "冬天"},
+      {"en": "Winter nights come early after school.", "cn": "冬天下学后天黑得早。", "sense": "冬天"}
+    ]
+  },
+  "tongue": {
+    "examples": [
+      {"en": "Hot soup burned my tongue slightly.", "cn": "热汤稍微烫到了舌头。", "sense": "舌头"},
+      {"en": "Cats use tongue to clean fur.", "cn": "猫用舌头清理毛发。", "sense": "舌头"},
+      {"en": "Stick out tongue for silly photos.", "cn": "拍搞怪照时吐舌头。", "sense": "舌头"}
+    ]
+  },
+  "cancer": {
+    "examples": [
+      {"en": "Doctors study cancer to help patients.", "cn": "医生研究癌症来帮助病人。", "sense": "癌症"},
+      {"en": "Early checks can catch some cancer.", "cn": "早检查能发现某些癌症。", "sense": "癌症"},
+      {"en": "Hospital teams support families facing cancer.", "cn": "医院团队支持面对癌症的家庭。", "sense": "癌症"}
+    ]
+  },
+  "ocean": {
+    "examples": [
+      {"en": "Whales dive deep in the ocean.", "cn": "鲸鱼在海洋深处潜水。", "sense": "洋；海洋"},
+      {"en": "Ocean waves crashed against the cliff.", "cn": "海浪拍打着悬崖。", "sense": "洋；海洋"},
+      {"en": "Salt air blew from the ocean.", "cn": "咸咸的海风从大洋吹来。", "sense": "洋；海洋"}
+    ]
+  },
+  "tour": {
+    "examples": [
+      {"en": "Our class tour visited the museum.", "cn": "班级参观去了博物馆。", "sense": "旅行；参观"},
+      {"en": "Band tour buses lined the street.", "cn": "乐队巡演大巴排满街道。", "sense": "旅行；参观"},
+      {"en": "Guided tour ended at the tower.", "cn": "导览在塔楼处结束。", "sense": "旅行；参观"}
+    ]
+  },
+  "competition": {
+    "examples": [
+      {"en": "Friendly competition pushed us to try.", "cn": "友好竞赛推动我们去尝试。", "sense": "竞争"},
+      {"en": "Chess competition starts at nine.", "cn": "象棋比赛九点开始。", "sense": "竞争"},
+      {"en": "She won the spelling competition yesterday.", "cn": "她昨天赢了拼写比赛。", "sense": "竞争"}
+    ]
+  },
+  "boring": {
+    "examples": [
+      {"en": "Long waits feel boring without books.", "cn": "久等没书会很无聊。", "sense": "无聊的"},
+      {"en": "That lecture sounded boring at first.", "cn": "那讲座一开始听起来很闷。", "sense": "无聊的"},
+      {"en": "Rainy afternoons can seem boring indoors.", "cn": "雨天待在室内可能很无聊。", "sense": "无聊的"}
+    ]
+  },
+  "plant": {
+    "examples": [
+      {"en": "We plant seeds in spring soil.", "cn": "春天我们把种子种进土里。", "sense": "植物；种植"},
+      {"en": "Desert plant stores water in leaves.", "cn": "沙漠植物在叶子里储水。", "sense": "植物；种植"},
+      {"en": "Factory plant hums beside the river.", "cn": "工厂厂房在河边嗡嗡响。", "sense": "植物；种植"}
+    ]
+  },
+  "bless": {
+    "examples": [
+      {"en": "Grandma will bless our new home.", "cn": "奶奶会祝福我们的新家。", "sense": "祝福"},
+      {"en": "Priests bless boats before long trips.", "cn": "长途航行前神父祝福船只。", "sense": "祝福"},
+      {"en": "May good luck bless your exam.", "cn": "愿好运祝福你的考试。", "sense": "祝福"}
+    ]
+  },
+  "warning": {
+    "examples": [
+      {"en": "Red signs give a clear warning.", "cn": "红牌给出明确警告。", "sense": "警告"},
+      {"en": "Thunder was warning of nearby storm.", "cn": "雷声警告附近有暴风雨。", "sense": "警告"},
+      {"en": "He ignored the coach's loud warning.", "cn": "他忽略了教练的大声警告。", "sense": "警告"}
+    ]
+  },
+  "crash": {
+    "examples": [
+      {"en": "Pots crash when the shelf breaks.", "cn": "架子断时锅会摔碎。", "sense": "撞碎；坠毁"},
+      {"en": "Thunder crash woke the whole cabin.", "cn": "雷声巨响吵醒了整间小屋。", "sense": "撞碎；坠毁"},
+      {"en": "Two kites crash in tangled strings.", "cn": "两只风筝缠线撞在一起。", "sense": "撞碎；坠毁"}
+    ]
+  },
+  "silver": {
+    "examples": [
+      {"en": "Silver moonlight lit the quiet lake.", "cn": "银色月光照亮安静的湖。", "sense": "银；镀银"},
+      {"en": "Grandma wears a silver chain daily.", "cn": "奶奶每天戴银项链。", "sense": "银；镀银"},
+      {"en": "They silver the trophy cup each year.", "cn": "他们每年给奖杯杯镀银。", "sense": "银；镀银"}
+    ]
+  },
+  "defense": {
+    "examples": [
+      {"en": "Team defense blocked every strong shot.", "cn": "球队防守挡住了每次猛射。", "sense": "防卫；防护"},
+      {"en": "Castle defense walls still stand tall.", "cn": "城堡防御墙依然高耸。", "sense": "防卫；防护"},
+      {"en": "Soap bubbles have a thin defense.", "cn": "肥皂泡有薄薄一层防护。", "sense": "防卫；防护"}
+    ]
+  },
+  "toilet": {
+    "examples": [
+      {"en": "Camp toilet sits behind tall pines.", "cn": "营地厕所在高松后面。", "sense": "厕所；盥洗室"},
+      {"en": "Flush the toilet after each use.", "cn": "每次用完要冲厕所。", "sense": "厕所；盥洗室"},
+      {"en": "Airplane toilet door locks with click.", "cn": "飞机厕所门咔哒一声锁上。", "sense": "厕所；盥洗室"}
+    ]
+  },
+  "event": {
+    "examples": [
+      {"en": "School event starts with drum parade.", "cn": "学校活动以鼓队游行开场。", "sense": "事件；大事"},
+      {"en": "That storm was a rare weather event.", "cn": "那场暴风雨是罕见天气事件。", "sense": "事件；大事"},
+      {"en": "Each event needs volunteers and snacks.", "cn": "每个活动都需要志愿者和零食。", "sense": "事件；大事"}
+    ]
+  },
+  "shape": {
+    "examples": [
+      {"en": "Clouds change shape with the wind.", "cn": "云随风改变形状。", "sense": "形状"},
+      {"en": "Cut dough into star shape cookies.", "cn": "把面团切成星星形饼干。", "sense": "形状"},
+      {"en": "Exercise helps shape strong muscles.", "cn": "锻炼帮助塑造强壮肌肉。", "sense": "形状"}
+    ]
+  },
+  "royal": {
+    "examples": [
+      {"en": "Royal guards marched in red coats.", "cn": "皇家卫兵穿着红外套行进。", "sense": "皇家的"},
+      {"en": "Royal crown glittered under bright lights.", "cn": "王冠在亮灯下闪光。", "sense": "皇家的"},
+      {"en": "Storybooks tell of royal feasts.", "cn": "故事书里有皇家盛宴。", "sense": "皇家的"}
+    ]
+  },
+  "cheap": {
+    "examples": [
+      {"en": "Cheap tickets sold out in hours.", "cn": "廉价票几小时就卖光。", "sense": "便宜的"},
+      {"en": "That toy feels cheap and breaks fast.", "cn": "那玩具很廉价很快就坏。", "sense": "便宜的"},
+      {"en": "We found cheap fruit at closing time.", "cn": "打烊时我们买到便宜水果。", "sense": "便宜的"}
+    ]
+  },
+  "downstairs": {
+    "examples": [
+      {"en": "Noise from downstairs kept me awake.", "cn": "楼下的噪音让我睡不着。", "sense": "在楼下"},
+      {"en": "Run downstairs when the timer beeps.", "cn": "计时器响时跑下楼。", "sense": "在楼下"},
+      {"en": "Cat sleeps downstairs near the heater.", "cn": "猫在楼下暖气旁睡觉。", "sense": "在楼下"}
+    ]
+  },
+  "invite": {
+    "examples": [
+      {"en": "Please invite Mia to the picnic.", "cn": "请邀请米娅参加野餐。", "sense": "邀请；招待"},
+      {"en": "They invite neighbors for hot cocoa.", "cn": "他们招待邻居喝热可可。", "sense": "邀请；招待"},
+      {"en": "Bright posters invite kids to camp.", "cn": "亮海报邀请孩子参加营地。", "sense": "邀请；招待"}
+    ]
+  },
+  "fortune": {
+    "examples": [
+      {"en": "Cookie fortune made us giggle together.", "cn": "幸运饼干签语让我们一起笑。", "sense": "财富；运气"},
+      {"en": "Hard work beats waiting for fortune.", "cn": "努力胜过坐等好运。", "sense": "财富；运气"},
+      {"en": "Ancient tales speak of hidden fortune.", "cn": "古老传说讲到藏起来的财富。", "sense": "财富；运气"}
+    ]
+  },
+  "avoid": {
+    "examples": [
+      {"en": "Avoid puddles on the muddy path.", "cn": "在泥路上避开水坑。", "sense": "避免"},
+      {"en": "Wear helmets to avoid head injuries.", "cn": "戴头盔以免头部受伤。", "sense": "避免"},
+      {"en": "We avoid loud rooms when studying.", "cn": "学习时我们避开吵闹房间。", "sense": "避免"}
+    ]
+  },
+  "familiar": {
+    "examples": [
+      {"en": "That melody sounds familiar somehow.", "cn": "那旋律不知怎么很熟悉。", "sense": "熟悉的"},
+      {"en": "Familiar faces greeted us at gate.", "cn": "门口熟悉的面孔迎接我们。", "sense": "熟悉的"},
+      {"en": "Street smells familiar after long trip.", "cn": "长途旅行后街道气味很熟悉。", "sense": "熟悉的"}
+    ]
+  },
+  "telephone": {
+    "examples": [
+      {"en": "Old telephone rang in the hallway.", "cn": "旧电话在走廊里响。", "sense": "电话"},
+      {"en": "She whispered secrets into telephone.", "cn": "她对着电话轻声说秘密。", "sense": "电话"},
+      {"en": "Telephone wires crossed above streets.", "cn": "电话线交叉架在街道上方。", "sense": "电话"}
+    ]
+  },
+  "airport": {
+    "examples": [
+      {"en": "Planes roared above the busy airport.", "cn": "飞机在繁忙机场上方轰鸣。", "sense": "机场"},
+      {"en": "We waved goodbye at the airport.", "cn": "我们在机场挥手告别。", "sense": "机场"},
+      {"en": "Airport maps show gates and shops.", "cn": "机场地图标登机口和商店。", "sense": "机场"}
+    ]
+  },
+  "insurance": {
+    "examples": [
+      {"en": "Bike insurance covers theft and crashes.", "cn": "自行车保险涵盖失窃和事故。", "sense": "保险"},
+      {"en": "Dad filed insurance after hail damage.", "cn": "冰雹损坏后爸爸报了保险。", "sense": "保险"},
+      {"en": "Insurance forms asked many detailed questions.", "cn": "保险表格问了很多细节。", "sense": "保险"}
+    ]
+  },
+  "scare": {
+    "examples": [
+      {"en": "Loud bangs scare the nervous puppy.", "cn": "巨响会吓到紧张的小狗。", "sense": "惊吓"},
+      {"en": "Ghost stories scare me a little.", "cn": "鬼故事有点吓到我。", "sense": "惊吓"},
+      {"en": "Sudden shadows scare campers at night.", "cn": "夜里突然的影子吓到了营员。", "sense": "惊吓"}
+    ]
+  },
+  "pleased": {
+    "examples": [
+      {"en": "Teacher looked pleased with our project.", "cn": "老师对我们的项目很满意。", "sense": "高兴的"},
+      {"en": "Grandpa was pleased by the song.", "cn": "爷爷对那首歌很高兴。", "sense": "高兴的"},
+      {"en": "She seemed pleased to meet you.", "cn": "她见到你似乎很高兴。", "sense": "高兴的"}
+    ]
+  },
+  "period": {
+    "examples": [
+      {"en": "Dinosaur period lasted many million years.", "cn": "恐龙时期持续数百万年。", "sense": "周期；期间"},
+      {"en": "Rainy period soaked the soccer field.", "cn": "多雨期间足球场湿透了。", "sense": "周期；期间"},
+      {"en": "Class period ends with a bell.", "cn": "一节课结束时铃响。", "sense": "周期；期间"}
+    ]
+  },
+  "political": {
+    "examples": [
+      {"en": "Political maps show country borders clearly.", "cn": "政治地图清楚显示国界。", "sense": "政治的"},
+      {"en": "Kids debated political posters at fair.", "cn": "孩子们在集市讨论政治海报。", "sense": "政治的"},
+      {"en": "Political news played on the radio.", "cn": "电台播放政治新闻。", "sense": "政治的"}
+    ]
+  },
+  "player": {
+    "examples": [
+      {"en": "Each player wore a numbered jersey.", "cn": "每位队员穿着号码球衣。", "sense": "选手；队员"},
+      {"en": "Music player skipped my favorite track.", "cn": "播放器跳过了我最爱的曲目。", "sense": "选手；队员"},
+      {"en": "Chess player studied the board silently.", "cn": "棋手默默研究棋盘。", "sense": "选手；队员"}
+    ]
+  },
+  "repeat": {
+    "examples": [
+      {"en": "Please repeat the chorus one time.", "cn": "请再唱一遍副歌。", "sense": "重复"},
+      {"en": "History seems to repeat old patterns.", "cn": "历史似乎重复旧模式。", "sense": "重复"},
+      {"en": "TV repeat aired the same cartoon.", "cn": "电视重播放了同一部卡通。", "sense": "重复"}
+    ]
+  },
+  "statement": {
+    "examples": [
+      {"en": "Her statement explained the missing keys.", "cn": "她的陈述解释了钥匙不见。", "sense": "陈述；声明"},
+      {"en": "Bank statement arrived in the mail.", "cn": "银行对账单寄到了。", "sense": "陈述；声明"},
+      {"en": "True statement needs honest careful words.", "cn": "真实陈述需要诚实谨慎的话。", "sense": "陈述；声明"}
+    ]
+  },
+  "suck": {
+    "examples": [
+      {"en": "Bees suck nectar from bright flowers.", "cn": "蜜蜂从亮花里吸花蜜。", "sense": "吸吮"},
+      {"en": "Vacuum suck pulls dust from rugs.", "cn": "吸尘器吸走地毯上的灰。", "sense": "吸吮"},
+      {"en": "Do not suck ice too hard.", "cn": "别太用力吮冰块。", "sense": "吸吮"}
+    ]
+  },
+  "china": {
+    "examples": [
+      {"en": "China spans deserts, rivers, and mountains.", "cn": "中国有沙漠、江河和山脉。", "sense": "中国"},
+      {"en": "We learned China on the globe.", "cn": "我们在地球仪上学中国。", "sense": "中国"},
+      {"en": "Pandas live wild in parts of China.", "cn": "熊猫在中国部分地区野生生活。", "sense": "中国"}
+    ]
+  },
+  "delicious": {
+    "examples": [
+      {"en": "Grandma's soup smells absolutely delicious.", "cn": "奶奶的汤闻起来特别美味。", "sense": "美味的"},
+      {"en": "Delicious mango slices vanished in minutes.", "cn": "美味的芒果片几分钟就没了。", "sense": "美味的"},
+      {"en": "That delicious aroma drifted from oven.", "cn": "那美味香气从烤箱飘来。", "sense": "美味的"}
+    ]
+  },
+  "particular": {
+    "examples": [
+      {"en": "Pick one particular star to trace.", "cn": "选一颗特定的星星来描。", "sense": "特定的；某一的"},
+      {"en": "She is particular about sock colors.", "cn": "她对袜子颜色很挑剔。", "sense": "特定的；某一的"},
+      {"en": "No particular reason made him laugh.", "cn": "没有特别理由让他笑。", "sense": "特定的；某一的"}
+    ]
+  },
+  "proper": {
+    "examples": [
+      {"en": "Use proper tools for the job.", "cn": "用合适的工具干活。", "sense": "适当的"},
+      {"en": "Proper shoes help on rocky trails.", "cn": "合适的鞋有助于走石路。", "sense": "适当的"},
+      {"en": "Wait for proper signal before crossing.", "cn": "等合适信号再过马路。", "sense": "适当的"}
+    ]
+  },
+  "bath": {
+    "examples": [
+      {"en": "Warm bath relaxed my sore legs.", "cn": "热水澡放松了我酸痛的腿。", "sense": "沐浴"},
+      {"en": "Puppy needs bath after muddy walk.", "cn": "小狗泥路散步后要洗澡。", "sense": "沐浴"},
+      {"en": "Bubble bath foam rose over tub.", "cn": "泡泡浴泡沫漫过浴缸。", "sense": "沐浴"}
+    ]
+  },
+  "knowledge": {
+    "examples": [
+      {"en": "Books expand our knowledge every day.", "cn": "书籍每天扩展我们的知识。", "sense": "知识；学问"},
+      {"en": "Shared knowledge helped fix the robot.", "cn": "共享的学问帮助修好了机器人。", "sense": "知识；学问"},
+      {"en": "Quiz tested knowledge of world capitals.", "cn": "测验考了各国首都的知识。", "sense": "知识；学问"}
+    ]
+  }
+}

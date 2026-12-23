@@ -1,0 +1,40 @@
+winter|冬天|noun
+tongue|舌头|noun
+cancer|癌症|noun
+ocean|洋， 海洋|noun
+tour|n&|noun
+competition|竞争|noun
+boring|无聊的|adj
+plant|植物|noun
+bless|祝福|verb
+warning|警告|noun
+crash|撞碎|noun
+silver|镀银|noun
+defense|防卫，防护|noun
+toilet|厕所，盥洗室|noun
+event|事件，大事|noun
+shape|形状|noun
+royal|皇家的|noun
+cheap|便宜的|adj
+downstairs|在楼下|noun
+invite|邀请，招待|verb
+fortune|财富|noun
+avoid|避免|verb
+familiar|熟悉的|adj
+telephone|电话|noun
+airport|机场|noun
+insurance|保险|noun
+scare|惊吓|noun
+pleased|高兴的|adj
+period|周期，期间|noun
+political|政治的|adj
+player|选手， 队员|noun
+repeat|重复|noun
+statement|陈述， 声明|noun
+suck|吸吮|verb
+china|中国|noun
+delicious|美味的|adj
+particular|特定的， 某一的|noun
+proper|适当的|adj
+bath|沐浴|noun
+knowledge|知识，学问|noun

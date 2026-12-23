@@ -1,0 +1,422 @@
+{
+  "angry": {
+    "examples": [
+      {"en": "He felt angry when toys broke.", "cn": "玩具坏了时他很生气。", "sense": "生气的"},
+      {"en": "Take breaths if you feel angry.", "cn": "生气时先深呼吸。", "sense": "生气的"},
+      {"en": "Kind words calm an angry friend.", "cn": "好话能安抚生气的朋友。", "sense": "生气的"}
+    ]
+  },
+  "park": {
+    "examples": [
+      {"en": "We fly kites at the park.", "cn": "我们在公园放风筝。", "sense": "公园"},
+      {"en": "Ducks swim in the park pond.", "cn": "鸭子在公园池塘里游。", "sense": "公园"},
+      {"en": "The park closes at sunset.", "cn": "公园日落时关门。", "sense": "公园"}
+    ]
+  },
+  "soul": {
+    "examples": [
+      {"en": "Music can touch the happy soul.", "cn": "音乐能触动快乐的灵魂。", "sense": "灵魂"},
+      {"en": "Kind acts feed a gentle soul.", "cn": "善举滋养温柔的灵魂。", "sense": "灵魂"},
+      {"en": "Stories speak to the curious soul.", "cn": "故事诉诸好奇的心灵。", "sense": "灵魂"}
+    ]
+  },
+  "rich": {
+    "examples": [
+      {"en": "Soil rich with worms helps plants.", "cn": "富含虫子的土壤帮植物生长。", "sense": "富有的"},
+      {"en": "The rich colors glow at sunset.", "cn": "日落时浓郁的颜色发光。", "sense": "富有的"},
+      {"en": "Not all rich people share toys.", "cn": "并非所有富人都分享玩具。", "sense": "富有的"}
+    ]
+  },
+  "agent": {
+    "examples": [
+      {"en": "The travel agent planned our trip.", "cn": "旅行代理人为我们规划行程。", "sense": "代理人， 代理商， 经纪人"},
+      {"en": "An agent helped Dad buy tickets.", "cn": "经纪人帮爸爸买了票。", "sense": "代理人， 代理商， 经纪人"},
+      {"en": "Ask the agent about train times.", "cn": "向代理人询问火车时间。", "sense": "代理人， 代理商， 经纪人"}
+    ]
+  },
+  "blow": {
+    "examples": [
+      {"en": "Wind will blow the leaves away.", "cn": "风会把叶子吹走。", "sense": "〔风〕吹，刮"},
+      {"en": "Gentle breezes blow on the lake.", "cn": "轻风在湖面上吹拂。", "sense": "〔风〕吹，刮"},
+      {"en": "Cold air can blow through the door.", "cn": "冷空气能从门缝吹进来。", "sense": "〔风〕吹，刮"}
+    ]
+  },
+  "dress": {
+    "examples": [
+      {"en": "She wore a red dress today.", "cn": "她今天穿了红连衣裙。", "sense": "连衣裙"},
+      {"en": "The dress has tiny white dots.", "cn": "连衣裙上有小白点。", "sense": "连衣裙"},
+      {"en": "Hang the dress on the hook.", "cn": "把连衣裙挂在钩子上。", "sense": "连衣裙"}
+    ]
+  },
+  "scene": {
+    "examples": [
+      {"en": "The play had a forest scene.", "cn": "剧里有一场森林镜头。", "sense": "一场， 一个镜头， 一节"},
+      {"en": "Paint a snowy scene on paper.", "cn": "在纸上画一个雪景镜头。", "sense": "一场， 一个镜头， 一节"},
+      {"en": "Our favorite scene had dancing bears.", "cn": "我们最爱的一节有跳舞的熊。", "sense": "一场， 一个镜头， 一节"}
+    ]
+  },
+  "mm": {
+    "examples": [
+      {"en": "Mm, this soup smells warm.", "cn": "嗯，这汤闻起来很暖。", "sense": "缅甸的域名"},
+      {"en": "Mm, I like these crunchy apples.", "cn": "嗯，我喜欢这些脆苹果。", "sense": "缅甸的域名"},
+      {"en": "Mm, let me think a second.", "cn": "嗯，让我想一下。", "sense": "缅甸的域名"}
+    ]
+  },
+  "respect": {
+    "examples": [
+      {"en": "Show respect to older neighbors.", "cn": "对年长邻居要表示尊敬。", "sense": "尊敬，尊重"},
+      {"en": "We respect the library rules.", "cn": "我们尊重图书馆规定。", "sense": "尊敬，尊重"},
+      {"en": "Bow your head as a sign of respect.", "cn": "低头是尊重的表示。", "sense": "尊敬，尊重"}
+    ]
+  },
+  "ice": {
+    "examples": [
+      {"en": "Ice cubes clink in the glass.", "cn": "冰块在杯里叮当响。", "sense": "冰"},
+      {"en": "The pond has thin ice today.", "cn": "今天池塘有薄冰。", "sense": "冰"},
+      {"en": "Put ice on a small bump.", "cn": "在小肿块上敷冰。", "sense": "冰"}
+    ]
+  },
+  "mess": {
+    "examples": [
+      {"en": "Clean the mess on the table.", "cn": "清理桌上凌乱的东西。", "sense": "凌乱的状态， 脏乱的状态"},
+      {"en": "Paint made a colorful mess.", "cn": "颜料弄得五颜六色一团糟。", "sense": "凌乱的状态， 脏乱的状态"},
+      {"en": "Toys left a mess on the rug.", "cn": "玩具在地毯上弄得很乱。", "sense": "凌乱的状态， 脏乱的状态"}
+    ]
+  },
+  "tough": {
+    "examples": [
+      {"en": "The hike was tough but fun.", "cn": "徒步很艰苦但有趣。", "sense": "艰苦的，困难的"},
+      {"en": "This math problem feels tough today.", "cn": "今天这道数学题很难。", "sense": "艰苦的，困难的"},
+      {"en": "Stay tough when puzzles get hard.", "cn": "拼图变难时要坚持。", "sense": "艰苦的，困难的"}
+    ]
+  },
+  "church": {
+    "examples": [
+      {"en": "Bells ring at the old church.", "cn": "老教堂的钟在响。", "sense": "教堂"},
+      {"en": "We visited a quiet stone church.", "cn": "我们参观了一座安静的石教堂。", "sense": "教堂"},
+      {"en": "Flowers decorate the church steps.", "cn": "鲜花装饰教堂台阶。", "sense": "教堂"}
+    ]
+  },
+  "sad": {
+    "examples": [
+      {"en": "She felt sad when Pup left.", "cn": "小狗离开时她很难过。", "sense": "难过的"},
+      {"en": "A hug helps when you feel sad.", "cn": "难过时拥抱有帮助。", "sense": "难过的"},
+      {"en": "Rainy days can make me sad.", "cn": "雨天会让我有点难过。", "sense": "难过的"}
+    ]
+  },
+  "cell": {
+    "examples": [
+      {"en": "A tiny cell lives in pond water.", "cn": "池塘水里住着微小细胞。", "sense": "细胞"},
+      {"en": "We drew a plant cell in class.", "cn": "我们在课上画植物细胞。", "sense": "细胞"},
+      {"en": "Microscopes show each small cell.", "cn": "显微镜显示每个小细胞。", "sense": "细胞"}
+    ]
+  },
+  "drunk": {
+    "examples": [
+      {"en": "She has drunk all her milk.", "cn": "她把牛奶都喝完了。", "sense": "喝酒"},
+      {"en": "Have you drunk enough water today?", "cn": "你今天喝够水了吗？", "sense": "喝酒"},
+      {"en": "The kitten has drunk its water.", "cn": "小猫把水喝完了。", "sense": "喝酒"}
+    ]
+  },
+  "share": {
+    "examples": [
+      {"en": "Please share the crayons with Sam.", "cn": "请和萨姆分享蜡笔。", "sense": "分享"},
+      {"en": "We share snacks at the picnic.", "cn": "野餐时我们分享零食。", "sense": "分享"},
+      {"en": "It is kind to share your toys.", "cn": "分享玩具是友善的。", "sense": "分享"}
+    ]
+  },
+  "camera": {
+    "examples": [
+      {"en": "Dad used a camera at the zoo.", "cn": "爸爸在动物园用照相机。", "sense": "照相机"},
+      {"en": "Smile for the camera, please.", "cn": "请对着相机笑一笑。", "sense": "照相机"},
+      {"en": "The camera captured our jump photo.", "cn": "相机拍下了我们跳跃的照片。", "sense": "照相机"}
+    ]
+  },
+  "within": {
+    "examples": [
+      {"en": "Finish the puzzle within ten minutes.", "cn": "十分钟内完成拼图。", "sense": "在……之内"},
+      {"en": "Stay within the fence at recess.", "cn": "课间休息时待在围栏内。", "sense": "在……之内"},
+      {"en": "The cat hid within the box.", "cn": "猫藏在盒子里面。", "sense": "在……之内"}
+    ]
+  },
+  "card": {
+    "examples": [
+      {"en": "I made a card for Grandma.", "cn": "我给奶奶做了一张卡片。", "sense": "卡片"},
+      {"en": "The card had a shiny star.", "cn": "卡片上有一颗闪星。", "sense": "卡片"},
+      {"en": "Sign your name on the card.", "cn": "在卡片上签你的名字。", "sense": "卡片"}
+    ]
+  },
+  "fly": {
+    "examples": [
+      {"en": "Let us fly the kite high.", "cn": "我们把风筝放高吧。", "sense": "放"},
+      {"en": "Dad will fly the model plane.", "cn": "爸爸要放模型飞机。", "sense": "放"},
+      {"en": "Fly paper planes in the park.", "cn": "在公园放纸飞机。", "sense": "放"}
+    ]
+  },
+  "girlfriend": {
+    "examples": [
+      {"en": "Tom brought his girlfriend to play.", "cn": "汤姆带女朋友来玩。", "sense": "女朋友"},
+      {"en": "She is my girlfriend and classmate.", "cn": "她是我的女朋友兼同学。", "sense": "女朋友"},
+      {"en": "His girlfriend shared lunch with us.", "cn": "他的女朋友和我们分享午餐。", "sense": "女朋友"}
+    ]
+  },
+  "laugh": {
+    "examples": [
+      {"en": "We laugh at the silly puppet.", "cn": "我们对傻木偶大笑。", "sense": "笑"},
+      {"en": "Her joke made everyone laugh.", "cn": "她的笑话让大家笑。", "sense": "笑"},
+      {"en": "It is okay to laugh with friends.", "cn": "和朋友一起笑没关系。", "sense": "笑"}
+    ]
+  },
+  "smell": {
+    "examples": [
+      {"en": "The smell of bread filled the kitchen.", "cn": "面包的气味充满厨房。", "sense": "气味"},
+      {"en": "I love the smell of rain.", "cn": "我喜欢雨后的气味。", "sense": "气味"},
+      {"en": "Flowers give a sweet smell.", "cn": "花儿发出甜香。", "sense": "气味"}
+    ]
+  },
+  "broken": {
+    "examples": [
+      {"en": "The broken toy car needs glue.", "cn": "破损的玩具车需要胶水。", "sense": "破损的"},
+      {"en": "Mind the broken step on stairs.", "cn": "小心楼梯上破损的台阶。", "sense": "破损的"},
+      {"en": "We fixed the broken crayon box.", "cn": "我们修好了破损的蜡笔盒。", "sense": "破损的"}
+    ]
+  },
+  "honest": {
+    "examples": [
+      {"en": "Be honest when you spill juice.", "cn": "洒了果汁要诚实说。", "sense": "诚实的，实在的"},
+      {"en": "An honest answer helps everyone.", "cn": "诚实的回答对大家有帮助。", "sense": "诚实的，实在的"},
+      {"en": "She gave an honest sorry hug.", "cn": "她真诚地道歉并拥抱。", "sense": "诚实的，实在的"}
+    ]
+  },
+  "often": {
+    "examples": [
+      {"en": "We often walk to the library.", "cn": "我们经常步行去图书馆。", "sense": "时常"},
+      {"en": "Birds often sing at dawn.", "cn": "鸟儿常在黎明歌唱。", "sense": "时常"},
+      {"en": "Grandma often bakes banana bread.", "cn": "奶奶时常烤香蕉面包。", "sense": "时常"}
+    ]
+  },
+  "third": {
+    "examples": [
+      {"en": "I finished third in the race.", "cn": "我在比赛中得第三。", "sense": "第三"},
+      {"en": "The third cookie has extra chips.", "cn": "第三块饼干巧克力更多。", "sense": "第三"},
+      {"en": "Read the third page aloud, please.", "cn": "请朗读第三页。", "sense": "第三"}
+    ]
+  },
+  "english": {
+    "examples": [
+      {"en": "We read an English fairy tale.", "cn": "我们读了一个英国童话。", "sense": "英国人的"},
+      {"en": "English gardens have many roses.", "cn": "英国人的花园有许多玫瑰。", "sense": "英国人的"},
+      {"en": "An English flag flew at the fair.", "cn": "集市上飘着英国旗。", "sense": "英国人的"}
+    ]
+  },
+  "visit": {
+    "examples": [
+      {"en": "We will visit Grandma on Sunday.", "cn": "我们周日去拜访奶奶。", "sense": "拜访"},
+      {"en": "Classmates visit the fire station.", "cn": "同学们参观消防站。", "sense": "拜访"},
+      {"en": "Owls visit our yard at night.", "cn": "猫头鹰夜里来我们院子。", "sense": "拜访"}
+    ]
+  },
+  "judge": {
+    "examples": [
+      {"en": "Do not judge a book by cover.", "cn": "别以封面判断一本书。", "sense": "判断"},
+      {"en": "Let the teacher judge the contest.", "cn": "让老师来评判比赛。", "sense": "判断"},
+      {"en": "Try to judge fairly in games.", "cn": "游戏中要尽量公平判断。", "sense": "判断"}
+    ]
+  },
+  "hungry": {
+    "examples": [
+      {"en": "We felt hungry after the hike.", "cn": "徒步后我们饿了。", "sense": "饥饿的"},
+      {"en": "The puppy looks hungry again.", "cn": "小狗又看起来饿了。", "sense": "饥饿的"},
+      {"en": "Eat a snack if you are hungry.", "cn": "饿了就吃点心。", "sense": "饥饿的"}
+    ]
+  },
+  "dare": {
+    "examples": [
+      {"en": "I dare you to hop on one foot.", "cn": "我挑战你单脚跳。", "sense": "挑战"},
+      {"en": "Do you dare to touch the slug?", "cn": "你敢摸那条鼻涕虫吗？", "sense": "挑战"},
+      {"en": "Friends dare each other gently.", "cn": "朋友之间温和地挑战。", "sense": "挑战"}
+    ]
+  },
+  "relationship": {
+    "examples": [
+      {"en": "Kindness helps any friendship relationship.", "cn": "友善帮助任何朋友关系。", "sense": "关系"},
+      {"en": "We learned about family relationships.", "cn": "我们学习了家庭关系。", "sense": "关系"},
+      {"en": "Trust builds a strong relationship.", "cn": "信任建立牢固的关系。", "sense": "关系"}
+    ]
+  },
+  "prove": {
+    "examples": [
+      {"en": "Practice will prove you can swim.", "cn": "练习会证明你能游泳。", "sense": "证明"},
+      {"en": "Photos prove the bird visited us.", "cn": "照片证明鸟儿来过。", "sense": "证明"},
+      {"en": "Kind acts prove you care.", "cn": "善举证明你在乎。", "sense": "证明"}
+    ]
+  },
+  "private": {
+    "examples": [
+      {"en": "Keep private notes in your desk.", "cn": "私人笔记放在课桌里。", "sense": "私人的"},
+      {"en": "This is a private family photo.", "cn": "这是私人家庭照片。", "sense": "私人的"},
+      {"en": "Respect private spaces in class.", "cn": "尊重课上的私人空间。", "sense": "私人的"}
+    ]
+  },
+  "wall": {
+    "examples": [
+      {"en": "Hang the map on the wall.", "cn": "把地图挂在墙上。", "sense": "墙壁"},
+      {"en": "Paint a rainbow on the wall.", "cn": "在墙上画彩虹。", "sense": "墙壁"},
+      {"en": "The wall keeps the wind out.", "cn": "墙壁挡住风。", "sense": "墙壁"}
+    ]
+  },
+  "seat": {
+    "examples": [
+      {"en": "Please take a seat near me.", "cn": "请坐在我旁边的座位。", "sense": "座位"},
+      {"en": "My seat is by the window.", "cn": "我的座位靠窗。", "sense": "座位"},
+      {"en": "Save a seat for your friend.", "cn": "给朋友留个座位。", "sense": "座位"}
+    ]
+  },
+  "position": {
+    "examples": [
+      {"en": "Stand in your spot position, please.", "cn": "请站在你的位置。", "sense": "位置，方位"},
+      {"en": "The sun changed position in sky.", "cn": "太阳在天空变了位置。", "sense": "位置，方位"},
+      {"en": "Mark the position of each tree.", "cn": "标出每棵树的位置。", "sense": "位置，方位"}
+    ]
+  },
+  "realize": {
+    "examples": [
+      {"en": "I realize I forgot my hat.", "cn": "我意识到我忘了帽子。", "sense": "认识到"},
+      {"en": "She realized how tall she grew.", "cn": "她认识到自己长高了。", "sense": "认识到"},
+      {"en": "We realize sharing feels good.", "cn": "我们认识到分享感觉很好。", "sense": "认识到"}
+    ]
+  },
+  "especially": {
+    "examples": [
+      {"en": "I love berries, especially strawberries.", "cn": "我爱浆果，特别是草莓。", "sense": "特别"},
+      {"en": "Be quiet, especially during tests.", "cn": "要安静，考试时尤其如此。", "sense": "特别"},
+      {"en": "Grandma hugs especially tight today.", "cn": "奶奶今天抱得特别紧。", "sense": "特别"}
+    ]
+  },
+  "machine": {
+    "examples": [
+      {"en": "The washing machine hums softly.", "cn": "洗衣机轻轻嗡嗡响。", "sense": "机械，机器"},
+      {"en": "This machine prints our tickets.", "cn": "这台机器打印我们的票。", "sense": "机械，机器"},
+      {"en": "Do not touch the hot machine.", "cn": "别碰发热的机器。", "sense": "机械，机器"}
+    ]
+  },
+  "art": {
+    "examples": [
+      {"en": "We made art with colored paper.", "cn": "我们用彩纸做艺术。", "sense": "艺术"},
+      {"en": "The museum hall shows modern art.", "cn": "博物馆展厅展示现代艺术。", "sense": "艺术"},
+      {"en": "Art class starts after recess.", "cn": "课间休息后开始美术课。", "sense": "艺术"}
+    ]
+  },
+  "pleasure": {
+    "examples": [
+      {"en": "It is a pleasure to help you.", "cn": "帮助你是一种快乐。", "sense": "快乐"},
+      {"en": "Reading gives me quiet pleasure.", "cn": "阅读给我安静的快乐。", "sense": "快乐"},
+      {"en": "We take pleasure in small walks.", "cn": "我们从小散步中获得快乐。", "sense": "快乐"}
+    ]
+  },
+  "college": {
+    "examples": [
+      {"en": "My sister will start college soon.", "cn": "我姐姐很快要上大学。", "sense": "大学"},
+      {"en": "The college campus has big trees.", "cn": "大学校园里有大树。", "sense": "大学"},
+      {"en": "We visited a college science lab.", "cn": "我们参观了大学科学实验室。", "sense": "大学"}
+    ]
+  },
+  "french": {
+    "examples": [
+      {"en": "We met a friendly French family.", "cn": "我们遇到友好的法国家庭。", "sense": "法国人"},
+      {"en": "A French baker sold warm bread.", "cn": "一位法国面包师卖热面包。", "sense": "法国人"},
+      {"en": "French songs played at the fair.", "cn": "集市上播放法国歌曲。", "sense": "法国人"}
+    ]
+  },
+  "cry": {
+    "examples": [
+      {"en": "Do not cry over spilled milk.", "cn": "别为洒了的牛奶哭喊。", "sense": "叫喊"},
+      {"en": "Baby birds cry for their mum.", "cn": "雏鸟叫喊找妈妈。", "sense": "叫喊"},
+      {"en": "A loud cry came from upstairs.", "cn": "楼上传来一声叫喊。", "sense": "叫喊"}
+    ]
+  },
+  "impossible": {
+    "examples": [
+      {"en": "Climbing that wall is impossible alone.", "cn": "独自爬那墙是不可能的。", "sense": "不可能的， 办不到的"},
+      {"en": "Nothing is impossible with teamwork.", "cn": "有团队合作没什么不可能。", "sense": "不可能的， 办不到的"},
+      {"en": "It seems impossible until you try.", "cn": "试过前似乎办不到。", "sense": "不可能的， 办不到的"}
+    ]
+  },
+  "neither": {
+    "examples": [
+      {"en": "Neither cat wants a bath today.", "cn": "两只猫今天都不想洗澡。", "sense": "也不"},
+      {"en": "I like neither olives nor pickles.", "cn": "我既不喜欢橄榄也不喜欢腌菜。", "sense": "也不"},
+      {"en": "Neither answer looks correct to me.", "cn": "两个答案对我来说都不对。", "sense": "也不"}
+    ]
+  },
+  "accept": {
+    "examples": [
+      {"en": "Please accept this thank-you card.", "cn": "请接受这张感谢卡。", "sense": "接受"},
+      {"en": "I accept your kind apology.", "cn": "我接受你真诚的道歉。", "sense": "接受"},
+      {"en": "Will you accept help with bags?", "cn": "你愿意接受帮忙拿包吗？", "sense": "接受"}
+    ]
+  },
+  "besides": {
+    "examples": [
+      {"en": "Besides apples, we packed pears.", "cn": "除了苹果，我们还带了梨。", "sense": "此外"},
+      {"en": "Besides homework, I read comics.", "cn": "此外我还看了漫画。", "sense": "此外"},
+      {"en": "Besides rain, wind blew hard too.", "cn": "此外风也吹得很猛。", "sense": "此外"}
+    ]
+  },
+  "queen": {
+    "examples": [
+      {"en": "The queen waved from the carriage.", "cn": "女王从马车里挥手。", "sense": "女王，王后"},
+      {"en": "A story queen wore a gold crown.", "cn": "故事里的王后戴金冠。", "sense": "女王，王后"},
+      {"en": "Bees have one queen in hive.", "cn": "蜂巢里有一只蜂后。", "sense": "女王，王后"}
+    ]
+  },
+  "carry": {
+    "examples": [
+      {"en": "Can you carry the light bag?", "cn": "你能拿这个轻包吗？", "sense": "拿，扛"},
+      {"en": "Ants carry crumbs to their nest.", "cn": "蚂蚁把碎屑扛回巢。", "sense": "拿，扛"},
+      {"en": "Dad will carry the picnic basket.", "cn": "爸爸会扛野餐篮。", "sense": "拿，扛"}
+    ]
+  },
+  "teach": {
+    "examples": [
+      {"en": "Teachers teach us to read.", "cn": "老师教我们阅读。", "sense": "教"},
+      {"en": "Grandpa will teach me chess.", "cn": "爷爷会教我下棋。", "sense": "教"},
+      {"en": "Big kids teach games at recess.", "cn": "大孩子在课间教游戏。", "sense": "教"}
+    ]
+  },
+  "apartment": {
+    "examples": [
+      {"en": "We live in a small apartment.", "cn": "我们住在一间小公寓。", "sense": "公寓"},
+      {"en": "Their apartment has a sunny balcony.", "cn": "他们的公寓有阳光阳台。", "sense": "公寓"},
+      {"en": "Elevators help in tall apartments.", "cn": "高层公寓里有电梯帮忙。", "sense": "公寓"}
+    ]
+  },
+  "upset": {
+    "examples": [
+      {"en": "She felt upset when plans changed.", "cn": "计划变了她心烦。", "sense": "心烦的， 苦恼的"},
+      {"en": "Talk if you feel upset, okay?", "cn": "心烦了要说出来，好吗？", "sense": "心烦的， 苦恼的"},
+      {"en": "A hug calmed the upset puppy.", "cn": "拥抱安抚了苦恼的小狗。", "sense": "心烦的， 苦恼的"}
+    ]
+  },
+  "cute": {
+    "examples": [
+      {"en": "The kitten is so cute!", "cn": "这只小猫好可爱！", "sense": "可爱的"},
+      {"en": "What a cute drawing of ducks!", "cn": "多么可爱的鸭子画！", "sense": "可爱的"},
+      {"en": "Baby smiles look extra cute.", "cn": "婴儿的笑容特别可爱。", "sense": "可爱的"}
+    ]
+  },
+  "professor": {
+    "examples": [
+      {"en": "The professor showed us star maps.", "cn": "教授给我们看星图。", "sense": "教授"},
+      {"en": "A kind professor answered our questions.", "cn": "一位和善的教授回答了问题。", "sense": "教授"},
+      {"en": "We met a professor at the museum.", "cn": "我们在博物馆遇见一位教授。", "sense": "教授"}
+    ]
+  },
+  "joke": {
+    "examples": [
+      {"en": "Tom told a silly joke.", "cn": "汤姆讲了个傻笑话。", "sense": "玩笑，笑话"},
+      {"en": "Do not joke about safety rules.", "cn": "别拿安全规则开玩笑。", "sense": "玩笑，笑话"},
+      {"en": "Her joke made the bus giggles.", "cn": "她的笑话让公车上咯咯笑。", "sense": "玩笑，笑话"}
+    ]
+  }
+}

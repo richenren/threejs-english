@@ -1,0 +1,767 @@
+{
+  "parking": {
+    "examples": [
+      {
+        "en": "Dad paid for parking before lunch.",
+        "cn": "午饭前爸爸付了停车费。",
+        "sense": "停车"
+      },
+      {
+        "en": "Our car waits in the parking garage.",
+        "cn": "我们的车在停车库里等。",
+        "sense": "停车"
+      },
+      {
+        "en": "Signs show where parking is allowed.",
+        "cn": "标志示哪里可以停车。",
+        "sense": "停车"
+      }
+    ]
+  },
+  "ambulance": {
+    "examples": [
+      {
+        "en": "An ambulance rushed past our bus.",
+        "cn": "一辆救护车飞快地超过我们的公交车。",
+        "sense": "救护车"
+      },
+      {
+        "en": "Lights flashed on the ambulance roof.",
+        "cn": "救护车顶上灯在闪。",
+        "sense": "救护车"
+      },
+      {
+        "en": "Nurses met the ambulance at the gate.",
+        "cn": "护士在门口接应救护车。",
+        "sense": "救护车"
+      }
+    ]
+  },
+  "progress": {
+    "examples": [
+      {
+        "en": "I made progress on my puzzle today.",
+        "cn": "今天我的拼图有进展了。",
+        "sense": "进步"
+      },
+      {
+        "en": "Slow progress is still good progress.",
+        "cn": "慢进步也是进步。",
+        "sense": "进步"
+      },
+      {
+        "en": "The chart shows our reading progress.",
+        "cn": "图表显示我们的阅读进步。",
+        "sense": "进步"
+      }
+    ]
+  },
+  "unusual": {
+    "examples": [
+      {
+        "en": "An unusual bird landed on the fence.",
+        "cn": "一只不寻常的鸟落在栅栏上。",
+        "sense": "不平常的"
+      },
+      {
+        "en": "Today felt unusual because school ended early.",
+        "cn": "今天很不寻常因为放学很早。",
+        "sense": "少有的"
+      },
+      {
+        "en": "Grandpa told an unusual story at dinner.",
+        "cn": "爷爷晚饭讲了个少见的故事。",
+        "sense": "不平常的"
+      }
+    ]
+  },
+  "stairs": {
+    "examples": [
+      {
+        "en": "Hold the rail on the stairs.",
+        "cn": "上楼梯要扶扶手。",
+        "sense": "楼梯"
+      },
+      {
+        "en": "Boots echoed on the wooden stairs.",
+        "cn": "靴子在木楼梯上咚咚响。",
+        "sense": "楼梯"
+      },
+      {
+        "en": "Carry boxes carefully down the stairs.",
+        "cn": "搬箱子下楼梯要小心。",
+        "sense": "楼梯"
+      }
+    ]
+  },
+  "campaign": {
+    "examples": [
+      {
+        "en": "Our class joined a recycling campaign.",
+        "cn": "我们班参加了回收活动。",
+        "sense": "活动"
+      },
+      {
+        "en": "Posters hung for the safety campaign.",
+        "cn": "安全活动的海报挂好了。",
+        "sense": "运动"
+      },
+      {
+        "en": "The campaign taught us to save water.",
+        "cn": "这次活动教我们节水。",
+        "sense": "活动"
+      }
+    ]
+  },
+  "reporter": {
+    "examples": [
+      {
+        "en": "A reporter asked questions after the game.",
+        "cn": "赛后记者采访提问。",
+        "sense": "记者"
+      },
+      {
+        "en": "The reporter wrote about the school fair.",
+        "cn": "记者写了学校义卖会的新闻。",
+        "sense": "记者"
+      },
+      {
+        "en": "She wants to be a reporter someday.",
+        "cn": "她有一天想当记者。",
+        "sense": "记者"
+      }
+    ]
+  },
+  "equipment": {
+    "examples": [
+      {
+        "en": "We cleaned sports equipment after gym.",
+        "cn": "体育课后我们擦了器材。",
+        "sense": "装备"
+      },
+      {
+        "en": "Camping equipment filled two big bags.",
+        "cn": "露营装备装了两大袋。",
+        "sense": "配备"
+      },
+      {
+        "en": "Lab equipment stays in the red box.",
+        "cn": "实验器材放在红盒子里。",
+        "sense": "装备"
+      }
+    ]
+  },
+  "mass": {
+    "examples": [
+      {
+        "en": "A mass of clouds hid the sun.",
+        "cn": "一大团云遮住了太阳。",
+        "sense": "团"
+      },
+      {
+        "en": "Snow formed a mass by the door.",
+        "cn": "门边堆了一大团雪。",
+        "sense": "块"
+      },
+      {
+        "en": "Mix the dough into one soft mass.",
+        "cn": "把面团揉成一团。",
+        "sense": "团"
+      }
+    ]
+  },
+  "alien": {
+    "examples": [
+      {
+        "en": "The hero met a friendly alien in space.",
+        "cn": "英雄在太空遇到友善外星人。",
+        "sense": "外星人"
+      },
+      {
+        "en": "An alien plant grew in the story.",
+        "cn": "故事里长了一棵外来植物。",
+        "sense": "外国的"
+      },
+      {
+        "en": "Alien words sounded strange to him.",
+        "cn": "外语对他来说听起来很奇怪。",
+        "sense": "外国的"
+      }
+    ]
+  },
+  "route": {
+    "examples": [
+      {
+        "en": "Our bus route passes the lake.",
+        "cn": "公交路线经过湖边。",
+        "sense": "路线"
+      },
+      {
+        "en": "Dad marked the hiking route in blue.",
+        "cn": "爸爸用蓝笔标了徒步路线。",
+        "sense": "路程"
+      },
+      {
+        "en": "Take the shorter route home today.",
+        "cn": "今天走更近的路回家。",
+        "sense": "路线"
+      }
+    ]
+  },
+  "defend": {
+    "examples": [
+      {
+        "en": "Goalies defend the net in hockey.",
+        "cn": "冰球守门员防守球门。",
+        "sense": "防守"
+      },
+      {
+        "en": "She spoke up to defend her friend.",
+        "cn": "她站出来为朋友说话。",
+        "sense": "辩护"
+      },
+      {
+        "en": "Tall walls defend the castle in tales.",
+        "cn": "故事里高墙守护着城堡。",
+        "sense": "保卫"
+      }
+    ]
+  },
+  "magazine": {
+    "examples": [
+      {
+        "en": "I read a nature magazine at the library.",
+        "cn": "我在图书馆读自然杂志。",
+        "sense": "杂志"
+      },
+      {
+        "en": "Her photo appeared in the school magazine.",
+        "cn": "她的照片上了校刊。",
+        "sense": "杂志"
+      },
+      {
+        "en": "Dad flipped through a cooking magazine.",
+        "cn": "爸爸翻看烹饪杂志。",
+        "sense": "杂志"
+      }
+    ]
+  },
+  "rude": {
+    "examples": [
+      {
+        "en": "Pointing at people is rude in class.",
+        "cn": "课堂上指指点点很无礼。",
+        "sense": "粗鲁的"
+      },
+      {
+        "en": "He apologized for his rude words.",
+        "cn": "他为无礼的话道歉了。",
+        "sense": "无礼的"
+      },
+      {
+        "en": "Whisper instead of rude shouts.",
+        "cn": "别粗鲁大叫，轻轻说。",
+        "sense": "粗鲁的"
+      }
+    ]
+  },
+  "merry": {
+    "examples": [
+      {
+        "en": "Merry laughter filled the holiday room.",
+        "cn": "节日房间里充满欢乐笑声。",
+        "sense": "愉快的"
+      },
+      {
+        "en": "They sang a merry tune together.",
+        "cn": "他们一起唱轻快的曲子。",
+        "sense": "愉快的"
+      },
+      {
+        "en": "A merry crowd danced at the party.",
+        "cn": "聚会上欢乐的人群在跳舞。",
+        "sense": "愉快的"
+      }
+    ]
+  },
+  "zone": {
+    "examples": [
+      {
+        "en": "Stay inside the safe play zone.",
+        "cn": "待在安全游戏区内。",
+        "sense": "地带"
+      },
+      {
+        "en": "The quiet zone is near the library.",
+        "cn": "安静区在图书馆旁。",
+        "sense": "区域"
+      },
+      {
+        "en": "Trucks cannot enter this pedestrian zone.",
+        "cn": "卡车不能进步行区。",
+        "sense": "地带"
+      }
+    ]
+  },
+  "senior": {
+    "examples": [
+      {
+        "en": "A senior student helped us find rooms.",
+        "cn": "高年级学生帮我们找教室。",
+        "sense": "高年级的"
+      },
+      {
+        "en": "Senior classes start earlier on Mondays.",
+        "cn": "毕业班周一开课更早。",
+        "sense": "高级的"
+      },
+      {
+        "en": "She joined the senior choir this year.",
+        "cn": "她今年加入了高年级合唱团。",
+        "sense": "高年级"
+      }
+    ]
+  },
+  "freeze": {
+    "examples": [
+      {
+        "en": "Puddles freeze on cold winter nights.",
+        "cn": "冬夜水坑会结冰。",
+        "sense": "结冰"
+      },
+      {
+        "en": "Water will freeze if it stays cold.",
+        "cn": "一直冷的话水会结冰。",
+        "sense": "冻结"
+      },
+      {
+        "en": "Cover pipes so they do not freeze.",
+        "cn": "包住水管免得冻裂。",
+        "sense": "结冰"
+      }
+    ]
+  },
+  "emperor": {
+    "examples": [
+      {
+        "en": "The emperor wore a golden crown in art.",
+        "cn": "画里皇帝戴着金冠。",
+        "sense": "皇帝"
+      },
+      {
+        "en": "Stories describe an emperor and dragons.",
+        "cn": "故事里有皇帝和龙。",
+        "sense": "君主"
+      },
+      {
+        "en": "The museum showed an emperor's robe.",
+        "cn": "博物馆展了龙袍。",
+        "sense": "皇帝"
+      }
+    ]
+  },
+  "incident": {
+    "examples": [
+      {
+        "en": "A small incident made us late.",
+        "cn": "小意外让我们迟到了。",
+        "sense": "事件"
+      },
+      {
+        "en": "Teachers handled the incident calmly.",
+        "cn": "老师冷静处理了那件事。",
+        "sense": "事变"
+      },
+      {
+        "en": "Report any incident to the office.",
+        "cn": "有事要向办公室报告。",
+        "sense": "事件"
+      }
+    ]
+  },
+  "snake": {
+    "examples": [
+      {
+        "en": "A snake slid across the warm path.",
+        "cn": "一条蛇滑过晒暖的小路。",
+        "sense": "蛇"
+      },
+      {
+        "en": "Zookeepers give food to the snake weekly.",
+        "cn": "饲养员每周喂蛇。",
+        "sense": "蛇"
+      },
+      {
+        "en": "Draw a green snake in your notebook.",
+        "cn": "在笔记本上画条绿蛇。",
+        "sense": "蛇"
+      }
+    ]
+  },
+  "mexico": {
+    "examples": [
+      {
+        "en": "Mexico lies south of the United States.",
+        "cn": "墨西哥在美国南边。",
+        "sense": "墨西哥"
+      },
+      {
+        "en": "We tried tacos from Mexico last week.",
+        "cn": "上周我们吃了墨西哥塔可。",
+        "sense": "墨西哥"
+      },
+      {
+        "en": "Maps show deserts in parts of Mexico.",
+        "cn": "地图标出墨西哥的沙漠。",
+        "sense": "墨西哥"
+      }
+    ]
+  },
+  "actor": {
+    "examples": [
+      {
+        "en": "The actor bowed after the play ended.",
+        "cn": "话剧结束演员鞠躬。",
+        "sense": "男演员"
+      },
+      {
+        "en": "An actor learns many lines by heart.",
+        "cn": "演员要背很多台词。",
+        "sense": "男演员"
+      },
+      {
+        "en": "My uncle works as a movie actor.",
+        "cn": "舅舅是电影演员。",
+        "sense": "男演员"
+      }
+    ]
+  },
+  "newspaper": {
+    "examples": [
+      {
+        "en": "Grandpa reads the newspaper every morning.",
+        "cn": "爷爷每天早晨看报。",
+        "sense": "报纸"
+      },
+      {
+        "en": "Fold the newspaper before recycling it.",
+        "cn": "回收前先把报纸折好。",
+        "sense": "报纸"
+      },
+      {
+        "en": "Headlines on the newspaper were huge today.",
+        "cn": "今天报纸标题很大。",
+        "sense": "报纸"
+      }
+    ]
+  },
+  "sentence": {
+    "examples": [
+      {
+        "en": "Write one clear sentence about your day.",
+        "cn": "写一句清楚的话说说今天。",
+        "sense": "句子"
+      },
+      {
+        "en": "Each sentence starts with a capital letter.",
+        "cn": "每个句子以大写字母开头。",
+        "sense": "句子"
+      },
+      {
+        "en": "Read the last sentence again, please.",
+        "cn": "请再读最后一句。",
+        "sense": "句子"
+      }
+    ]
+  },
+  "leading": {
+    "examples": [
+      {
+        "en": "She took a leading role in the play.",
+        "cn": "她在戏里演主角。",
+        "sense": "领导的"
+      },
+      {
+        "en": "The leading horse jumped the fence first.",
+        "cn": "领头的马先跃过栅栏。",
+        "sense": "领先的"
+      },
+      {
+        "en": "Our team holds a leading score now.",
+        "cn": "我们队现在分数领先。",
+        "sense": "领先的"
+      }
+    ]
+  },
+  "friendly": {
+    "examples": [
+      {
+        "en": "A friendly dog wagged its tail.",
+        "cn": "友好的狗摇着尾巴。",
+        "sense": "友好的"
+      },
+      {
+        "en": "Friendly notes made her smile.",
+        "cn": "友善的纸条让她笑了。",
+        "sense": "友好的"
+      },
+      {
+        "en": "Be friendly to new classmates.",
+        "cn": "对新同学要友好。",
+        "sense": "友好的"
+      }
+    ]
+  },
+  "anger": {
+    "examples": [
+      {
+        "en": "Deep breaths can calm your anger.",
+        "cn": "深呼吸能平息怒气。",
+        "sense": "愤怒"
+      },
+      {
+        "en": "He talked through his anger with Dad.",
+        "cn": "他和爸爸聊开了心里的气。",
+        "sense": "怒"
+      },
+      {
+        "en": "Anger faded after they said sorry.",
+        "cn": "道歉后怒气消了。",
+        "sense": "愤怒"
+      }
+    ]
+  },
+  "spy": {
+    "examples": [
+      {
+        "en": "Binoculars help you spy birds far away.",
+        "cn": "望远镜帮你看远处的鸟。",
+        "sense": "侦察"
+      },
+      {
+        "en": "Hide and spy is our favorite game.",
+        "cn": "躲藏侦察是我们爱玩的游戏。",
+        "sense": "侦察"
+      },
+      {
+        "en": "Do not spy on private chats.",
+        "cn": "别偷看别人的私聊。",
+        "sense": "侦察"
+      }
+    ]
+  },
+  "sharp": {
+    "examples": [
+      {
+        "en": "Use sharp scissors with adult help.",
+        "cn": "用剪刀要有大人帮忙。",
+        "sense": "锋利的"
+      },
+      {
+        "en": "The hawk has sharp eyes for mice.",
+        "cn": "鹰为捕鼠眼睛很锐利。",
+        "sense": "敏锐的"
+      },
+      {
+        "en": "A sharp turn slowed the cyclists.",
+        "cn": "急转弯让骑车的人慢下来。",
+        "sense": "急剧的"
+      }
+    ]
+  },
+  "shadow": {
+    "examples": [
+      {
+        "en": "Your shadow stretches long at sunset.",
+        "cn": "日落时影子拉得很长。",
+        "sense": "影子"
+      },
+      {
+        "en": "Puppets danced in the lamp shadow.",
+        "cn": "木偶在灯影里跳舞。",
+        "sense": "影子"
+      },
+      {
+        "en": "Clouds made a shadow on the grass.",
+        "cn": "云在草地上投下阴影。",
+        "sense": "影子"
+      }
+    ]
+  },
+  "elevator": {
+    "examples": [
+      {
+        "en": "Press the button to call the elevator.",
+        "cn": "按按钮叫电梯。",
+        "sense": "电梯"
+      },
+      {
+        "en": "The elevator dinged on the third floor.",
+        "cn": "电梯在三楼叮一声到了。",
+        "sense": "电梯"
+      },
+      {
+        "en": "Strollers fit fine inside the elevator.",
+        "cn": "婴儿车进电梯没问题。",
+        "sense": "电梯"
+      }
+    ]
+  },
+  "kingdom": {
+    "examples": [
+      {
+        "en": "Fairy tales often mention a kingdom.",
+        "cn": "童话里常提到王国。",
+        "sense": "王国"
+      },
+      {
+        "en": "Maps show rivers across the kingdom.",
+        "cn": "地图上有王国的河流。",
+        "sense": "王国"
+      },
+      {
+        "en": "The king rules the tiny kingdom kindly.",
+        "cn": "国王仁慈地统治小王国。",
+        "sense": "王国"
+      }
+    ]
+  },
+  "wave": {
+    "examples": [
+      {
+        "en": "She gave a quick wave goodbye.",
+        "cn": "她快速挥手告别。",
+        "sense": "挥手"
+      },
+      {
+        "en": "Huge waves crashed on the rocks.",
+        "cn": "大浪拍在礁石上。",
+        "sense": "波浪"
+      },
+      {
+        "en": "Wheat fields wave in the summer wind.",
+        "cn": "麦浪在夏风中起伏。",
+        "sense": "起伏"
+      },
+      {
+        "en": "Dad will wave from the station platform.",
+        "cn": "爸爸会在站台挥手。",
+        "sense": "挥手示意"
+      }
+    ]
+  },
+  "attitude": {
+    "examples": [
+      {
+        "en": "A positive attitude helps hard homework.",
+        "cn": "积极态度让难作业好做。",
+        "sense": "态度"
+      },
+      {
+        "en": "Change your attitude and try again.",
+        "cn": "换种态度再试一次。",
+        "sense": "态度"
+      },
+      {
+        "en": "Coaches praise good attitude more than wins.",
+        "cn": "教练更看重好态度。",
+        "sense": "态度"
+      }
+    ]
+  },
+  "negative": {
+    "examples": [
+      {
+        "en": "Do not use negative words about yourself.",
+        "cn": "别用否定的话说自己。",
+        "sense": "否定的"
+      },
+      {
+        "en": "His negative mood improved after a walk.",
+        "cn": "散步后坏心情好了些。",
+        "sense": "消极的"
+      },
+      {
+        "en": "Cross out the negative answer on the sheet.",
+        "cn": "把卷子上错的选项划掉。",
+        "sense": "否定的"
+      }
+    ]
+  },
+  "screen": {
+    "examples": [
+      {
+        "en": "Birds flew across the movie screen.",
+        "cn": "鸟飞过电影银幕。",
+        "sense": "幕"
+      },
+      {
+        "en": "Lower the screen time before bed.",
+        "cn": "睡前要少看屏幕。",
+        "sense": "屏"
+      },
+      {
+        "en": "Fingerprints smudged the tablet screen.",
+        "cn": "平板屏幕沾了指纹。",
+        "sense": "屏"
+      }
+    ]
+  },
+  "bored": {
+    "examples": [
+      {
+        "en": "I felt bored until friends arrived.",
+        "cn": "朋友来之前我觉得无聊。",
+        "sense": "无聊的"
+      },
+      {
+        "en": "Bored kids asked to play outside.",
+        "cn": "无聊的孩子想出去玩。",
+        "sense": "无趣的"
+      },
+      {
+        "en": "Books chase bored feelings away fast.",
+        "cn": "书很快赶走无聊感。",
+        "sense": "无聊的"
+      }
+    ]
+  },
+  "similar": {
+    "examples": [
+      {
+        "en": "Our jackets look similar in color.",
+        "cn": "我们的夹克颜色很像。",
+        "sense": "相似的"
+      },
+      {
+        "en": "Similar shapes filled the math worksheet.",
+        "cn": "数学卷上都是相似图形。",
+        "sense": "相似的"
+      },
+      {
+        "en": "Twins have similar laughs.",
+        "cn": "双胞胎笑声很像。",
+        "sense": "相似的"
+      }
+    ]
+  },
+  "understanding": {
+    "examples": [
+      {
+        "en": "Thank you for your understanding today.",
+        "cn": "谢谢今天的体谅。",
+        "sense": "谅解"
+      },
+      {
+        "en": "Deep understanding takes time and practice.",
+        "cn": "深刻理解要花功夫。",
+        "sense": "理解"
+      },
+      {
+        "en": "Her understanding smile calmed the room.",
+        "cn": "她理解的微笑让教室安静了。",
+        "sense": "理解"
+      }
+    ]
+  }
+}

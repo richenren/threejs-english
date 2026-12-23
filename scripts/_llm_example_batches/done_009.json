@@ -1,0 +1,1142 @@
+{
+  "behind": {
+    "examples": [
+      {
+        "en": "The cat hides behind the door.",
+        "cn": "猫躲在门后面。",
+        "sense": "在⋯⋯后面"
+      },
+      {
+        "en": "Stand behind me in line.",
+        "cn": "排队时站在我后面。",
+        "sense": "在⋯⋯后面"
+      },
+      {
+        "en": "The sun sets behind the hills.",
+        "cn": "太阳落到山后面。",
+        "sense": "在⋯⋯后面"
+      }
+    ]
+  },
+  "almost": {
+    "examples": [
+      {
+        "en": "I almost caught the butterfly.",
+        "cn": "我差点抓到蝴蝶。",
+        "sense": "差不多，几乎"
+      },
+      {
+        "en": "We are almost at the park.",
+        "cn": "我们快到公园了。",
+        "sense": "差不多，几乎"
+      },
+      {
+        "en": "It is almost bedtime now.",
+        "cn": "差不多该睡觉了。",
+        "sense": "差不多，几乎"
+      }
+    ]
+  },
+  "truth": {
+    "examples": [
+      {
+        "en": "Tell me the truth, please.",
+        "cn": "请告诉我真相。",
+        "sense": "真理"
+      },
+      {
+        "en": "Honesty helps us find truth.",
+        "cn": "诚实帮我们找到真相。",
+        "sense": "真理"
+      },
+      {
+        "en": "Is that story the truth?",
+        "cn": "那个故事是真的吗？",
+        "sense": "真理"
+      }
+    ]
+  },
+  "able": {
+    "examples": [
+      {
+        "en": "I am able to swim now.",
+        "cn": "我现在会游泳了。",
+        "sense": "能"
+      },
+      {
+        "en": "She is able to read alone.",
+        "cn": "她能自己阅读了。",
+        "sense": "能"
+      },
+      {
+        "en": "We were able to fix it.",
+        "cn": "我们把它修好了。",
+        "sense": "能"
+      }
+    ]
+  },
+  "lady": {
+    "examples": [
+      {
+        "en": "The lady helped us cross.",
+        "cn": "那位女士帮我们过马路。",
+        "sense": "女士，夫人"
+      },
+      {
+        "en": "A kind lady gave us directions.",
+        "cn": "一位好心的女士给我们指路。",
+        "sense": "女士，夫人"
+      },
+      {
+        "en": "The lady sells fresh flowers.",
+        "cn": "那位女士卖新鲜的花。",
+        "sense": "女士，夫人"
+      }
+    ]
+  },
+  "anymore": {
+    "examples": [
+      {
+        "en": "I do not cry anymore.",
+        "cn": "我不再哭了。",
+        "sense": "再， 更， 还"
+      },
+      {
+        "en": "We cannot play outside anymore.",
+        "cn": "我们不能在外面玩了。",
+        "sense": "再， 更， 还"
+      },
+      {
+        "en": "There is no candy anymore.",
+        "cn": "糖果已经没有了。",
+        "sense": "再， 更， 还"
+      }
+    ]
+  },
+  "shot": {
+    "examples": [
+      {
+        "en": "He took a shot at the goal.",
+        "cn": "他朝球门射门。",
+        "sense": "发射"
+      },
+      {
+        "en": "The rocket shot into the sky.",
+        "cn": "火箭射向天空。",
+        "sense": "发射"
+      },
+      {
+        "en": "I shot the ball to you.",
+        "cn": "我把球传给你。",
+        "sense": "发射"
+      }
+    ]
+  },
+  "reason": {
+    "examples": [
+      {
+        "en": "What is the reason for that?",
+        "cn": "那是什么原因？",
+        "sense": "推断， 分析"
+      },
+      {
+        "en": "Give me one good reason, please.",
+        "cn": "请给我一个好理由。",
+        "sense": "推断， 分析"
+      },
+      {
+        "en": "We reason out the puzzle together.",
+        "cn": "我们一起推理这个谜题。",
+        "sense": "推断， 分析"
+      }
+    ]
+  },
+  "trouble": {
+    "examples": [
+      {
+        "en": "Are you in trouble, friend?",
+        "cn": "你有麻烦吗，朋友？",
+        "sense": "麻烦"
+      },
+      {
+        "en": "Do not trouble the sleeping cat.",
+        "cn": "别打扰睡觉的猫。",
+        "sense": "麻烦"
+      },
+      {
+        "en": "We got into little trouble today.",
+        "cn": "我们今天有点小麻烦。",
+        "sense": "麻烦"
+      }
+    ]
+  },
+  "break": {
+    "examples": [
+      {
+        "en": "Do not break the glass cup.",
+        "cn": "别打碎玻璃杯。",
+        "sense": "打破"
+      },
+      {
+        "en": "Be careful not to break it.",
+        "cn": "小心别把它弄坏。",
+        "sense": "打破"
+      },
+      {
+        "en": "I break the stick in two.",
+        "cn": "我把木棍掰成两段。",
+        "sense": "打破"
+      }
+    ]
+  },
+  "city": {
+    "examples": [
+      {
+        "en": "Our city has tall buildings.",
+        "cn": "我们的城市有高楼。",
+        "sense": "城市，都市"
+      },
+      {
+        "en": "We visit the city museum.",
+        "cn": "我们参观城市博物馆。",
+        "sense": "城市，都市"
+      },
+      {
+        "en": "The city lights shine at night.",
+        "cn": "城市的灯在夜里亮着。",
+        "sense": "城市，都市"
+      }
+    ]
+  },
+  "town": {
+    "examples": [
+      {
+        "en": "Our town has a small library.",
+        "cn": "我们的城镇有个小图书馆。",
+        "sense": "城镇，市镇"
+      },
+      {
+        "en": "We walk around the quiet town.",
+        "cn": "我们在安静的镇上散步。",
+        "sense": "城镇，市镇"
+      },
+      {
+        "en": "The town fair is on Saturday.",
+        "cn": "镇上的集市在周六。",
+        "sense": "城镇，市镇"
+      }
+    ]
+  },
+  "trust": {
+    "examples": [
+      {
+        "en": "I trust my best friend.",
+        "cn": "我信任我最好的朋友。",
+        "sense": "信任，信赖"
+      },
+      {
+        "en": "You can trust your teacher.",
+        "cn": "你可以相信老师。",
+        "sense": "信任，信赖"
+      },
+      {
+        "en": "Trust takes time to grow.",
+        "cn": "信任需要时间培养。",
+        "sense": "信任，信赖"
+      }
+    ]
+  },
+  "office": {
+    "examples": [
+      {
+        "en": "Dad works in an office.",
+        "cn": "爸爸在办公室工作。",
+        "sense": "办公室"
+      },
+      {
+        "en": "The office door is closed.",
+        "cn": "办公室的门关着。",
+        "sense": "办公室"
+      },
+      {
+        "en": "We visited Mum at her office.",
+        "cn": "我们去妈妈办公室看她。",
+        "sense": "办公室"
+      }
+    ]
+  },
+  "question": {
+    "examples": [
+      {
+        "en": "May I ask a question?",
+        "cn": "我可以问个问题吗？",
+        "sense": "问题，疑问"
+      },
+      {
+        "en": "That is a tricky question.",
+        "cn": "那是个难题。",
+        "sense": "问题，疑问"
+      },
+      {
+        "en": "Raise your hand with a question.",
+        "cn": "有问题请举手。",
+        "sense": "问题，疑问"
+      }
+    ]
+  },
+  "yours": {
+    "examples": [
+      {
+        "en": "Is this pencil yours?",
+        "cn": "这支铅笔是你的吗？",
+        "sense": "你的"
+      },
+      {
+        "en": "The blue coat is yours.",
+        "cn": "那件蓝外套是你的。",
+        "sense": "你的"
+      },
+      {
+        "en": "A friend of yours called.",
+        "cn": "你的一个朋友来过电话。",
+        "sense": "你的"
+      }
+    ]
+  },
+  "welcome": {
+    "examples": [
+      {
+        "en": "You are welcome to join us.",
+        "cn": "欢迎你加入我们。",
+        "sense": "受欢迎的"
+      },
+      {
+        "en": "They gave us a warm welcome.",
+        "cn": "他们热情地欢迎我们。",
+        "sense": "受欢迎的"
+      },
+      {
+        "en": "Welcome to our class!",
+        "cn": "欢迎来到我们班！",
+        "sense": "受欢迎的"
+      }
+    ]
+  },
+  "high": {
+    "examples": [
+      {
+        "en": "The kite flies very high.",
+        "cn": "风筝飞得很高。",
+        "sense": "高的"
+      },
+      {
+        "en": "We climbed a high hill.",
+        "cn": "我们爬了一座高山。",
+        "sense": "高的"
+      },
+      {
+        "en": "Birds build nests up high.",
+        "cn": "鸟在高处筑巢。",
+        "sense": "高的"
+      }
+    ]
+  },
+  "couple": {
+    "examples": [
+      {
+        "en": "A couple of ducks swam by.",
+        "cn": "一对鸭子游了过去。",
+        "sense": "对"
+      },
+      {
+        "en": "We need a couple more chairs.",
+        "cn": "我们还需要两把椅子。",
+        "sense": "对"
+      },
+      {
+        "en": "I saw a couple of fireflies.",
+        "cn": "我看见几只萤火虫。",
+        "sense": "对"
+      }
+    ]
+  },
+  "half": {
+    "examples": [
+      {
+        "en": "Cut the apple in half.",
+        "cn": "把苹果切成两半。",
+        "sense": "一半"
+      },
+      {
+        "en": "I ate half of my sandwich.",
+        "cn": "我吃了半个三明治。",
+        "sense": "一半"
+      },
+      {
+        "en": "We are half way there.",
+        "cn": "我们走了一半路了。",
+        "sense": "一半"
+      }
+    ]
+  },
+  "cool": {
+    "examples": [
+      {
+        "en": "The water feels cool today.",
+        "cn": "今天水摸起来凉凉的。",
+        "sense": "凉的"
+      },
+      {
+        "en": "A cool breeze blew in.",
+        "cn": "一阵凉风吹进来。",
+        "sense": "凉的"
+      },
+      {
+        "en": "Stay cool with a fan.",
+        "cn": "用风扇保持凉快。",
+        "sense": "凉的"
+      }
+    ]
+  },
+  "free": {
+    "examples": [
+      {
+        "en": "This sample is free today.",
+        "cn": "今天这个样品免费。",
+        "sense": "免费的"
+      },
+      {
+        "en": "The park entry is free.",
+        "cn": "进公园免费。",
+        "sense": "免费的"
+      },
+      {
+        "en": "Kids get a free sticker.",
+        "cn": "孩子们得到免费贴纸。",
+        "sense": "免费的"
+      }
+    ]
+  },
+  "either": {
+    "examples": [
+      {
+        "en": "You can pick either color.",
+        "cn": "两种颜色你任选其一。",
+        "sense": "两者之中任一的"
+      },
+      {
+        "en": "Either path leads to school.",
+        "cn": "两条路都能到学校。",
+        "sense": "两者之中任一的"
+      },
+      {
+        "en": "I do not like either flavor.",
+        "cn": "两种口味我都不喜欢。",
+        "sense": "两者之中任一的"
+      }
+    ]
+  },
+  "power": {
+    "examples": [
+      {
+        "en": "Wind has power to spin turbines.",
+        "cn": "风有力量转动风车。",
+        "sense": "力量，能力"
+      },
+      {
+        "en": "Kind words have great power.",
+        "cn": "友善的话很有力量。",
+        "sense": "力量，能力"
+      },
+      {
+        "en": "The storm lost its power.",
+        "cn": "暴风雨减弱了。",
+        "sense": "力量，能力"
+      }
+    ]
+  },
+  "bye": {
+    "examples": [
+      {
+        "en": "Bye, see you tomorrow!",
+        "cn": "再见，明天见！",
+        "sense": "int. 再见"
+      },
+      {
+        "en": "She waved and said bye.",
+        "cn": "她挥手说再见。",
+        "sense": "int. 再见"
+      },
+      {
+        "en": "Bye for now, little bird!",
+        "cn": "先再见啦，小鸟！",
+        "sense": "int. 再见"
+      }
+    ]
+  },
+  "buy": {
+    "examples": [
+      {
+        "en": "We buy milk at the store.",
+        "cn": "我们在商店买牛奶。",
+        "sense": "买"
+      },
+      {
+        "en": "Can I buy a small toy?",
+        "cn": "我能买个小玩具吗？",
+        "sense": "买"
+      },
+      {
+        "en": "Dad will buy fresh bread.",
+        "cn": "爸爸会买新鲜面包。",
+        "sense": "买"
+      }
+    ]
+  },
+  "honey": {
+    "examples": [
+      {
+        "en": "Bees make sweet honey.",
+        "cn": "蜜蜂酿甜甜的蜂蜜。",
+        "sense": "蜜， 蜂蜜"
+      },
+      {
+        "en": "I like honey on toast.",
+        "cn": "我喜欢吐司上抹蜂蜜。",
+        "sense": "蜜， 蜂蜜"
+      },
+      {
+        "en": "Honey dripped off the spoon.",
+        "cn": "蜂蜜从勺子上滴下来。",
+        "sense": "蜜， 蜂蜜"
+      }
+    ]
+  },
+  "front": {
+    "examples": [
+      {
+        "en": "Stand in front of the class.",
+        "cn": "站在班级前面。",
+        "sense": "正面"
+      },
+      {
+        "en": "The garden is in front.",
+        "cn": "花园在前面。",
+        "sense": "正面"
+      },
+      {
+        "en": "Write your name on the front.",
+        "cn": "在正面写上名字。",
+        "sense": "正面"
+      }
+    ]
+  },
+  "team": {
+    "examples": [
+      {
+        "en": "Our team won the game!",
+        "cn": "我们队赢了比赛！",
+        "sense": "队"
+      },
+      {
+        "en": "Every team member tried hard.",
+        "cn": "每个队员都很努力。",
+        "sense": "队"
+      },
+      {
+        "en": "Cheer for your team!",
+        "cn": "为你的队伍加油！",
+        "sense": "队"
+      }
+    ]
+  },
+  "answer": {
+    "examples": [
+      {
+        "en": "I know the answer now.",
+        "cn": "我现在知道答案了。",
+        "sense": "回答"
+      },
+      {
+        "en": "Please answer in a full sentence.",
+        "cn": "请用完整句子回答。",
+        "sense": "回答"
+      },
+      {
+        "en": "Did you answer the teacher?",
+        "cn": "你回答老师了吗？",
+        "sense": "回答"
+      }
+    ]
+  },
+  "line": {
+    "examples": [
+      {
+        "en": "Wait in a straight line.",
+        "cn": "排成一条直线等候。",
+        "sense": "路线，航线"
+      },
+      {
+        "en": "Draw a line with a ruler.",
+        "cn": "用尺子画一条线。",
+        "sense": "路线，航线"
+      },
+      {
+        "en": "The finish line is near.",
+        "cn": "终点线快到了。",
+        "sense": "路线，航线"
+      }
+    ]
+  },
+  "send": {
+    "examples": [
+      {
+        "en": "I will send you a card.",
+        "cn": "我会给你寄张卡片。",
+        "sense": "邮寄"
+      },
+      {
+        "en": "Please send this letter for me.",
+        "cn": "请帮我寄这封信。",
+        "sense": "邮寄"
+      },
+      {
+        "en": "They send gifts at New Year.",
+        "cn": "他们新年寄礼物。",
+        "sense": "邮寄"
+      }
+    ]
+  },
+  "news": {
+    "examples": [
+      {
+        "en": "Good news, we can go!",
+        "cn": "好消息，我们可以去了！",
+        "sense": "新闻，消息"
+      },
+      {
+        "en": "Dad heard news on the radio.",
+        "cn": "爸爸在收音机里听到消息。",
+        "sense": "新闻，消息"
+      },
+      {
+        "en": "Share the news with Mum.",
+        "cn": "把这消息告诉妈妈。",
+        "sense": "新闻，消息"
+      }
+    ]
+  },
+  "stupid": {
+    "examples": [
+      {
+        "en": "That was a stupid mistake.",
+        "cn": "那是个愚蠢的错误。",
+        "sense": "愚蠢的"
+      },
+      {
+        "en": "Do not call people stupid.",
+        "cn": "别叫别人愚蠢。",
+        "sense": "愚蠢的"
+      },
+      {
+        "en": "Leaving toys out was stupid.",
+        "cn": "把玩具留在外面真傻。",
+        "sense": "愚蠢的"
+      }
+    ]
+  },
+  "hurry": {
+    "examples": [
+      {
+        "en": "Hurry, or we will be late!",
+        "cn": "快点，不然要迟到了！",
+        "sense": "匆忙，急忙"
+      },
+      {
+        "en": "No need to hurry so much.",
+        "cn": "不用那么着急。",
+        "sense": "匆忙，急忙"
+      },
+      {
+        "en": "In a hurry, I forgot my hat.",
+        "cn": "匆忙中我忘了帽子。",
+        "sense": "匆忙，急忙"
+      }
+    ]
+  },
+  "full": {
+    "examples": [
+      {
+        "en": "My tummy feels full now.",
+        "cn": "我现在肚子饱了。",
+        "sense": "完全的，完整的"
+      },
+      {
+        "en": "The bus is full of kids.",
+        "cn": "公交车上挤满了孩子。",
+        "sense": "完全的，完整的"
+      },
+      {
+        "en": "Fill the cup full of water.",
+        "cn": "把杯子装满水。",
+        "sense": "完全的，完整的"
+      }
+    ]
+  },
+  "save": {
+    "examples": [
+      {
+        "en": "Save some cake for later.",
+        "cn": "留点蛋糕待会儿吃。",
+        "sense": "节省"
+      },
+      {
+        "en": "I save coins in a jar.",
+        "cn": "我把硬币存进罐子里。",
+        "sense": "节省"
+      },
+      {
+        "en": "Trees save us from hot sun.",
+        "cn": "树木帮我们挡住烈日。",
+        "sense": "节省"
+      }
+    ]
+  },
+  "sometimes": {
+    "examples": [
+      {
+        "en": "Sometimes I ride my bike.",
+        "cn": "有时我骑自行车。",
+        "sense": "有时"
+      },
+      {
+        "en": "Clouds sometimes hide the moon.",
+        "cn": "云有时遮住月亮。",
+        "sense": "有时"
+      },
+      {
+        "en": "We sometimes picnic in the park.",
+        "cn": "我们有时在公园野餐。",
+        "sense": "有时"
+      }
+    ]
+  },
+  "become": {
+    "examples": [
+      {
+        "en": "Caterpillars become butterflies.",
+        "cn": "毛毛虫变成蝴蝶。",
+        "sense": "变成"
+      },
+      {
+        "en": "I want to become a pilot.",
+        "cn": "我想成为飞行员。",
+        "sense": "变成"
+      },
+      {
+        "en": "It will become dark soon.",
+        "cn": "天很快就要黑了。",
+        "sense": "变成"
+      }
+    ]
+  },
+  "along": {
+    "examples": [
+      {
+        "en": "Come along with us!",
+        "cn": "跟我们一起来吧！",
+        "sense": "一起"
+      },
+      {
+        "en": "Tag along on our walk.",
+        "cn": "跟我们一起散步吧。",
+        "sense": "一起"
+      },
+      {
+        "en": "We sang along together.",
+        "cn": "我们一起跟着唱。",
+        "sense": "一起"
+      }
+    ]
+  },
+  "hate": {
+    "examples": [
+      {
+        "en": "I hate wet socks.",
+        "cn": "我讨厌湿袜子。",
+        "sense": "憎恨"
+      },
+      {
+        "en": "Do not hate people; talk instead.",
+        "cn": "别恨别人，去沟通。",
+        "sense": "憎恨"
+      },
+      {
+        "en": "Some kids hate loud thunder.",
+        "cn": "有些孩子讨厌大声的雷。",
+        "sense": "憎恨"
+      }
+    ]
+  },
+  "food": {
+    "examples": [
+      {
+        "en": "Fresh food keeps us strong.",
+        "cn": "新鲜食物让我们强壮。",
+        "sense": "食物"
+      },
+      {
+        "en": "We share food at lunch.",
+        "cn": "我们午餐分享食物。",
+        "sense": "食物"
+      },
+      {
+        "en": "What food do you like best?",
+        "cn": "你最喜欢什么食物？",
+        "sense": "食物"
+      }
+    ]
+  },
+  "outside": {
+    "examples": [
+      {
+        "en": "Let us play outside today.",
+        "cn": "今天我们去外面玩吧。",
+        "sense": "在户外"
+      },
+      {
+        "en": "It is cold outside now.",
+        "cn": "外面现在很冷。",
+        "sense": "在户外"
+      },
+      {
+        "en": "Wait outside the door, please.",
+        "cn": "请在门外等一下。",
+        "sense": "在户外"
+      }
+    ]
+  },
+  "light": {
+    "examples": [
+      {
+        "en": "Turn on the light, please.",
+        "cn": "请把灯打开。",
+        "sense": "电灯"
+      },
+      {
+        "en": "The night light glows softly.",
+        "cn": "小夜灯柔和地亮着。",
+        "sense": "电灯"
+      },
+      {
+        "en": "A light helps me read.",
+        "cn": "灯帮我看书。",
+        "sense": "电灯"
+      }
+    ]
+  },
+  "country": {
+    "examples": [
+      {
+        "en": "Our country has big mountains.",
+        "cn": "我们的国家有大山。",
+        "sense": "国家"
+      },
+      {
+        "en": "We love our home country.",
+        "cn": "我们爱我们的祖国。",
+        "sense": "国家"
+      },
+      {
+        "en": "Each country has its flag.",
+        "cn": "每个国家都有自己的国旗。",
+        "sense": "国家"
+      }
+    ]
+  },
+  "clear": {
+    "examples": [
+      {
+        "en": "The sky is clear today.",
+        "cn": "今天天空很晴朗。",
+        "sense": "清楚的"
+      },
+      {
+        "en": "Your answer is clear to me.",
+        "cn": "你的回答我看懂了。",
+        "sense": "清楚的"
+      },
+      {
+        "en": "Keep the table clear, please.",
+        "cn": "请保持桌面干净。",
+        "sense": "清楚的"
+      }
+    ]
+  },
+  "order": {
+    "examples": [
+      {
+        "en": "Follow the teacher's order.",
+        "cn": "听从老师的命令。",
+        "sense": "命令"
+      },
+      {
+        "en": "May I order some juice?",
+        "cn": "我可以点些果汁吗？",
+        "sense": "命令"
+      },
+      {
+        "en": "Put books in size order.",
+        "cn": "把书按大小排列。",
+        "sense": "命令"
+      }
+    ]
+  },
+  "fact": {
+    "examples": [
+      {
+        "en": "It is a fact that ice melts.",
+        "cn": "冰会融化是事实。",
+        "sense": "事实"
+      },
+      {
+        "en": "Tell me one fun fact.",
+        "cn": "告诉我一个有趣的事实。",
+        "sense": "事实"
+      },
+      {
+        "en": "Check the fact in the book.",
+        "cn": "在书里核对这个事实。",
+        "sense": "事实"
+      }
+    ]
+  },
+  "captain": {
+    "examples": [
+      {
+        "en": "Our team captain leads us.",
+        "cn": "我们队长带领我们。",
+        "sense": "队长，首领"
+      },
+      {
+        "en": "The ship captain waved hello.",
+        "cn": "船长挥手问好。",
+        "sense": "队长，首领"
+      },
+      {
+        "en": "Pick a captain for the game.",
+        "cn": "为游戏选一位队长。",
+        "sense": "队长，首领"
+      }
+    ]
+  },
+  "six": {
+    "examples": [
+      {
+        "en": "I have six colored pencils.",
+        "cn": "我有六支彩色铅笔。",
+        "sense": "六"
+      },
+      {
+        "en": "Six ducks crossed the road.",
+        "cn": "六只鸭子过了马路。",
+        "sense": "六"
+      },
+      {
+        "en": "Count to six and jump!",
+        "cn": "数到六就跳！",
+        "sense": "六"
+      }
+    ]
+  },
+  "hot": {
+    "examples": [
+      {
+        "en": "The soup is too hot.",
+        "cn": "汤太烫了。",
+        "sense": "热的"
+      },
+      {
+        "en": "It is hot in summer.",
+        "cn": "夏天很热。",
+        "sense": "热的"
+      },
+      {
+        "en": "Wear a hat when hot.",
+        "cn": "热的时候要戴帽子。",
+        "sense": "热的"
+      }
+    ]
+  },
+  "funny": {
+    "examples": [
+      {
+        "en": "That clown is very funny.",
+        "cn": "那个小丑很滑稽。",
+        "sense": "滑稽的"
+      },
+      {
+        "en": "You told a funny joke.",
+        "cn": "你讲了个好笑的笑话。",
+        "sense": "滑稽的"
+      },
+      {
+        "en": "The puppy made a funny face.",
+        "cn": "小狗做了个鬼脸。",
+        "sense": "滑稽的"
+      }
+    ]
+  },
+  "alive": {
+    "examples": [
+      {
+        "en": "The fish is still alive.",
+        "cn": "鱼还活着。",
+        "sense": "活着的"
+      },
+      {
+        "en": "Plants stay alive with water.",
+        "cn": "植物有水才能活。",
+        "sense": "活着的"
+      },
+      {
+        "en": "We found a tiny alive frog.",
+        "cn": "我们发现一只活的小青蛙。",
+        "sense": "活着的"
+      }
+    ]
+  },
+  "pick": {
+    "examples": [
+      {
+        "en": "Pick one apple from the tree.",
+        "cn": "从树上摘一个苹果。",
+        "sense": "摘"
+      },
+      {
+        "en": "Pick a card from the deck.",
+        "cn": "从牌堆里选一张牌。",
+        "sense": "摘"
+      },
+      {
+        "en": "Help me pick wildflowers.",
+        "cn": "帮我采野花。",
+        "sense": "摘"
+      }
+    ]
+  },
+  "feeling": {
+    "examples": [
+      {
+        "en": "I have a happy feeling today.",
+        "cn": "我今天心情很好。",
+        "sense": "感觉，触觉"
+      },
+      {
+        "en": "Share your feeling with me.",
+        "cn": "把你的感受告诉我。",
+        "sense": "感觉，触觉"
+      },
+      {
+        "en": "Soft fur gives a warm feeling.",
+        "cn": "软毛摸起来很温暖。",
+        "sense": "感觉，触觉"
+      }
+    ]
+  },
+  "living": {
+    "examples": [
+      {
+        "en": "We saw living fish in the stream.",
+        "cn": "我们在小溪里看见活鱼。",
+        "sense": "活的"
+      },
+      {
+        "en": "A living plant needs sunlight.",
+        "cn": "活的植物需要阳光。",
+        "sense": "活的"
+      },
+      {
+        "en": "Is that spider still living?",
+        "cn": "那只蜘蛛还活着吗？",
+        "sense": "活的"
+      }
+    ]
+  },
+  "cause": {
+    "examples": [
+      {
+        "en": "Rain can cause muddy shoes.",
+        "cn": "雨会把鞋弄泥。",
+        "sense": "原因"
+      },
+      {
+        "en": "What was the cause of the spill?",
+        "cn": "洒出来是什么原因？",
+        "sense": "原因"
+      },
+      {
+        "en": "Kind acts cause big smiles.",
+        "cn": "友善会带来大大的笑容。",
+        "sense": "原因"
+      }
+    ]
+  },
+  "ahead": {
+    "examples": [
+      {
+        "en": "Look ahead when you walk.",
+        "cn": "走路时看前面。",
+        "sense": "向前"
+      },
+      {
+        "en": "Go straight ahead to the gate.",
+        "cn": "一直往前走就到门口。",
+        "sense": "向前"
+      },
+      {
+        "en": "Plan ahead for rainy days.",
+        "cn": "雨天要提前计划。",
+        "sense": "向前"
+      }
+    ]
+  },
+  "lose": {
+    "examples": [
+      {
+        "en": "Do not lose your ticket.",
+        "cn": "别把票弄丢了。",
+        "sense": "失去， 损失"
+      },
+      {
+        "en": "I do not want to lose the game.",
+        "cn": "我不想输掉比赛。",
+        "sense": "失去， 损失"
+      },
+      {
+        "en": "Trees lose leaves in fall.",
+        "cn": "秋天树会落叶。",
+        "sense": "失去， 损失"
+      }
+    ]
+  },
+  "king": {
+    "examples": [
+      {
+        "en": "The king wore a golden crown.",
+        "cn": "国王戴着金王冠。",
+        "sense": "国王"
+      },
+      {
+        "en": "Stories tell of a kind king.",
+        "cn": "故事里有善良的国王。",
+        "sense": "国王"
+      },
+      {
+        "en": "The chess king moves slowly.",
+        "cn": "国际象棋的国王走得慢。",
+        "sense": "国王"
+      }
+    ]
+  }
+}

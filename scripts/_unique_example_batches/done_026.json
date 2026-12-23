@@ -1,0 +1,762 @@
+{
+  "double": {
+    "examples": [
+      {
+        "en": "Tap double portions of brown sugar.",
+        "cn": "加双倍红糖。",
+        "sense": "两倍"
+      },
+      {
+        "en": "She ordered a double scoop cone.",
+        "cn": "她要双球冰淇淋。",
+        "sense": "两倍"
+      },
+      {
+        "en": "Double check locks before you leave.",
+        "cn": "离开前再检查锁。",
+        "sense": "两倍"
+      }
+    ]
+  },
+  "spirit": {
+    "examples": [
+      {
+        "en": "Team spirit helped us win today.",
+        "cn": "团队精神帮我们赢了。",
+        "sense": "精神"
+      },
+      {
+        "en": "Holiday spirit filled the whole hall.",
+        "cn": "节日气氛充满大厅。",
+        "sense": "精神"
+      },
+      {
+        "en": "Keep a brave spirit during tests.",
+        "cn": "考试时要勇敢。",
+        "sense": "精神"
+      }
+    ]
+  },
+  "danger": {
+    "examples": [
+      {
+        "en": "Red flags warn of cliff danger.",
+        "cn": "红旗警示悬崖危险。",
+        "sense": "危险"
+      },
+      {
+        "en": "Stay back from river danger signs.",
+        "cn": "远离河流危险标志。",
+        "sense": "危险"
+      },
+      {
+        "en": "Lightning brings danger during storms.",
+        "cn": "雷暴时闪电很危险。",
+        "sense": "危险"
+      }
+    ]
+  },
+  "cost": {
+    "examples": [
+      {
+        "en": "The ticket cost ten dollars each.",
+        "cn": "票每张十美元。",
+        "sense": "费用"
+      },
+      {
+        "en": "Ask about the cost before buying.",
+        "cn": "买前先问价格。",
+        "sense": "费用"
+      },
+      {
+        "en": "Fuel cost rose this winter.",
+        "cn": "今年冬天燃料费涨了。",
+        "sense": "费用"
+      }
+    ]
+  },
+  "empty": {
+    "examples": [
+      {
+        "en": "The box felt light and empty.",
+        "cn": "箱子又轻又空。",
+        "sense": "空的"
+      },
+      {
+        "en": "Pour out empty bottles for recycling.",
+        "cn": "空瓶倒出来回收。",
+        "sense": "空的"
+      },
+      {
+        "en": "The hall was empty after school.",
+        "cn": "放学后大厅空荡荡。",
+        "sense": "空的"
+      }
+    ]
+  },
+  "level": {
+    "examples": [
+      {
+        "en": "Water reached a high level fast.",
+        "cn": "水位很快涨得很高。",
+        "sense": "水平"
+      },
+      {
+        "en": "Keep the bubble level while building.",
+        "cn": "搭建时保持气泡水平。",
+        "sense": "水平"
+      },
+      {
+        "en": "Her reading level grew this year.",
+        "cn": "她今年阅读水平提高了。",
+        "sense": "水平"
+      }
+    ]
+  },
+  "memory": {
+    "examples": [
+      {
+        "en": "Photos keep a happy memory alive.",
+        "cn": "照片留住美好记忆。",
+        "sense": "记忆，记忆力"
+      },
+      {
+        "en": "My memory of camp stays bright.",
+        "cn": "我对营地的记忆很亮。",
+        "sense": "记忆，记忆力"
+      },
+      {
+        "en": "Games can boost your memory skills.",
+        "cn": "游戏能提升记忆力。",
+        "sense": "记忆，记忆力"
+      }
+    ]
+  },
+  "itself": {
+    "examples": [
+      {
+        "en": "The door closed by itself suddenly.",
+        "cn": "门突然自己关上了。",
+        "sense": "它自己"
+      },
+      {
+        "en": "The toy robot moves by itself.",
+        "cn": "玩具机器人自己动。",
+        "sense": "它自己"
+      },
+      {
+        "en": "Nature itself painted the sunset sky.",
+        "cn": "大自然自己画了晚霞。",
+        "sense": "它自己"
+      }
+    ]
+  },
+  "interest": {
+    "examples": [
+      {
+        "en": "Space is her biggest interest.",
+        "cn": "太空是她最大兴趣。",
+        "sense": "兴趣，爱好"
+      },
+      {
+        "en": "The talk held our interest for hours.",
+        "cn": "讲座让我们兴趣盎然。",
+        "sense": "兴趣，爱好"
+      },
+      {
+        "en": "Try a new interest each term.",
+        "cn": "每学期试一个新爱好。",
+        "sense": "兴趣，爱好"
+      }
+    ]
+  },
+  "following": {
+    "examples": [
+      {
+        "en": "Read the following page with me.",
+        "cn": "跟我读下一页。",
+        "sense": "下面的"
+      },
+      {
+        "en": "Answer the following three questions.",
+        "cn": "回答下面三个问题。",
+        "sense": "下面的"
+      },
+      {
+        "en": "The following day brought clear skies.",
+        "cn": "接下来一天晴空万里。",
+        "sense": "下面的"
+      }
+    ]
+  },
+  "ray": {
+    "examples": [
+      {
+        "en": "A ray of sun warmed bench.",
+        "cn": "一缕阳光晒暖长椅。",
+        "sense": "光辉， 光线"
+      },
+      {
+        "en": "Moon ray lit the quiet path.",
+        "cn": "月光照亮安静小路。",
+        "sense": "光辉， 光线"
+      },
+      {
+        "en": "Each ray passed through colored glass.",
+        "cn": "每道光穿过彩色玻璃。",
+        "sense": "光辉， 光线"
+      }
+    ]
+  },
+  "band": {
+    "examples": [
+      {
+        "en": "The school band played at lunch.",
+        "cn": "校乐队午餐时演奏。",
+        "sense": "乐队"
+      },
+      {
+        "en": "A rubber band snapped on desk.",
+        "cn": "橡皮筋在桌上弹开。",
+        "sense": "乐队"
+      },
+      {
+        "en": "Join the band if you play flute.",
+        "cn": "会吹笛就加入乐队。",
+        "sense": "乐队"
+      }
+    ]
+  },
+  "flight": {
+    "examples": [
+      {
+        "en": "Our flight leaves at six tomorrow.",
+        "cn": "我们的航班明早六点起飞。",
+        "sense": "航班， 班机"
+      },
+      {
+        "en": "Birds begin flight at dawn.",
+        "cn": "鸟儿黎明开始飞翔。",
+        "sense": "航班， 班机"
+      },
+      {
+        "en": "Check the flight board for delays.",
+        "cn": "看航班屏有没有延误。",
+        "sense": "航班， 班机"
+      }
+    ]
+  },
+  "nature": {
+    "examples": [
+      {
+        "en": "We study plants in nature class.",
+        "cn": "自然课我们学植物。",
+        "sense": "自然界"
+      },
+      {
+        "en": "Respect nature on every hike.",
+        "cn": "每次徒步都要爱护自然。",
+        "sense": "自然界"
+      },
+      {
+        "en": "Nature trails wind through the park.",
+        "cn": "自然小径蜿蜒过公园。",
+        "sense": "自然界"
+      }
+    ]
+  },
+  "raise": {
+    "examples": [
+      {
+        "en": "Farmers raise chickens near town.",
+        "cn": "农民在城边养鸡。",
+        "sense": "提高"
+      },
+      {
+        "en": "Help raise money for the library.",
+        "cn": "帮忙为图书馆筹款。",
+        "sense": "提高"
+      },
+      {
+        "en": "Raise your hand to ask questions.",
+        "cn": "举手提问。",
+        "sense": "提高"
+      }
+    ]
+  },
+  "pop": {
+    "examples": [
+      {
+        "en": "Lids pop off when jars overheat.",
+        "cn": "罐子过热盖子会蹦开。",
+        "sense": "突然地从〔某物〕中出来，蹦出，离开，脱落"
+      },
+      {
+        "en": "Champagne corks pop with a bang.",
+        "cn": "香槟塞砰地弹出。",
+        "sense": "突然地从〔某物〕中出来，蹦出，离开，脱落"
+      },
+      {
+        "en": "Bubbles pop on the soda surface.",
+        "cn": "苏打水面上泡泡破开。",
+        "sense": "突然地从〔某物〕中出来，蹦出，离开，脱落"
+      }
+    ]
+  },
+  "neck": {
+    "examples": [
+      {
+        "en": "Wear a scarf around your neck.",
+        "cn": "脖子上围条围巾。",
+        "sense": "脖子"
+      },
+      {
+        "en": "The giraffe has a long neck.",
+        "cn": "长颈鹿脖子很长。",
+        "sense": "脖子"
+      },
+      {
+        "en": "Stretch your neck after reading.",
+        "cn": "看书后转转脖子。",
+        "sense": "脖子"
+      }
+    ]
+  },
+  "suspect": {
+    "examples": [
+      {
+        "en": "Police spoke with one suspect.",
+        "cn": "警察和一个嫌疑犯谈了。",
+        "sense": "嫌疑犯"
+      },
+      {
+        "en": "The suspect left a muddy footprint.",
+        "cn": "嫌疑犯留下泥脚印。",
+        "sense": "嫌疑犯"
+      },
+      {
+        "en": "No suspect matched the short description.",
+        "cn": "没有嫌疑犯符合简述。",
+        "sense": "嫌疑犯"
+      }
+    ]
+  },
+  "warm": {
+    "examples": [
+      {
+        "en": "The blanket feels warm tonight.",
+        "cn": "今晚毯子很暖和。",
+        "sense": "温暖的"
+      },
+      {
+        "en": "Warm soup helped my cold hands.",
+        "cn": "热汤暖了我冰手。",
+        "sense": "温暖的"
+      },
+      {
+        "en": "Spring air grew warm and soft.",
+        "cn": "春天气温变得温暖。",
+        "sense": "温暖的"
+      }
+    ]
+  },
+  "extra": {
+    "examples": [
+      {
+        "en": "Add extra time for slow readers.",
+        "cn": "给读得慢的同学加时。",
+        "sense": "特别地"
+      },
+      {
+        "en": "She packed an extra sandwich today.",
+        "cn": "她今天多带了三明治。",
+        "sense": "特别地"
+      },
+      {
+        "en": "Pay extra attention near the curb.",
+        "cn": "路边要特别留心。",
+        "sense": "特别地"
+      }
+    ]
+  },
+  "heavy": {
+    "examples": [
+      {
+        "en": "The heavy bag tired my shoulders.",
+        "cn": "沉包让肩膀酸。",
+        "sense": "沉重的"
+      },
+      {
+        "en": "Rain brought heavy clouds all day.",
+        "cn": "雨带来整天厚云。",
+        "sense": "沉重的"
+      },
+      {
+        "en": "Lift with legs, not heavy back.",
+        "cn": "用腿抬，别用腰硬扛。",
+        "sense": "沉重的"
+      }
+    ]
+  },
+  "mommy": {
+    "examples": [
+      {
+        "en": "Mommy read three stories tonight.",
+        "cn": "妈妈今晚读了三个故事。",
+        "sense": "妈咪"
+      },
+      {
+        "en": "Call for mommy if you feel scared.",
+        "cn": "害怕就叫妈咪。",
+        "sense": "妈咪"
+      },
+      {
+        "en": "Mommy packed fruit in my lunch.",
+        "cn": "妈咪在我午餐里装了水果。",
+        "sense": "妈咪"
+      }
+    ]
+  },
+  "wild": {
+    "examples": [
+      {
+        "en": "Wild rabbits hid in tall grass.",
+        "cn": "野兔躲在长草里。",
+        "sense": "野生的， 未驯化的"
+      },
+      {
+        "en": "Do not feed wild ducks bread.",
+        "cn": "别喂野鸭面包。",
+        "sense": "野生的， 未驯化的"
+      },
+      {
+        "en": "Wild flowers bloom by the trail.",
+        "cn": "野花开在小路边。",
+        "sense": "野生的， 未驯化的"
+      }
+    ]
+  },
+  "ridiculous": {
+    "examples": [
+      {
+        "en": "That ridiculous wig made us giggle.",
+        "cn": "那顶荒唐假发逗笑我们。",
+        "sense": "可笑的"
+      },
+      {
+        "en": "Wearing socks on hands looks ridiculous.",
+        "cn": "手上套袜子看起来很可笑。",
+        "sense": "可笑的"
+      },
+      {
+        "en": "A ridiculous rumor spread in class.",
+        "cn": "班里传了荒唐谣言。",
+        "sense": "可笑的"
+      }
+    ]
+  },
+  "simply": {
+    "examples": [
+      {
+        "en": "Simply add milk and stir slowly.",
+        "cn": "只需加奶慢慢搅。",
+        "sense": "简单地"
+      },
+      {
+        "en": "She simply nodded and walked away.",
+        "cn": "她只是点头走开了。",
+        "sense": "简单地"
+      },
+      {
+        "en": "Simply follow the painted arrows.",
+        "cn": "跟着箭头走就行。",
+        "sense": "简单地"
+      }
+    ]
+  },
+  "animal": {
+    "examples": [
+      {
+        "en": "Each animal needs food and water.",
+        "cn": "每种动物都要吃喝。",
+        "sense": "动物"
+      },
+      {
+        "en": "The zoo animal napped in shade.",
+        "cn": "动物园动物在阴凉处打盹。",
+        "sense": "动物"
+      },
+      {
+        "en": "Draw one animal from your hike.",
+        "cn": "画一只徒步时看到的动物。",
+        "sense": "动物"
+      }
+    ]
+  },
+  "shooting": {
+    "examples": [
+      {
+        "en": "Star shooting games need steady hands.",
+        "cn": "投篮游戏需要手稳。",
+        "sense": "射击"
+      },
+      {
+        "en": "The comet looked like a shooting streak.",
+        "cn": "彗星像一道划过天际的光。",
+        "sense": "射击"
+      },
+      {
+        "en": "Practice shooting baskets after warm-up.",
+        "cn": "热身后练投篮。",
+        "sense": "射击"
+      }
+    ]
+  },
+  "camp": {
+    "examples": [
+      {
+        "en": "We camp near the lake in summer.",
+        "cn": "夏天我们在湖边露营。",
+        "sense": "野营"
+      },
+      {
+        "en": "Camp rules say quiet after nine.",
+        "cn": "营地规定九点后安静。",
+        "sense": "野营"
+      },
+      {
+        "en": "Our camp cabin has bunk beds.",
+        "cn": "营房里有双层床。",
+        "sense": "野营"
+      }
+    ]
+  },
+  "medical": {
+    "examples": [
+      {
+        "en": "The medical kit holds clean bandages.",
+        "cn": "医疗包里有干净绷带。",
+        "sense": "医学的"
+      },
+      {
+        "en": "Nurses wear medical masks in clinic.",
+        "cn": "诊所里护士戴医用口罩。",
+        "sense": "医学的"
+      },
+      {
+        "en": "Call for medical help if dizzy.",
+        "cn": "头晕就寻求医疗帮助。",
+        "sense": "医学的"
+      }
+    ]
+  },
+  "shame": {
+    "examples": [
+      {
+        "en": "It is no shame to ask help.",
+        "cn": "求助并不可耻。",
+        "sense": "羞耻，羞愧"
+      },
+      {
+        "en": "She blushed with shame after teasing.",
+        "cn": "取笑别人后她羞愧脸红。",
+        "sense": "羞耻，羞愧"
+      },
+      {
+        "en": "Honesty beats hiding in shame.",
+        "cn": "诚实胜过羞愧躲藏。",
+        "sense": "羞耻，羞愧"
+      }
+    ]
+  },
+  "whom": {
+    "examples": [
+      {
+        "en": "Whom did you invite to lunch?",
+        "cn": "你午饭邀请了谁？",
+        "sense": "谁"
+      },
+      {
+        "en": "To whom should I give this?",
+        "cn": "这个我该给谁？",
+        "sense": "谁"
+      },
+      {
+        "en": "Whom we trust tells the truth.",
+        "cn": "我们信任的人说真话。",
+        "sense": "谁"
+      }
+    ]
+  },
+  "famous": {
+    "examples": [
+      {
+        "en": "The famous tower draws many tourists.",
+        "cn": "著名塔吸引很多游客。",
+        "sense": "著名的"
+      },
+      {
+        "en": "She met a famous author at fair.",
+        "cn": "她在集市见到著名作家。",
+        "sense": "著名的"
+      },
+      {
+        "en": "This famous song everyone can hum.",
+        "cn": "这首名曲大家都会哼。",
+        "sense": "著名的"
+      }
+    ]
+  },
+  "asleep": {
+    "examples": [
+      {
+        "en": "The baby fell asleep during story.",
+        "cn": "宝宝听故事时睡着了。",
+        "sense": "睡着的"
+      },
+      {
+        "en": "Both cats are asleep on sofa.",
+        "cn": "两只猫在沙发上睡着。",
+        "sense": "睡着的"
+      },
+      {
+        "en": "Stay quiet while others are asleep.",
+        "cn": "别人睡觉时保持安静。",
+        "sense": "睡着的"
+      }
+    ]
+  },
+  "beauty": {
+    "examples": [
+      {
+        "en": "Morning dew showed quiet beauty.",
+        "cn": "晨露展现宁静之美。",
+        "sense": "美， 美丽"
+      },
+      {
+        "en": "The beauty of math is patterns.",
+        "cn": "数学之美在于规律。",
+        "sense": "美， 美丽"
+      },
+      {
+        "en": "Kindness adds beauty to small acts.",
+        "cn": "善意让小事更美。",
+        "sense": "美， 美丽"
+      }
+    ]
+  },
+  "driver": {
+    "examples": [
+      {
+        "en": "The bus driver waved us aboard.",
+        "cn": "公交司机招手让我们上车。",
+        "sense": "司机"
+      },
+      {
+        "en": "A careful driver stops at crosswalks.",
+        "cn": "谨慎司机会在斑马线停。",
+        "sense": "司机"
+      },
+      {
+        "en": "The taxi driver knew a shortcut.",
+        "cn": "出租车司机知道捷径。",
+        "sense": "司机"
+      }
+    ]
+  },
+  "awful": {
+    "examples": [
+      {
+        "en": "The awful smell came from drains.",
+        "cn": "难闻气味从下水道来。",
+        "sense": "极坏的"
+      },
+      {
+        "en": "We had awful luck with rain.",
+        "cn": "我们雨天真倒霉。",
+        "sense": "极坏的"
+      },
+      {
+        "en": "That awful noise stopped at last.",
+        "cn": "那讨厌噪音终于停了。",
+        "sense": "极坏的"
+      }
+    ]
+  },
+  "large": {
+    "examples": [
+      {
+        "en": "A large whale surfaced near boat.",
+        "cn": "大鲸在船边浮出水面。",
+        "sense": "大的"
+      },
+      {
+        "en": "We need one large box for toys.",
+        "cn": "我们需要一个大箱装玩具。",
+        "sense": "大的"
+      },
+      {
+        "en": "Large steps lead to the library.",
+        "cn": "大台阶通向图书馆。",
+        "sense": "大的"
+      }
+    ]
+  },
+  "local": {
+    "examples": [
+      {
+        "en": "The local bakery opens at six.",
+        "cn": "本地面包店六点开门。",
+        "sense": "地方性的，本地的"
+      },
+      {
+        "en": "Local birds sing before sunrise.",
+        "cn": "本地鸟儿日出前歌唱。",
+        "sense": "地方性的，本地的"
+      },
+      {
+        "en": "Ask local guides about safe trails.",
+        "cn": "问当地向导哪条路安全。",
+        "sense": "地方性的，本地的"
+      }
+    ]
+  },
+  "deserve": {
+    "examples": [
+      {
+        "en": "You deserve rest after hard work.",
+        "cn": "辛苦后你值得休息。",
+        "sense": "应受，应得"
+      },
+      {
+        "en": "Good teams deserve loud cheers.",
+        "cn": "好队伍值得热烈欢呼。",
+        "sense": "应受，应得"
+      },
+      {
+        "en": "Everyone deserves a fair turn.",
+        "cn": "每个人都该有公平机会。",
+        "sense": "应受，应得"
+      }
+    ]
+  },
+  "stone": {
+    "examples": [
+      {
+        "en": "Smooth stone skipped across water.",
+        "cn": "光滑石子在水面打漂。",
+        "sense": "石头"
+      },
+      {
+        "en": "They built a stone wall together.",
+        "cn": "他们一起砌石墙。",
+        "sense": "石头"
+      },
+      {
+        "en": "A gray stone marked the trail.",
+        "cn": "灰色石头标出小路。",
+        "sense": "石头"
+      }
+    ]
+  }
+}

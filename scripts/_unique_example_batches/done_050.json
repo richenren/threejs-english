@@ -1,0 +1,762 @@
+{
+  "smooth": {
+    "examples": [
+      {
+        "en": "Smooth ice made skating easy today.",
+        "cn": "平滑的冰面让今天滑冰很轻松。",
+        "sense": "顺利的"
+      },
+      {
+        "en": "Sand the wood until it feels smooth.",
+        "cn": "把木头磨到摸起来光滑。",
+        "sense": "顺利的"
+      },
+      {
+        "en": "The ride was smooth on the new road.",
+        "cn": "新路上行驶很平稳。",
+        "sense": "顺利的"
+      }
+    ]
+  },
+  "resist": {
+    "examples": [
+      {
+        "en": "Resist the urge to touch hot pans.",
+        "cn": "忍住别去碰烫锅。",
+        "sense": "抵抗，抗拒"
+      },
+      {
+        "en": "The door can resist strong wind gusts.",
+        "cn": "门能抵挡强阵风。",
+        "sense": "抵抗，抗拒"
+      },
+      {
+        "en": "Try to resist eating all the cookies.",
+        "cn": "尽量别一口气吃完饼干。",
+        "sense": "抵抗，抗拒"
+      }
+    ]
+  },
+  "fantasy": {
+    "examples": [
+      {
+        "en": "The fantasy book had talking trees.",
+        "cn": "幻想书里有会说话的树。",
+        "sense": "幻想"
+      },
+      {
+        "en": "We drew a fantasy castle with dragons.",
+        "cn": "我们画了有龙的 fantasy 城堡。",
+        "sense": "幻想"
+      },
+      {
+        "en": "Her fantasy story won the class prize.",
+        "cn": "她的幻想故事得了班奖。",
+        "sense": "幻想"
+      }
+    ]
+  },
+  "passport": {
+    "examples": [
+      {
+        "en": "Dad showed his passport at the airport.",
+        "cn": "爸爸在机场出示护照。",
+        "sense": "护照，通行证"
+      },
+      {
+        "en": "Keep your passport in a safe pocket.",
+        "cn": "把护照放在安全口袋。",
+        "sense": "护照，通行证"
+      },
+      {
+        "en": "Each passport photo must look like you.",
+        "cn": "护照照片必须像你本人。",
+        "sense": "护照，通行证"
+      }
+    ]
+  },
+  "hammer": {
+    "examples": [
+      {
+        "en": "Use a hammer to tap the loose nail.",
+        "cn": "用锤子敲松动的钉子。",
+        "sense": "锤击"
+      },
+      {
+        "en": "The hammer slipped and hit the bench.",
+        "cn": "锤子滑了一下砸到长凳。",
+        "sense": "锤击"
+      },
+      {
+        "en": "Hold the hammer near the handle end.",
+        "cn": "握锤靠近柄的末端。",
+        "sense": "锤击"
+      }
+    ]
+  },
+  "noon": {
+    "examples": [
+      {
+        "en": "We eat lunch at noon sharp.",
+        "cn": "我们正午准时吃午饭。",
+        "sense": "中午"
+      },
+      {
+        "en": "Noon bells rang across the school yard.",
+        "cn": "正午钟声传遍校园。",
+        "sense": "中午"
+      },
+      {
+        "en": "Shadows shrink near noon in summer.",
+        "cn": "夏天近正午影子变短。",
+        "sense": "中午"
+      }
+    ]
+  },
+  "helicopter": {
+    "examples": [
+      {
+        "en": "A helicopter buzzed above the harbor.",
+        "cn": "直升机在港口上空嗡嗡飞。",
+        "sense": "直升机"
+      },
+      {
+        "en": "The helicopter landed on the hospital roof.",
+        "cn": "直升机降在医院屋顶。",
+        "sense": "直升机"
+      },
+      {
+        "en": "Rescue helicopter carried food to the island.",
+        "cn": "救援直升机把食物送到岛上。",
+        "sense": "直升机"
+      }
+    ]
+  },
+  "spin": {
+    "examples": [
+      {
+        "en": "Spin the wheel to pick a game.",
+        "cn": "转轮盘选游戏。",
+        "sense": "旋转"
+      },
+      {
+        "en": "Leaves spin down in the autumn wind.",
+        "cn": "秋叶在风里旋转落下。",
+        "sense": "旋转"
+      },
+      {
+        "en": "Do one gentle spin during dance class.",
+        "cn": "舞蹈课里轻轻转一圈。",
+        "sense": "旋转"
+      }
+    ]
+  },
+  "apply": {
+    "examples": [
+      {
+        "en": "Apply glue thinly on the paper edge.",
+        "cn": "在纸边薄薄涂胶水。",
+        "sense": "申请"
+      },
+      {
+        "en": "Apply sunscreen before the beach trip.",
+        "cn": "去海滩前涂防晒霜。",
+        "sense": "申请"
+      },
+      {
+        "en": "Apply what you learned in math class.",
+        "cn": "把数学课学的用起来。",
+        "sense": "申请"
+      }
+    ]
+  },
+  "discover": {
+    "examples": [
+      {
+        "en": "We discover shells when the tide falls.",
+        "cn": "退潮时我们发现贝壳。",
+        "sense": "发现"
+      },
+      {
+        "en": "Scientists discover new stars with telescopes.",
+        "cn": "科学家用望远镜发现新恒星。",
+        "sense": "发现"
+      },
+      {
+        "en": "I discover funny bugs under the log.",
+        "cn": "我在圆木下发现有趣的虫。",
+        "sense": "发现"
+      }
+    ]
+  },
+  "previous": {
+    "examples": [
+      {
+        "en": "The previous page showed a map key.",
+        "cn": "上一页有地图图例。",
+        "sense": "在前的， 早先的"
+      },
+      {
+        "en": "Review the previous lesson before the quiz.",
+        "cn": "小测前复习上一课。",
+        "sense": "在前的， 早先的"
+      },
+      {
+        "en": "Our previous team captain moved away.",
+        "cn": "前任队长搬走了。",
+        "sense": "在前的， 早先的"
+      }
+    ]
+  },
+  "photograph": {
+    "examples": [
+      {
+        "en": "Take a photograph of the snowman.",
+        "cn": "给雪人拍张照片。",
+        "sense": "拍照"
+      },
+      {
+        "en": "The old photograph faded to brown.",
+        "cn": "老照片褪成棕色。",
+        "sense": "拍照"
+      },
+      {
+        "en": "Photograph the butterfly before it flies.",
+        "cn": "蝴蝶飞前给它拍照。",
+        "sense": "拍照"
+      }
+    ]
+  },
+  "fifty": {
+    "examples": [
+      {
+        "en": "Fifty stars decorate our class ceiling.",
+        "cn": "五十颗星装饰我们班天花板。",
+        "sense": "五十"
+      },
+      {
+        "en": "Grandpa turned fifty last weekend.",
+        "cn": "爷爷上周末满五十岁。",
+        "sense": "五十"
+      },
+      {
+        "en": "Count fifty jumps during warm-up.",
+        "cn": "热身时数五十下跳。",
+        "sense": "五十"
+      }
+    ]
+  },
+  "beneath": {
+    "examples": [
+      {
+        "en": "Treasure hid beneath the loose floorboard.",
+        "cn": "宝藏藏在松动的地板下。",
+        "sense": "在…之下"
+      },
+      {
+        "en": "Fish swim beneath the rippling lake surface.",
+        "cn": "鱼在波纹湖面下游。",
+        "sense": "在…之下"
+      },
+      {
+        "en": "Beneath the hat, her hair was wet.",
+        "cn": "帽子下面头发是湿的。",
+        "sense": "在…之下"
+      }
+    ]
+  },
+  "represent": {
+    "examples": [
+      {
+        "en": "You represent our class at the fair.",
+        "cn": "你代表班级去义卖。",
+        "sense": "作为…的代表"
+      },
+      {
+        "en": "Red dots represent cities on the map.",
+        "cn": "红点代表地图上的城市。",
+        "sense": "作为…的代表"
+      },
+      {
+        "en": "These blocks represent tens and ones.",
+        "cn": "这些积木代表十位和个位。",
+        "sense": "作为…的代表"
+      }
+    ]
+  },
+  "deaf": {
+    "examples": [
+      {
+        "en": "The deaf student reads lips with care.",
+        "cn": "聋生仔细读唇语。",
+        "sense": "聋的"
+      },
+      {
+        "en": "Sign language helps deaf friends talk.",
+        "cn": "手语帮助聋友交流。",
+        "sense": "聋的"
+      },
+      {
+        "en": "Deaf dogs still feel floor vibrations.",
+        "cn": "聋狗仍能感到地面震动。",
+        "sense": "聋的"
+      }
+    ]
+  },
+  "citizen": {
+    "examples": [
+      {
+        "en": "Every citizen should follow traffic rules.",
+        "cn": "每位公民应遵守交通规则。",
+        "sense": "公民"
+      },
+      {
+        "en": "Good citizens pick up litter in parks.",
+        "cn": "好公民在公园捡垃圾。",
+        "sense": "公民"
+      },
+      {
+        "en": "The town citizen voted for a new library.",
+        "cn": "镇民投票建新图书馆。",
+        "sense": "公民"
+      }
+    ]
+  },
+  "twelve": {
+    "examples": [
+      {
+        "en": "Twelve eggs fit in that carton.",
+        "cn": "那盒能装十二枚蛋。",
+        "sense": "十二"
+      },
+      {
+        "en": "We board the bus at twelve ten.",
+        "cn": "我们十二点十分上公交。",
+        "sense": "十二"
+      },
+      {
+        "en": "Twelve months make one full year.",
+        "cn": "十二个月组成一整年。",
+        "sense": "十二"
+      }
+    ]
+  },
+  "extreme": {
+    "examples": [
+      {
+        "en": "Extreme heat kept us inside at noon.",
+        "cn": "极端高温让我们中午待在室内。",
+        "sense": "极端的"
+      },
+      {
+        "en": "Avoid extreme tricks on the thin ice.",
+        "cn": "别在薄冰上玩极端把戏。",
+        "sense": "极端的"
+      },
+      {
+        "en": "The hike was not extreme, just long.",
+        "cn": "徒步不算极端，只是很长。",
+        "sense": "极端的"
+      }
+    ]
+  },
+  "oxygen": {
+    "examples": [
+      {
+        "en": "Plants release oxygen we need to breathe.",
+        "cn": "植物释放我们呼吸需要的氧。",
+        "sense": "氧气， 氧"
+      },
+      {
+        "en": "Oxygen tanks help climbers on high peaks.",
+        "cn": "氧气瓶帮助登山者上高峰。",
+        "sense": "氧气， 氧"
+      },
+      {
+        "en": "Fish get oxygen from moving water.",
+        "cn": "鱼从流动的水中获得氧。",
+        "sense": "氧气， 氧"
+      }
+    ]
+  },
+  "theatre": {
+    "examples": [
+      {
+        "en": "We whispered in the dark theatre.",
+        "cn": "我们在暗剧场里低声说话。",
+        "sense": "戏院， 剧场"
+      },
+      {
+        "en": "The theatre seats folded up with a clack.",
+        "cn": "剧场座位咔哒一声翻起。",
+        "sense": "戏院， 剧场"
+      },
+      {
+        "en": "Our class trip visited the old theatre.",
+        "cn": "我们班参观了老剧场。",
+        "sense": "戏院， 剧场"
+      }
+    ]
+  },
+  "scientific": {
+    "examples": [
+      {
+        "en": "We used a scientific method for seeds.",
+        "cn": "我们用科学方法做种子实验。",
+        "sense": "科学的， 科学上的"
+      },
+      {
+        "en": "The scientific name labels each butterfly.",
+        "cn": "学名标在每只蝴蝶上。",
+        "sense": "科学的， 科学上的"
+      },
+      {
+        "en": "Scientific tools include rulers and scales.",
+        "cn": "科学工具包括尺和秤。",
+        "sense": "科学的， 科学上的"
+      }
+    ]
+  },
+  "chaos": {
+    "examples": [
+      {
+        "en": "Toy chaos filled the room after play.",
+        "cn": "玩完后满屋玩具一片混乱。",
+        "sense": "混沌，混乱"
+      },
+      {
+        "en": "Sudden chaos followed the power outage.",
+        "cn": "停电后突然一片混乱。",
+        "sense": "混沌，混乱"
+      },
+      {
+        "en": "Calm voices ended the hallway chaos.",
+        "cn": "平静说话声结束了走廊混乱。",
+        "sense": "混沌，混乱"
+      }
+    ]
+  },
+  "rocket": {
+    "examples": [
+      {
+        "en": "The rocket model shot up on string.",
+        "cn": "火箭模型沿绳窜上去。",
+        "sense": "迅速上升"
+      },
+      {
+        "en": "A real rocket launched at dawn.",
+        "cn": "真火箭在黎明发射。",
+        "sense": "迅速上升"
+      },
+      {
+        "en": "Prices rocket when toys sell out fast.",
+        "cn": "玩具快卖光时价格 rocket。",
+        "sense": "迅速上升"
+      }
+    ]
+  },
+  "math": {
+    "examples": [
+      {
+        "en": "Math puzzles wake up my brain.",
+        "cn": "数学谜题唤醒我的脑子。",
+        "sense": "数学"
+      },
+      {
+        "en": "We play math games on rainy days.",
+        "cn": "雨天我们玩数学游戏。",
+        "sense": "数学"
+      },
+      {
+        "en": "Math helps you share snacks fairly.",
+        "cn": "数学帮你公平分零食。",
+        "sense": "数学"
+      }
+    ]
+  },
+  "stubborn": {
+    "examples": [
+      {
+        "en": "The stubborn mule would not move.",
+        "cn": "倔强的骡子不肯走。",
+        "sense": "顽固的"
+      },
+      {
+        "en": "Stubborn stains need extra soap scrub.",
+        "cn": "顽固污渍要多用肥皂搓。",
+        "sense": "顽固的"
+      },
+      {
+        "en": "Do not be stubborn; try her idea.",
+        "cn": "别固执，试试她的主意。",
+        "sense": "顽固的"
+      }
+    ]
+  },
+  "august": {
+    "examples": [
+      {
+        "en": "August nights feel short but warm.",
+        "cn": "八月夜晚短而暖和。",
+        "sense": "八月"
+      },
+      {
+        "en": "We camp every August by the lake.",
+        "cn": "我们每年八月在湖边露营。",
+        "sense": "八月"
+      },
+      {
+        "en": "August harvest brings sweet corn trucks.",
+        "cn": "八月收获运来甜玉米。",
+        "sense": "八月"
+      }
+    ]
+  },
+  "chips": {
+    "examples": [
+      {
+        "en": "Crunchy chips spilled from the torn bag.",
+        "cn": "脆薯条从破袋里洒出来。",
+        "sense": "炸土豆条"
+      },
+      {
+        "en": "Oven chips tasted better than fried ones.",
+        "cn": "烤薯条比炸的好吃。",
+        "sense": "炸土豆条"
+      },
+      {
+        "en": "Share chips equally among four friends.",
+        "cn": "四个朋友平分薯条。",
+        "sense": "炸土豆条"
+      }
+    ]
+  },
+  "grey": {
+    "examples": [
+      {
+        "en": "Grey clouds promised rain after lunch.",
+        "cn": "灰云预示午饭后要下雨。",
+        "sense": "灰色的"
+      },
+      {
+        "en": "Her kitten has soft grey fur.",
+        "cn": "她的小猫有柔软的灰毛。",
+        "sense": "灰色的"
+      },
+      {
+        "en": "Paint the wall a calm grey tone.",
+        "cn": "把墙漆成 calm 的灰色调。",
+        "sense": "灰色的"
+      }
+    ]
+  },
+  "angle": {
+    "examples": [
+      {
+        "en": "Hold the camera at a low angle.",
+        "cn": "把相机放低角度拍。",
+        "sense": "钓鱼"
+      },
+      {
+        "en": "The ramp has a steep angle upward.",
+        "cn": "坡道向上角度很陡。",
+        "sense": "钓鱼"
+      },
+      {
+        "en": "Fish from a quiet angle on the pier.",
+        "cn": "在码头安静一角钓鱼。",
+        "sense": "钓鱼"
+      }
+    ]
+  },
+  "invitation": {
+    "examples": [
+      {
+        "en": "An invitation arrived with gold stars.",
+        "cn": "邀请函上带着金色星星。",
+        "sense": "邀请"
+      },
+      {
+        "en": "Reply yes on the birthday invitation.",
+        "cn": "在生日请柬上回复参加。",
+        "sense": "邀请"
+      },
+      {
+        "en": "The invitation listed games and cake.",
+        "cn": "请柬上列了游戏和蛋糕。",
+        "sense": "邀请"
+      }
+    ]
+  },
+  "respond": {
+    "examples": [
+      {
+        "en": "Respond when the teacher calls your name.",
+        "cn": "老师点名时要回应。",
+        "sense": "回答"
+      },
+      {
+        "en": "Plants respond to sunlight by growing.",
+        "cn": "植物遇阳光会长高回应。",
+        "sense": "回答"
+      },
+      {
+        "en": "Email helps parents respond quickly.",
+        "cn": "邮件帮助家长快速回复。",
+        "sense": "回答"
+      }
+    ]
+  },
+  "thirty": {
+    "examples": [
+      {
+        "en": "Thirty students lined up for photos.",
+        "cn": "三十名学生排队拍照。",
+        "sense": "三十"
+      },
+      {
+        "en": "Wait thirty seconds before you stir.",
+        "cn": "搅拌前等三十秒。",
+        "sense": "三十"
+      },
+      {
+        "en": "The tree looked thirty feet tall.",
+        "cn": "那棵树看起来三十英尺高。",
+        "sense": "三十"
+      }
+    ]
+  },
+  "procedure": {
+    "examples": [
+      {
+        "en": "Follow the fire drill procedure exactly.",
+        "cn": "严格按消防演习程序做。",
+        "sense": "程序，手续"
+      },
+      {
+        "en": "The lab procedure needs goggles and gloves.",
+        "cn": "实验程序要戴护目镜和手套。",
+        "sense": "程序，手续"
+      },
+      {
+        "en": "Write each step of the procedure clearly.",
+        "cn": "把程序每一步写清楚。",
+        "sense": "程序，手续"
+      }
+    ]
+  },
+  "absolute": {
+    "examples": [
+      {
+        "en": "There is no absolute rule about hats.",
+        "cn": "帽子没有绝对规定。",
+        "sense": "绝对的"
+      },
+      {
+        "en": "Absolute silence filled the exam room.",
+        "cn": "考场里一片绝对安静。",
+        "sense": "绝对的"
+      },
+      {
+        "en": "Trust is not absolute; it takes time.",
+        "cn": "信任不是绝对的，需要时间。",
+        "sense": "绝对的"
+      }
+    ]
+  },
+  "stable": {
+    "examples": [
+      {
+        "en": "Horses rest inside the red stable.",
+        "cn": "马在红色马厩里休息。",
+        "sense": "马厩"
+      },
+      {
+        "en": "The stable smelled like hay and oats.",
+        "cn": "马厩里有干草和燕麦味。",
+        "sense": "马厩"
+      },
+      {
+        "en": "We brushed the pony near the stable.",
+        "cn": "我们在马厩边给矮马刷毛。",
+        "sense": "马厩"
+      }
+    ]
+  },
+  "session": {
+    "examples": [
+      {
+        "en": "Art session starts right after recess.",
+        "cn": "课间休息后就开始美术课。",
+        "sense": "会议"
+      },
+      {
+        "en": "Our reading session lasted twenty minutes.",
+        "cn": "阅读课持续了二十分钟。",
+        "sense": "会议"
+      },
+      {
+        "en": "Coach ended the training session early.",
+        "cn": "教练提前结束了训练课。",
+        "sense": "会议"
+      }
+    ]
+  },
+  "bush": {
+    "examples": [
+      {
+        "en": "A bird nested in the rose bush.",
+        "cn": "鸟在玫瑰灌木里筑巢。",
+        "sense": "灌木， 灌木丛"
+      },
+      {
+        "en": "We trimmed the bush before spring blooms.",
+        "cn": "春花开放前我们修剪灌木。",
+        "sense": "灌木， 灌木丛"
+      },
+      {
+        "en": "Hide-and-seek works well behind a bush.",
+        "cn": "灌木后面很适合捉迷藏。",
+        "sense": "灌木， 灌木丛"
+      }
+    ]
+  },
+  "unable": {
+    "examples": [
+      {
+        "en": "I was unable to open the tight jar.",
+        "cn": "我打不开那个紧瓶盖。",
+        "sense": "不能的， 不会的"
+      },
+      {
+        "en": "She felt unable to speak after the surprise.",
+        "cn": "惊喜过后她说不出话。",
+        "sense": "不能的， 不会的"
+      },
+      {
+        "en": "Unable to wait, he ran to the gate.",
+        "cn": "等不及了，他跑到大门口。",
+        "sense": "不能的， 不会的"
+      }
+    ]
+  },
+  "mars": {
+    "examples": [
+      {
+        "en": "Mars looks red in the night sky.",
+        "cn": "火星在夜空里呈红色。",
+        "sense": "火星"
+      },
+      {
+        "en": "Rovers explore rocks and dust on Mars.",
+        "cn": "探测器探索火星上的岩石和尘土。",
+        "sense": "火星"
+      },
+      {
+        "en": "We built a Mars model for science week.",
+        "cn": "科学周我们做了火星模型。",
+        "sense": "火星"
+      }
+    ]
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "apple": {
+    "examples": [
+      {"en": "Dad sliced an apple for lunch.", "cn": "爸爸把苹果切成片当午餐。", "sense": "苹果"},
+      {"en": "An apple rolled off my desk.", "cn": "一个苹果从我的书桌滚下去了。", "sense": "苹果"},
+      {"en": "We picked apples at the farm.", "cn": "我们在农场摘苹果。", "sense": "苹果"}
+    ]
+  },
+  "banana": {
+    "examples": [
+      {"en": "Peel your banana before eating.", "cn": "吃之前先把香蕉剥皮。", "sense": "香蕉"},
+      {"en": "My snack has one small banana.", "cn": "我的零食里有一根小香蕉。", "sense": "香蕉"},
+      {"en": "Banana slices float in cereal.", "cn": "香蕉片漂在麦片里。", "sense": "香蕉"}
+    ]
+  },
+  "orange": {
+    "examples": [
+      {"en": "The sunset turned sky orange.", "cn": "日落把天空染成了橙色。", "sense": "橙色"},
+      {"en": "Your scarf is orange today.", "cn": "你今天围的围巾是橙色的。", "sense": "橙色"},
+      {"en": "Crayons include a bright orange.", "cn": "蜡笔里有一支亮橙色。", "sense": "橙色"}
+    ]
+  },
+  "pear": {
+    "examples": [
+      {"en": "Juice dripped from the juicy pear.", "cn": "汁从多汁的梨子上滴下来。", "sense": "梨子"},
+      {"en": "Grandpa grows pears in his yard.", "cn": "爷爷在院子里种梨。", "sense": "梨子"},
+      {"en": "A pear sat in my lunchbox.", "cn": "我的午餐盒里有一个梨。", "sense": "梨子"}
+    ]
+  },
+  "peach": {
+    "examples": [
+      {"en": "Peach fuzz feels soft on fingers.", "cn": "桃子上的绒毛摸起来软软的。", "sense": "桃子"},
+      {"en": "She bit into a ripe peach.", "cn": "她咬了一口熟桃子。", "sense": "桃子"},
+      {"en": "Summer means fresh peach season.", "cn": "夏天意味着新鲜桃子的季节。", "sense": "桃子"}
+    ]
+  },
+  "grape": {
+    "examples": [
+      {"en": "Grapes hang like tiny purple balls.", "cn": "葡萄像小紫球一样挂着。", "sense": "葡萄"},
+      {"en": "Freeze grapes for a cool snack.", "cn": "把葡萄冻起来当凉凉的零食。", "sense": "葡萄"},
+      {"en": "We counted ten grapes together.", "cn": "我们一起数了十颗葡萄。", "sense": "葡萄"}
+    ]
+  },
+  "strawberry": {
+    "examples": [
+      {"en": "Strawberry jam smells so good.", "cn": "草莓酱闻起来真香。", "sense": "草莓"},
+      {"en": "Red dots cover each strawberry.", "cn": "每个草莓上都有小红点。", "sense": "草莓"},
+      {"en": "Pick a strawberry in early spring.", "cn": "早春可以摘一颗草莓。", "sense": "草莓"}
+    ]
+  },
+  "watermelon": {
+    "examples": [
+      {"en": "Cold watermelon cools us on hot days.", "cn": "冰西瓜在热天让我们凉快。", "sense": "西瓜"},
+      {"en": "Watermelon seeds flew at the picnic.", "cn": "野餐时西瓜籽飞得到处都是。", "sense": "西瓜"},
+      {"en": "Dad carved a smile on watermelon.", "cn": "爸爸在西瓜上刻了个笑脸。", "sense": "西瓜"}
+    ]
+  },
+  "lemon": {
+    "examples": [
+      {"en": "Lemon juice makes me puckered up.", "cn": "柠檬汁让我皱起了脸。", "sense": "柠檬"},
+      {"en": "Add lemon to warm water, please.", "cn": "请在温水里加点柠檬。", "sense": "柠檬"},
+      {"en": "A lemon smells fresh and sharp.", "cn": "柠檬闻起来又清新又冲。", "sense": "柠檬"}
+    ]
+  },
+  "mango": {
+    "examples": [
+      {"en": "Mango juice sticky on my chin.", "cn": "芒果汁沾在我下巴上黏黏的。", "sense": "芒果"},
+      {"en": "Sweet mango chunks fill my bowl.", "cn": "我的碗里装满了甜芒果块。", "sense": "芒果"},
+      {"en": "Tropical mangoes taste like sunshine.", "cn": "热带芒果尝起来像阳光。", "sense": "芒果"}
+    ]
+  },
+  "pineapple": {
+    "examples": [
+      {"en": "Spiky pineapple skin hurts fingers.", "cn": "菠萝尖刺的皮扎手指。", "sense": "凤梨"},
+      {"en": "Hawaii grows lots of pineapple.", "cn": "夏威夷种很多菠萝。", "sense": "凤梨"},
+      {"en": "Pineapple rings top my pizza slice.", "cn": "菠萝圈铺在我的披萨片上。", "sense": "凤梨"}
+    ]
+  },
+  "cherry": {
+    "examples": [
+      {"en": "Cherry blossoms fall like pink snow.", "cn": "樱花像粉色雪一样飘落。", "sense": "樱桃"},
+      {"en": "Two cherry treats shared with sister.", "cn": "两份樱桃点心和姐姐分享。", "sense": "樱桃"},
+      {"en": "A cherry topped my birthday cake.", "cn": "我的生日蛋糕上有一颗樱桃。", "sense": "樱桃"}
+    ]
+  },
+  "blueberry": {
+    "examples": [
+      {"en": "Blueberry muffins warm from oven.", "cn": "蓝莓玛芬刚从烤箱拿出来还热着。", "sense": "蓝莓"},
+      {"en": "Stained fingers mean blueberry pie.", "cn": "手指染色说明吃了蓝莓派。", "sense": "蓝莓"},
+      {"en": "Stir blueberry bits into your yogurt.", "cn": "把蓝莓粒搅进你的酸奶里。", "sense": "蓝莓"}
+    ]
+  },
+  "kiwi": {
+    "examples": [
+      {"en": "Green kiwi flesh tastes tangy.", "cn": "绿色的猕猴桃果肉尝起来有点酸。", "sense": "鹬鸵"},
+      {"en": "Cut kiwi in half with spoon.", "cn": "把猕猴桃切成两半用勺子挖着吃。", "sense": "鹬鸵"},
+      {"en": "Fuzzy kiwi skin feels rough.", "cn": "猕猴桃毛茸茸的皮摸起来粗糙。", "sense": "鹬鸵"}
+    ]
+  },
+  "coconut": {
+    "examples": [
+      {"en": "Coconut water splashed on sand.", "cn": "椰子水溅在沙子上。", "sense": "椰子"},
+      {"en": "Crack a coconut at the beach.", "cn": "在海滩上敲开一个椰子。", "sense": "椰子"},
+      {"en": "Shredded coconut tops the cookie.", "cn": "碎椰子撒在饼干上面。", "sense": "椰子"}
+    ]
+  },
+  "carrot": {
+    "examples": [
+      {"en": "Orange carrot sticks crunch loudly.", "cn": "橙色胡萝卜条咬起来很脆。", "sense": "胡萝卜"},
+      {"en": "Grated carrot hides in my muffin.", "cn": "我的玛芬里藏着胡萝卜丝。", "sense": "胡萝卜"},
+      {"en": "Rabbits munch carrots in cartoons.", "cn": "卡通里兔子啃胡萝卜。", "sense": "胡萝卜"}
+    ]
+  },
+  "potato": {
+    "examples": [
+      {"en": "Mash potato feels warm and soft.", "cn": "土豆泥温暖又绵软。", "sense": "马铃薯"},
+      {"en": "Dig potatoes up from dark soil.", "cn": "从黑土里挖出土豆。", "sense": "马铃薯"},
+      {"en": "Baked potato steam fogs my glasses.", "cn": "烤土豆的热气糊了我的眼镜。", "sense": "马铃薯"}
+    ]
+  },
+  "tomato": {
+    "examples": [
+      {"en": "Red tomato slices fill my sandwich.", "cn": "三明治里夹满红色番茄片。", "sense": "番茄"},
+      {"en": "Garden tomato ripens on the vine.", "cn": "园里的番茄在藤上变熟。", "sense": "番茄"},
+      {"en": "Tomato sauce paints pasta red.", "cn": "番茄酱把意面染红。", "sense": "番茄"}
+    ]
+  },
+  "onion": {
+    "examples": [
+      {"en": "Onion smell made me tear up.", "cn": "洋葱味让我流了眼泪。", "sense": "洋葱"},
+      {"en": "Chop onion carefully with Mum.", "cn": "和妈妈小心地切洋葱。", "sense": "洋葱"},
+      {"en": "Onion rings sizzle in the pan.", "cn": "洋葱圈在锅里滋滋响。", "sense": "洋葱"}
+    ]
+  },
+  "corn": {
+    "examples": [
+      {"en": "Corn on cob butter drips down.", "cn": "玉米棒上的黄油往下滴。", "sense": "玉蜀黍"},
+      {"en": "Popcorn pops when corn heats up.", "cn": "玉米加热就爆成爆米花。", "sense": "玉蜀黍"},
+      {"en": "Tall corn rustles in the wind.", "cn": "高玉米在风中沙沙响。", "sense": "玉蜀黍"}
+    ]
+  },
+  "cucumber": {
+    "examples": [
+      {"en": "Cool cucumber slices on my eyes.", "cn": "凉黄瓜片敷在我眼睛上。", "sense": "黄瓜"},
+      {"en": "Cucumber crunch refreshes summer lunch.", "cn": "黄瓜的咔嚓声让夏日午餐很清爽。", "sense": "黄瓜"},
+      {"en": "Pickles come from cucumber, right?", "cn": "腌黄瓜是用黄瓜做的，对吧？", "sense": "黄瓜"}
+    ]
+  },
+  "pumpkin": {
+    "examples": [
+      {"en": "We carve pumpkin faces at Halloween.", "cn": "万圣节我们刻南瓜脸。", "sense": "南瓜"},
+      {"en": "Pumpkin pie smells like autumn.", "cn": "南瓜派闻起来像秋天。", "sense": "南瓜"},
+      {"en": "Round pumpkin rolls across the porch.", "cn": "圆滚滚的南瓜滚过门廊。", "sense": "南瓜"}
+    ]
+  },
+  "cabbage": {
+    "examples": [
+      {"en": "Cabbage leaves wrap around each other.", "cn": "卷心菜叶一层层包着。", "sense": "卷心菜"},
+      {"en": "Shredded cabbage fills my salad bowl.", "cn": "切碎的卷心菜装满我的沙拉碗。", "sense": "卷心菜"},
+      {"en": "Big cabbage grows round and heavy.", "cn": "大卷心菜长得又圆又重。", "sense": "卷心菜"}
+    ]
+  },
+  "broccoli": {
+    "examples": [
+      {"en": "Tiny broccoli trees look funny.", "cn": "小小的西兰花像小树很好笑。", "sense": "花椰菜"},
+      {"en": "Steam broccoli until tender green.", "cn": "把西兰花蒸到嫩绿。", "sense": "花椰菜"},
+      {"en": "Dip broccoli in cheese sauce.", "cn": "把西兰花蘸奶酪酱。", "sense": "花椰菜"}
+    ]
+  },
+  "pea": {
+    "examples": [
+      {"en": "Peas roll off my plate again.", "cn": "豌豆又从我的盘子上滚走了。", "sense": "豌豆"},
+      {"en": "Shell fresh peas on the porch.", "cn": "在门廊上剥新鲜豌豆。", "sense": "豌豆"},
+      {"en": "Green peas hide inside the pod.", "cn": "绿豌豆藏在豆荚里。", "sense": "豌豆"}
+    ]
+  },
+  "pepper": {
+    "examples": [
+      {"en": "Black pepper specks dot my soup.", "cn": "黑点点的胡椒洒在汤里。", "sense": "胡椒粉"},
+      {"en": "Grind pepper slowly over eggs.", "cn": "在鸡蛋上慢慢磨胡椒。", "sense": "胡椒粉"},
+      {"en": "Too much pepper makes me sneeze.", "cn": "胡椒太多让我打喷嚏。", "sense": "胡椒粉"}
+    ]
+  },
+  "mushroom": {
+    "examples": [
+      {"en": "Mushrooms sprout after rainy days.", "cn": "下雨后蘑菇冒出来。", "sense": "蘑菇形物"},
+      {"en": "Sauté mushroom slices smell earthy.", "cn": "炒蘑菇片闻起来有土味。", "sense": "蘑菇形物"},
+      {"en": "Never pick wild mushroom alone.", "cn": "不要独自采野蘑菇。", "sense": "蘑菇形物"}
+    ]
+  },
+  "lettuce": {
+    "examples": [
+      {"en": "Crisp lettuce crunches in my wrap.", "cn": "脆莴苣在我的卷饼里咔嚓响。", "sense": "莴苣"},
+      {"en": "Wash lettuce leaves in cold water.", "cn": "在冷水里洗莴苣叶。", "sense": "莴苣"},
+      {"en": "Bunny munches lettuce in the story.", "cn": "故事里小兔子啃莴苣。", "sense": "莴苣"}
+    ]
+  },
+  "garlic": {
+    "examples": [
+      {"en": "Garlic smell fills the whole kitchen.", "cn": "大蒜味飘满整个厨房。", "sense": "大蒜"},
+      {"en": "One garlic clove flavors the soup.", "cn": "一瓣蒜给汤增味。", "sense": "大蒜"},
+      {"en": "Roasted garlic turns soft and sweet.", "cn": "烤过的大蒜又软又甜。", "sense": "大蒜"}
+    ]
+  },
+  "spinach": {
+    "examples": [
+      {"en": "Spinach makes Popeye strong, they say.", "cn": "他们说菠菜让大力水手变强。", "sense": "菠菜"},
+      {"en": "Wilted spinach shrinks in the pot.", "cn": "菠菜在锅里蔫了变少。", "sense": "菠菜"},
+      {"en": "Green spinach hides in my smoothie.", "cn": "我的奶昔里藏着绿菠菜。", "sense": "菠菜"}
+    ]
+  },
+  "bread": {
+    "examples": [
+      {"en": "Warm bread smell wakes me up.", "cn": "热面包的香味把我叫醒。", "sense": "面包"},
+      {"en": "Toast bread turns golden brown.", "cn": "烤面包变成金黄色。", "sense": "面包"},
+      {"en": "Break bread and share with friends.", "cn": "掰面包和朋友分享。", "sense": "面包"}
+    ]
+  },
+  "rice": {
+    "examples": [
+      {"en": "Steaming rice fills our dinner bowls.", "cn": "热腾腾的米饭装满晚饭碗。", "sense": "米饭"},
+      {"en": "Rice grains stick on my chopsticks.", "cn": "米饭粒粘在我的筷子上。", "sense": "米饭"},
+      {"en": "Leftover rice makes fried rice tomorrow.", "cn": "剩饭明天做炒饭。", "sense": "米饭"}
+    ]
+  },
+  "noodle": {
+    "examples": [
+      {"en": "Long noodles slip from my fork.", "cn": "长面条从我叉子上滑下去。", "sense": "面条"},
+      {"en": "Slurp noodle soup at lunch.", "cn": "午餐呼噜呼噜吃汤面。", "sense": "面条"},
+      {"en": "Hand-pulled noodles stretch so long.", "cn": "手拉面条拉得好长。", "sense": "面条"}
+    ]
+  },
+  "egg": {
+    "examples": [
+      {"en": "Egg yolk runs on my toast.", "cn": "蛋黄流在我吐司上。", "sense": "蛋"},
+      {"en": "Boil an egg for seven minutes.", "cn": "煮鸡蛋七分钟。", "sense": "蛋"},
+      {"en": "Hen laid an egg this morning.", "cn": "母鸡今早下了一个蛋。", "sense": "蛋"}
+    ]
+  },
+  "milk": {
+    "examples": [
+      {"en": "Cold milk calms my spicy tongue.", "cn": "冰牛奶让被辣到的舌头舒服点。", "sense": "牛奶"},
+      {"en": "Pour milk over cereal, please.", "cn": "请把牛奶倒进麦片里。", "sense": "牛奶"},
+      {"en": "Warm milk helps me sleep tonight.", "cn": "温牛奶今晚助我入睡。", "sense": "牛奶"}
+    ]
+  },
+  "water": {
+    "examples": [
+      {"en": "Cold water splashes my hot face.", "cn": "凉水溅在我发热的脸上。", "sense": "水"},
+      {"en": "Fish swim deep under water.", "cn": "鱼在水下深处游。", "sense": "水"},
+      {"en": "Drink water after running outside.", "cn": "在外面跑完要喝水。", "sense": "水"}
+    ]
+  },
+  "juice": {
+    "examples": [
+      {"en": "Orange juice froth sits on top.", "cn": "橙汁上面有一层泡沫。", "sense": "果汁"},
+      {"en": "Spilled juice left a sticky spot.", "cn": "洒了的果汁留下黏黏的痕迹。", "sense": "果汁"},
+      {"en": "Dilute juice with a little water.", "cn": "果汁里兑一点水。", "sense": "果汁"}
+    ]
+  },
+  "cheese": {
+    "examples": [
+      {"en": "Melted cheese stretches when pulled.", "cn": "融化的奶酪拉起来会拉丝。", "sense": "奶酪"},
+      {"en": "Grated cheese tops my pasta.", "cn": "碎奶酪撒在我的意面上。", "sense": "奶酪"},
+      {"en": "Cheese cubes fill my snack cup.", "cn": "奶酪块装满我的零食杯。", "sense": "奶酪"}
+    ]
+  },
+  "cake": {
+    "examples": [
+      {"en": "Birthday cake candles glow brightly.", "cn": "生日蛋糕上的蜡烛亮亮的。", "sense": "蛋糕"},
+      {"en": "Frosting smeared on my cake slice.", "cn": "我的那块蛋糕上抹满了糖霜。", "sense": "蛋糕"},
+      {"en": "Layer cake taller than my hand.", "cn": "层蛋糕比我的手还高。", "sense": "蛋糕"}
+    ]
+  },
+  "cookie": {
+    "examples": [
+      {"en": "Cookie crumbs cover my shirt.", "cn": "饼干渣掉满我的衬衫。", "sense": "饼干"},
+      {"en": "Bake cookies smell fills home.", "cn": "烤饼干的香味飘满家。", "sense": "饼干"},
+      {"en": "Chocolate chip cookie broke in half.", "cn": "巧克力曲奇掰成了两半。", "sense": "饼干"}
+    ]
+  }
+}

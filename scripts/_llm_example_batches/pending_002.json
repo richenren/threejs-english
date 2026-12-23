@@ -1,0 +1,302 @@
+[
+  {
+    "word": "red",
+    "meaningCn": "红色",
+    "kind": "adj"
+  },
+  {
+    "word": "blue",
+    "meaningCn": "蓝色",
+    "kind": "noun"
+  },
+  {
+    "word": "yellow",
+    "meaningCn": "黄色",
+    "kind": "noun"
+  },
+  {
+    "word": "green",
+    "meaningCn": "绿色",
+    "kind": "noun"
+  },
+  {
+    "word": "pink",
+    "meaningCn": "粉色",
+    "kind": "noun"
+  },
+  {
+    "word": "purple",
+    "meaningCn": "紫色",
+    "kind": "noun"
+  },
+  {
+    "word": "black",
+    "meaningCn": "黑色",
+    "kind": "noun"
+  },
+  {
+    "word": "white",
+    "meaningCn": "白色",
+    "kind": "noun"
+  },
+  {
+    "word": "brown",
+    "meaningCn": "棕色",
+    "kind": "noun"
+  },
+  {
+    "word": "gray",
+    "meaningCn": "灰色",
+    "kind": "noun"
+  },
+  {
+    "word": "circle",
+    "meaningCn": "循环，周期",
+    "kind": "noun"
+  },
+  {
+    "word": "square",
+    "meaningCn": "平方的",
+    "kind": "noun"
+  },
+  {
+    "word": "triangle",
+    "meaningCn": "三角形",
+    "kind": "noun"
+  },
+  {
+    "word": "star",
+    "meaningCn": "星",
+    "kind": "noun"
+  },
+  {
+    "word": "heart",
+    "meaningCn": "心脏",
+    "kind": "noun"
+  },
+  {
+    "word": "head",
+    "meaningCn": "头",
+    "kind": "noun"
+  },
+  {
+    "word": "hair",
+    "meaningCn": "头发",
+    "kind": "noun"
+  },
+  {
+    "word": "eye",
+    "meaningCn": "眼睛",
+    "kind": "noun"
+  },
+  {
+    "word": "ear",
+    "meaningCn": "耳朵",
+    "kind": "noun"
+  },
+  {
+    "word": "nose",
+    "meaningCn": "鼻子",
+    "kind": "noun"
+  },
+  {
+    "word": "mouth",
+    "meaningCn": "嘴",
+    "kind": "noun"
+  },
+  {
+    "word": "tooth",
+    "meaningCn": "牙齿",
+    "kind": "noun"
+  },
+  {
+    "word": "hand",
+    "meaningCn": "手",
+    "kind": "noun"
+  },
+  {
+    "word": "arm",
+    "meaningCn": "胳膊",
+    "kind": "noun"
+  },
+  {
+    "word": "leg",
+    "meaningCn": "腿",
+    "kind": "noun"
+  },
+  {
+    "word": "foot",
+    "meaningCn": "脚",
+    "kind": "noun"
+  },
+  {
+    "word": "finger",
+    "meaningCn": "手指",
+    "kind": "noun"
+  },
+  {
+    "word": "face",
+    "meaningCn": "脸",
+    "kind": "noun"
+  },
+  {
+    "word": "knee",
+    "meaningCn": "膝",
+    "kind": "noun"
+  },
+  {
+    "word": "shoulder",
+    "meaningCn": "肩，肩膀",
+    "kind": "noun"
+  },
+  {
+    "word": "eat",
+    "meaningCn": "吃",
+    "kind": "verb"
+  },
+  {
+    "word": "drink",
+    "meaningCn": "喝",
+    "kind": "noun"
+  },
+  {
+    "word": "sleep",
+    "meaningCn": "n&",
+    "kind": "noun"
+  },
+  {
+    "word": "wake",
+    "meaningCn": "醒来， 唤醒",
+    "kind": "verb"
+  },
+  {
+    "word": "walk",
+    "meaningCn": "走路",
+    "kind": "noun"
+  },
+  {
+    "word": "run",
+    "meaningCn": "跑",
+    "kind": "noun"
+  },
+  {
+    "word": "jump",
+    "meaningCn": "跳跃",
+    "kind": "noun"
+  },
+  {
+    "word": "sit",
+    "meaningCn": "坐",
+    "kind": "verb"
+  },
+  {
+    "word": "stand",
+    "meaningCn": "站",
+    "kind": "noun"
+  },
+  {
+    "word": "read",
+    "meaningCn": "读",
+    "kind": "verb"
+  },
+  {
+    "word": "write",
+    "meaningCn": "写",
+    "kind": "verb"
+  },
+  {
+    "word": "draw",
+    "meaningCn": "画",
+    "kind": "verb"
+  },
+  {
+    "word": "sing",
+    "meaningCn": "唱",
+    "kind": "verb"
+  },
+  {
+    "word": "dance",
+    "meaningCn": "跳舞",
+    "kind": "noun"
+  },
+  {
+    "word": "play",
+    "meaningCn": "玩",
+    "kind": "noun"
+  },
+  {
+    "word": "open",
+    "meaningCn": "打开",
+    "kind": "noun"
+  },
+  {
+    "word": "close",
+    "meaningCn": "紧密的",
+    "kind": "noun"
+  },
+  {
+    "word": "wash",
+    "meaningCn": "洗",
+    "kind": "noun"
+  },
+  {
+    "word": "cook",
+    "meaningCn": "厨师",
+    "kind": "noun"
+  },
+  {
+    "word": "cut",
+    "meaningCn": "切， 剪",
+    "kind": "noun"
+  },
+  {
+    "word": "mix",
+    "meaningCn": "使混合，配制",
+    "kind": "noun"
+  },
+  {
+    "word": "pour",
+    "meaningCn": "灌， 倒",
+    "kind": "noun"
+  },
+  {
+    "word": "smile",
+    "meaningCn": "微笑",
+    "kind": "noun"
+  },
+  {
+    "word": "listen",
+    "meaningCn": "听，倾听",
+    "kind": "verb"
+  },
+  {
+    "word": "look",
+    "meaningCn": "看",
+    "kind": "noun"
+  },
+  {
+    "word": "book",
+    "meaningCn": "书",
+    "kind": "noun"
+  },
+  {
+    "word": "pencil",
+    "meaningCn": "铅笔",
+    "kind": "noun"
+  },
+  {
+    "word": "pen",
+    "meaningCn": "钢笔",
+    "kind": "noun"
+  },
+  {
+    "word": "eraser",
+    "meaningCn": "擦子",
+    "kind": "noun"
+  },
+  {
+    "word": "ruler",
+    "meaningCn": "统治者",
+    "kind": "noun"
+  }
+]

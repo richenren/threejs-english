@@ -1,0 +1,302 @@
+[
+  {
+    "word": "wednesday",
+    "meaningCn": "星期三",
+    "kind": "noun"
+  },
+  {
+    "word": "policeman",
+    "meaningCn": "警察，警员",
+    "kind": "noun"
+  },
+  {
+    "word": "greek",
+    "meaningCn": "希腊语",
+    "kind": "noun"
+  },
+  {
+    "word": "merely",
+    "meaningCn": "仅仅，只不过",
+    "kind": "adv"
+  },
+  {
+    "word": "underwear",
+    "meaningCn": "内衣物",
+    "kind": "noun"
+  },
+  {
+    "word": "reveal",
+    "meaningCn": "揭露， 揭示",
+    "kind": "verb"
+  },
+  {
+    "word": "colour",
+    "meaningCn": "把…涂颜色，粉饰",
+    "kind": "noun"
+  },
+  {
+    "word": "worker",
+    "meaningCn": "工人",
+    "kind": "noun"
+  },
+  {
+    "word": "relief",
+    "meaningCn": "救济",
+    "kind": "noun"
+  },
+  {
+    "word": "host",
+    "meaningCn": "主人",
+    "kind": "noun"
+  },
+  {
+    "word": "circus",
+    "meaningCn": "马戏",
+    "kind": "noun"
+  },
+  {
+    "word": "mud",
+    "meaningCn": "泥",
+    "kind": "noun"
+  },
+  {
+    "word": "pulse",
+    "meaningCn": "脉冲",
+    "kind": "noun"
+  },
+  {
+    "word": "ad",
+    "meaningCn": "公元",
+    "kind": "noun"
+  },
+  {
+    "word": "hers",
+    "meaningCn": "她的",
+    "kind": "func"
+  },
+  {
+    "word": "signature",
+    "meaningCn": "署名",
+    "kind": "noun"
+  },
+  {
+    "word": "complain",
+    "meaningCn": "抱怨， 诉苦",
+    "kind": "verb"
+  },
+  {
+    "word": "monitor",
+    "meaningCn": "监视器",
+    "kind": "noun"
+  },
+  {
+    "word": "britain",
+    "meaningCn": "英国",
+    "kind": "noun"
+  },
+  {
+    "word": "yell",
+    "meaningCn": "大叫，叫喊",
+    "kind": "verb"
+  },
+  {
+    "word": "smooth",
+    "meaningCn": "顺利的",
+    "kind": "adj"
+  },
+  {
+    "word": "resist",
+    "meaningCn": "抵抗，抗拒",
+    "kind": "verb"
+  },
+  {
+    "word": "fantasy",
+    "meaningCn": "幻想",
+    "kind": "noun"
+  },
+  {
+    "word": "passport",
+    "meaningCn": "护照，通行证",
+    "kind": "noun"
+  },
+  {
+    "word": "hammer",
+    "meaningCn": "锤击",
+    "kind": "noun"
+  },
+  {
+    "word": "noon",
+    "meaningCn": "中午",
+    "kind": "noun"
+  },
+  {
+    "word": "helicopter",
+    "meaningCn": "直升机",
+    "kind": "noun"
+  },
+  {
+    "word": "spin",
+    "meaningCn": "旋转",
+    "kind": "noun"
+  },
+  {
+    "word": "apply",
+    "meaningCn": "申请",
+    "kind": "verb"
+  },
+  {
+    "word": "discover",
+    "meaningCn": "发现",
+    "kind": "verb"
+  },
+  {
+    "word": "previous",
+    "meaningCn": "在前的， 早先的",
+    "kind": "adj"
+  },
+  {
+    "word": "photograph",
+    "meaningCn": "拍照",
+    "kind": "noun"
+  },
+  {
+    "word": "fifty",
+    "meaningCn": "五十",
+    "kind": "func"
+  },
+  {
+    "word": "beneath",
+    "meaningCn": "在…之下",
+    "kind": "func"
+  },
+  {
+    "word": "represent",
+    "meaningCn": "作为…的代表",
+    "kind": "verb"
+  },
+  {
+    "word": "deaf",
+    "meaningCn": "聋的",
+    "kind": "adj"
+  },
+  {
+    "word": "citizen",
+    "meaningCn": "公民",
+    "kind": "noun"
+  },
+  {
+    "word": "twelve",
+    "meaningCn": "十二",
+    "kind": "func"
+  },
+  {
+    "word": "extreme",
+    "meaningCn": "极端的",
+    "kind": "noun"
+  },
+  {
+    "word": "oxygen",
+    "meaningCn": "氧气， 氧",
+    "kind": "noun"
+  },
+  {
+    "word": "theatre",
+    "meaningCn": "戏院， 剧场",
+    "kind": "noun"
+  },
+  {
+    "word": "scientific",
+    "meaningCn": "科学的， 科学上的",
+    "kind": "adj"
+  },
+  {
+    "word": "chaos",
+    "meaningCn": "混沌，混乱",
+    "kind": "noun"
+  },
+  {
+    "word": "rocket",
+    "meaningCn": "迅速上升",
+    "kind": "noun"
+  },
+  {
+    "word": "math",
+    "meaningCn": "数学",
+    "kind": "noun"
+  },
+  {
+    "word": "stubborn",
+    "meaningCn": "顽固的",
+    "kind": "adj"
+  },
+  {
+    "word": "august",
+    "meaningCn": "八月",
+    "kind": "noun"
+  },
+  {
+    "word": "chips",
+    "meaningCn": "炸土豆条",
+    "kind": "noun"
+  },
+  {
+    "word": "grey",
+    "meaningCn": "灰色的",
+    "kind": "noun"
+  },
+  {
+    "word": "angle",
+    "meaningCn": "钓鱼",
+    "kind": "noun"
+  },
+  {
+    "word": "invitation",
+    "meaningCn": "邀请",
+    "kind": "noun"
+  },
+  {
+    "word": "respond",
+    "meaningCn": "回答",
+    "kind": "verb"
+  },
+  {
+    "word": "thirty",
+    "meaningCn": "三十",
+    "kind": "func"
+  },
+  {
+    "word": "procedure",
+    "meaningCn": "程序，手续",
+    "kind": "noun"
+  },
+  {
+    "word": "absolute",
+    "meaningCn": "绝对的",
+    "kind": "adj"
+  },
+  {
+    "word": "stable",
+    "meaningCn": "马厩",
+    "kind": "noun"
+  },
+  {
+    "word": "session",
+    "meaningCn": "会议",
+    "kind": "noun"
+  },
+  {
+    "word": "bush",
+    "meaningCn": "灌木， 灌木丛",
+    "kind": "noun"
+  },
+  {
+    "word": "unable",
+    "meaningCn": "不能的， 不会的",
+    "kind": "adj"
+  },
+  {
+    "word": "mars",
+    "meaningCn": "火星",
+    "kind": "noun"
+  }
+]

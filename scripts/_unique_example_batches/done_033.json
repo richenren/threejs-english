@@ -1,0 +1,282 @@
+{
+  "japanese": {
+    "examples": [
+      {"en": "Japanese comics fill our library shelf.", "cn": "日本漫画摆满图书馆书架。", "sense": "日本的"},
+      {"en": "We tasted Japanese noodles at lunch.", "cn": "午餐我们尝了日本面条。", "sense": "日本的"},
+      {"en": "Japanese drums sounded at the festival.", "cn": "节日上日本鼓声响起。", "sense": "日本的"}
+    ]
+  },
+  "sudden": {
+    "examples": [
+      {"en": "A sudden gust blew my hat off.", "cn": "一阵突风刮走了我的帽子。", "sense": "突然的；意外的"},
+      {"en": "Sudden rain soaked the soccer field.", "cn": "突然的雨淋湿了足球场。", "sense": "突然的；意外的"},
+      {"en": "Her sudden laugh surprised everyone.", "cn": "她突然的笑让大家吃惊。", "sense": "突然的；意外的"}
+    ]
+  },
+  "coat": {
+    "examples": [
+      {"en": "Hang your wet coat on the hook.", "cn": "把湿大衣挂在钩子上。", "sense": "大衣"},
+      {"en": "A warm coat blocks winter wind.", "cn": "厚大衣挡住冬风。", "sense": "大衣"},
+      {"en": "Red buttons shine on her coat.", "cn": "她大衣上的红纽扣很亮。", "sense": "大衣"}
+    ]
+  },
+  "spring": {
+    "examples": [
+      {"en": "Spring brings cherry blossoms to town.", "cn": "春天把樱花带到城里。", "sense": "春天；弹簧"},
+      {"en": "The toy car has a tight spring.", "cn": "玩具车有个紧弹簧。", "sense": "春天；弹簧"},
+      {"en": "Flowers bloom each spring in parks.", "cn": "每年春天公园里开花。", "sense": "春天；弹簧"}
+    ]
+  },
+  "page": {
+    "examples": [
+      {"en": "Turn the page to chapter three.", "cn": "翻到第三章那一页。", "sense": "页"},
+      {"en": "Ink smudged the bottom page corner.", "cn": "墨水弄脏了页面下角。", "sense": "页"},
+      {"en": "Each page holds one short poem.", "cn": "每一页有一首短诗。", "sense": "页"}
+    ]
+  },
+  "castle": {
+    "examples": [
+      {"en": "The old castle towers above river.", "cn": "古堡高高立在河上方。", "sense": "城堡"},
+      {"en": "Sandcastle walls washed away at tide.", "cn": "沙堡墙被潮水冲走了。", "sense": "城堡"},
+      {"en": "Flags waved atop the stone castle.", "cn": "石城堡顶旗帜飘扬。", "sense": "城堡"}
+    ]
+  },
+  "storm": {
+    "examples": [
+      {"en": "The storm rattled our window panes.", "cn": "暴风雨摇得窗玻璃格格响。", "sense": "暴风雨"},
+      {"en": "We waited indoors until storm passed.", "cn": "我们在室内等到暴风雨过去。", "sense": "暴风雨"},
+      {"en": "Lightning flashed during the night storm.", "cn": "夜暴风雨中闪电划过。", "sense": "暴风雨"}
+    ]
+  },
+  "personally": {
+    "examples": [
+      {"en": "I personally prefer apples over pears.", "cn": "就我个人而言我更喜欢苹果。", "sense": "亲自地"},
+      {"en": "The coach personally greeted each runner.", "cn": "教练亲自向每位选手问好。", "sense": "亲自地"},
+      {"en": "She personally wrote every thank-you note.", "cn": "她亲自写了每张感谢卡。", "sense": "亲自地"}
+    ]
+  },
+  "artist": {
+    "examples": [
+      {"en": "The artist painted a blue whale.", "cn": "画家画了一条蓝鲸。", "sense": "艺术家；画家"},
+      {"en": "Young artists shared work at fair.", "cn": "年轻艺术家在集市展示作品。", "sense": "艺术家；画家"},
+      {"en": "An artist signed the mural corner.", "cn": "画家在壁画角落签了名。", "sense": "艺术家；画家"}
+    ]
+  },
+  "hill": {
+    "examples": [
+      {"en": "We rolled down the grassy hill.", "cn": "我们从草坡上滚下来。", "sense": "小山"},
+      {"en": "A kite caught wind above the hill.", "cn": "风筝在小山上空迎风飞。", "sense": "小山"},
+      {"en": "Sheep grazed on the sunny hill.", "cn": "羊在向阳的小山上吃草。", "sense": "小山"}
+    ]
+  },
+  "permission": {
+    "examples": [
+      {"en": "Ask permission before using her crayons.", "cn": "用她的蜡笔前要先许可。", "sense": "许可；允许"},
+      {"en": "Teacher gave permission for extra recess.", "cn": "老师允许多休息一会儿。", "sense": "许可；允许"},
+      {"en": "We need permission to film the play.", "cn": "拍戏剧我们需要许可。", "sense": "许可；允许"}
+    ]
+  },
+  "expensive": {
+    "examples": [
+      {"en": "That guitar looks too expensive.", "cn": "那把吉他看起来太贵了。", "sense": "贵的"},
+      {"en": "Expensive tickets sold out in minutes.", "cn": "昂贵的票几分钟就卖光。", "sense": "贵的"},
+      {"en": "Fixing the robot proved expensive.", "cn": "修机器人结果很贵。", "sense": "贵的"}
+    ]
+  },
+  "forest": {
+    "examples": [
+      {"en": "Pine forest smells fresh after rain.", "cn": "雨后松树林闻起来很清新。", "sense": "森林"},
+      {"en": "Owls hunt quietly in the forest.", "cn": "猫头鹰在森林里安静捕猎。", "sense": "森林"},
+      {"en": "We mapped trails through the forest.", "cn": "我们标出了穿森林的小路。", "sense": "森林"}
+    ]
+  },
+  "regret": {
+    "examples": [
+      {"en": "I regret breaking her clay pot.", "cn": "我后悔打碎了她的陶罐。", "sense": "遗憾"},
+      {"en": "No regret followed our honest apology.", "cn": "诚实道歉后我们没有遗憾。", "sense": "遗憾"},
+      {"en": "He spoke with regret about the fight.", "cn": "他带着遗憾谈起那次争吵。", "sense": "遗憾"}
+    ]
+  },
+  "lesson": {
+    "examples": [
+      {"en": "Today's lesson covers friendly fractions.", "cn": "今天的课讲友好分数。", "sense": "课"},
+      {"en": "Piano lesson starts at four o'clock.", "cn": "钢琴课四点开始。", "sense": "课"},
+      {"en": "The lesson taught us river safety.", "cn": "这节课教了河流安全。", "sense": "课"}
+    ]
+  },
+  "subject": {
+    "examples": [
+      {"en": "Math is my favorite school subject.", "cn": "数学是我最喜欢的科目。", "sense": "主题；科目"},
+      {"en": "Our subject today is ocean life.", "cn": "今天的主题是海洋生物。", "sense": "主题；科目"},
+      {"en": "She changed the subject to soccer.", "cn": "她把话题转到了足球。", "sense": "主题；科目"}
+    ]
+  },
+  "legal": {
+    "examples": [
+      {"en": "Only legal moves win chess games.", "cn": "只有合法走法才能赢棋。", "sense": "法律的"},
+      {"en": "Legal papers sat in Dad's folder.", "cn": "法律文件放在爸爸文件夹里。", "sense": "法律的"},
+      {"en": "Cross only at legal crossing spots.", "cn": "只在合法过街处过马路。", "sense": "法律的"}
+    ]
+  },
+  "ill": {
+    "examples": [
+      {"en": "She stayed home because she felt ill.", "cn": "她觉得有病就待在家里。", "sense": "有病"},
+      {"en": "Ill pets need rest and water.", "cn": "生病的宠物需要休息和水。", "sense": "有病"},
+      {"en": "The nurse cared for ill campers.", "cn": "护士照顾生病的营员。", "sense": "有病"}
+    ]
+  },
+  "owner": {
+    "examples": [
+      {"en": "The shop owner waved from doorway.", "cn": "店主在门口挥手。", "sense": "所有者"},
+      {"en": "Who is owner of this lost dog?", "cn": "这只走失的狗主人是谁？", "sense": "所有者"},
+      {"en": "Pet owners must clean up messes.", "cn": "宠物主人必须清理粪便。", "sense": "所有者"}
+    ]
+  },
+  "loss": {
+    "examples": [
+      {"en": "Heat loss made the soup cool fast.", "cn": "热量散失让汤很快变凉。", "sense": "减少；损失"},
+      {"en": "They felt loss when team moved away.", "cn": "球队搬走时他们感到失落。", "sense": "减少；损失"},
+      {"en": "Cover bowls to prevent water loss.", "cn": "盖住碗以防水分流失。", "sense": "减少；损失"}
+    ]
+  },
+  "secretary": {
+    "examples": [
+      {"en": "The secretary answered the school phone.", "cn": "秘书接了学校电话。", "sense": "秘书"},
+      {"en": "Our secretary typed the event schedule.", "cn": "我们的秘书打出了活动日程。", "sense": "秘书"},
+      {"en": "Secretary stamps glowed on each form.", "cn": "表格上盖着秘书的印章。", "sense": "秘书"}
+    ]
+  },
+  "likely": {
+    "examples": [
+      {"en": "Rain is likely this afternoon.", "cn": "今天下午很可能下雨。", "sense": "很可能的"},
+      {"en": "A likely winner smiled at finish.", "cn": "很可能获胜的人冲线时微笑。", "sense": "很可能的"},
+      {"en": "Snow seems likely on high mountains.", "cn": "高山上似乎很可能下雪。", "sense": "很可能的"}
+    ]
+  },
+  "rent": {
+    "examples": [
+      {"en": "We rent bikes for the weekend.", "cn": "我们周末租自行车。", "sense": "租借；租用"},
+      {"en": "Rent for the cabin includes firewood.", "cn": "小木屋租金包含柴火。", "sense": "租借；租用"},
+      {"en": "They rent kayaks beside the pier.", "cn": "他们在码头旁出租皮划艇。", "sense": "租借；租用"}
+    ]
+  },
+  "connection": {
+    "examples": [
+      {"en": "Wi-Fi connection dropped during the call.", "cn": "通话时 Wi-Fi 连接断了。", "sense": "连接"},
+      {"en": "Train connection waits ten short minutes.", "cn": "火车换乘只等十分钟。", "sense": "连接"},
+      {"en": "A loose connection broke the lamp.", "cn": "接触不良让灯不亮了。", "sense": "连接"}
+    ]
+  },
+  "assistant": {
+    "examples": [
+      {"en": "Lab assistant handed out safety goggles.", "cn": "实验助手分发护目镜。", "sense": "助理的；辅助的"},
+      {"en": "Store assistant wrapped the fragile vase.", "cn": "店员把易碎花瓶包好。", "sense": "助理的；辅助的"},
+      {"en": "Assistant coaches led warm-up drills.", "cn": "助理教练带热身练习。", "sense": "助理的；辅助的"}
+    ]
+  },
+  "painting": {
+    "examples": [
+      {"en": "Her painting shows a purple sunset.", "cn": "她的画里是紫色日落。", "sense": "绘画"},
+      {"en": "Museum painting hung behind glass.", "cn": "博物馆的画挂在玻璃后面。", "sense": "绘画"},
+      {"en": "We framed the class painting together.", "cn": "我们一起给班级画作装框。", "sense": "绘画"}
+    ]
+  },
+  "rush": {
+    "examples": [
+      {"en": "Do not rush down the icy steps.", "cn": "别冲下结冰的台阶。", "sense": "冲进；匆忙"},
+      {"en": "Morning rush filled the subway cars.", "cn": "早高峰挤满地铁车厢。", "sense": "冲进；匆忙"},
+      {"en": "Kids rush outside when bell rings.", "cn": "铃响时孩子们冲出去。", "sense": "冲进；匆忙"}
+    ]
+  },
+  "foreign": {
+    "examples": [
+      {"en": "Foreign stamps covered his notebook.", "cn": "外国邮票贴满他的笔记本。", "sense": "外国的"},
+      {"en": "We tried foreign fruit at market.", "cn": "我们在市场尝了外国水果。", "sense": "外国的"},
+      {"en": "Foreign words sound musical to me.", "cn": "外语单词听起来像音乐。", "sense": "外国的"}
+    ]
+  },
+  "rough": {
+    "examples": [
+      {"en": "Rough bark scratched my climbing hands.", "cn": "粗糙树皮刮到了我攀爬的手。", "sense": "粗糙的"},
+      {"en": "Seas grew rough beyond the pier.", "cn": "码头外海面变得很汹涌。", "sense": "粗糙的"},
+      {"en": "Sandpaper feels rough on wood.", "cn": "砂纸在木头上很粗糙。", "sense": "粗糙的"}
+    ]
+  },
+  "century": {
+    "examples": [
+      {"en": "That clock ticked for a century.", "cn": "那座钟走了一个世纪。", "sense": "世纪；百年"},
+      {"en": "We live in the twenty-first century.", "cn": "我们生活在二十一世纪。", "sense": "世纪；百年"},
+      {"en": "Century-old trees shade the path.", "cn": "百年老树在小路投下阴影。", "sense": "世纪；百年"}
+    ]
+  },
+  "pair": {
+    "examples": [
+      {"en": "A pair of socks vanished again.", "cn": "又丢了一只袜子成单。", "sense": "一对；一双；一副"},
+      {"en": "We bought a pair of gloves.", "cn": "我们买了一副手套。", "sense": "一对；一双；一副"},
+      {"en": "Pair up for the science quiz.", "cn": "科学小测请两人一组。", "sense": "一对；一双；一副"}
+    ]
+  },
+  "pocket": {
+    "examples": [
+      {"en": "Coins jingled in his jacket pocket.", "cn": "硬币在他夹克口袋里叮当响。", "sense": "口袋"},
+      {"en": "She hid a note in pocket.", "cn": "她把纸条藏在口袋里。", "sense": "口袋"},
+      {"en": "Pocket lint stuck to the candy.", "cn": "口袋里的毛屑粘到糖上。", "sense": "口袋"}
+    ]
+  },
+  "farm": {
+    "examples": [
+      {"en": "Chickens pecked grain on the farm.", "cn": "农场的鸡在啄谷粒。", "sense": "农场"},
+      {"en": "We visited a dairy farm Saturday.", "cn": "周六我们参观了奶牛场。", "sense": "农场"},
+      {"en": "Farm dogs guard the sheep pen.", "cn": "农场狗看守羊圈。", "sense": "农场"}
+    ]
+  },
+  "bike": {
+    "examples": [
+      {"en": "My bike chain needs oil today.", "cn": "我的自行车链条今天要上油。", "sense": "自行车"},
+      {"en": "She rode bike along the canal.", "cn": "她沿运河骑自行车。", "sense": "自行车"},
+      {"en": "Bike bells rang at the crossing.", "cn": "路口自行车铃响成一片。", "sense": "自行车"}
+    ]
+  },
+  "obvious": {
+    "examples": [
+      {"en": "The answer seemed obvious after hints.", "cn": "提示后答案显得很明白。", "sense": "明显的"},
+      {"en": "Obvious footprints led to the tent.", "cn": "明显的脚印通向帐篷。", "sense": "明显的"},
+      {"en": "It was obvious she practiced hard.", "cn": "很明显她练得很刻苦。", "sense": "明显的"}
+    ]
+  },
+  "professional": {
+    "examples": [
+      {"en": "Professional dancers moved without a stumble.", "cn": "职业舞者一步也没绊倒。", "sense": "职业的"},
+      {"en": "He hopes to turn professional someday.", "cn": "他希望有一天成为职业选手。", "sense": "职业的"},
+      {"en": "Professional tools last longer than toys.", "cn": "专业工具比玩具更耐用。", "sense": "职业的"}
+    ]
+  },
+  "goodness": {
+    "examples": [
+      {"en": "Goodness, that thunder was loud!", "cn": "天哪，那雷声真响！", "sense": "天哪"},
+      {"en": "Goodness, you finished the puzzle fast!", "cn": "天哪，你拼图好快！", "sense": "天哪"},
+      {"en": "Goodness, the cake rose so high!", "cn": "天哪，蛋糕发得好高！", "sense": "天哪"}
+    ]
+  },
+  "university": {
+    "examples": [
+      {"en": "Sister studies art at the university.", "cn": "姐姐在大学学艺术。", "sense": "大学"},
+      {"en": "University campus trees turn gold autumn.", "cn": "大学校园的树秋天变金。", "sense": "大学"},
+      {"en": "We toured a small local university.", "cn": "我们参观了当地一所大学。", "sense": "大学"}
+    ]
+  },
+  "europe": {
+    "examples": [
+      {"en": "Europe spans many languages and foods.", "cn": "欧洲有许多语言和美食。", "sense": "欧洲"},
+      {"en": "We marked Europe on the globe.", "cn": "我们在地球仪上标了欧洲。", "sense": "欧洲"},
+      {"en": "Trains connect cities across Europe.", "cn": "火车连接欧洲各城市。", "sense": "欧洲"}
+    ]
+  },
+  "ruin": {
+    "examples": [
+      {"en": "Ancient ruin walls rose from grass.", "cn": "古废墟的墙从草里升起。", "sense": "废墟"},
+      {"en": "Rain may ruin our picnic plans.", "cn": "雨可能毁掉我们的野餐计划。", "sense": "废墟"},
+      {"en": "Careless steps can ruin wet sand art.", "cn": "乱踩会毁坏湿沙画。", "sense": "废墟"}
+    ]
+  }
+}

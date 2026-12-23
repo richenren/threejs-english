@@ -1,0 +1,40 @@
+boom|使兴旺|noun
+former|从前的，前者的|adj
+holiday|节日|noun
+arrive|到达|verb
+tip|给小费|noun
+fail|失败，不及格|verb
+bride|新娘|noun
+penny|便士， 分|noun
+friendship|友谊|noun
+desperate|不顾一切的|adj
+refuse|垃圾|verb
+solve|解决， 处理|verb
+theme|主题， 题目|noun
+loving|爱的|adj
+properly|适当地|adv
+surface|表面|noun
+false|错误的|adj
+cast|投，抛|noun
+junior|年少的|noun
+silent|沉默的|adj
+germany|德国|noun
+africa|非洲|noun
+intelligence|智力|noun
+borrow|借|verb
+popular|流行的，通俗的|adj
+warn|警告，提醒|verb
+dust|灰尘|noun
+stranger|陌生人|noun
+tear|扯破， 撕开|noun
+internet|互联网|noun
+therefore|因此， 所以|adv
+technology|技术|noun
+toast|烘， 烤|noun
+wise|明智的|adj
+april|四月|noun
+wolf|狼|noun
+precious|宝贵的|adj
+coast|滑行|noun
+material|物质的， 实际的|noun
+uniform|相同的， 一致的|noun
